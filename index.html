@@ -143,16 +143,18 @@ const FICHA = [
   ['Volumen de impresión', '350 × 350 × 350 mm'],
   ['Tipo', 'CoreXY cerrada de fábrica'],
   ['Cámara calefactada', 'Sí, activa hasta 65 °C'],
-  ['Boquilla', 'Hasta 350 °C, acero endurecido. Viene 0,4 mm (+ una de 0,6 mm en la caja)'],
+  ['Boquilla', 'Hasta 350 °C. Puesta: 0,4 mm de acero endurecido. En la caja: otra de 0,6 mm. Opcionales: 0,25 mm (latón) y 0,8 mm (acero endurecido)'],
   ['Cama', 'Hasta 120 °C, placa PEI de acero con muelle'],
   ['Velocidad', '300 mm/s recomendada · 600 mm/s máx.'],
   ['Colores', 'ACE 2 Pro de 4 colores (ampliable a 16 con 4 unidades)'],
   ['Secado del filamento', 'En el ACE 2 Pro, hasta 65 °C, mientras imprime'],
+  ['Cambio de color', 'Unos 56 s por cambio (el ACE 2 Pro alimenta a 50 mm/s)'],
+  ['Reconoce la bobina', 'Sola, con internet y filamentos de Anycubic'],
   ['Nivelación', 'LeviQ 3.0 automática (49 puntos)'],
   ['Cámara de vídeo', 'HD 720p con detección de fallos por IA'],
   ['Pantalla', 'Táctil de 4,3″'],
   ['Conexión', 'Wi‑Fi 6, cable de red, USB, app Anycubic'],
-  ['Ruido', '≤ 48 dB (modo silencioso ≤ 45 dB)'],
+  ['Ruido', '≤ 48 dB (silencioso ≤ 45 dB; con la cámara calentando ~55 dB). ACE 2 Pro: 48 dB, secando 55 dB'],
   ['Altura de capa', '0,08 – 0,28 mm'],
   ['Programas', 'Anycubic Slicer Next u Orca Slicer · archivos .STL, .OBJ, .3MF'],
   ['Corriente', '220 V · potencia nominal 1000 W'],
@@ -160,7 +162,11 @@ const FICHA = [
   ['Medidas', 'Impresora 50,3 × 48,3 × 58,4 cm · ACE 2 Pro 36,8 × 29,2 × 23,7 cm'],
 ];
 const FILAMENTOS_OK = 'PLA, PETG, TPU 95A (no por el ACE 2 Pro), PET, PLA-CF, PETG-CF, PVA, ABS, ASA, PC, PA, PA6-CF, PC-CF/GF, PET-CF';
-const CAJA = 'Kobra S1 Max, ACE 2 Pro, portabobinas, cable de señal, 4 tubos de teflón, 2 cables de corriente, detector de atascos con hub 4 en 1, tornillería, muestra de filamento, limpiador de boquilla, grasa, boquilla de 0,6 mm de acero endurecido, módulo de limpieza de boquilla, almohadilla de aparcado, bolsa de carbón activo y manuales.';
+// Contenido de la caja según la ficha en español de la tienda Anycubic (06/12/2026)
+const CAJA = ['Kobra S1 Max', 'ACE 2 Pro', 'Portacarretes', 'Cable de señal', 'Tubos de teflón (4)', 'Cables de alimentación (2)',
+  'Detector de obstrucciones (con concentrador 4 en 1)', 'Bolsa #1: tornillos M4×16 (2)', 'Bolsa #2: tornillos M2.5×25 (2)', 'Hub (2)',
+  'Llaves hexagonales 2.5 / 2.0 / 1.5', 'Muestras de filamento', 'Limpiador de boquillas', 'Grasa', 'Boquilla de acero endurecido 0,6 mm',
+  'Módulo de limpieza de boquillas', 'Base de estacionamiento de boquilla', 'Paquete de carbón activado', 'Conjunto de carrete', 'Manuales'];
 const ENLACES = [
   ['Guía de la impresora', 'Manual oficial', 'https://www.anycubic.com/en/SupportCenter/documentHandbook/38'],
   ['Vídeo de desembalaje', 'Oficial', 'https://anycubic.com/en/SupportCenter/unboxingVideo/40'],
@@ -190,7 +196,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.1';
+const APP_VERSION = '1.2';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -277,7 +283,11 @@ function pintarMaquina() {
     <h2>Ficha técnica</h2>
     <div class="card">${FICHA.map(([k, v]) => `<div class="fila"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
     <div class="card"><b>Filamentos que admite</b><p class="muted" style="margin:4px 0 0">${FILAMENTOS_OK}</p></div>
-    <div class="card"><b>Qué trae la caja</b><p class="muted" style="margin:4px 0 0">${CAJA}</p></div>
+    ${(() => { const c = m.caja || {}, n = CAJA.filter((_, i) => c[i]).length; return `
+    <details class="card"><summary>📦 Qué trae la caja <span class="badge ${n === CAJA.length ? 'bien' : ''}">${n} de ${CAJA.length} comprobado</span></summary>
+      <p class="muted" style="margin:6px 0">Al abrirla, marca lo que encuentres. Si falta algo, reclama en los 30 días de posventa.</p>
+      ${CAJA.map((x, i) => `<label class="fila" style="justify-content:flex-start;cursor:pointer"><input type="checkbox" ${c[i] ? 'checked' : ''} onchange="enCaja(${i}, this.checked)" style="width:20px;height:20px;flex:none"><span style="color:var(--text)">${x}</span></label>`).join('')}
+    </details>`; })()}
     <h2>Enlaces útiles</h2>
     <div class="links">${ENLACES.map(([t, s, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}<small>${s}</small></a>`).join('')}</div>
     <p class="muted" style="text-align:center;margin-top:20px">Versión ${APP_VERSION} · <a href="#" onclick="cambiarClave();return false">Cambiar clave familiar</a></p>`;
@@ -531,6 +541,7 @@ function editarCompra() {
     <label>Notas</label><textarea name="notas">${esc(m.notas || '')}</textarea>`,
     o => { o.precio = +o.precio || 0; guardarMaquina(o); });
 }
+function enCaja(i, si) { guardarMaquina({ caja: Object.assign({}, (D.maquina || {}).caja, { [i]: si }) }); }
 function paso(i, si) { guardarMaquina({ pasos: Object.assign({}, (D.maquina || {}).pasos, { [i]: si }) }); }
 function marcarRecibida() { guardarMaquina({ entregada: hoyISO() }); toast('¡Bienvenida a casa! 🎉 Tienes 14 días para devolverla si falla.'); }
 
