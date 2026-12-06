@@ -357,7 +357,7 @@ function verCama(id) {
   window.ver3d(id, 0, `/api/cama?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`);
 }
 // La foto grande: la portada (foto de verdad del objeto entero) y, debajo, todas las demás para elegir
-const urlDe = p => (p || '').split('/').map(encodeURIComponent).join('/');
+const urlDe = p => { const [r, q] = (p || '').split('?'); return r.split('/').map(encodeURIComponent).join('/') + (q ? '?' + q : ''); };
 const fotoDe = m => m.fotoGrande || m.foto;
 function verFoto(id, n) {
   const m = MODELOS.find(x => x.id === id), caja = $('#grande'); window.parar3d && window.parar3d();

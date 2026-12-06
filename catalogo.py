@@ -300,7 +300,8 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     soportes = max([x['sop'] for x in usar] or [0])
     dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
-            'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '', 'fotoGrande': rel(foto) if foto and os.path.exists(foto) else '',
+            'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': (rel(mini) + '?v=%d' % int(os.path.getmtime(mini))) if mini else '',  # ?v=: si cambia la foto, el navegador no enseña la vieja
+            'fotoGrande': rel(foto) if foto and os.path.exists(foto) else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
@@ -520,7 +521,7 @@ def hacer():
         # Lo que explica el autor, resumido en castellano por Claude (si aún no está, se ve el original en inglés)
         x['resumen'] = resumenes.get(clave_nombre(x['id']), '')
     # Miniaturas que ya no se usan
-    vivas = {os.path.basename(x['foto']) for x in salida if x['foto']}
+    vivas = {os.path.basename(x['foto'].split('?')[0]) for x in salida if x['foto']}
     for f in os.listdir(MINI):
         if f not in vivas: os.remove(os.path.join(MINI, f))
     json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
