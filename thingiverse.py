@@ -124,6 +124,17 @@ def api(ruta, crudo=False):
 
 def limpio(s): return ''.join(c for c in s if c not in '<>:"/\\|?*').strip()[:80]
 
+def falta(destino):
+    """No está, o se quedó vacío porque se cortó la descarga."""
+    return not os.path.exists(destino) or os.path.getsize(destino) == 0
+
+def guardar(f, destino):
+    """Baja el archivo entero primero y luego lo guarda: si se corta, no queda un archivo vacío."""
+    datos = api(f.get('direct_url') or f['download_url'], crudo=True)
+    if not datos: raise RuntimeError('archivo vacío: ' + f['name'])
+    with open(destino + '.parte', 'wb') as s: s.write(datos)
+    os.replace(destino + '.parte', destino)
+
 def bajados():
     """{id: carpeta} de lo que ya está en el PC."""
     os.makedirs(DEST, exist_ok=True)
@@ -154,8 +165,7 @@ def traer(tid, tema, megusta=None, cats=None, tags=None):
     os.makedirs(carpeta, exist_ok=True)
     for f in fs[:MAX_ARCHIVOS]:
         destino = os.path.join(carpeta, limpio(f['name']))
-        if not os.path.exists(destino):
-            open(destino, 'wb').write(api(f.get('direct_url') or f['download_url'], crudo=True))
+        if falta(destino): guardar(f, destino)
     img = None
     for s in (t.get('default_image') or {}).get('sizes', []):
         if s.get('type') == 'display' and s.get('size') == 'large': img = s['url']
