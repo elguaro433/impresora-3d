@@ -14,13 +14,13 @@ FOTOS = ('.jpg', '.jpeg', '.png', '.webp')
 # ── Los 10 de Anycubic (carpeta oficial de la página de la Kobra S1 Max) ──
 DRIVE_ANYCUBIC = 'https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8'
 ANYCUBIC = {
-    '01': ('Panda', 'Figuras y juguetes', 'Panda de colores.'),
+    '01': ('Panda', 'Juguetes y figuras', 'Panda de colores.'),
     '02': ('Faro y barquito Benchy', 'Decoración', 'Faro con el barquito Benchy, el clásico para probar impresoras.'),
     '03': ('Cabaña acogedora', 'Decoración', 'Casita de madera con detalles de colores.'),
-    '04': ('Molinillo de viento de dos capas', 'Figuras y juguetes', 'Tres piezas: abajo, arriba y el soporte con el pasador.'),
+    '04': ('Molinillo de viento de dos capas', 'Juguetes y figuras', 'Tres piezas: abajo, arriba y el soporte con el pasador.'),
     '05': ('Marco de foto «Marshall»', 'Decoración', 'Marco para fotos.'),
-    '06': ('Portalápices con calendario', 'Casa y oficina', 'Portalápices con calendario.'),
-    '07': ('Garaje estilo robot', 'Figuras y juguetes', 'Garaje de estilo «mecha».'),
+    '06': ('Portalápices con calendario', 'Casa y cocina', 'Portalápices con calendario.'),
+    '07': ('Garaje estilo robot', 'Juguetes y figuras', 'Garaje de estilo «mecha».'),
     '08': ('Cajas apilables «Pueblo de Navidad»', 'Navidad', 'Casitas que se apilan y sirven de cajas.'),
     '09': ('Pájaro', 'Decoración', 'Pájaro de colores.'),
     '10': ('Adorno para colgar en la pared', 'Decoración', 'Cuadro para la pared.'),

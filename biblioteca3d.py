@@ -81,6 +81,19 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 c = thingiverse.traer(q['tv'], q.get('tema') or 'Otros')
                 if not c: return self.responder({'ok': False, 'error': 'Ese modelo no trae archivos que se puedan imprimir'})
                 catalogo.hacer(); return self.responder({'ok': True, 'id': 'tv-' + q['tv']})
+            if u.path == '/api/descarga':  # cómo va la descarga en bloque de Thingiverse
+                log = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'descarga.log')
+                lineas = open(log, encoding='utf-8', errors='replace').read().splitlines()[-200:] if os.path.exists(log) else []
+                activa = 'thingiverse.py' in subprocess.run(['powershell', '-NoProfile', '-Command',
+                    "Get-CimInstance Win32_Process -Filter \"Name like 'python%'\" | ForEach-Object CommandLine"],
+                    capture_output=True, text=True, creationflags=0x08000000).stdout
+                if q.get('seguir') == '1' and not activa:
+                    subprocess.Popen(['wscript.exe', os.path.join(AQUI, 'Descargar modelos.vbs')]); activa = True
+                temas = [l.strip('= ').split(':')[0] for l in lineas if l.startswith('==')]
+                hecho = [l for l in lineas if l.strip().startswith('[')]
+                return self.responder({'ok': True, 'activa': activa, 'tema': temas[-1] if temas else '',
+                                       'ultimo': hecho[-1].strip() if hecho else '', 'fin': bool(lineas) and lineas[-1].strip() == 'FIN',
+                                       'modelos': len(thingiverse.bajados())})
             if u.path == '/api/nube':
                 d = _py({'mapValue': {'fields': nube().get('fields', {})}}).get('disenos') or {}
                 return self.responder({'ok': True, 'marcas': {x['biblio']: x.get('estado', 'quiero') for x in d.values() if isinstance(x, dict) and x.get('biblio')}})

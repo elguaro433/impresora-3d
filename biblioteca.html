@@ -67,6 +67,7 @@
     <h1><img src="icon-192.png" alt="">Biblioteca 3D <small id="cuenta"></small></h1>
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
+    <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
   <div class="chips" id="temas"></div>
@@ -256,11 +257,19 @@ async function traerTV(i) {
   } catch (e) { aviso('⚠️ No se pudo bajar'); b.disabled = false; b.textContent = '➕ Traer'; }
 }
 
+async function descarga(seguir) {
+  try {
+    const r = await api('descarga' + (seguir ? '?seguir=1' : '')); const b = $('#b-desc'); b.hidden = false;
+    b.textContent = r.fin ? `✅ Descarga terminada (${r.modelos})` : r.activa ? `⬇️ Bajando: ${r.tema} · ${r.modelos} modelos` : `▶️ Seguir descargando (${r.modelos})`;
+    b.title = r.ultimo || '';
+    if (seguir && !r.fin) aviso(r.activa ? '⬇️ La descarga está en marcha. Pulsa 🔄 Actualizar para ver los nuevos.' : '▶️ Descarga reanudada');
+  } catch (e) {}
+}
 document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
 $('#buscar').addEventListener('input', () => MODO === 'mis' && pintar());
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 if (!EN_PC) $('#p-tv').hidden = true;
-if (EN_PC) { setInterval(() => api('latido').catch(() => {}), 30000); setInterval(cargarNube, 60000); }
+if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(() => api('latido').catch(() => {}), 30000); setInterval(cargarNube, 60000); }
 cargar().then(cargarNube);
 </script>
 <script type="module">
