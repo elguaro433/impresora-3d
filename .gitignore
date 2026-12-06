@@ -5,3 +5,4 @@ biblioteca/anycubic/
 biblioteca/nasa/
 biblioteca/mios/
 __pycache__/
+.thingiverse_token
