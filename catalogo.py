@@ -3,6 +3,7 @@
 # Para añadir un modelo tuyo: crea biblioteca/mios/<Nombre>/ y mete dentro los .stl/.3mf y una foto (.jpg/.png).
 # Uso: python catalogo.py   (el programa «Biblioteca 3D» lo llama solo al pulsar «Actualizar»)
 import io, json, os, re, struct, zipfile
+import piezas
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 BIB = os.path.join(AQUI, 'biblioteca')
@@ -211,14 +212,22 @@ def medir(ruta):
         pts = todo.reshape(-1, 3)
         vol = sum(abs(float(np.einsum('ij,ij->i', m[:, 0], np.cross(m[:, 1], m[:, 2])).sum())) / 6 for m in mallas)
         area = sum(float(np.linalg.norm(np.cross(m[:, 1] - m[:, 0], m[:, 2] - m[:, 0]), axis=1).sum()) / 2 for m in mallas)
-        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1), 'cm2': round(area / 100, 1)}
+        # Voladizos: caras que miran hacia abajo más de 45° y no están apoyadas en la cama → piden soportes
+        suelo = pts[:, 2].min()
+        cr = np.cross(todo[:, 1] - todo[:, 0], todo[:, 2] - todo[:, 0])
+        largo = np.linalg.norm(cr, axis=1); ok = largo > 0
+        nz = np.zeros(len(cr)); nz[ok] = cr[ok, 2] / largo[ok]
+        al_aire = (nz < -0.75) & (todo[:, :, 2].min(1) > suelo + 0.4)
+        sop = float(largo[al_aire].sum()) / 2 / 100
+        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1),
+                'cm2': round(area / 100, 1), 'sop': round(sop, 1)}
     except Exception:
         return None
 
 _CACHE = {}
 def medir_con_cache(ruta):
     st = os.stat(ruta); k = '%s|%d|%d' % (os.path.relpath(ruta, BIB), st.st_size, int(st.st_mtime))
-    if k not in _CACHE or (_CACHE[k] and 'cm2' not in _CACHE[k]): _CACHE[k] = medir(ruta)
+    if k not in _CACHE or (_CACHE[k] and 'sop' not in _CACHE[k]): _CACHE[k] = medir(ruta)
     return _CACHE[k]
 
 # Filamento: qué usar según el tema y el nombre (la misma idea que el asistente de la app)
@@ -277,26 +286,66 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
                      'g': None if muestra else g, 'min': None if muestra else minutos(g, m, fil), 'muestra': muestra,
-                     'cabe': cabe_en_maquina(m)})
+                     'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0})
+    # Para qué es cada archivo (principal, x2, otra versión, repuesto, montado) y cuáles se imprimen
+    info_piezas = piezas.analizar(arch, original)
+    usar = [x for x in arch if x['imprimir']]
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
-    piezas = [x for x in arch if x['mm'] and not x['muestra']]
-    cabe = all(x['cabe'] for x in piezas) if piezas else None
+    cabe = all(x['cabe'] is not False for x in usar) if usar else None
     ncol = max([colores_3mf(a) for a in archivos if a.lower().endswith('.3mf')] or [1])
-    gramos = sum(x['g'] or 0 for x in arch) or None
-    total_min = (sum(x['min'] or 0 for x in arch) + PREPARAR_MIN) if any(x['min'] for x in arch) else None
-    # Con muchos archivos suelen ser versiones distintas de lo mismo: mejor contar la pieza más grande
-    mayor_min = (max(x['min'] or 0 for x in arch) + PREPARAR_MIN) if total_min else None
-    reales = [x for x in arch if not x['muestra']]
-    ver_todo = len(reales) <= 4
-    gramos_vista = gramos if ver_todo else max(x['g'] or 0 for x in arch)
+    gramos = sum((x['g'] or 0) * x['veces'] for x in usar) or None
+    camas = tiradas(usar)
+    total_min = (sum((x['min'] or 0) * x['veces'] for x in usar) + PREPARAR_MIN * camas) if any(x['min'] for x in usar) else None
+    mayor_min = (max(x['min'] or 0 for x in usar) + PREPARAR_MIN) if total_min else None
+    soportes = max([x['sop'] for x in usar] or [0])
+    dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
-            'minutos': total_min, 'minutosPieza': mayor_min,
-            'verTodo': ver_todo, 'gramosVista': gramos_vista or None,
-            'nColores': ncol, 'kobra': kobra(arch, cabe, fil, ncol, mayor_min if not ver_todo else total_min)}
+            'minutos': total_min, 'minutosPieza': mayor_min, 'verTodo': True, 'gramosVista': gramos,
+            'piezasImprimir': sum(x['veces'] for x in usar), 'tiradas': camas,
+            'opciones': info_piezas['opciones'], 'versiones': info_piezas['versiones'],
+            'soportes': soportes > 2, 'dificultad': dif,
+            'nColores': ncol, 'kobra': kobra(arch, cabe, fil, ncol, total_min)}
+
+# ── Cuántas tiradas (camas llenas) hacen falta para imprimir todas las piezas ──
+def colocar_en_camas(huellas, cama=MAQUINA[0], hueco=6):
+    """huellas: [(ancho, fondo)]. Devuelve [(nº de cama, x, y)] por pieza, en filas (como «Ordenar»)."""
+    sitio = [None] * len(huellas)
+    orden = sorted(range(len(huellas)), key=lambda i: -max(huellas[i]))
+    n, x, y, alto = 0, 0, 0, 0
+    for i in orden:
+        w, h = sorted(huellas[i], reverse=True)  # la pieza se puede girar
+        w, h = min(w, cama), min(h, cama)
+        if x > 0 and x + w > cama: x, y, alto = 0, y + alto + hueco, 0
+        if y > 0 and y + h > cama: n, x, y, alto = n + 1, 0, 0, 0
+        sitio[i] = (n, x, y); x += w + hueco; alto = max(alto, h)
+    return sitio
+
+def tiradas(usar):
+    huellas = [tuple(x['mm'][:2]) for x in usar if x['mm'] for _ in range(x['veces'])]
+    if not huellas: return 1
+    return max(s[0] for s in colocar_en_camas(huellas)) + 1
+
+# ── Dificultad para alguien que empieza: 🟢 fácil, 🟡 media, 🔴 difícil ──
+def dificultad(usar, ncol, fil, total_min, soportes, cabe):
+    puntos, porque = 0, []
+    if soportes > 8: puntos += 2; porque.append('necesita soportes')
+    elif soportes > 2: puntos += 1; porque.append('puede necesitar soportes')
+    n = sum(x['veces'] for x in usar)
+    if n > 10: puntos += 2; porque.append('%d piezas que montar' % n)
+    elif n > 3: puntos += 1; porque.append('%d piezas que montar' % n)
+    if ncol > 4: puntos += 2; porque.append('%d colores (más que el ACE)' % ncol)
+    elif ncol > 1: puntos += 1; porque.append('%d colores' % ncol)
+    if fil == 'TPU': puntos += 2; porque.append('filamento flexible')
+    elif fil == 'PETG': puntos += 1; porque.append('PETG')
+    if total_min and total_min > 24 * 60: puntos += 2; porque.append('más de un día')
+    elif total_min and total_min > 6 * 60: puntos += 1; porque.append('más de 6 horas')
+    if cabe is False: puntos += 2; porque.append('hay que escalarlo')
+    nivel = 'Fácil' if puntos <= 1 else 'Media' if puntos <= 3 else 'Difícil'
+    return {'nivel': nivel, 'porque': porque}
 
 # ── ¿Sirve para la Kobra S1 Max Combo? (cama 350 × 350 × 350, boquilla 0,4, ACE Pro de 4 bobinas, hasta 320 °C) ──
 def cabe_en_maquina(mm):
@@ -408,6 +457,14 @@ def hacer():
             salida.append(ficha('tv-' + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], 'Thingiverse',
                                 info.get('autor', ''), info.get('licencia', ''), info.get('enlace', ''), c, arch, foto,
                                 '%s «me gusta» en Thingiverse' % info.get('megusta', 0), 'Un color (PLA)'))
+            salida[-1]['descripcion'] = info.get('descripcion', '')[:1200]
+            salida[-1]['megusta'] = info.get('megusta', 0)
+            salida[-1]['llegada'] = int(os.path.getmtime(inf))
+            total = info.get('archivos') or 0
+            if total > len(arch):  # el descargador solo baja los 12 primeros
+                salida[-1]['faltan'] = total - len(arch)
+                salida[-1]['kobra']['avisos'].insert(0, 'Este modelo tiene %d archivos y aquí solo hay %d: el tiempo y los gramos son '
+                                                     'solo de estos. El resto está en Thingiverse (botón «🔗 Página original», al final de la ficha).' % (total, len(arch)))
         # Lo que estaba antes y ya no está, lo borraste tú: no volver a traerlo
         antes = os.path.join(BIB, 'catalogo.json')
         if os.path.exists(antes):
@@ -430,10 +487,14 @@ def hacer():
         id_ = 'mio-' + re.sub(r'[^a-z0-9]+', '-', m.lower()).strip('-')
         salida.append(ficha(id_, m, m, 'Mis modelos', 'Míos', '', '', enlace, c, arch, foto))
     # Nombres en castellano (los de Thingiverse los traduce Claude; desde el programa se pueden cambiar)
+    rr = os.path.join(BIB, 'resumenes_es.json')
+    resumenes = json.load(open(rr, encoding='utf-8')) if os.path.exists(rr) else {}
     for x in salida:
         es = nombres.get(clave_nombre(x['id']))
         if es: x['nombre'] = es
         x['sinTraducir'] = x['id'].startswith('tv-') and not es
+        # Lo que explica el autor, resumido en castellano por Claude (si aún no está, se ve el original en inglés)
+        x['resumen'] = resumenes.get(clave_nombre(x['id']), '')
     # Miniaturas que ya no se usan
     vivas = {os.path.basename(x['foto']) for x in salida if x['foto']}
     for f in os.listdir(MINI):

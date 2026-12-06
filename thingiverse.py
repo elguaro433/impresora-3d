@@ -9,6 +9,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(AQUI, 'biblioteca', 'thingiverse')
 MODELOS = ('.stl', '.3mf', '.obj', '.step', '.stp')
 MAX_MB = 80
+MAX_ARCHIVOS = 60   # piezas por modelo (antes 12: a los modelos grandes les faltaban piezas)
 
 TEMAS = {
     'Casa y cocina': ['kitchen', 'organizer', 'wall hook', 'bathroom', 'storage box', 'drawer organizer'],
@@ -136,6 +137,12 @@ def buscar(q, pagina=1):
              'enlace': h.get('public_url', ''), 'ya': str(h['id']) in ya}
             for h in r.get('hits', []) if not h.get('is_nsfw') and not h.get('is_private') and not h.get('is_purchased')]
 
+def _descripcion(t):
+    from descripciones import texto_limpio
+    partes = [texto_limpio(t.get('description_html') or t.get('description') or ''),
+              texto_limpio(t.get('instructions_html') or t.get('instructions') or '')]
+    return '\n'.join(p for p in partes if p)[:2500]
+
 def traer(tid, tema, megusta=None, cats=None, tags=None):
     """Baja un modelo. Devuelve la carpeta, o None si no tiene archivos que sirvan."""
     tid = str(tid)
@@ -145,7 +152,7 @@ def traer(tid, tema, megusta=None, cats=None, tags=None):
     if not fs: return None
     carpeta = os.path.join(DEST, limpio('%s %s' % (tid, t['name'])))
     os.makedirs(carpeta, exist_ok=True)
-    for f in fs[:12]:
+    for f in fs[:MAX_ARCHIVOS]:
         destino = os.path.join(carpeta, limpio(f['name']))
         if not os.path.exists(destino):
             open(destino, 'wb').write(api(f.get('direct_url') or f['download_url'], crudo=True))
@@ -159,7 +166,8 @@ def traer(tid, tema, megusta=None, cats=None, tags=None):
     json.dump({'id': tid, 'nombre': t['name'], 'autor': (t.get('creator') or {}).get('name', ''),
                'licencia': t.get('license', ''), 'enlace': t.get('public_url', ''), 'tema': tema,
                'megusta': megusta if megusta is not None else (t.get('like_count') or 0), 'archivos': len(fs),
-               'categorias': cats or [], 'etiquetas': tags or []},
+               'categorias': cats or [], 'etiquetas': tags or [],
+               'descripcion': _descripcion(t)},
               open(os.path.join(carpeta, 'info.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return carpeta
 

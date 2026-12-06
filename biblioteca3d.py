@@ -43,7 +43,8 @@ ultimo_latido = time.time()
 
 def hacer_catalogo():
     # Vuelve a cargar catalogo.py por si se ha mejorado mientras el programa estaba abierto
-    importlib.reload(catalogo); return catalogo.hacer()
+    import piezas
+    importlib.reload(piezas); importlib.reload(catalogo); return catalogo.hacer()
 
 def leer_catalogo():
     ruta = os.path.join(AQUI, 'biblioteca', 'catalogo.json')
@@ -110,7 +111,10 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
             m = leer_catalogo().get(q.get('id', ''))
             if not m: return self.responder({'ok': False, 'error': 'No encuentro ese modelo'}, 404)
             if u.path == '/api/abrir':
-                arch = m['archivos'] if q.get('n', '') == '' else [m['archivos'][int(q['n'])]]
+                # ns=0,2,2,5 → esas piezas (repetidas si hay que imprimirlas 2 veces), todas a la vez en la misma cama
+                if q.get('ns'): arch = [m['archivos'][int(x)] for x in q['ns'].split(',')[:60] if x.isdigit() and int(x) < len(m['archivos'])]
+                elif q.get('n', '') != '': arch = [m['archivos'][int(q['n'])]]
+                else: arch = [a for a in m['archivos'] if a.get('imprimir', True) for _ in range(a.get('veces', 1))] or m['archivos']
                 if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
                 subprocess.Popen([SLICER] + [ruta_segura(a['ruta']) for a in arch], cwd=os.path.dirname(SLICER))
                 return self.responder({'ok': True})
@@ -140,6 +144,39 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                            'notas': 'De la biblioteca del PC (%s).' % m['fuente']}
                     nube('PATCH', {'fields': {'disenos': _val({did: doc})}}, 'disenos.' + did)
                 return self.responder({'ok': True})
+            if u.path == '/api/cama':  # las piezas elegidas colocadas en la cama de 350 × 350 (una cama por tirada)
+                import numpy as np, struct
+                ns = [int(x) for x in q.get('ns', '').split(',') if x.isdigit() and int(x) < len(m['archivos'])][:60]
+                PALETA = np.array([(.31, .61, .91), (.95, .63, .37), (.44, .83, .61), (.85, .45, .65), (.95, .82, .35), (.55, .5, .9)])
+                mallas = []
+                for k, i in enumerate(ns):
+                    ruta = ruta_segura(m['archivos'][i]['ruta'])
+                    if ruta.lower().endswith('.stl'): t, col = catalogo._malla_stl(open(ruta, 'rb').read()), None
+                    elif ruta.lower().endswith('.3mf'): t, col = catalogo.malla_3mf_colocada(ruta)
+                    else: continue
+                    if t is None or not len(t): continue
+                    if col is None: col = np.tile(PALETA[i % len(PALETA)], (len(t), 1))
+                    mallas.append((t, col))
+                if not mallas: return self.send_error(404)
+                huellas = []
+                for t, _ in mallas:
+                    p = t.reshape(-1, 3); huellas.append(tuple((p.max(0) - p.min(0))[:2]))
+                sitios = catalogo.colocar_en_camas(huellas)
+                T, C = [], []
+                for (t, col), (cama, x, y), (w, h) in zip(mallas, sitios, huellas):
+                    p = t.reshape(-1, 3); p = p - p.min(0)
+                    if w < h: p = np.column_stack([p[:, 1], w - p[:, 0], p[:, 2]])  # girada 90° (como en colocar_en_camas)
+                    p = p + [x + cama * (catalogo.MAQUINA[0] + 40), y, 0]
+                    T.append(p.reshape(-1, 3, 3)); C.append(col)
+                t = np.concatenate(T); col = np.concatenate(C)
+                reg = np.zeros(len(t), dtype=np.dtype([('n', '<3f4'), ('v', '<9f4'), ('a', '<u2')]))
+                reg['v'] = t.astype('<f4').reshape(-1, 9)
+                c5 = np.round((col ** 2.2) * 31).astype(int); reg['a'] = c5[:, 0] | (c5[:, 1] << 5) | (c5[:, 2] << 10)
+                cuerpo = b'Cama de la Biblioteca 3D COLOR=\xc8\xc8\xc8\xff'.ljust(80, b' ') + struct.pack('<I', len(t)) + reg.tobytes()
+                self.send_response(200); self.send_header('Content-Type', 'application/octet-stream')
+                self.send_header('X-Camas', str(max(s[0] for s in sitios) + 1))
+                self.send_header('Content-Length', str(len(cuerpo))); self.end_headers(); self.wfile.write(cuerpo)
+                return
             if u.path == '/api/malla':  # un 3MF convertido a STL para el visor 3D
                 import numpy as np, struct
                 ruta = ruta_segura(m['archivos'][int(q.get('n', '0'))]['ruta'])
