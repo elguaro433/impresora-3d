@@ -198,7 +198,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.4';
+const APP_VERSION = '1.5';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -538,12 +538,12 @@ function fichaBiblio(id) {
   document.querySelectorAll('.velo').forEach(v => v.remove());
   const f = hoja(`<h3>${esc(m.nombre)}</h3>
     ${m.foto ? `<img src="${esc(m.foto)}" alt="" style="width:100%;max-height:300px;object-fit:contain;background:#fff;border-radius:10px">` : ''}
-    <p class="muted">${esc(m.original)}</p>
-    ${m.nota ? `<p>${esc(m.nota)}</p>` : ''}
-    <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
-    ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
-    <div class="fila"><span>Filamento</span><b>${esc(m.filamento || 'PLA')}</b></div>
-    ${m.gramos ? `<div class="fila"><span>Gasto aprox.</span><b>${m.gramos} g · ${eur(m.euros)}</b></div>` : ''}${m.minutos ? `<div class="fila"><span>Tiempo aprox.</span><b>⏱️ ${m.minutos >= 60 ? Math.floor(m.minutos / 60) + ' h ' + m.minutos % 60 + ' min' : m.minutos + ' min'}</b></div>` : ''}
+    ${m.original !== m.nombre ? `<p class="muted">${esc(m.original)}</p>` : ''}
+    ${m.nota && m.fuente === 'Anycubic' ? `<p>${esc(m.nota)}</p>` : ''}
+    ${(() => { const t = m.verTodo === false ? m.minutosPieza : m.minutos, g = m.verTodo === false ? m.gramosVista : m.gramos;
+      return (t ? `<div class="fila"><span>⏱️ Tiempo aprox.${m.verTodo === false ? ' (pieza más grande)' : ''}</span><b>${t >= 60 ? Math.floor(t / 60) + ' h ' + t % 60 + ' min' : t + ' min'}</b></div>` : '')
+        + (g ? `<div class="fila"><span>Gasto aprox.</span><b>${g} g</b></div>` : ''); })()}
+    ${m.filamentoModelo ? `<div class="fila"><span>🧵 Filamento</span><b>${esc(m.filamentoModelo)}</b></div>` : ''}
     ${m.filamentoTxt ? `<p class="muted" style="margin:6px 0">${esc(m.filamentoTxt)}</p>` : ''}
     ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${m.mm.map(Math.round).join(' × ')} mm ${m.cabe === false ? '<span class="badge mal">no cabe: escalar</span>' : ''}</b></div>` : ''}
     <div class="fila"><span>Piezas</span><b>${m.archivos.length} (${m.mb} MB)</b></div>

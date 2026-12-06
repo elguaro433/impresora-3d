@@ -19,6 +19,7 @@
   #buscar { flex: 1; min-width: 220px; }
   button, .btn { background: var(--brand); color: #fff; border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
   button:disabled { opacity: .5; cursor: default; }
+  [hidden] { display: none !important; }
   .sec { background: #24344a; color: #cfe2f7; }
   .pestanas { display: flex; gap: 6px; }
   .pestanas button { background: #1f2a38; color: var(--muted); }
@@ -53,7 +54,15 @@
   .archivos { margin-top: 10px; font-size: 13.5px; }
   .archivos div { display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px dashed var(--line); }
   .archivos a { color: var(--brand); cursor: pointer; white-space: nowrap; }
-  .cerrar { position: sticky; float: right; top: 0; background: none; font-size: 22px; padding: 0 4px; color: var(--muted); }
+  .cerrar { position: sticky; float: right; top: 0; z-index: 3; background: #2b3545; color: #fff; font-size: 18px; width: 38px; height: 38px; border-radius: 50%; justify-content: center; padding: 0; margin: 0 0 6px 10px; }
+  .cerrar:hover { background: var(--bad); }
+  .resumen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 6px; }
+  .caja { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .caja small { display: block; color: var(--muted); font-size: 12px; } .caja b { font-size: 17px; display: block; margin-top: 2px; }
+  .caja i { font-style: normal; font-size: 12px; color: var(--muted); }
+  .pie { color: var(--muted); font-size: 12px; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .archivos small { color: var(--muted); }
+  #ficha .datos { min-width: 0; }
   #aviso { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #24344a; padding: 10px 18px; border-radius: 10px; display: none; z-index: 20; }
   .vacio { text-align: center; color: var(--muted); padding: 60px 0; }
   .nota { color: var(--muted); font-size: 13px; }
@@ -91,7 +100,12 @@ const sinTildes = s => String(s || '').toLowerCase().normalize('NFD').replace(/[
 const mm = m => m ? m.map(x => Math.round(x)).join(' × ') + ' mm' : '';
 const eur = n => n == null ? '' : n.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' });
 const horas = n => n >= 60 ? Math.floor(n / 60) + ' h' + (n % 60 ? ' ' + n % 60 + ' min' : '') : n + ' min';
-const peso = m => m.gramos ? `≈ ${m.gramos} g · ${eur(m.euros)}${m.minutos ? ' · ⏱️ ' + horas(m.minutos) : ''}` : '';
+// Con más de 4 archivos suelen ser versiones de lo mismo: se enseña la pieza más grande
+const tiempo = m => m.verTodo ? m.minutos : m.minutosPieza;
+const gramosV = m => m.verTodo ? m.gramos : m.gramosVista;
+const peso = m => gramosV(m) ? `${gramosV(m)} g · ${eur(gramosV(m) * ({ PLA: 20, PETG: 22, TPU: 30, ASA: 25 }[m.filamento] || 20) / 1000)}` : '';
+// Nombre de pieza legible: sin extensión, sin «- 3DBenchy.com», sin guiones bajos
+const pieza = n => n.replace(/\.(stl|3mf|obj|step|stp)$/i, '').replace(/\+Model from @.*$/, '').replace(/[_]+/g, ' ').replace(/\s+-\s+[\w.]+\.com$/i, '').trim();
 function aviso(t) { const a = $('#aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', 4000); }
 async function api(ruta) {  // las órdenes al programa llevan su cabecera
   const r = await fetch('/api/' + ruta, { headers: { 'X-Biblioteca': '1' } });
@@ -112,7 +126,7 @@ function pintarTemas() {
   if (MODO !== 'mis') return;
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
-  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['PETG', 'PETG'], ['TPU', 'TPU'], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
+  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
   $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
 }
 function visibles() {
@@ -123,7 +137,7 @@ function visibles() {
     if (filtro === 'fav' && !mk.fav) return false;
     if ((filtro === 'quiero' || filtro === 'impreso') && NUBE[m.id] !== filtro) return false;
     if (filtro === 'color' && !/Varios/.test(m.colores)) return false;
-    if ((filtro === 'PETG' || filtro === 'TPU') && m.filamento !== filtro) return false;
+    if (['PLA', 'PETG', 'TPU'].includes(filtro) && m.filamento !== filtro) return false;
     if (['anycubic', 'tv', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
     const txt = sinTildes([m.nombre, m.original, m.tema, m.autor, m.nota, m.filamento].join(' '));
     return q.every(w => txt.includes(w));
@@ -141,7 +155,7 @@ function pintar() {
       <div class="marcas">${mk.fav ? '<span class="marca">❤️</span>' : ''}${n === 'quiero' ? '<span class="marca">💡</span>' : ''}${n === 'impreso' ? '<span class="marca">✅</span>' : ''}</div>
       <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}</p>
-      <span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}</span>${m.gramos ? `<span class="badge">${peso(m)}</span>` : ''}
+      ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
       ${m.cabe === false ? '<span class="badge mal">No cabe entero</span>' : ''}${/Varios/.test(m.colores) ? '<span class="badge">🎨 Colores</span>' : ''}</div></div>`;
   }).join('') : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>';
 }
@@ -152,32 +166,30 @@ function abrirFicha(id) {
   $('#ficha').innerHTML = `
     <div class="grande" id="grande" style="background-image:url('${esc(m.foto)}')">
       ${se3d ? `<button class="ver3d" onclick="ver3d('${m.id}', 0)">🧊 Ver en 3D</button>` : ''}</div>
-    <div class="datos"><button class="cerrar" onclick="cerrar()">✕</button>
-      <h2>${esc(m.nombre)} ${EN_PC ? `<a onclick="renombrar('${m.id}')" title="Cambiar el nombre" style="cursor:pointer;font-size:16px">✏️</a>` : ''}</h2><p class="orig">${m.original !== m.nombre ? esc(m.original) : ''}</p>
-      ${m.nota ? `<p class="nota">${esc(m.nota)}</p>` : ''}
-      <div class="fila"><span>Tema</span><b>${esc(m.tema)}</b></div>
-      <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
-      ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
-      ${m.licencia ? `<div class="fila"><span>Licencia</span><b>${esc(m.licencia)}</b></div>` : ''}
-      <div class="fila"><span>Filamento</span><b>${esc(m.filamento || 'PLA')}</b></div>
-      ${m.gramos ? `<div class="fila"><span>Gasto y tiempo (todas las piezas)</span><b>${peso(m)}</b></div>` : ''}
-      ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${mm(m.mm)} ${m.cabe === false ? '<span class="badge mal">más grande que la máquina: escálalo</span>' : '<span class="badge bien">cabe</span>'}</b></div>` : ''}
-      <div class="fila"><span>Archivos</span><b>${m.archivos.length} · ${m.mb} MB</b></div>
-      <p class="nota">${esc(m.filamentoTxt || '')}</p>
-      <div class="botones">
-        ${EN_PC ? `<button onclick="orden('abrir','${m.id}')">🖨️ Abrir en Slicer Next</button><button class="sec" onclick="orden('carpeta','${m.id}')">📂 Ver carpeta</button>` : ''}
-        ${m.enlace ? `<a class="btn sec" href="${esc(m.enlace)}" target="_blank" rel="noopener">🔗 Página original</a>` : ''}
+    <div class="datos"><button class="cerrar" onclick="cerrar()" title="Cerrar (Esc)">✕</button>
+      <h2>${esc(m.nombre)} ${EN_PC ? `<a onclick="renombrar('${m.id}')" title="Cambiar el nombre" style="cursor:pointer;font-size:16px">✏️</a>` : ''}</h2>
+      <p class="orig">${esc(m.tema)}${m.original !== m.nombre ? ' · ' + esc(m.original) : ''}</p>
+      ${m.fuente === 'Anycubic' && m.nota ? `<p class="nota">${esc(m.nota)}</p>` : ''}
+      <div class="resumen">
+        <div class="caja"><small>⏱️ Tiempo aprox.</small><b>${tiempo(m) ? horas(tiempo(m)) : '—'}</b><i>${m.archivos.length === 1 ? '' : m.verTodo ? 'las ' + m.archivos.length + ' piezas' : 'la pieza más grande (hay ' + m.archivos.length + ' archivos)'}</i></div>
+        <div class="caja"><small>🧵 ${esc(m.filamento || 'PLA')}</small><b>${gramosV(m) ? gramosV(m) + ' g' : '—'}</b><i>${gramosV(m) ? '≈ ' + peso(m).split(' · ')[1] : ''}</i></div>
+        <div class="caja"><small>📏 Tamaño</small><b style="font-size:14px">${m.mm ? mm(m.mm) : '—'}</b>${m.cabe === false ? '<span class="badge mal">no cabe: escálalo</span>' : m.mm ? '<span class="badge bien">cabe</span>' : ''}</div>
       </div>
+      <p class="nota"><b style="color:var(--text)">🧵 Filamento: ${esc(m.filamentoModelo || 'PLA 1,75 mm')}</b><br>${esc(m.filamentoTxt || '')} Tiempo y gramos calculados para tu Kobra S1 Max (perfil normal 0,2 mm); el exacto te lo da Slicer Next al laminar.</p>
       <div class="botones">
+        ${EN_PC ? `<button onclick="orden('abrir','${m.id}')">🖨️ Abrir en Slicer Next</button>` : ''}
         ${EN_PC ? `<button class="sec" onclick="estado('${m.id}','${n === 'quiero' ? 'nada' : 'quiero'}')">${n === 'quiero' ? '↩️ Ya no lo quiero' : '💡 Quiero imprimirlo'}</button>
         <button class="sec" onclick="estado('${m.id}','${n === 'impreso' ? 'quiero' : 'impreso'}')">${n === 'impreso' ? '↩️ No impreso' : '✅ Ya lo imprimí'}</button>` : ''}
-        <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Quitar de me gustan' : '❤️ Me gusta'}</button>
+        <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Ya no me gusta' : '❤️ Me gusta'}</button>
+      </div>
+      <div class="archivos"><b>Piezas (${m.archivos.length})</b>${m.archivos.map((a, i) => `<div><span>${esc(pieza(a.nombre))}<br><small>${a.mm ? mm(a.mm) : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}${a.g ? ' · ' + a.g + ' g' : ''}</small></span>
+        <span>${/\.(stl|3mf)$/i.test(a.nombre) ? `<a onclick="ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}${EN_PC && m.archivos.length > 1 ? ` · <a onclick="orden('abrir','${m.id}',${i})">🖨️ abrir</a>` : ''}</span></div>`).join('')}</div>
+      <div class="botones">
+        ${EN_PC ? `<button class="sec" onclick="orden('carpeta','${m.id}')">📂 Ver carpeta</button>` : ''}
+        ${m.enlace ? `<a class="btn sec" href="${esc(m.enlace)}" target="_blank" rel="noopener">🔗 Página original</a>` : ''}
         ${EN_PC ? `<button class="sec" style="color:var(--bad)" onclick="quitar('${m.id}')">🗑️ Quitar</button>` : ''}
       </div>
-      ${EN_PC ? '<p class="nota">💡 y ✅ salen también en la app del móvil (pestaña 💡 Diseños).</p>' : ''}
-      <div class="archivos"><b>Piezas</b>${m.archivos.map((a, i) => `<div><span>${esc(a.nombre)} <small style="color:var(--muted)">${a.mb} MB${a.mm ? ' · ' + mm(a.mm) : ''}${a.g ? ' · ≈ ' + a.g + ' g' : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}</small></span>
-        <span>${/\.(stl|3mf)$/i.test(a.nombre) ? `<a onclick="ver3d('${m.id}', ${i})">ver</a> · ` : ''}${EN_PC && m.archivos.length > 1 ? `<a onclick="orden('abrir','${m.id}',${i})">abrir solo esta</a>` : ''}</span></div>`).join('')}</div>
-      <p class="nota">${/Varios/.test(m.colores) ? 'Ya viene con los colores: en Slicer Next elige qué bobina del ACE va a cada color y dale a «Laminar».' : 'En Slicer Next: elige el filamento, «Laminar» y «Imprimir». El peso exacto te lo da Slicer Next al laminar.'}</p>
+      <p class="pie">${esc(m.fuente)}${m.autor ? ' · de ' + esc(m.autor) : ''}${/Non-Commercial/i.test(m.licencia || '') ? ' · solo para uso personal (no vender)' : ''}${EN_PC ? ' · 💡 y ✅ salen también en el móvil' : ''}</p>
     </div>`;
   $('#fondo').classList.add('on');
 }

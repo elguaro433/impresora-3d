@@ -21,7 +21,7 @@ ANYCUBIC = {
     '05': ('Marco de foto «Marshall»', 'Decoración', 'Marco para fotos.'),
     '06': ('Portalápices con calendario', 'Casa y cocina', 'Portalápices con calendario.'),
     '07': ('Garaje estilo robot', 'Juguetes y figuras', 'Garaje de estilo «mecha».'),
-    '08': ('Cajas apilables «Pueblo de Navidad»', 'Navidad', 'Casitas que se apilan y sirven de cajas.'),
+    '08': ('Cajas apilables «Pueblo de Navidad»', 'Navidad y fiestas', 'Casitas que se apilan y sirven de cajas.'),
     '09': ('Pájaro', 'Decoración', 'Pájaro de colores.'),
     '10': ('Adorno para colgar en la pared', 'Decoración', 'Cuadro para la pared.'),
 }
@@ -101,27 +101,34 @@ def medir(ruta):
         todo = np.concatenate(mallas)
         pts = todo.reshape(-1, 3)
         vol = sum(abs(float(np.einsum('ij,ij->i', m[:, 0], np.cross(m[:, 1], m[:, 2])).sum())) / 6 for m in mallas)
-        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1)}
+        area = sum(float(np.linalg.norm(np.cross(m[:, 1] - m[:, 0], m[:, 2] - m[:, 0]), axis=1).sum()) / 2 for m in mallas)
+        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1), 'cm2': round(area / 100, 1)}
     except Exception:
         return None
 
 _CACHE = {}
 def medir_con_cache(ruta):
     st = os.stat(ruta); k = '%s|%d|%d' % (os.path.relpath(ruta, BIB), st.st_size, int(st.st_mtime))
-    if k not in _CACHE: _CACHE[k] = medir(ruta)
+    if k not in _CACHE or (_CACHE[k] and 'cm2' not in _CACHE[k]): _CACHE[k] = medir(ruta)
     return _CACHE[k]
 
 # Filamento: qué usar según el tema y el nombre (la misma idea que el asistente de la app)
 PRECIO_KG = {'PLA': 20, 'PETG': 22, 'TPU': 30, 'ASA': 25}
+# Qué bobina comprar/poner (todas de 1,75 mm, las que usa la Kobra S1 Max)
+MODELO_FIL = {'PLA': 'PLA 1,75 mm (Anycubic PLA o High Speed PLA)',
+              'PETG': 'PETG 1,75 mm (Anycubic PETG)',
+              'TPU': 'TPU 95A 1,75 mm (va directo a la impresora, no por el ACE)',
+              'ASA': 'ASA 1,75 mm'}
 def filamento(nombre, tema, colores):
     t = (nombre + ' ' + tema).lower()
-    if re.search(r'\btpu\b|flexible|gasket|tyre|tire|bumper|grip|strap', t): return 'TPU', 'Flexible (TPU): se dobla sin romperse.'
-    if re.search(r'car|coche|dashboard|cup holder|vent|outdoor|garden|jard|planter|hose|bird|exterior', t):
-        return 'PETG', 'PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.'
-    if re.search(r'clamp|hook|bracket|mount|holder|wrench|tool|hinge|herramient', t):
+    if re.search(r'tpu|flexible|gasket|tyre|tire|bumper|phone case|watch strap', t): return 'TPU', 'Flexible (TPU): se dobla sin romperse.'
+    # PETG: coche, exteriores y piezas que aguantan fuerza o calor. Lo demás (figuras, decoración, cajas…) PLA.
+    if re.search(r'coche|repuestos|jard[ií]n|car|dashboard|cup holder|vent|outdoor|garden|planter|flower ?pot|hose|bird ?feeder|bike|bicycle|gopro', t):
+        return 'PETG', 'PETG: aguanta agua, sol y calor. Si va al sol todo el día (o en el coche en verano), mejor ASA.'
+    if re.search(r'clamp|bracket|hinge|wrench|carabiner|vise|herramientas|spool holder|tool holder', t):
         return 'PETG', 'PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.'
     if 'Varios' in (colores or ''): return 'PLA', 'PLA de varios colores con el ACE.'
-    return 'PLA', 'PLA: el fácil de siempre.'
+    return 'PLA', 'PLA: el fácil de siempre, para casi todo.'
 
 def miniatura(origen, destino):
     """origen: ruta de imagen o bytes. Hace un JPG de 480 px de ancho como mucho."""
@@ -156,8 +163,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         m = med.get('mm')
         if m:
             mayor = m if not mayor else [max(x, y) for x, y in zip(mayor, m)]
-        # Gramos aproximados: paredes + 15 % de relleno ≈ 40 % del volumen macizo; densidad ~1,24 g/cm³
-        g = round(med['cm3'] * 1.24 * 0.4) if med.get('cm3') else None
+        g = gramos_de(med)
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m, 'g': g,
                      'min': minutos(g, m)})
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
@@ -166,20 +172,32 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
     gramos = sum(x['g'] or 0 for x in arch) or None
     total_min = (sum(x['min'] or 0 for x in arch) + PREPARAR_MIN) if any(x['min'] for x in arch) else None
+    # Con muchos archivos suelen ser versiones distintas de lo mismo: mejor contar la pieza más grande
+    mayor_min = (max(x['min'] or 0 for x in arch) + PREPARAR_MIN) if total_min else None
+    gramos_vista = gramos if len(arch) <= 4 else max(x['g'] or 0 for x in arch)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
-            'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt,
+            'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
-            'minutos': total_min}
+            'minutos': total_min, 'minutosPieza': mayor_min,
+            'verTodo': len(arch) <= 4, 'gramosVista': gramos_vista or None}
 
-# Tiempo aproximado en la Kobra S1 Max con el perfil normal (0,2 mm): unos 8 mm³ de plástico por segundo
-# de media (con desplazamientos) y ~1,5 s más por cada capa. Más 6 min de calentar y nivelar por impresión.
+# Gramos con el perfil normal de Slicer Next: cáscara (paredes + techo/suelo ≈ 0,9 mm) + 15 % de relleno
+# por dentro. PLA ≈ 1,24 g/cm³.
+def gramos_de(med):
+    if not med.get('cm3'): return None
+    v = med['cm3']; casc = med.get('cm2', 0) * 0.09
+    usado = min(v, casc + max(v - casc, 0) * 0.15) if casc else v * 0.4
+    return max(1, round(usado * 1.24))
+
+# Tiempo aproximado en la Kobra S1 Max con el perfil normal (0,2 mm): unos 9 mm³ de plástico por segundo
+# de media (paredes de fuera más despacio, desplazamientos…) y ~2 s más por cada capa. Más 6 min de calentar y nivelar por impresión.
 PREPARAR_MIN = 6
 def minutos(g, mm):
     if not g: return None
     capas = (mm[2] if mm else 0) / 0.2   # alto (Z) tal como viene el archivo
-    return max(1, round((g / 1.24 * 1000 / 8 + capas * 1.5) / 60))
+    return max(1, round((g / 1.24 * 1000 / 9 + capas * 2) / 60))
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
