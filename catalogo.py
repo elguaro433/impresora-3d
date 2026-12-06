@@ -8,6 +8,9 @@ import piezas
 AQUI = os.path.dirname(os.path.abspath(__file__))
 BIB = os.path.join(AQUI, 'biblioteca')
 MINI = os.path.join(BIB, 'miniaturas')
+# De qué foto sale cada miniatura (para rehacerla si cambia la portada)
+ORIGEN_MINI = os.path.join(BIB, 'miniaturas_origen.json')
+_ORIGEN = json.load(open(ORIGEN_MINI, encoding='utf-8')) if os.path.exists(ORIGEN_MINI) else {}
 MAQUINA = (350, 350, 350)  # mm, Kobra S1 Max
 MODELOS = ('.stl', '.3mf', '.obj', '.step', '.stp')
 FOTOS = ('.jpg', '.jpeg', '.png', '.webp')
@@ -269,8 +272,10 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     rel = lambda p: os.path.relpath(p, AQUI).replace('\\', '/')
     mini = os.path.join(MINI, id_ + '.jpg')
     try:
-        if foto and os.path.exists(mini) and os.path.getmtime(mini) >= os.path.getmtime(foto): pass
-        elif foto: miniatura(foto, mini)
+        # Se rehace si la foto es más nueva o si ahora la portada es OTRA foto (aunque sea más antigua)
+        if foto and os.path.exists(mini) and os.path.getmtime(mini) >= os.path.getmtime(foto) \
+                and _ORIGEN.get(id_) == rel(foto): pass
+        elif foto: miniatura(foto, mini); _ORIGEN[id_] = rel(foto)
         elif archivos and archivos[0].lower().endswith('.3mf') and foto_de_3mf(archivos[0]): miniatura(foto_de_3mf(archivos[0]), mini)
         else: mini = None
     except Exception as e:
@@ -526,6 +531,7 @@ def hacer():
     for f in os.listdir(MINI):
         if f not in vivas: os.remove(os.path.join(MINI, f))
     json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
+    json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
               open(os.path.join(BIB, 'catalogo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return salida
