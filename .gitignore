@@ -6,3 +6,5 @@ biblioteca/nasa/
 biblioteca/mios/
 __pycache__/
 .thingiverse_token
+biblioteca/thingiverse/
+biblioteca/medidas_cache.json

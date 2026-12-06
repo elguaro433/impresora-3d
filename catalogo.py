@@ -63,21 +63,65 @@ def tema_nasa(n):
     return 'Espacio: naves y cohetes'
 
 # ── Medidas de un STL (mm) ──
-def medidas_stl(ruta):
+def _malla_stl(datos):
+    import numpy as np
+    if len(datos) < 84: return None
+    n = struct.unpack('<I', datos[80:84])[0]
+    if 84 + n * 50 == len(datos):
+        tri = np.frombuffer(datos, dtype=np.dtype([('n', '<3f4'), ('v', '<9f4'), ('a', '<u2')]), count=n, offset=84)
+        return tri['v'].reshape(-1, 3, 3).astype(float)
+    v = np.array(re.findall(rb'vertex\s+(\S+)\s+(\S+)\s+(\S+)', datos), dtype=float)
+    return v[: len(v) // 3 * 3].reshape(-1, 3, 3) if len(v) else None
+
+def _mallas_3mf(ruta):
+    """Triángulos de todas las piezas de un 3MF (sin aplicar colocación: basta para medir y pesar)."""
+    import numpy as np
+    z = zipfile.ZipFile(ruta)
+    for n in z.namelist():
+        if not n.lower().endswith('.model'): continue
+        xml = z.read(n)
+        for obj in re.finditer(rb'<mesh>(.*?)</mesh>', xml, re.S):
+            m = obj.group(1)
+            v = np.array(re.findall(rb'<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"', m), dtype=float)
+            t = np.array(re.findall(rb'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"', m), dtype=int)
+            if len(v) and len(t): yield v[t]
+
+def medir(ruta):
+    """{'mm': [x, y, z], 'cm3': volumen} de un STL o 3MF; None si no se puede."""
     try:
         import numpy as np
-        with open(ruta, 'rb') as f: datos = f.read()
-        if len(datos) < 84: return None
-        n = struct.unpack('<I', datos[80:84])[0]
-        if 84 + n * 50 == len(datos):
-            tri = np.frombuffer(datos, dtype=np.dtype([('n', '<3f4'), ('v', '<9f4'), ('a', '<u2')]), count=n, offset=84)
-            v = tri['v'].reshape(-1, 3)
+        if ruta.lower().endswith('.stl'):
+            mallas = [_malla_stl(open(ruta, 'rb').read())]
+        elif ruta.lower().endswith('.3mf'):
+            mallas = list(_mallas_3mf(ruta))
         else:
-            v = np.array(re.findall(rb'vertex\s+(\S+)\s+(\S+)\s+(\S+)', datos), dtype=float)
-        if not len(v): return None
-        return [round(float(x), 1) for x in (v.max(0) - v.min(0))]
+            return None
+        mallas = [m for m in mallas if m is not None and len(m)]
+        if not mallas: return None
+        todo = np.concatenate(mallas)
+        pts = todo.reshape(-1, 3)
+        vol = sum(abs(float(np.einsum('ij,ij->i', m[:, 0], np.cross(m[:, 1], m[:, 2])).sum())) / 6 for m in mallas)
+        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1)}
     except Exception:
         return None
+
+_CACHE = {}
+def medir_con_cache(ruta):
+    st = os.stat(ruta); k = '%s|%d|%d' % (os.path.relpath(ruta, BIB), st.st_size, int(st.st_mtime))
+    if k not in _CACHE: _CACHE[k] = medir(ruta)
+    return _CACHE[k]
+
+# Filamento: qué usar según el tema y el nombre (la misma idea que el asistente de la app)
+PRECIO_KG = {'PLA': 20, 'PETG': 22, 'TPU': 30, 'ASA': 25}
+def filamento(nombre, tema, colores):
+    t = (nombre + ' ' + tema).lower()
+    if re.search(r'\btpu\b|flexible|gasket|tyre|tire|bumper|grip|strap', t): return 'TPU', 'Flexible (TPU): se dobla sin romperse.'
+    if re.search(r'car|coche|dashboard|cup holder|vent|outdoor|garden|jard|planter|hose|bird|exterior', t):
+        return 'PETG', 'PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.'
+    if re.search(r'clamp|hook|bracket|mount|holder|wrench|tool|hinge|herramient', t):
+        return 'PETG', 'PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.'
+    if 'Varios' in (colores or ''): return 'PLA', 'PLA de varios colores con el ACE.'
+    return 'PLA', 'PLA: el fácil de siempre.'
 
 def miniatura(origen, destino):
     """origen: ruta de imagen o bytes. Hace un JPG de 480 px de ancho como mucho."""
@@ -100,27 +144,38 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     rel = lambda p: os.path.relpath(p, AQUI).replace('\\', '/')
     mini = os.path.join(MINI, id_ + '.jpg')
     try:
-        if foto: miniatura(foto, mini)
+        if foto and os.path.exists(mini) and os.path.getmtime(mini) >= os.path.getmtime(foto): pass
+        elif foto: miniatura(foto, mini)
         elif archivos and archivos[0].lower().endswith('.3mf') and foto_de_3mf(archivos[0]): miniatura(foto_de_3mf(archivos[0]), mini)
         else: mini = None
     except Exception as e:
         print('  sin miniatura:', id_, e); mini = None
     arch, mayor = [], None
     for a in archivos:
-        m = medidas_stl(a) if a.lower().endswith('.stl') else None
+        med = medir_con_cache(a) or {}
+        m = med.get('mm')
         if m:
             mayor = m if not mayor else [max(x, y) for x, y in zip(mayor, m)]
-        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m})
+        # Gramos aproximados: paredes + 15 % de relleno ≈ 40 % del volumen macizo; densidad ~1,24 g/cm³
+        g = round(med['cm3'] * 1.24 * 0.4) if med.get('cm3') else None
+        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m, 'g': g})
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
     piezas = [x['mm'] for x in arch if x['mm']]
     cabe = all(all(a <= b for a, b in zip(sorted(p), sorted(MAQUINA))) for p in piezas) if piezas else None
+    fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
+    gramos = sum(x['g'] or 0 for x in arch) or None
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
-            'mb': round(sum(x['mb'] for x in arch), 1)}
+            'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt,
+            'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None}
 
 def hacer():
     os.makedirs(MINI, exist_ok=True)
+    cache = os.path.join(BIB, 'medidas_cache.json')
+    if os.path.exists(cache) and not _CACHE:
+        try: _CACHE.update(json.load(open(cache, encoding='utf-8')))
+        except Exception: pass
     salida = []
     # Anycubic
     d = os.path.join(BIB, 'anycubic')
@@ -152,6 +207,28 @@ def hacer():
             salida.append(ficha(id_, nombre_es(m), m, tema_nasa(m), 'NASA', 'NASA', 'Dominio público (sin derechos de autor)',
                                 'https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/' + m.replace(' ', '%20'),
                                 c, arch, fotos[0] if fotos else None, '', 'Un color (PLA)'))
+    # Thingiverse (los trae thingiverse.py; cada carpeta tiene info.json)
+    d = os.path.join(BIB, 'thingiverse')
+    if os.path.isdir(d):
+        presentes = set()
+        for m in sorted(os.listdir(d)):
+            c = os.path.join(d, m); inf = os.path.join(c, 'info.json')
+            if not os.path.exists(inf): continue
+            info = json.load(open(inf, encoding='utf-8'))
+            arch = sorted(os.path.join(c, f) for f in os.listdir(c) if f.lower().endswith(MODELOS))
+            if not arch: continue
+            foto = os.path.join(c, 'foto.jpg') if os.path.exists(os.path.join(c, 'foto.jpg')) else None
+            presentes.add(info['id'])
+            salida.append(ficha('tv-' + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], 'Thingiverse',
+                                info.get('autor', ''), info.get('licencia', ''), info.get('enlace', ''), c, arch, foto,
+                                '%s «me gusta» en Thingiverse' % info.get('megusta', 0), 'Un color (PLA)'))
+        # Lo que estaba antes y ya no está, lo borraste tú: no volver a traerlo
+        antes = os.path.join(BIB, 'catalogo.json')
+        if os.path.exists(antes):
+            viejos = {x['id'][3:] for x in json.load(open(antes, encoding='utf-8'))['modelos'] if x['id'].startswith('tv-')}
+            borrados = viejos - presentes
+            if borrados:
+                with open(os.path.join(d, 'quitados.txt'), 'a') as q: q.write(''.join(b + '\n' for b in sorted(borrados)))
     # Los míos
     d = os.path.join(BIB, 'mios')
     os.makedirs(d, exist_ok=True)
@@ -170,6 +247,7 @@ def hacer():
     vivas = {os.path.basename(x['foto']) for x in salida if x['foto']}
     for f in os.listdir(MINI):
         if f not in vivas: os.remove(os.path.join(MINI, f))
+    json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
     json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
               open(os.path.join(BIB, 'catalogo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return salida

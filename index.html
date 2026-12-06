@@ -198,7 +198,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.3';
+const APP_VERSION = '1.4';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -534,7 +534,7 @@ function pintarBiblio() {
 }
 function fichaBiblio(id) {
   const m = BIB.find(x => x.id === id); if (!m) return;
-  const ya = lista('disenos').some(d => d.biblio === id);
+  const ya = lista('disenos').find(d => d.biblio === id);
   document.querySelectorAll('.velo').forEach(v => v.remove());
   const f = hoja(`<h3>${esc(m.nombre)}</h3>
     ${m.foto ? `<img src="${esc(m.foto)}" alt="" style="width:100%;max-height:300px;object-fit:contain;background:#fff;border-radius:10px">` : ''}
@@ -542,18 +542,21 @@ function fichaBiblio(id) {
     ${m.nota ? `<p>${esc(m.nota)}</p>` : ''}
     <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
     ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
-    <div class="fila"><span>Filamento</span><b>${esc(m.colores || 'PLA')}</b></div>
+    <div class="fila"><span>Filamento</span><b>${esc(m.filamento || 'PLA')}</b></div>
+    ${m.gramos ? `<div class="fila"><span>Gasto aprox.</span><b>${m.gramos} g · ${eur(m.euros)}</b></div>` : ''}
+    ${m.filamentoTxt ? `<p class="muted" style="margin:6px 0">${esc(m.filamentoTxt)}</p>` : ''}
     ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${m.mm.map(Math.round).join(' × ')} mm ${m.cabe === false ? '<span class="badge mal">no cabe: escalar</span>' : ''}</b></div>` : ''}
     <div class="fila"><span>Piezas</span><b>${m.archivos.length} (${m.mb} MB)</b></div>
     <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
       ${m.enlace ? `<a class="btn sec peq" href="${esc(m.enlace)}" target="_blank" rel="noopener">🔗 Página original</a>` : ''}
-      ${ya ? '<span class="badge bien">Ya está en tus diseños</span>' : `<button type="button" class="btn peq" onclick="quieroBiblio('${m.id}')">💡 Quiero imprimirlo</button>`}
+      ${ya ? `<span class="badge bien">${ya.estado === 'impreso' ? '✅ Ya impreso' : '💡 Está en tus diseños'}</span>` : `<button type="button" class="btn peq" onclick="quieroBiblio('${m.id}')">💡 Quiero imprimirlo</button>`}
     </div>`, () => {}, null);
   f.querySelector('button:not([type])').remove(); f.querySelector('[data-c]').textContent = 'Cerrar';
 }
 function quieroBiblio(id) {
   const m = BIB.find(x => x.id === id);
-  guardar('disenos', { id: nuevoId(), biblio: id, nombre: m.nombre, enlace: m.enlace || '', fuente: 'Otro', filamento: /Varios/.test(m.colores) ? '' : 'PLA',
+  // Mismo id que pone el programa del PC, para no repetirlo
+  guardar('disenos', { id: 'bib_' + id.replace(/[^a-z0-9]/gi, '_'), biblio: id, nombre: m.nombre, enlace: m.enlace || '', fuente: 'Otro', filamento: m.filamento || 'PLA',
     estado: 'quiero', alta: hoyISO(), notas: 'De la biblioteca del PC (' + m.fuente + ').' });
   toast('✓ Apuntado en Diseños');
   fichaBiblio(id);

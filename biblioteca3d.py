@@ -1,11 +1,37 @@
 # «Biblioteca 3D»: programa del PC con tus modelos gratis.
 # Abre una ventana (Edge en modo app) con las fotos; el botón «Abrir en Slicer Next» lanza el programa con el archivo.
 # Se arranca con «Biblioteca 3D.vbs» (o: pythonw biblioteca3d.py). Se cierra solo unos minutos después de cerrar la ventana.
-import http.server, json, os, socket, subprocess, sys, threading, time, urllib.parse
+import datetime, http.server, json, os, socket, subprocess, sys, threading, time, urllib.parse, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-import catalogo
+import catalogo, thingiverse
+
+# Nube (la misma que la app del móvil): familias/<id>/appdata/impresora-3d, campo «disenos».
+# El <id> sale de la clave familiar y solo está en el PC (..\..\Familia\.clave_familiar_id).
+FAM_ARCHIVO = os.path.join(AQUI, '..', '..', 'Familia', '.clave_familiar_id')
+NUBE = 'https://firestore.googleapis.com/v1/projects/familia-diaz-gonzalez/databases/(default)/documents/familias/%s/appdata/impresora-3d'
+
+def _val(v):
+    if isinstance(v, bool): return {'booleanValue': v}
+    if isinstance(v, int): return {'integerValue': str(v)}
+    if isinstance(v, float): return {'doubleValue': v}
+    if isinstance(v, dict): return {'mapValue': {'fields': {k: _val(x) for k, x in v.items()}}}
+    return {'stringValue': str(v)}
+def _py(v):
+    if 'mapValue' in v: return {k: _py(x) for k, x in v['mapValue'].get('fields', {}).items()}
+    for k in ('stringValue', 'booleanValue', 'doubleValue'):
+        if k in v: return v[k]
+    if 'integerValue' in v: return int(v['integerValue'])
+    return None
+def nube(metodo='GET', cuerpo=None, mascara=None):
+    fam = open(FAM_ARCHIVO, encoding='utf-8').read().strip()
+    url = NUBE % fam + ('?updateMask.fieldPaths=' + urllib.parse.quote(mascara) if mascara else '')
+    datos = json.dumps(cuerpo).encode('utf-8') if cuerpo is not None else None
+    req = urllib.request.Request(url, data=datos, method=metodo, headers={'Content-Type': 'application/json'})
+    with urllib.request.urlopen(req, timeout=20) as r: return json.load(r)
+def id_diseno(mid):  # el mismo que usa la app del móvil
+    return 'bib_' + ''.join(c if c.isalnum() else '_' for c in mid)
 
 PUERTO = 8767
 SLICER = r'C:\Program Files\AnycubicSlicerNext\AnycubicSlicerNext.exe'
@@ -36,12 +62,28 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         u = urllib.parse.urlparse(self.path); q = dict(urllib.parse.parse_qsl(u.query))
         if u.path == '/':
             self.send_response(302); self.send_header('Location', '/biblioteca.html'); self.end_headers(); return
-        if not u.path.startswith('/api/'): return super().do_GET()
+        if not u.path.startswith('/api/'):
+            # Solo la página, las fotos y el catálogo: nada oculto (.thingiverse_token) ni programas
+            partes = u.path.strip('/').split('/')
+            if any(p.startswith('.') for p in partes) or u.path.endswith(('.py', '.vbs', '.ico')) or partes[0] in ('papeles', '__pycache__'):
+                return self.send_error(404)
+            return super().do_GET()
+        # Las órdenes solo valen desde la propia página (otra web no puede poner esta cabecera)
+        if self.headers.get('X-Biblioteca') != '1': return self.send_error(403)
         ultimo_latido = time.time()
         try:
             if u.path == '/api/latido': return self.responder({'ok': True})
             if u.path == '/api/actualizar':
                 n = len(catalogo.hacer()); return self.responder({'ok': True, 'modelos': n})
+            if u.path == '/api/tv/buscar':
+                return self.responder({'ok': True, 'hits': thingiverse.buscar(q.get('q', ''), int(q.get('p', '1')))})
+            if u.path == '/api/tv/traer':
+                c = thingiverse.traer(q['tv'], q.get('tema') or 'Otros')
+                if not c: return self.responder({'ok': False, 'error': 'Ese modelo no trae archivos que se puedan imprimir'})
+                catalogo.hacer(); return self.responder({'ok': True, 'id': 'tv-' + q['tv']})
+            if u.path == '/api/nube':
+                d = _py({'mapValue': {'fields': nube().get('fields', {})}}).get('disenos') or {}
+                return self.responder({'ok': True, 'marcas': {x['biblio']: x.get('estado', 'quiero') for x in d.values() if isinstance(x, dict) and x.get('biblio')}})
             m = leer_catalogo().get(q.get('id', ''))
             if not m: return self.responder({'ok': False, 'error': 'No encuentro ese modelo'}, 404)
             if u.path == '/api/abrir':
@@ -49,6 +91,44 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
                 subprocess.Popen([SLICER] + [ruta_segura(a['ruta']) for a in arch], cwd=os.path.dirname(SLICER))
                 return self.responder({'ok': True})
+            if u.path == '/api/quitar':
+                carpeta = ruta_segura(m['carpeta'])
+                if os.path.basename(carpeta.rstrip(os.sep)) in ('anycubic', 'nasa', 'thingiverse', 'mios', 'biblioteca'):
+                    # Carpeta compartida (los 10 de Anycubic): se quitan solo sus archivos
+                    objetivos = [ruta_segura(a['ruta']) for a in m['archivos']]
+                else:
+                    objetivos = [carpeta]
+                import subprocess as sp
+                for o in objetivos:
+                    tipo = 'DeleteDirectory' if os.path.isdir(o) else 'DeleteFile'
+                    ps = ("Add-Type -AssemblyName Microsoft.VisualBasic; [Microsoft.VisualBasic.FileIO.FileSystem]::%s("
+                          "$env:QUITAR, 'OnlyErrorDialogs', 'SendToRecycleBin')" % tipo)
+                    sp.run(['powershell', '-NoProfile', '-Command', ps], env=dict(os.environ, QUITAR=o), check=True,
+                           creationflags=0x08000000)
+                n = len(catalogo.hacer())
+                return self.responder({'ok': True, 'modelos': n})
+            if u.path == '/api/marcar':  # estado: quiero | impreso | nada
+                did = id_diseno(m['id']); est = q.get('estado', 'quiero')
+                if est == 'nada':
+                    nube('PATCH', {'fields': {}}, 'disenos.' + did)
+                else:
+                    doc = {'id': did, 'biblio': m['id'], 'nombre': m['nombre'], 'enlace': m.get('enlace', ''), 'fuente': 'Otro',
+                           'filamento': m.get('filamento', ''), 'estado': est, 'alta': datetime.date.today().isoformat(),
+                           'notas': 'De la biblioteca del PC (%s).' % m['fuente']}
+                    nube('PATCH', {'fields': {'disenos': _val({did: doc})}}, 'disenos.' + did)
+                return self.responder({'ok': True})
+            if u.path == '/api/malla':  # un 3MF convertido a STL para el visor 3D
+                import numpy as np, struct
+                ruta = ruta_segura(m['archivos'][int(q.get('n', '0'))]['ruta'])
+                mallas = list(catalogo._mallas_3mf(ruta))
+                if not mallas: return self.send_error(404)
+                t = np.concatenate(mallas).astype('<f4')
+                reg = np.zeros(len(t), dtype=np.dtype([('n', '<3f4'), ('v', '<9f4'), ('a', '<u2')]))
+                reg['v'] = t.reshape(-1, 9)
+                cuerpo = b'\0' * 80 + struct.pack('<I', len(t)) + reg.tobytes()
+                self.send_response(200); self.send_header('Content-Type', 'application/octet-stream')
+                self.send_header('Content-Length', str(len(cuerpo))); self.end_headers(); self.wfile.write(cuerpo)
+                return
             if u.path == '/api/carpeta':
                 subprocess.Popen(['explorer', ruta_segura(m['carpeta'])])
                 return self.responder({'ok': True})
