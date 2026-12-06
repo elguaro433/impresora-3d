@@ -1,0 +1,47 @@
+# Vigilante de la descarga: mantiene el PC despierto mientras se bajan modelos y,
+# si la descarga se para antes de acabar, la vuelve a arrancar. Se cierra solo cuando
+# descarga.log dice FIN. No cambia ninguna configuración de Windows: al cerrarse, todo vuelve a lo normal.
+#   pythonw vigilar.py
+import ctypes, os, subprocess, time, datetime
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+LOG = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'descarga.log')
+MIO = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'vigilante.log')
+VBS = os.path.join(AQUI, 'Descargar modelos.vbs')
+
+ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+
+def apuntar(t):
+    with open(MIO, 'a', encoding='utf-8') as f:
+        f.write('%s %s\n' % (datetime.datetime.now().strftime('%d/%m %H:%M'), t))
+
+def descargando():
+    r = subprocess.run(['powershell', '-NoProfile', '-Command',
+                        "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -match 'thingiverse\\.py' } | Measure-Object | Select-Object -ExpandProperty Count"],
+                       capture_output=True, text=True, creationflags=0x08000000)
+    return (r.stdout.strip() or '0') != '0'
+
+def terminada():
+    try:
+        with open(LOG, encoding='utf-8', errors='replace') as f:
+            return f.read()[-200:].strip().endswith('FIN')
+    except OSError:
+        return False
+
+def main():
+    apuntar('vigilante en marcha')
+    reinicios = 0
+    while not terminada():
+        ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)  # que no se duerma
+        if not descargando():
+            if reinicios >= 20:
+                apuntar('la descarga se ha parado 20 veces: lo dejo'); break
+            reinicios += 1
+            apuntar('la descarga estaba parada: la arranco otra vez (%d)' % reinicios)
+            subprocess.Popen(['wscript', VBS], creationflags=0x08000000)
+        time.sleep(300)
+    ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS)
+    apuntar('descarga terminada: el PC ya puede dormirse')
+
+if __name__ == '__main__':
+    main()
