@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca 3D</title>
+<link rel="icon" href="icon-192.png">
+<style>
+  :root { --bg: #0f141b; --panel: #171e28; --card: #1d2531; --line: #2b3545; --text: #e9eef5; --muted: #9aa6b7;
+          --brand: #4f9be8; --acc: #f3a05f; --ok: #6fd39b; --bad: #ff8a80; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.4 "Segoe UI", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: linear-gradient(180deg, #1a2a3e, #152131); border-bottom: 1px solid var(--line); padding: 14px 22px 12px; }
+  .fila1 { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 10px; }
+  h1 img { width: 34px; height: 34px; border-radius: 8px; }
+  h1 small { font-size: 13px; color: var(--muted); font-weight: 400; }
+  #buscar { flex: 1; min-width: 220px; background: #0f1823; border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 10px 14px; font: inherit; }
+  button, .btn { background: var(--brand); color: #fff; border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+  .sec { background: #24344a; color: #cfe2f7; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .chip { background: #1f2a38; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .chip.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+  main { padding: 18px 22px 40px; }
+  .info { color: var(--muted); margin: 0 0 14px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+  .tarjeta { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: pointer; transition: transform .12s, border-color .12s; position: relative; }
+  .tarjeta:hover { transform: translateY(-3px); border-color: var(--brand); }
+  .tarjeta .foto { aspect-ratio: 1; background: #fff center/contain no-repeat; }
+  .tarjeta .txt { padding: 10px 12px 12px; }
+  .tarjeta h3 { margin: 0; font-size: 15px; }
+  .tarjeta p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+  .marcas { position: absolute; top: 8px; right: 8px; display: flex; gap: 4px; }
+  .marca { background: rgba(15,20,27,.85); border-radius: 99px; padding: 2px 8px; font-size: 12px; font-weight: 700; }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 700; border-radius: 99px; padding: 2px 8px; background: #24344a; color: #cfe2f7; margin-top: 6px; }
+  .badge.mal { background: #3d1d1b; color: var(--bad); } .badge.bien { background: #1a3526; color: var(--ok); }
+  #fondo { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; z-index: 10; align-items: center; justify-content: center; padding: 24px; }
+  #fondo.on { display: flex; }
+  #ficha { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; width: min(980px, 100%); max-height: 92vh; overflow: auto; display: grid; grid-template-columns: 1fr 1fr; }
+  #ficha .grande { background: #fff center/contain no-repeat; min-height: 420px; }
+  #ficha .datos { padding: 20px 22px; }
+  #ficha h2 { margin: 0 0 2px; } #ficha .orig { color: var(--muted); margin: 0 0 12px; font-size: 13px; }
+  .fila { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .fila span { color: var(--muted); } .fila b { text-align: right; }
+  .botones { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+  .archivos { margin-top: 10px; font-size: 13.5px; }
+  .archivos div { display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px dashed var(--line); }
+  .archivos a { color: var(--brand); cursor: pointer; white-space: nowrap; }
+  .cerrar { position: sticky; float: right; top: 0; background: none; font-size: 22px; padding: 0 4px; color: var(--muted); }
+  #aviso { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #24344a; padding: 10px 18px; border-radius: 10px; display: none; z-index: 20; }
+  .vacio { text-align: center; color: var(--muted); padding: 60px 0; }
+  @media (max-width: 760px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { min-height: 280px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="fila1">
+    <h1><img src="icon-192.png" alt="">Biblioteca 3D <small id="cuenta"></small></h1>
+    <input id="buscar" type="search" placeholder="Buscar: panda, cohete, Marte, caja…" autocomplete="off">
+    <button class="sec" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
+  </div>
+  <div class="chips" id="temas"></div>
+  <div class="chips" id="filtros"></div>
+</header>
+<main>
+  <p class="info" id="info"></p>
+  <div class="rejilla" id="rejilla"></div>
+</main>
+<div id="fondo" onclick="if(event.target===this)cerrar()"><div id="ficha"></div></div>
+<div id="aviso"></div>
+<script>
+const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
+let MODELOS = [], tema = 'Todos', filtro = '', MARCAS = {};
+try { MARCAS = JSON.parse(localStorage.getItem('bib3d_marcas') || '{}'); } catch (e) {}
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sinTildes = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const mm = m => m ? m.map(x => Math.round(x)).join(' × ') + ' mm' : '';
+function aviso(t) { const a = $('#aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', 3500); }
+function marcar(id, k) { MARCAS[id] = Object.assign({}, MARCAS[id], { [k]: !(MARCAS[id] || {})[k] }); localStorage.setItem('bib3d_marcas', JSON.stringify(MARCAS)); pintar(); abrirFicha(id); }
+
+async function cargar() {
+  const r = await fetch('biblioteca/catalogo.json?' + Date.now()); const d = await r.json();
+  MODELOS = d.modelos; pintarTemas(); pintar();
+}
+function pintarTemas() {
+  const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
+  $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
+  const F = [['', 'Todo'], ['fav', '❤️ Me gustan'], ['hecho', '✅ Ya impresos'], ['color', '🎨 Varios colores'], ['anycubic', 'De Anycubic'], ['nasa', 'De la NASA'], ['mio', 'Míos']];
+  $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
+}
+function visibles() {
+  const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
+  return MODELOS.filter(m => {
+    if (tema !== 'Todos' && m.tema !== tema) return false;
+    const mk = MARCAS[m.id] || {};
+    if (filtro === 'fav' && !mk.fav) return false;
+    if (filtro === 'hecho' && !mk.hecho) return false;
+    if (filtro === 'color' && !/Varios/.test(m.colores)) return false;
+    if (['anycubic', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
+    const txt = sinTildes([m.nombre, m.original, m.tema, m.autor, m.nota].join(' '));
+    return q.every(w => txt.includes(w));
+  });
+}
+function pintar() {
+  const v = visibles();
+  $('#cuenta').textContent = MODELOS.length + ' modelos';
+  $('#info').textContent = v.length === MODELOS.length ? 'Toca un modelo para verlo y mandarlo a la impresora.' : `${v.length} de ${MODELOS.length}`;
+  $('#rejilla').innerHTML = v.length ? v.map(m => {
+    const mk = MARCAS[m.id] || {};
+    return `<div class="tarjeta" onclick="abrirFicha('${m.id}')">
+      <div class="marcas">${mk.fav ? '<span class="marca">❤️</span>' : ''}${mk.hecho ? '<span class="marca">✅</span>' : ''}</div>
+      <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
+      <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}</p>
+      ${m.cabe === false ? '<span class="badge mal">No cabe entero</span>' : ''}${/Varios/.test(m.colores) ? '<span class="badge">🎨 Varios colores</span>' : ''}</div></div>`;
+  }).join('') : '<div class="vacio">No hay modelos con eso.</div>';
+}
+function abrirFicha(id) {
+  const m = MODELOS.find(x => x.id === id); if (!m) return;
+  const mk = MARCAS[id] || {};
+  $('#ficha').innerHTML = `
+    <div class="grande" style="background-image:url('${esc(m.foto)}')"></div>
+    <div class="datos"><button class="cerrar" onclick="cerrar()">✕</button>
+      <h2>${esc(m.nombre)}</h2><p class="orig">${esc(m.original)}</p>
+      ${m.nota ? `<p>${esc(m.nota)}</p>` : ''}
+      <div class="fila"><span>Tema</span><b>${esc(m.tema)}</b></div>
+      <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
+      ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
+      ${m.licencia ? `<div class="fila"><span>Licencia</span><b>${esc(m.licencia)}</b></div>` : ''}
+      <div class="fila"><span>Filamento</span><b>${esc(m.colores || 'PLA')}</b></div>
+      ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${mm(m.mm)} ${m.cabe === false ? '<span class="badge mal">más grande que la máquina: escálalo</span>' : '<span class="badge bien">cabe</span>'}</b></div>` : ''}
+      <div class="fila"><span>Archivos</span><b>${m.archivos.length} · ${m.mb} MB</b></div>
+      <div class="botones">
+        ${EN_PC ? `<button onclick="api('abrir','${m.id}')">🖨️ Abrir en Slicer Next</button><button class="sec" onclick="api('carpeta','${m.id}')">📂 Ver carpeta</button>` : ''}
+        ${m.enlace ? `<a class="btn sec" href="${esc(m.enlace)}" target="_blank" rel="noopener">🔗 Página original</a>` : ''}
+        <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Quitar de me gustan' : '❤️ Me gusta'}</button>
+        <button class="sec" onclick="marcar('${m.id}','hecho')">${mk.hecho ? '↩️ No impreso' : '✅ Ya lo imprimí'}</button>
+      </div>
+      <div class="archivos"><b>Piezas</b>${m.archivos.map((a, i) => `<div><span>${esc(a.nombre)} <small style="color:var(--muted)">${a.mb} MB${a.mm ? ' · ' + mm(a.mm) : ''}</small></span>${EN_PC && m.archivos.length > 1 ? `<a onclick="api('abrir','${m.id}',${i})">abrir solo esta</a>` : ''}</div>`).join('')}</div>
+      ${/Varios/.test(m.colores) ? '<p style="color:var(--muted);font-size:13px">Ya viene preparado con los colores: en Slicer Next elige qué bobina del ACE va a cada color y dale a «Laminar».</p>' : '<p style="color:var(--muted);font-size:13px">En Slicer Next: «Laminar» y «Imprimir». Si es grande, usa la herramienta de escala.</p>'}
+    </div>`;
+  $('#fondo').classList.add('on');
+}
+function cerrar() { $('#fondo').classList.remove('on'); }
+async function api(que, id, n) {
+  try {
+    const r = await (await fetch(`/api/${que}?id=${encodeURIComponent(id)}${n !== undefined ? '&n=' + n : ''}`)).json();
+    aviso(r.ok ? (que === 'abrir' ? '🖨️ Abriendo en Slicer Next…' : '📂 Abriendo la carpeta…') : '⚠️ ' + r.error);
+  } catch (e) { aviso('⚠️ El programa no responde. Ciérralo y vuelve a abrir «Biblioteca 3D».'); }
+}
+async function actualizar() {
+  if (!EN_PC) return cargar();
+  aviso('🔄 Leyendo la carpeta…');
+  try { const r = await (await fetch('/api/actualizar')).json(); await cargar(); aviso(r.ok ? `✓ ${r.modelos} modelos` : '⚠️ ' + r.error); }
+  catch (e) { aviso('⚠️ No se pudo actualizar'); }
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
+$('#buscar').addEventListener('input', pintar);
+if (EN_PC) { setInterval(() => fetch('/api/latido').catch(() => {}), 30000); }
+cargar();
+</script>
+</body>
+</html>

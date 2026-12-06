@@ -1,3 +1,7 @@
 papeles/
 *.pdf
 sembrar_*.py
+biblioteca/anycubic/
+biblioteca/nasa/
+biblioteca/mios/
+__pycache__/

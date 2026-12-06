@@ -1,0 +1,4999 @@
+{
+ "actualizado": "2026-12-06",
+ "maquina": [
+  350,
+  350,
+  350
+ ],
+ "modelos": [
+  {
+   "id": "anycubic-01",
+   "nombre": "Panda",
+   "original": "Panda",
+   "tema": "Figuras y juguetes",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "PanDan",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-01.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-01-Panda+Model from @PanDan_2552961.3mf",
+     "ruta": "biblioteca/anycubic/ac-01-Panda+Model from @PanDan_2552961.3mf",
+     "mb": 2.12,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Panda de colores.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 2.1
+  },
+  {
+   "id": "anycubic-02",
+   "nombre": "Faro y barquito Benchy",
+   "original": "Lighthouse and Benchy",
+   "tema": "Decoración",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "PanDan",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-02.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-02-Lighthouse and Benchy+Model from @PanDan_2552961.3mf",
+     "ruta": "biblioteca/anycubic/ac-02-Lighthouse and Benchy+Model from @PanDan_2552961.3mf",
+     "mb": 14.86,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Faro con el barquito Benchy, el clásico para probar impresoras.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 14.9
+  },
+  {
+   "id": "anycubic-03",
+   "nombre": "Cabaña acogedora",
+   "original": "Cozy Cabin",
+   "tema": "Decoración",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "BeardedPrinter",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-03.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-03-Cozy Cabin+Model from @BeardedPrinter_3434295.3mf",
+     "ruta": "biblioteca/anycubic/ac-03-Cozy Cabin+Model from @BeardedPrinter_3434295.3mf",
+     "mb": 17.53,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Casita de madera con detalles de colores.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 17.5
+  },
+  {
+   "id": "anycubic-04",
+   "nombre": "Molinillo de viento de dos capas",
+   "original": "Double-layered Pinwheel",
+   "tema": "Figuras y juguetes",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "9percent",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-04.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-04-Double-layered Pinwheel-Bottom+Model from @9percent_3176651.3mf",
+     "ruta": "biblioteca/anycubic/ac-04-Double-layered Pinwheel-Bottom+Model from @9percent_3176651.3mf",
+     "mb": 0.06,
+     "mm": null
+    },
+    {
+     "nombre": "ac-04-Double-layered Pinwheel-Pin_Base_Support+Model from @9percent_3176651.3mf",
+     "ruta": "biblioteca/anycubic/ac-04-Double-layered Pinwheel-Pin_Base_Support+Model from @9percent_3176651.3mf",
+     "mb": 0.07,
+     "mm": null
+    },
+    {
+     "nombre": "ac-04-Double-layered Pinwheel-Top+Model from @9percent_3176651.3mf",
+     "ruta": "biblioteca/anycubic/ac-04-Double-layered Pinwheel-Top+Model from @9percent_3176651.3mf",
+     "mb": 0.02,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Tres piezas: abajo, arriba y el soporte con el pasador.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 0.1
+  },
+  {
+   "id": "anycubic-05",
+   "nombre": "Marco de foto «Marshall»",
+   "original": "Photon-Frame-Marshall",
+   "tema": "Decoración",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "Skipper07",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-05.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-05-Photon-Frame-Marshall+Model from @Skipper07_4290205.3mf",
+     "ruta": "biblioteca/anycubic/ac-05-Photon-Frame-Marshall+Model from @Skipper07_4290205.3mf",
+     "mb": 6.52,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Marco para fotos.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 6.5
+  },
+  {
+   "id": "anycubic-06",
+   "nombre": "Portalápices con calendario",
+   "original": "Calendar Pen Holder",
+   "tema": "Casa y oficina",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "David007",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-06.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-06-Calendar Pen Holder+Model from @David007_2386050.3mf",
+     "ruta": "biblioteca/anycubic/ac-06-Calendar Pen Holder+Model from @David007_2386050.3mf",
+     "mb": 5.63,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Portalápices con calendario.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 5.6
+  },
+  {
+   "id": "anycubic-07",
+   "nombre": "Garaje estilo robot",
+   "original": "Mecha-Style Garage",
+   "tema": "Figuras y juguetes",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "David007",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-07.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-07-Mecha-Style Garage+Model from @David007_2386050.3mf",
+     "ruta": "biblioteca/anycubic/ac-07-Mecha-Style Garage+Model from @David007_2386050.3mf",
+     "mb": 0.77,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Garaje de estilo «mecha».",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 0.8
+  },
+  {
+   "id": "anycubic-08",
+   "nombre": "Cajas apilables «Pueblo de Navidad»",
+   "original": "Christmas Town Stackable Container",
+   "tema": "Navidad",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-08.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-08-Christmas Town Stackable Container+Model from @Johnny_Bit_4711900.3mf",
+     "ruta": "biblioteca/anycubic/ac-08-Christmas Town Stackable Container+Model from @Johnny_Bit_4711900.3mf",
+     "mb": 22.12,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Casitas que se apilan y sirven de cajas.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 22.1
+  },
+  {
+   "id": "anycubic-09",
+   "nombre": "Pájaro",
+   "original": "Bird",
+   "tema": "Decoración",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "Sumee",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-09.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-09-Bird+Model from @Sumee_5412352.3mf",
+     "ruta": "biblioteca/anycubic/ac-09-Bird+Model from @Sumee_5412352.3mf",
+     "mb": 8.25,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Pájaro de colores.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 8.2
+  },
+  {
+   "id": "anycubic-10",
+   "nombre": "Adorno para colgar en la pared",
+   "original": "Wall Hanging",
+   "tema": "Decoración",
+   "fuente": "Anycubic (regalo con la S1 Max)",
+   "autor": "Sumee",
+   "licencia": "Gratis para uso personal",
+   "enlace": "https://drive.google.com/drive/folders/1J4Xg0ug23vPgeV_XvA4-trK_Hhgg09F8",
+   "carpeta": "biblioteca/anycubic",
+   "foto": "biblioteca/miniaturas/anycubic-10.jpg",
+   "archivos": [
+    {
+     "nombre": "ac-10-Wall Hanging+Model from @Sumee_5412352.3mf",
+     "ruta": "biblioteca/anycubic/ac-10-Wall Hanging+Model from @Sumee_5412352.3mf",
+     "mb": 2.68,
+     "mm": null
+    }
+   ],
+   "mm": null,
+   "cabe": null,
+   "nota": "Cuadro para la pared.",
+   "colores": "Varios colores: preparado para la S1 con el ACE",
+   "mb": 2.7
+  },
+  {
+   "id": "nasa-apollo-11-landing-site",
+   "nombre": "Apolo 11: lugar del alunizaje",
+   "original": "Apollo 11 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2011%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 11 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-11-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 11 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 11 - Landing Site/Apollo 11 - Landing Site.stl",
+     "mb": 7.14,
+     "mm": [
+      255.5,
+      255.5,
+      18.7
+     ]
+    }
+   ],
+   "mm": [
+    255.5,
+    255.5,
+    18.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 7.1
+  },
+  {
+   "id": "nasa-apollo-12-landing-site",
+   "nombre": "Apolo 12: lugar del alunizaje",
+   "original": "Apollo 12 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2012%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 12 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-12-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 12 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 12 - Landing Site/Apollo 12 - Landing Site.stl",
+     "mb": 26.42,
+     "mm": [
+      511.0,
+      511.0,
+      60.0
+     ]
+    }
+   ],
+   "mm": [
+    511.0,
+    511.0,
+    60.0
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 26.4
+  },
+  {
+   "id": "nasa-apollo-14-landing-site",
+   "nombre": "Apolo 14: lugar del alunizaje",
+   "original": "Apollo 14 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2014%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 14 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-14-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 14 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 14 - Landing Site/Apollo 14 - Landing Site.stl",
+     "mb": 6.96,
+     "mm": [
+      255.5,
+      255.5,
+      38.2
+     ]
+    }
+   ],
+   "mm": [
+    255.5,
+    255.5,
+    38.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 7.0
+  },
+  {
+   "id": "nasa-apollo-15-landing-site",
+   "nombre": "Apolo 15: lugar del alunizaje",
+   "original": "Apollo 15 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2015%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 15 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-15-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 15 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 15 - Landing Site/Apollo 15 - Landing Site.stl",
+     "mb": 7.06,
+     "mm": [
+      255.5,
+      255.5,
+      27.0
+     ]
+    }
+   ],
+   "mm": [
+    255.5,
+    255.5,
+    27.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 7.1
+  },
+  {
+   "id": "nasa-apollo-16-landing-site",
+   "nombre": "Apolo 16: lugar del alunizaje",
+   "original": "Apollo 16 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2016%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 16 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-16-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 16 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 16 - Landing Site/Apollo 16 - Landing Site.stl",
+     "mb": 6.94,
+     "mm": [
+      255.5,
+      255.5,
+      14.4
+     ]
+    }
+   ],
+   "mm": [
+    255.5,
+    255.5,
+    14.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 6.9
+  },
+  {
+   "id": "nasa-apollo-17-landing-site",
+   "nombre": "Apolo 17: lugar del alunizaje",
+   "original": "Apollo 17 - Landing Site",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Apollo%2017%20-%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Apollo 17 - Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-apollo-17-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Apollo 17 - Landing Site.stl",
+     "ruta": "biblioteca/nasa/Apollo 17 - Landing Site/Apollo 17 - Landing Site.stl",
+     "mb": 26.68,
+     "mm": [
+      255.5,
+      255.5,
+      14.9
+     ]
+    }
+   ],
+   "mm": [
+    255.5,
+    255.5,
+    14.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 26.7
+  },
+  {
+   "id": "nasa-asteroid-101955-bennu",
+   "nombre": "Asteroide 101955 Bennu",
+   "original": "Asteroid 101955 Bennu",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20101955%20Bennu",
+   "carpeta": "biblioteca/nasa/Asteroid 101955 Bennu",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-101955-bennu.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 101955 Bennu.stl",
+     "ruta": "biblioteca/nasa/Asteroid 101955 Bennu/Asteroid 101955 Bennu.stl",
+     "mb": 2.46,
+     "mm": [
+      0.5,
+      0.6,
+      0.6
+     ]
+    }
+   ],
+   "mm": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.5
+  },
+  {
+   "id": "nasa-asteroid-1620-geographos",
+   "nombre": "Asteroide 1620 Geographos",
+   "original": "Asteroid 1620 Geographos",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%201620%20Geographos",
+   "carpeta": "biblioteca/nasa/Asteroid 1620 Geographos",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-1620-geographos.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 1620 Geographos.stl",
+     "ruta": "biblioteca/nasa/Asteroid 1620 Geographos/Asteroid 1620 Geographos.stl",
+     "mb": 0.82,
+     "mm": [
+      5.1,
+      2.4,
+      2.0
+     ]
+    }
+   ],
+   "mm": [
+    5.1,
+    2.4,
+    2.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.8
+  },
+  {
+   "id": "nasa-asteroid-216-kleopatra",
+   "nombre": "Asteroide 216 Kleopatra",
+   "original": "Asteroid 216 Kleopatra",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20216%20Kleopatra",
+   "carpeta": "biblioteca/nasa/Asteroid 216 Kleopatra",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-216-kleopatra.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 216 Kleopatra.stl",
+     "ruta": "biblioteca/nasa/Asteroid 216 Kleopatra/Asteroid 216 Kleopatra.stl",
+     "mb": 0.2,
+     "mm": [
+      9.7,
+      3.7,
+      4.2
+     ]
+    }
+   ],
+   "mm": [
+    9.7,
+    3.7,
+    4.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.2
+  },
+  {
+   "id": "nasa-asteroid-25143-itokawa",
+   "nombre": "Asteroide 25143 Itokawa",
+   "original": "Asteroid 25143 Itokawa",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%2025143%20Itokawa",
+   "carpeta": "biblioteca/nasa/Asteroid 25143 Itokawa",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-25143-itokawa.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 25143 Itokawa.stl",
+     "ruta": "biblioteca/nasa/Asteroid 25143 Itokawa/Asteroid 25143 Itokawa.stl",
+     "mb": 10.02,
+     "mm": [
+      56.4,
+      52.2,
+      15.5
+     ]
+    }
+   ],
+   "mm": [
+    56.4,
+    52.2,
+    15.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 10.0
+  },
+  {
+   "id": "nasa-asteroid-4-vesta-b",
+   "nombre": "Asteroide 4 Vesta (B)",
+   "original": "Asteroid 4 Vesta (B)",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%204%20Vesta%20(B)",
+   "carpeta": "biblioteca/nasa/Asteroid 4 Vesta (B)",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-4-vesta-b.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 4 Vesta (B).stl",
+     "ruta": "biblioteca/nasa/Asteroid 4 Vesta (B)/Asteroid 4 Vesta (B).stl",
+     "mb": 40.37,
+     "mm": [
+      236.0,
+      112.2,
+      46.7
+     ]
+    }
+   ],
+   "mm": [
+    236.0,
+    112.2,
+    46.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 40.4
+  },
+  {
+   "id": "nasa-asteroid-4179-toutatis",
+   "nombre": "Asteroide 4179 Toutatis",
+   "original": "Asteroid 4179 Toutatis",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%204179%20Toutatis",
+   "carpeta": "biblioteca/nasa/Asteroid 4179 Toutatis",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-4179-toutatis.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 4179 Toutatis.stl",
+     "ruta": "biblioteca/nasa/Asteroid 4179 Toutatis/Asteroid 4179 Toutatis.stl",
+     "mb": 0.64,
+     "mm": [
+      2.3,
+      4.6,
+      1.9
+     ]
+    }
+   ],
+   "mm": [
+    2.3,
+    4.6,
+    1.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.6
+  },
+  {
+   "id": "nasa-asteroid-433-eros",
+   "nombre": "Asteroide 433 Eros",
+   "original": "Asteroid 433 Eros",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%20433%20Eros",
+   "carpeta": "biblioteca/nasa/Asteroid 433 Eros",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-433-eros.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 433 Eros.stl",
+     "ruta": "biblioteca/nasa/Asteroid 433 Eros/Asteroid 433 Eros.stl",
+     "mb": 10.04,
+     "mm": [
+      55.5,
+      51.3,
+      9.8
+     ]
+    }
+   ],
+   "mm": [
+    55.5,
+    51.3,
+    9.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 10.0
+  },
+  {
+   "id": "nasa-asteroid-4486-mithra",
+   "nombre": "Asteroide 4486 Mithra",
+   "original": "Asteroid 4486 Mithra",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%204486%20Mithra",
+   "carpeta": "biblioteca/nasa/Asteroid 4486 Mithra",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-4486-mithra.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 4486 Mithra.stl",
+     "ruta": "biblioteca/nasa/Asteroid 4486 Mithra/Asteroid 4486 Mithra.stl",
+     "mb": 0.3,
+     "mm": [
+      3.3,
+      2.0,
+      2.3
+     ]
+    }
+   ],
+   "mm": [
+    3.3,
+    2.0,
+    2.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.3
+  },
+  {
+   "id": "nasa-asteroid-6489-golevka",
+   "nombre": "Asteroide 6489 Golevka",
+   "original": "Asteroid 6489 Golevka",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%206489%20Golevka",
+   "carpeta": "biblioteca/nasa/Asteroid 6489 Golevka",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-6489-golevka.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 6489 Golevka.stl",
+     "ruta": "biblioteca/nasa/Asteroid 6489 Golevka/Asteroid 6489 Golevka.stl",
+     "mb": 0.2,
+     "mm": [
+      1.7,
+      1.9,
+      2.3
+     ]
+    }
+   ],
+   "mm": [
+    1.7,
+    1.9,
+    2.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.2
+  },
+  {
+   "id": "nasa-asteroid-8567-1996-hw1",
+   "nombre": "Asteroide 8567 1996 HW1",
+   "original": "Asteroid 8567 1996 HW1",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Asteroid%208567%201996%20HW1",
+   "carpeta": "biblioteca/nasa/Asteroid 8567 1996 HW1",
+   "foto": "biblioteca/miniaturas/nasa-asteroid-8567-1996-hw1.jpg",
+   "archivos": [
+    {
+     "nombre": "Asteroid 8567 1996 HW1.stl",
+     "ruta": "biblioteca/nasa/Asteroid 8567 1996 HW1/Asteroid 8567 1996 HW1.stl",
+     "mb": 0.14,
+     "mm": [
+      3.8,
+      1.5,
+      1.6
+     ]
+    }
+   ],
+   "mm": [
+    3.8,
+    1.5,
+    1.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.1
+  },
+  {
+   "id": "nasa-beam-waveguide-deep-space-station-antenna",
+   "nombre": "Beam Waveguide Deep Space Station Antenna",
+   "original": "Beam Waveguide Deep Space Station Antenna",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Beam%20Waveguide%20Deep%20Space%20Station%20Antenna",
+   "carpeta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna",
+   "foto": "biblioteca/miniaturas/nasa-beam-waveguide-deep-space-station-antenna.jpg",
+   "archivos": [
+    {
+     "nombre": "Azimuth track.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Azimuth track.stl",
+     "mb": 0.16,
+     "mm": [
+      105.9,
+      105.9,
+      14.0
+     ]
+    },
+    {
+     "nombre": "Elevation assembly.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Elevation assembly.stl",
+     "mb": 0.37,
+     "mm": [
+      80.3,
+      55.1,
+      24.0
+     ]
+    },
+    {
+     "nombre": "Lower alidade.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Lower alidade.stl",
+     "mb": 0.2,
+     "mm": [
+      68.1,
+      85.0,
+      44.0
+     ]
+    },
+    {
+     "nombre": "Main reflector.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Main reflector.stl",
+     "mb": 1.0,
+     "mm": [
+      185.2,
+      185.2,
+      1.5
+     ]
+    },
+    {
+     "nombre": "Quadrapod.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Quadrapod.stl",
+     "mb": 1.63,
+     "mm": [
+      72.3,
+      56.5,
+      69.3
+     ]
+    },
+    {
+     "nombre": "Upper alidade.stl",
+     "ruta": "biblioteca/nasa/Beam Waveguide Deep Space Station Antenna/Upper alidade.stl",
+     "mb": 0.18,
+     "mm": [
+      60.2,
+      79.6,
+      43.1
+     ]
+    }
+   ],
+   "mm": [
+    185.2,
+    185.2,
+    69.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 3.5
+  },
+  {
+   "id": "nasa-block-island",
+   "nombre": "Block Island",
+   "original": "Block Island",
+   "tema": "Espacio: la Tierra",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Block%20Island",
+   "carpeta": "biblioteca/nasa/Block Island",
+   "foto": "biblioteca/miniaturas/nasa-block-island.jpg",
+   "archivos": [
+    {
+     "nombre": "Block Island.stl",
+     "ruta": "biblioteca/nasa/Block Island/Block Island.stl",
+     "mb": 7.19,
+     "mm": [
+      135.0,
+      64.6,
+      174.4
+     ]
+    }
+   ],
+   "mm": [
+    135.0,
+    64.6,
+    174.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 7.2
+  },
+  {
+   "id": "nasa-chandra-x-ray-observatory",
+   "nombre": "Chandra X-ray Observatory",
+   "original": "Chandra X-ray Observatory",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Chandra%20X-ray%20Observatory",
+   "carpeta": "biblioteca/nasa/Chandra X-ray Observatory",
+   "foto": "biblioteca/miniaturas/nasa-chandra-x-ray-observatory.jpg",
+   "archivos": [
+    {
+     "nombre": "Chandra base.stl",
+     "ruta": "biblioteca/nasa/Chandra X-ray Observatory/Chandra base.stl",
+     "mb": 0.47,
+     "mm": [
+      36.1,
+      38.3,
+      21.0
+     ]
+    },
+    {
+     "nombre": "Chandra cover.stl",
+     "ruta": "biblioteca/nasa/Chandra X-ray Observatory/Chandra cover.stl",
+     "mb": 0.07,
+     "mm": [
+      28.0,
+      25.9,
+      2.2
+     ]
+    },
+    {
+     "nombre": "Chandra cylinder.stl",
+     "ruta": "biblioteca/nasa/Chandra X-ray Observatory/Chandra cylinder.stl",
+     "mb": 0.39,
+     "mm": [
+      34.0,
+      34.0,
+      103.0
+     ]
+    },
+    {
+     "nombre": "Chandra panel.stl",
+     "ruta": "biblioteca/nasa/Chandra X-ray Observatory/Chandra panel.stl",
+     "mb": 0.02,
+     "mm": [
+      88.5,
+      22.5,
+      1.7
+     ]
+    },
+    {
+     "nombre": "Chandra top.stl",
+     "ruta": "biblioteca/nasa/Chandra X-ray Observatory/Chandra top.stl",
+     "mb": 0.02,
+     "mm": [
+      22.9,
+      12.8,
+      6.0
+     ]
+    }
+   ],
+   "mm": [
+    88.5,
+    38.3,
+    103.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.0
+  },
+  {
+   "id": "nasa-crab-nebula",
+   "nombre": "Nebulosa del Cangrejo",
+   "original": "Crab Nebula",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Crab%20Nebula",
+   "carpeta": "biblioteca/nasa/Crab Nebula",
+   "foto": "biblioteca/miniaturas/nasa-crab-nebula.jpg",
+   "archivos": [
+    {
+     "nombre": "Crab Nebula (disc).stl",
+     "ruta": "biblioteca/nasa/Crab Nebula/Crab Nebula (disc).stl",
+     "mb": 5.67,
+     "mm": [
+      126.8,
+      116.7,
+      132.6
+     ]
+    },
+    {
+     "nombre": "Crab Nebula (jet 1).stl",
+     "ruta": "biblioteca/nasa/Crab Nebula/Crab Nebula (jet 1).stl",
+     "mb": 2.79,
+     "mm": [
+      103.7,
+      74.5,
+      92.9
+     ]
+    },
+    {
+     "nombre": "Crab Nebula (jet 2).stl",
+     "ruta": "biblioteca/nasa/Crab Nebula/Crab Nebula (jet 2).stl",
+     "mb": 3.21,
+     "mm": [
+      74.6,
+      111.1,
+      107.0
+     ]
+    }
+   ],
+   "mm": [
+    126.8,
+    116.7,
+    132.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 11.7
+  },
+  {
+   "id": "nasa-cubesat",
+   "nombre": "CubeSat",
+   "original": "CubeSat",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/CubeSat",
+   "carpeta": "biblioteca/nasa/CubeSat",
+   "foto": "biblioteca/miniaturas/nasa-cubesat.jpg",
+   "archivos": [
+    {
+     "nombre": "CubeSat bottom.stl",
+     "ruta": "biblioteca/nasa/CubeSat/CubeSat bottom.stl",
+     "mb": 0.24,
+     "mm": [
+      103.0,
+      102.8,
+      8.8
+     ]
+    },
+    {
+     "nombre": "CubeSat middle.stl",
+     "ruta": "biblioteca/nasa/CubeSat/CubeSat middle.stl",
+     "mb": 1.44,
+     "mm": [
+      104.0,
+      104.0,
+      96.4
+     ]
+    },
+    {
+     "nombre": "CubeSat top.stl",
+     "ruta": "biblioteca/nasa/CubeSat/CubeSat top.stl",
+     "mb": 0.23,
+     "mm": [
+      103.0,
+      102.8,
+      8.8
+     ]
+    }
+   ],
+   "mm": [
+    104.0,
+    104.0,
+    96.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.9
+  },
+  {
+   "id": "nasa-curiosity-landing-site",
+   "nombre": "Curiosity: lugar del aterrizaje",
+   "original": "Curiosity Landing Site",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Curiosity%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Curiosity Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-curiosity-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Curiosity Landing Site.stl",
+     "ruta": "biblioteca/nasa/Curiosity Landing Site/Curiosity Landing Site.stl",
+     "mb": 2.76,
+     "mm": [
+      761.3,
+      558.0,
+      40.8
+     ]
+    }
+   ],
+   "mm": [
+    761.3,
+    558.0,
+    40.8
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.8
+  },
+  {
+   "id": "nasa-curiosity-rover-detailed",
+   "nombre": "Curiosity Rover (detallado)",
+   "original": "Curiosity Rover (Detailed)",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Curiosity%20Rover%20(Detailed)",
+   "carpeta": "biblioteca/nasa/Curiosity Rover (Detailed)",
+   "foto": "biblioteca/miniaturas/nasa-curiosity-rover-detailed.jpg",
+   "archivos": [
+    {
+     "nombre": "1-body.stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover (Detailed)/1-body.stl",
+     "mb": 0.92,
+     "mm": [
+      160.4,
+      107.9,
+      59.0
+     ]
+    },
+    {
+     "nombre": "2-components.stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover (Detailed)/2-components.stl",
+     "mb": 12.16,
+     "mm": [
+      205.6,
+      147.8,
+      55.0
+     ]
+    },
+    {
+     "nombre": "3-pins-and-hubs.stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover (Detailed)/3-pins-and-hubs.stl",
+     "mb": 6.99,
+     "mm": [
+      167.5,
+      125.3,
+      15.2
+     ]
+    },
+    {
+     "nombre": "4-wheels.stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover (Detailed)/4-wheels.stl",
+     "mb": 17.41,
+     "mm": [
+      120.3,
+      78.8,
+      32.0
+     ]
+    }
+   ],
+   "mm": [
+    205.6,
+    147.8,
+    59.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 37.5
+  },
+  {
+   "id": "nasa-curiosity-rover-simplified",
+   "nombre": "Curiosity Rover (sencillo)",
+   "original": "Curiosity Rover (Simplified)",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Curiosity%20Rover%20(Simplified)",
+   "carpeta": "biblioteca/nasa/Curiosity Rover (Simplified)",
+   "foto": "biblioteca/miniaturas/nasa-curiosity-rover-simplified.jpg",
+   "archivos": [
+    {
+     "nombre": "Curiosity (200uM).stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover (Simplified)/Curiosity (200uM).stl",
+     "mb": 19.25,
+     "mm": [
+      196.3,
+      96.7,
+      32.5
+     ]
+    }
+   ],
+   "mm": [
+    196.3,
+    96.7,
+    32.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 19.2
+  },
+  {
+   "id": "nasa-curiosity-rover-path",
+   "nombre": "Curiosity: camino del rover",
+   "original": "Curiosity Rover Path",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Curiosity%20Rover%20Path",
+   "carpeta": "biblioteca/nasa/Curiosity Rover Path",
+   "foto": "biblioteca/miniaturas/nasa-curiosity-rover-path.jpg",
+   "archivos": [
+    {
+     "nombre": "Curiosity Rover Path.stl",
+     "ruta": "biblioteca/nasa/Curiosity Rover Path/Curiosity Rover Path.stl",
+     "mb": 20.0,
+     "mm": [
+      304.0,
+      304.0,
+      56.2
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    56.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-cyclone-global-navigation-satellite-system-cygnss",
+   "nombre": "Cyclone Global Navigation Satellite System (CYGNSS)",
+   "original": "Cyclone Global Navigation Satellite System (CYGNSS)",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Cyclone%20Global%20Navigation%20Satellite%20System%20(CYGNSS)",
+   "carpeta": "biblioteca/nasa/Cyclone Global Navigation Satellite System (CYGNSS)",
+   "foto": "biblioteca/miniaturas/nasa-cyclone-global-navigation-satellite-system-cygnss.jpg",
+   "archivos": [
+    {
+     "nombre": "Cyclone Global Navigation Satellite System (CYGNSS).stl",
+     "ruta": "biblioteca/nasa/Cyclone Global Navigation Satellite System (CYGNSS)/Cyclone Global Navigation Satellite System (CYGNSS).stl",
+     "mb": 0.03,
+     "mm": [
+      10.0,
+      1.6,
+      3.2
+     ]
+    }
+   ],
+   "mm": [
+    10.0,
+    1.6,
+    3.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.0
+  },
+  {
+   "id": "nasa-dg-tau",
+   "nombre": "DG Tau",
+   "original": "DG Tau",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/DG%20Tau",
+   "carpeta": "biblioteca/nasa/DG Tau",
+   "foto": "biblioteca/miniaturas/nasa-dg-tau.jpg",
+   "archivos": [
+    {
+     "nombre": "DG Tau.stl",
+     "ruta": "biblioteca/nasa/DG Tau/DG Tau.stl",
+     "mb": 11.07,
+     "mm": [
+      99.0,
+      99.0,
+      316.2
+     ]
+    }
+   ],
+   "mm": [
+    99.0,
+    99.0,
+    316.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 11.1
+  },
+  {
+   "id": "nasa-double-asteroid-redirection-test-dart",
+   "nombre": "Double Asteroid Redirection Test (DART)",
+   "original": "Double Asteroid Redirection Test (DART)",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Double%20Asteroid%20Redirection%20Test%20(DART)",
+   "carpeta": "biblioteca/nasa/Double Asteroid Redirection Test (DART)",
+   "foto": "biblioteca/miniaturas/nasa-double-asteroid-redirection-test-dart.jpg",
+   "archivos": [
+    {
+     "nombre": "Double Asteroid Redirection Test (DART).stl",
+     "ruta": "biblioteca/nasa/Double Asteroid Redirection Test (DART)/Double Asteroid Redirection Test (DART).stl",
+     "mb": 22.32,
+     "mm": [
+      40.3,
+      4.5,
+      5.4
+     ]
+    }
+   ],
+   "mm": [
+    40.3,
+    4.5,
+    5.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 22.3
+  },
+  {
+   "id": "nasa-eta-carinae-homunculus-nebula",
+   "nombre": "Nebulosa Homúnculo de Eta Carinae",
+   "original": "Eta Carinae Homunculus Nebula",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula",
+   "carpeta": "biblioteca/nasa/Eta Carinae Homunculus Nebula",
+   "foto": "biblioteca/miniaturas/nasa-eta-carinae-homunculus-nebula.jpg",
+   "archivos": [
+    {
+     "nombre": "Eta Carinae Homunculus Nebula.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula/Eta Carinae Homunculus Nebula.stl",
+     "mb": 0.86,
+     "mm": [
+      4.0,
+      3.6,
+      7.6
+     ]
+    }
+   ],
+   "mm": [
+    4.0,
+    3.6,
+    7.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.9
+  },
+  {
+   "id": "nasa-eta-carinae-homunculus-nebula-high-mass-loss-rate",
+   "nombre": "Nebulosa Homúnculo de Eta Carinae (mucha pérdida de masa)",
+   "original": "Eta Carinae Homunculus Nebula (High Mass-Loss Rate)",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20(High%20Mass-Loss%20Rate)",
+   "carpeta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)",
+   "foto": "biblioteca/miniaturas/nasa-eta-carinae-homunculus-nebula-high-mass-loss-rate.jpg",
+   "archivos": [
+    {
+     "nombre": "ApastronHighMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/ApastronHighMdotPrimaryWind.stl",
+     "mb": 6.01,
+     "mm": [
+      155.2,
+      109.5,
+      119.5
+     ]
+    },
+    {
+     "nombre": "ApastronHighMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/ApastronHighMdotWWCR.stl",
+     "mb": 10.45,
+     "mm": [
+      136.4,
+      42.9,
+      69.6
+     ]
+    },
+    {
+     "nombre": "PeriastronHighMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/PeriastronHighMdotPrimaryWind.stl",
+     "mb": 6.03,
+     "mm": [
+      147.7,
+      109.5,
+      123.8
+     ]
+    },
+    {
+     "nombre": "PeriastronHighMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/PeriastronHighMdotWWCR.stl",
+     "mb": 2.56,
+     "mm": [
+      130.3,
+      72.9,
+      70.4
+     ]
+    },
+    {
+     "nombre": "Phase1p045HighMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/Phase1p045HighMdotPrimaryWind.stl",
+     "mb": 6.57,
+     "mm": [
+      144.9,
+      109.5,
+      123.8
+     ]
+    },
+    {
+     "nombre": "Phase1p045HighMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (High Mass-Loss Rate)/Phase1p045HighMdotWWCR.stl",
+     "mb": 5.7,
+     "mm": [
+      135.6,
+      97.7,
+      69.2
+     ]
+    }
+   ],
+   "mm": [
+    155.2,
+    109.5,
+    123.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 37.3
+  },
+  {
+   "id": "nasa-eta-carinae-homunculus-nebula-low-mass-loss-rate",
+   "nombre": "Nebulosa Homúnculo de Eta Carinae (poca pérdida de masa)",
+   "original": "Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Eta%20Carinae%20Homunculus%20Nebula%20(Low%20Mass-Loss%20Rate)",
+   "carpeta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)",
+   "foto": "biblioteca/miniaturas/nasa-eta-carinae-homunculus-nebula-low-mass-loss-rate.jpg",
+   "archivos": [
+    {
+     "nombre": "ApastronLowMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/ApastronLowMdotPrimaryWind.stl",
+     "mb": 4.89,
+     "mm": [
+      144.8,
+      107.8,
+      107.6
+     ]
+    },
+    {
+     "nombre": "ApastronLowMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/ApastronLowMdotWWCR.stl",
+     "mb": 2.2,
+     "mm": [
+      154.9,
+      31.5,
+      77.7
+     ]
+    },
+    {
+     "nombre": "PeriastronLowMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotPrimaryWind.stl",
+     "mb": 5.29,
+     "mm": [
+      127.3,
+      115.7,
+      134.1
+     ]
+    },
+    {
+     "nombre": "PeriastronLowMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/PeriastronLowMdotWWCR.stl",
+     "mb": 2.93,
+     "mm": [
+      155.0,
+      32.2,
+      77.1
+     ]
+    },
+    {
+     "nombre": "Phase1p045LowMdotPrimaryWind.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/Phase1p045LowMdotPrimaryWind.stl",
+     "mb": 10.97,
+     "mm": [
+      125.9,
+      115.9,
+      137.6
+     ]
+    },
+    {
+     "nombre": "Phase1p045LowMdotWWCR.stl",
+     "ruta": "biblioteca/nasa/Eta Carinae Homunculus Nebula (Low Mass-Loss Rate)/Phase1p045LowMdotWWCR.stl",
+     "mb": 7.66,
+     "mm": [
+      154.8,
+      75.8,
+      77.5
+     ]
+    }
+   ],
+   "mm": [
+    155.0,
+    115.9,
+    137.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 33.9
+  },
+  {
+   "id": "nasa-europa-orbiter",
+   "nombre": "Europa Orbiter",
+   "original": "Europa Orbiter",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Europa%20Orbiter",
+   "carpeta": "biblioteca/nasa/Europa Orbiter",
+   "foto": "biblioteca/miniaturas/nasa-europa-orbiter.jpg",
+   "archivos": [
+    {
+     "nombre": "europa-203a.stl",
+     "ruta": "biblioteca/nasa/Europa Orbiter/europa-203a.stl",
+     "mb": 3.8,
+     "mm": [
+      3.8,
+      6.3,
+      4.6
+     ]
+    },
+    {
+     "nombre": "europa-204-rp.stl",
+     "ruta": "biblioteca/nasa/Europa Orbiter/europa-204-rp.stl",
+     "mb": 2.1,
+     "mm": [
+      2.5,
+      5.9,
+      5.9
+     ]
+    },
+    {
+     "nombre": "europa-205-rp.stl",
+     "ruta": "biblioteca/nasa/Europa Orbiter/europa-205-rp.stl",
+     "mb": 2.91,
+     "mm": [
+      3.2,
+      1.7,
+      2.7
+     ]
+    },
+    {
+     "nombre": "europa-206-rp.stl",
+     "ruta": "biblioteca/nasa/Europa Orbiter/europa-206-rp.stl",
+     "mb": 2.02,
+     "mm": [
+      4.2,
+      1.5,
+      4.2
+     ]
+    },
+    {
+     "nombre": "europa-207.stl",
+     "ruta": "biblioteca/nasa/Europa Orbiter/europa-207.stl",
+     "mb": 0.33,
+     "mm": [
+      2.5,
+      5.2,
+      1.2
+     ]
+    }
+   ],
+   "mm": [
+    4.2,
+    6.3,
+    5.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 11.2
+  },
+  {
+   "id": "nasa-explorer-1",
+   "nombre": "Explorer 1",
+   "original": "Explorer 1",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Explorer%201",
+   "carpeta": "biblioteca/nasa/Explorer 1",
+   "foto": "biblioteca/miniaturas/nasa-explorer-1.jpg",
+   "archivos": [
+    {
+     "nombre": "01_side_a.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/01_side_a.stl",
+     "mb": 0.14,
+     "mm": [
+      14.0,
+      100.0,
+      7.0
+     ]
+    },
+    {
+     "nombre": "02_side_b.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/02_side_b.stl",
+     "mb": 0.14,
+     "mm": [
+      14.0,
+      100.0,
+      7.0
+     ]
+    },
+    {
+     "nombre": "03_connector_ABS.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/03_connector_ABS.stl",
+     "mb": 0.0,
+     "mm": [
+      5.9,
+      5.9,
+      2.7
+     ]
+    },
+    {
+     "nombre": "03_connector_PLA.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/03_connector_PLA.stl",
+     "mb": 0.0,
+     "mm": [
+      6.0,
+      6.0,
+      2.8
+     ]
+    },
+    {
+     "nombre": "04_nozzle_ABS.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/04_nozzle_ABS.stl",
+     "mb": 0.24,
+     "mm": [
+      11.7,
+      11.7,
+      16.7
+     ]
+    },
+    {
+     "nombre": "04_nozzle_PLA.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/04_nozzle_PLA.stl",
+     "mb": 0.24,
+     "mm": [
+      11.7,
+      11.7,
+      16.7
+     ]
+    },
+    {
+     "nombre": "05_cone_ABS.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/05_cone_ABS.stl",
+     "mb": 0.13,
+     "mm": [
+      11.7,
+      11.7,
+      18.9
+     ]
+    },
+    {
+     "nombre": "05_cone_PLA.stl",
+     "ruta": "biblioteca/nasa/Explorer 1/05_cone_PLA.stl",
+     "mb": 0.13,
+     "mm": [
+      11.7,
+      11.7,
+      18.9
+     ]
+    }
+   ],
+   "mm": [
+    14.0,
+    100.0,
+    18.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.0
+  },
+  {
+   "id": "nasa-fablab",
+   "nombre": "Fablab",
+   "original": "Fablab",
+   "tema": "Herramientas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Fablab",
+   "carpeta": "biblioteca/nasa/Fablab",
+   "foto": "biblioteca/miniaturas/nasa-fablab.jpg",
+   "archivos": [
+    {
+     "nombre": "FabLab manufacturing artifact.stl",
+     "ruta": "biblioteca/nasa/Fablab/FabLab manufacturing artifact.stl",
+     "mb": 0.29,
+     "mm": [
+      179.6,
+      179.6,
+      36.9
+     ]
+    },
+    {
+     "nombre": "Reference part.stl",
+     "ruta": "biblioteca/nasa/Fablab/Reference part.stl",
+     "mb": 0.34,
+     "mm": [
+      38.1,
+      10.2,
+      20.6
+     ]
+    }
+   ],
+   "mm": [
+    179.6,
+    179.6,
+    36.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.6
+  },
+  {
+   "id": "nasa-gale-crater",
+   "nombre": "Cráter Gale",
+   "original": "Gale Crater",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Gale%20Crater",
+   "carpeta": "biblioteca/nasa/Gale Crater",
+   "foto": "biblioteca/miniaturas/nasa-gale-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Gale Crater.stl",
+     "ruta": "biblioteca/nasa/Gale Crater/Gale Crater.stl",
+     "mb": 26.32,
+     "mm": [
+      107.1,
+      142.2,
+      10.5
+     ]
+    }
+   ],
+   "mm": [
+    107.1,
+    142.2,
+    10.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 26.3
+  },
+  {
+   "id": "nasa-galileo",
+   "nombre": "Galileo",
+   "original": "Galileo",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Galileo",
+   "carpeta": "biblioteca/nasa/Galileo",
+   "foto": "biblioteca/miniaturas/nasa-galileo.jpg",
+   "archivos": [
+    {
+     "nombre": "Galileo probe.stl",
+     "ruta": "biblioteca/nasa/Galileo/Galileo probe.stl",
+     "mb": 0.04,
+     "mm": [
+      1.4,
+      1.4,
+      0.9
+     ]
+    },
+    {
+     "nombre": "Galileo stowed.stl",
+     "ruta": "biblioteca/nasa/Galileo/Galileo stowed.stl",
+     "mb": 0.83,
+     "mm": [
+      7.5,
+      12.8,
+      6.8
+     ]
+    },
+    {
+     "nombre": "Galileo with armature.stl",
+     "ruta": "biblioteca/nasa/Galileo/Galileo with armature.stl",
+     "mb": 0.12,
+     "mm": [
+      4.9,
+      4.8,
+      1.0
+     ]
+    },
+    {
+     "nombre": "Galileo without probe.stl",
+     "ruta": "biblioteca/nasa/Galileo/Galileo without probe.stl",
+     "mb": 0.84,
+     "mm": [
+      7.5,
+      12.8,
+      6.8
+     ]
+    },
+    {
+     "nombre": "Galileo.stl",
+     "ruta": "biblioteca/nasa/Galileo/Galileo.stl",
+     "mb": 0.87,
+     "mm": [
+      7.5,
+      12.8,
+      6.8
+     ]
+    }
+   ],
+   "mm": [
+    7.5,
+    12.8,
+    6.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.7
+  },
+  {
+   "id": "nasa-hubble-25th-anniversary-medallion",
+   "nombre": "Medalla de los 25 años del Hubble",
+   "original": "Hubble 25th Anniversary Medallion",
+   "tema": "Emblemas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hubble%2025th%20Anniversary%20Medallion",
+   "carpeta": "biblioteca/nasa/Hubble 25th Anniversary Medallion",
+   "foto": "biblioteca/miniaturas/nasa-hubble-25th-anniversary-medallion.jpg",
+   "archivos": [
+    {
+     "nombre": "Hubble 25th medallion (no back).stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Medallion/Hubble 25th medallion (no back).stl",
+     "mb": 1.82,
+     "mm": [
+      84.7,
+      84.7,
+      5.0
+     ]
+    },
+    {
+     "nombre": "Hubble 25th medallion.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Medallion/Hubble 25th medallion.stl",
+     "mb": 2.72,
+     "mm": [
+      84.7,
+      84.7,
+      5.0
+     ]
+    }
+   ],
+   "mm": [
+    84.7,
+    84.7,
+    5.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 4.5
+  },
+  {
+   "id": "nasa-hubble-25th-anniversary-model",
+   "nombre": "Hubble (25 aniversario)",
+   "original": "Hubble 25th Anniversary Model",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hubble%2025th%20Anniversary%20Model",
+   "carpeta": "biblioteca/nasa/Hubble 25th Anniversary Model",
+   "foto": "biblioteca/miniaturas/nasa-hubble-25th-anniversary-model.jpg",
+   "archivos": [
+    {
+     "nombre": "Base.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Base.stl",
+     "mb": 0.04,
+     "mm": [
+      48.0,
+      47.4,
+      38.4
+     ]
+    },
+    {
+     "nombre": "Body coupler.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Body coupler.stl",
+     "mb": 0.07,
+     "mm": [
+      46.3,
+      53.5,
+      26.0
+     ]
+    },
+    {
+     "nombre": "Cover hatch.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Cover hatch.stl",
+     "mb": 0.05,
+     "mm": [
+      39.9,
+      45.7,
+      45.5
+     ]
+    },
+    {
+     "nombre": "Main body.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Main body.stl",
+     "mb": 0.27,
+     "mm": [
+      41.8,
+      41.8,
+      79.6
+     ]
+    },
+    {
+     "nombre": "Radio dishes.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Radio dishes.stl",
+     "mb": 0.24,
+     "mm": [
+      139.5,
+      20.0,
+      6.0
+     ]
+    },
+    {
+     "nombre": "Solar panels.stl",
+     "ruta": "biblioteca/nasa/Hubble 25th Anniversary Model/Solar panels.stl",
+     "mb": 0.24,
+     "mm": [
+      120.6,
+      49.6,
+      5.9
+     ]
+    }
+   ],
+   "mm": [
+    139.5,
+    53.5,
+    79.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.9
+  },
+  {
+   "id": "nasa-hubble-space-telescope",
+   "nombre": "Telescopio espacial Hubble",
+   "original": "Hubble Space Telescope",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hubble%20Space%20Telescope",
+   "carpeta": "biblioteca/nasa/Hubble Space Telescope",
+   "foto": "biblioteca/miniaturas/nasa-hubble-space-telescope.jpg",
+   "archivos": [
+    {
+     "nombre": "All pieces.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/All pieces.stl",
+     "mb": 0.43,
+     "mm": [
+      67.2,
+      91.9,
+      39.8
+     ]
+    },
+    {
+     "nombre": "Base.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Base.stl",
+     "mb": 0.04,
+     "mm": [
+      24.0,
+      23.7,
+      19.2
+     ]
+    },
+    {
+     "nombre": "Body coupler.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Body coupler.stl",
+     "mb": 0.07,
+     "mm": [
+      23.2,
+      26.8,
+      13.0
+     ]
+    },
+    {
+     "nombre": "Cover hatch.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Cover hatch.stl",
+     "mb": 0.06,
+     "mm": [
+      26.5,
+      22.8,
+      19.5
+     ]
+    },
+    {
+     "nombre": "Main body.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Main body.stl",
+     "mb": 0.18,
+     "mm": [
+      20.9,
+      20.9,
+      39.8
+     ]
+    },
+    {
+     "nombre": "Radio dishes.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Radio dishes.stl",
+     "mb": 0.05,
+     "mm": [
+      67.2,
+      8.2,
+      4.0
+     ]
+    },
+    {
+     "nombre": "Solar panels.stl",
+     "ruta": "biblioteca/nasa/Hubble Space Telescope/Solar panels.stl",
+     "mb": 0.03,
+     "mm": [
+      60.3,
+      24.8,
+      3.0
+     ]
+    }
+   ],
+   "mm": [
+    67.2,
+    91.9,
+    39.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.9
+  },
+  {
+   "id": "nasa-hurricane-julio",
+   "nombre": "Huracán Julio",
+   "original": "Hurricane Julio",
+   "tema": "Espacio: la Tierra",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hurricane%20Julio",
+   "carpeta": "biblioteca/nasa/Hurricane Julio",
+   "foto": "biblioteca/miniaturas/nasa-hurricane-julio.jpg",
+   "archivos": [
+    {
+     "nombre": "Hurricane Julio (small).stl",
+     "ruta": "biblioteca/nasa/Hurricane Julio/Hurricane Julio (small).stl",
+     "mb": 11.25,
+     "mm": [
+      97.5,
+      97.5,
+      8.5
+     ]
+    },
+    {
+     "nombre": "Hurricane Julio.stl",
+     "ruta": "biblioteca/nasa/Hurricane Julio/Hurricane Julio.stl",
+     "mb": 19.32,
+     "mm": [
+      195.0,
+      195.0,
+      16.9
+     ]
+    }
+   ],
+   "mm": [
+    195.0,
+    195.0,
+    16.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 30.6
+  },
+  {
+   "id": "nasa-hurricane-katrina",
+   "nombre": "Huracán Katrina",
+   "original": "Hurricane Katrina",
+   "tema": "Espacio: la Tierra",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hurricane%20Katrina",
+   "carpeta": "biblioteca/nasa/Hurricane Katrina",
+   "foto": "biblioteca/miniaturas/nasa-hurricane-katrina.jpg",
+   "archivos": [
+    {
+     "nombre": "Hurricane Katrina (small).stl",
+     "ruta": "biblioteca/nasa/Hurricane Katrina/Hurricane Katrina (small).stl",
+     "mb": 11.25,
+     "mm": [
+      97.5,
+      97.5,
+      10.4
+     ]
+    },
+    {
+     "nombre": "Hurricane Katrina.stl",
+     "ruta": "biblioteca/nasa/Hurricane Katrina/Hurricane Katrina.stl",
+     "mb": 19.54,
+     "mm": [
+      195.0,
+      195.0,
+      20.7
+     ]
+    }
+   ],
+   "mm": [
+    195.0,
+    195.0,
+    20.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 30.8
+  },
+  {
+   "id": "nasa-hurricane-sandy",
+   "nombre": "Huracán Sandy",
+   "original": "Hurricane Sandy",
+   "tema": "Espacio: la Tierra",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Hurricane%20Sandy",
+   "carpeta": "biblioteca/nasa/Hurricane Sandy",
+   "foto": "biblioteca/miniaturas/nasa-hurricane-sandy.jpg",
+   "archivos": [
+    {
+     "nombre": "Hurricane Sandy (small).stl",
+     "ruta": "biblioteca/nasa/Hurricane Sandy/Hurricane Sandy (small).stl",
+     "mb": 11.25,
+     "mm": [
+      97.5,
+      97.5,
+      7.7
+     ]
+    },
+    {
+     "nombre": "Hurricane Sandy.stl",
+     "ruta": "biblioteca/nasa/Hurricane Sandy/Hurricane Sandy.stl",
+     "mb": 19.36,
+     "mm": [
+      195.0,
+      195.0,
+      15.3
+     ]
+    }
+   ],
+   "mm": [
+    195.0,
+    195.0,
+    15.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 30.6
+  },
+  {
+   "id": "nasa-international-space-station-tools",
+   "nombre": "Herramientas de la Estación Espacial",
+   "original": "International Space Station Tools",
+   "tema": "Herramientas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/International%20Space%20Station%20Tools",
+   "carpeta": "biblioteca/nasa/International Space Station Tools",
+   "foto": "biblioteca/miniaturas/nasa-international-space-station-tools.jpg",
+   "archivos": [
+    {
+     "nombre": "001 - FTC.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/001 - FTC.stl",
+     "mb": 0.02,
+     "mm": [
+      30.0,
+      30.0,
+      4.0
+     ]
+    },
+    {
+     "nombre": "002 - First Part.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/002 - First Part.stl",
+     "mb": 0.18,
+     "mm": [
+      41.0,
+      59.0,
+      5.0
+     ]
+    },
+    {
+     "nombre": "003 - Column.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/003 - Column.stl",
+     "mb": 0.0,
+     "mm": [
+      10.0,
+      10.0,
+      30.0
+     ]
+    },
+    {
+     "nombre": "004 - Tensile.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/004 - Tensile.stl",
+     "mb": 0.03,
+     "mm": [
+      19.0,
+      113.6,
+      4.0
+     ]
+    },
+    {
+     "nombre": "005 - Compression.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/005 - Compression.stl",
+     "mb": 0.03,
+     "mm": [
+      12.7,
+      12.7,
+      25.4
+     ]
+    },
+    {
+     "nombre": "006 - Flexural.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/006 - Flexural.stl",
+     "mb": 0.0,
+     "mm": [
+      10.0,
+      88.0,
+      4.0
+     ]
+    },
+    {
+     "nombre": "007 - Range.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/007 - Range.stl",
+     "mb": 0.09,
+     "mm": [
+      20.0,
+      75.0,
+      4.4
+     ]
+    },
+    {
+     "nombre": "008 - Torque.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/008 - Torque.stl",
+     "mb": 0.19,
+     "mm": [
+      30.0,
+      30.0,
+      25.0
+     ]
+    },
+    {
+     "nombre": "009 - ISS Crew.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/009 - ISS Crew.stl",
+     "mb": 0.35,
+     "mm": [
+      39.3,
+      47.7,
+      12.7
+     ]
+    },
+    {
+     "nombre": "010 - Cubesat.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/010 - Cubesat.stl",
+     "mb": 0.07,
+     "mm": [
+      29.7,
+      19.5,
+      8.3
+     ]
+    },
+    {
+     "nombre": "011 - ZeroG1.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/011 - ZeroG1.stl",
+     "mb": 0.05,
+     "mm": [
+      20.0,
+      61.1,
+      5.0
+     ]
+    },
+    {
+     "nombre": "019 - ZeroG2.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/019 - ZeroG2.stl",
+     "mb": 0.01,
+     "mm": [
+      22.1,
+      24.6,
+      5.0
+     ]
+    },
+    {
+     "nombre": "020 -Container.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/020 -Container.stl",
+     "mb": 1.1,
+     "mm": [
+      46.0,
+      90.0,
+      32.5
+     ]
+    },
+    {
+     "nombre": "021 - Wire Tie.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/021 - Wire Tie.stl",
+     "mb": 0.65,
+     "mm": [
+      33.0,
+      48.8,
+      3.0
+     ]
+    },
+    {
+     "nombre": "wrench.stl",
+     "ruta": "biblioteca/nasa/International Space Station Tools/wrench.stl",
+     "mb": 0.73,
+     "mm": [
+      33.1,
+      114.2,
+      26.0
+     ]
+    }
+   ],
+   "mm": [
+    46.0,
+    114.2,
+    32.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 3.5
+  },
+  {
+   "id": "nasa-international-sun-earth-explorer-3",
+   "nombre": "International Sun-Earth Explorer-3",
+   "original": "International Sun-Earth Explorer-3",
+   "tema": "Espacio: la Tierra",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/International%20Sun-Earth%20Explorer-3",
+   "carpeta": "biblioteca/nasa/International Sun-Earth Explorer-3",
+   "foto": "biblioteca/miniaturas/nasa-international-sun-earth-explorer-3.jpg",
+   "archivos": [
+    {
+     "nombre": "Core 2.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Core 2.stl",
+     "mb": 0.66,
+     "mm": [
+      69.6,
+      72.8,
+      81.7
+     ]
+    },
+    {
+     "nombre": "Exboom (empty).stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Exboom (empty).stl",
+     "mb": 0.31,
+     "mm": [
+      4.7,
+      2.4,
+      119.0
+     ]
+    },
+    {
+     "nombre": "Exboom1.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Exboom1.stl",
+     "mb": 3.97,
+     "mm": [
+      10.6,
+      8.1,
+      132.8
+     ]
+    },
+    {
+     "nombre": "Exboom2.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Exboom2.stl",
+     "mb": 0.31,
+     "mm": [
+      4.7,
+      3.9,
+      123.7
+     ]
+    },
+    {
+     "nombre": "Inertia boom.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Inertia boom.stl",
+     "mb": 0.1,
+     "mm": [
+      3.1,
+      7.9,
+      48.9
+     ]
+    },
+    {
+     "nombre": "Rad antenna.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Rad antenna.stl",
+     "mb": 0.04,
+     "mm": [
+      0.4,
+      0.4,
+      2165.4
+     ]
+    },
+    {
+     "nombre": "Thruster.stl",
+     "ruta": "biblioteca/nasa/International Sun-Earth Explorer-3/Thruster.stl",
+     "mb": 1.61,
+     "mm": [
+      3.6,
+      5.1,
+      1.9
+     ]
+    }
+   ],
+   "mm": [
+    69.6,
+    72.8,
+    2165.4
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 7.0
+  },
+  {
+   "id": "nasa-james-webb-space-telescope",
+   "nombre": "Telescopio espacial James Webb",
+   "original": "James Webb Space Telescope",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/James%20Webb%20Space%20Telescope",
+   "carpeta": "biblioteca/nasa/James Webb Space Telescope",
+   "foto": "biblioteca/miniaturas/nasa-james-webb-space-telescope.jpg",
+   "archivos": [
+    {
+     "nombre": "All pieces (with supports).stl",
+     "ruta": "biblioteca/nasa/James Webb Space Telescope/All pieces (with supports).stl",
+     "mb": 2.36,
+     "mm": [
+      189.9,
+      117.3,
+      108.5
+     ]
+    },
+    {
+     "nombre": "All pieces (without supports).stl",
+     "ruta": "biblioteca/nasa/James Webb Space Telescope/All pieces (without supports).stl",
+     "mb": 1.4,
+     "mm": [
+      189.9,
+      115.4,
+      108.5
+     ]
+    },
+    {
+     "nombre": "Body.stl",
+     "ruta": "biblioteca/nasa/James Webb Space Telescope/Body.stl",
+     "mb": 1.08,
+     "mm": [
+      189.9,
+      108.3,
+      40.4
+     ]
+    },
+    {
+     "nombre": "Dish.stl",
+     "ruta": "biblioteca/nasa/James Webb Space Telescope/Dish.stl",
+     "mb": 0.29,
+     "mm": [
+      90.1,
+      66.5,
+      102.3
+     ]
+    }
+   ],
+   "mm": [
+    189.9,
+    117.3,
+    108.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 5.1
+  },
+  {
+   "id": "nasa-ka-band-satellite-beacon-receiver",
+   "nombre": "Ka-Band Satellite Beacon Receiver",
+   "original": "Ka-Band Satellite Beacon Receiver",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Ka-Band%20Satellite%20Beacon%20Receiver",
+   "carpeta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver",
+   "foto": "biblioteca/miniaturas/nasa-ka-band-satellite-beacon-receiver.jpg",
+   "archivos": [
+    {
+     "nombre": "Alphasat Terminal - Antenna Feed.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Antenna Feed.stl",
+     "mb": 0.05,
+     "mm": [
+      7.5,
+      7.5,
+      9.0
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Base.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Base.stl",
+     "mb": 0.02,
+     "mm": [
+      43.3,
+      50.0,
+      3.0
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Ka-Band Reflector Mount.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Ka-Band Reflector Mount.stl",
+     "mb": 0.3,
+     "mm": [
+      27.5,
+      27.5,
+      20.5
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Ka-Band Reflector.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Ka-Band Reflector.stl",
+     "mb": 0.36,
+     "mm": [
+      51.0,
+      11.8,
+      51.0
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Positioner Arm.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Positioner Arm.stl",
+     "mb": 0.04,
+     "mm": [
+      20.0,
+      12.5,
+      7.8
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Positioner Body.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Positioner Body.stl",
+     "mb": 0.03,
+     "mm": [
+      16.5,
+      9.8,
+      12.3
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Post.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Post.stl",
+     "mb": 0.09,
+     "mm": [
+      24.0,
+      56.2,
+      24.0
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - RF Electronics Box.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - RF Electronics Box.stl",
+     "mb": 0.06,
+     "mm": [
+      14.0,
+      15.5,
+      10.4
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Sub-Reflector A.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Sub-Reflector A.stl",
+     "mb": 0.0,
+     "mm": [
+      47.0,
+      11.5,
+      1.5
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Sub-Reflector B.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Sub-Reflector B.stl",
+     "mb": 0.0,
+     "mm": [
+      47.0,
+      11.5,
+      1.5
+     ]
+    },
+    {
+     "nombre": "Alphasat Terminal - Sub-Reflector C.stl",
+     "ruta": "biblioteca/nasa/Ka-Band Satellite Beacon Receiver/Alphasat Terminal - Sub-Reflector C.stl",
+     "mb": 0.1,
+     "mm": [
+      5.0,
+      1.2,
+      5.0
+     ]
+    }
+   ],
+   "mm": [
+    51.0,
+    56.2,
+    51.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.1
+  },
+  {
+   "id": "nasa-kepler-1-33-scale",
+   "nombre": "Kepler 1-33 scale",
+   "original": "Kepler 1-33 scale",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Kepler%201-33%20scale",
+   "carpeta": "biblioteca/nasa/Kepler 1-33 scale",
+   "foto": "biblioteca/miniaturas/nasa-kepler-1-33-scale.jpg",
+   "archivos": [
+    {
+     "nombre": "base.stl",
+     "ruta": "biblioteca/nasa/Kepler 1-33 scale/base.stl",
+     "mb": 10.2,
+     "mm": [
+      75.5,
+      76.8,
+      33.2
+     ]
+    },
+    {
+     "nombre": "photometer.stl",
+     "ruta": "biblioteca/nasa/Kepler 1-33 scale/photometer.stl",
+     "mb": 5.1,
+     "mm": [
+      53.8,
+      50.6,
+      92.7
+     ]
+    },
+    {
+     "nombre": "solar array.stl",
+     "ruta": "biblioteca/nasa/Kepler 1-33 scale/solar array.stl",
+     "mb": 0.97,
+     "mm": [
+      52.0,
+      59.9,
+      87.8
+     ]
+    },
+    {
+     "nombre": "stand.stl",
+     "ruta": "biblioteca/nasa/Kepler 1-33 scale/stand.stl",
+     "mb": 0.13,
+     "mm": [
+      63.7,
+      55.2,
+      21.3
+     ]
+    },
+    {
+     "nombre": "sun shield.stl",
+     "ruta": "biblioteca/nasa/Kepler 1-33 scale/sun shield.stl",
+     "mb": 1.79,
+     "mm": [
+      39.9,
+      39.8,
+      43.4
+     ]
+    }
+   ],
+   "mm": [
+    75.5,
+    76.8,
+    92.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 18.2
+  },
+  {
+   "id": "nasa-landsat-9",
+   "nombre": "Landsat 9",
+   "original": "Landsat 9",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Landsat%209",
+   "carpeta": "biblioteca/nasa/Landsat 9",
+   "foto": "biblioteca/miniaturas/nasa-landsat-9.jpg",
+   "archivos": [
+    {
+     "nombre": "Landsat 9.stl",
+     "ruta": "biblioteca/nasa/Landsat 9/Landsat 9.stl",
+     "mb": 1.35,
+     "mm": [
+      123.9,
+      81.4,
+      24.3
+     ]
+    }
+   ],
+   "mm": [
+    123.9,
+    81.4,
+    24.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.4
+  },
+  {
+   "id": "nasa-laser-interferometer-space-antenna-lisa",
+   "nombre": "Laser Interferometer Space Antenna (LISA)",
+   "original": "Laser Interferometer Space Antenna (LISA)",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Laser%20Interferometer%20Space%20Antenna%20(LISA)",
+   "carpeta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)",
+   "foto": "biblioteca/miniaturas/nasa-laser-interferometer-space-antenna-lisa.jpg",
+   "archivos": [
+    {
+     "nombre": "Charge management system.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Charge management system.stl",
+     "mb": 0.04,
+     "mm": [
+      18.5,
+      9.0,
+      7.5
+     ]
+    },
+    {
+     "nombre": "Cmd and data handling.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Cmd and data handling.stl",
+     "mb": 0.03,
+     "mm": [
+      12.5,
+      12.7,
+      11.2
+     ]
+    },
+    {
+     "nombre": "Combined bottom boxes.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Combined bottom boxes.stl",
+     "mb": 0.01,
+     "mm": [
+      74.7,
+      47.6,
+      14.6
+     ]
+    },
+    {
+     "nombre": "GRS tank.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/GRS tank.stl",
+     "mb": 0.28,
+     "mm": [
+      9.6,
+      8.4,
+      17.4
+     ]
+    },
+    {
+     "nombre": "GRS unit.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/GRS unit.stl",
+     "mb": 0.04,
+     "mm": [
+      15.5,
+      18.5,
+      10.8
+     ]
+    },
+    {
+     "nombre": "LISA control electronics.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/LISA control electronics.stl",
+     "mb": 0.04,
+     "mm": [
+      11.4,
+      12.5,
+      10.0
+     ]
+    },
+    {
+     "nombre": "Left side panel.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Left side panel.stl",
+     "mb": 0.01,
+     "mm": [
+      18.8,
+      19.0,
+      9.5
+     ]
+    },
+    {
+     "nombre": "Optics bench.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Optics bench.stl",
+     "mb": 0.23,
+     "mm": [
+      24.1,
+      21.8,
+      7.0
+     ]
+    },
+    {
+     "nombre": "PSE and battery.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/PSE and battery.stl",
+     "mb": 0.0,
+     "mm": [
+      26.2,
+      24.0,
+      11.9
+     ]
+    },
+    {
+     "nombre": "Right side panel.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Right side panel.stl",
+     "mb": 0.01,
+     "mm": [
+      18.8,
+      19.0,
+      9.5
+     ]
+    },
+    {
+     "nombre": "Satellite dish.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Satellite dish.stl",
+     "mb": 0.45,
+     "mm": [
+      13.9,
+      15.5,
+      11.1
+     ]
+    },
+    {
+     "nombre": "Solar panel.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Solar panel.stl",
+     "mb": 1.09,
+     "mm": [
+      150.0,
+      150.0,
+      7.5
+     ]
+    },
+    {
+     "nombre": "Spacecraft base.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Spacecraft base.stl",
+     "mb": 0.52,
+     "mm": [
+      97.8,
+      97.8,
+      33.6
+     ]
+    },
+    {
+     "nombre": "Spacecraft top.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Spacecraft top.stl",
+     "mb": 1.05,
+     "mm": [
+      135.0,
+      135.0,
+      12.5
+     ]
+    },
+    {
+     "nombre": "Telescope.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Telescope.stl",
+     "mb": 0.48,
+     "mm": [
+      28.7,
+      30.8,
+      33.5
+     ]
+    },
+    {
+     "nombre": "Thruster.stl",
+     "ruta": "biblioteca/nasa/Laser Interferometer Space Antenna (LISA)/Thruster.stl",
+     "mb": 0.05,
+     "mm": [
+      15.0,
+      27.2,
+      24.6
+     ]
+    }
+   ],
+   "mm": [
+    150.0,
+    150.0,
+    33.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 4.3
+  },
+  {
+   "id": "nasa-linne-crater",
+   "nombre": "Cráter Linne",
+   "original": "Linne Crater",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Linne%20Crater",
+   "carpeta": "biblioteca/nasa/Linne Crater",
+   "foto": "biblioteca/miniaturas/nasa-linne-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Linne Crater.stl",
+     "ruta": "biblioteca/nasa/Linne Crater/Linne Crater.stl",
+     "mb": 47.5,
+     "mm": [
+      304.0,
+      304.0,
+      64.2
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    64.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 47.5
+  },
+  {
+   "id": "nasa-mars-gale-crater",
+   "nombre": "Marte: cráter Gale",
+   "original": "Mars - Gale Crater",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Gale%20Crater",
+   "carpeta": "biblioteca/nasa/Mars - Gale Crater",
+   "foto": "biblioteca/miniaturas/nasa-mars-gale-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Gale Crater.stl",
+     "ruta": "biblioteca/nasa/Mars - Gale Crater/Mars - Gale Crater.stl",
+     "mb": 20.0,
+     "mm": [
+      304.0,
+      304.0,
+      53.1
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    53.1
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-mars-pahrump-hills",
+   "nombre": "Marte: Pahrump Hills",
+   "original": "Mars - Pahrump Hills",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Pahrump%20Hills",
+   "carpeta": "biblioteca/nasa/Mars - Pahrump Hills",
+   "foto": "biblioteca/miniaturas/nasa-mars-pahrump-hills.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Pahrump Hills 1.stl",
+     "ruta": "biblioteca/nasa/Mars - Pahrump Hills/Mars - Pahrump Hills 1.stl",
+     "mb": 16.08,
+     "mm": [
+      533.0,
+      533.0,
+      45.7
+     ]
+    },
+    {
+     "nombre": "Mars - Pahrump Hills 2.stl",
+     "ruta": "biblioteca/nasa/Mars - Pahrump Hills/Mars - Pahrump Hills 2.stl",
+     "mb": 16.08,
+     "mm": [
+      533.0,
+      533.0,
+      91.4
+     ]
+    }
+   ],
+   "mm": [
+    533.0,
+    533.0,
+    91.4
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 32.2
+  },
+  {
+   "id": "nasa-mars-spirit-landing-site",
+   "nombre": "Marte: aterrizaje del Spirit",
+   "original": "Mars - Spirit Landing Site",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Spirit%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Mars - Spirit Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-mars-spirit-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Spirit Landing Site.stl",
+     "ruta": "biblioteca/nasa/Mars - Spirit Landing Site/Mars - Spirit Landing Site.stl",
+     "mb": 24.44,
+     "mm": [
+      151.4,
+      137.8,
+      11.1
+     ]
+    }
+   ],
+   "mm": [
+    151.4,
+    137.8,
+    11.1
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 24.4
+  },
+  {
+   "id": "nasa-mars-spirit-rover-path",
+   "nombre": "Marte: camino del Spirit",
+   "original": "Mars - Spirit Rover Path",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Spirit%20Rover%20Path",
+   "carpeta": "biblioteca/nasa/Mars - Spirit Rover Path",
+   "foto": "biblioteca/miniaturas/nasa-mars-spirit-rover-path.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Spirit Rover Path.stl",
+     "ruta": "biblioteca/nasa/Mars - Spirit Rover Path/Mars - Spirit Rover Path.stl",
+     "mb": 20.03,
+     "mm": [
+      304.0,
+      304.0,
+      16.7
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    16.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-mars-tharsis",
+   "nombre": "Marte: Tharsis",
+   "original": "Mars - Tharsis",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Tharsis",
+   "carpeta": "biblioteca/nasa/Mars - Tharsis",
+   "foto": "biblioteca/miniaturas/nasa-mars-tharsis.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Tharsis.stl",
+     "ruta": "biblioteca/nasa/Mars - Tharsis/Mars - Tharsis.stl",
+     "mb": 16.62,
+     "mm": [
+      146.1,
+      15.2,
+      102.0
+     ]
+    }
+   ],
+   "mm": [
+    146.1,
+    15.2,
+    102.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 16.6
+  },
+  {
+   "id": "nasa-mars-valles-marineris-b",
+   "nombre": "Marte: Valles Marineris (B)",
+   "original": "Mars - Valles Marineris (B)",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20(B)",
+   "carpeta": "biblioteca/nasa/Mars - Valles Marineris (B)",
+   "foto": "biblioteca/miniaturas/nasa-mars-valles-marineris-b.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Valles Marineris (B).stl",
+     "ruta": "biblioteca/nasa/Mars - Valles Marineris (B)/Mars - Valles Marineris (B).stl",
+     "mb": 20.02,
+     "mm": [
+      304.0,
+      304.0,
+      14.2
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    14.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-mars-valles-marineris-c",
+   "nombre": "Marte: Valles Marineris (C)",
+   "original": "Mars - Valles Marineris (C)",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Valles%20Marineris%20(C)",
+   "carpeta": "biblioteca/nasa/Mars - Valles Marineris (C)",
+   "foto": "biblioteca/miniaturas/nasa-mars-valles-marineris-c.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Valles Marineris (C).stl",
+     "ruta": "biblioteca/nasa/Mars - Valles Marineris (C)/Mars - Valles Marineris (C).stl",
+     "mb": 12.36,
+     "mm": [
+      78.3,
+      78.3,
+      5.8
+     ]
+    }
+   ],
+   "mm": [
+    78.3,
+    78.3,
+    5.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 12.4
+  },
+  {
+   "id": "nasa-mars-victoria-crater",
+   "nombre": "Marte: cráter Victoria",
+   "original": "Mars - Victoria Crater",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20-%20Victoria%20Crater",
+   "carpeta": "biblioteca/nasa/Mars - Victoria Crater",
+   "foto": "biblioteca/miniaturas/nasa-mars-victoria-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars - Victoria Crater.stl",
+     "ruta": "biblioteca/nasa/Mars - Victoria Crater/Mars - Victoria Crater.stl",
+     "mb": 20.0,
+     "mm": [
+      304.0,
+      304.0,
+      40.3
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    40.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-mars-2020-5-inch-wheel",
+   "nombre": "Rueda del rover Mars 2020",
+   "original": "Mars 2020 5 inch wheel",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%202020%205%20inch%20wheel",
+   "carpeta": "biblioteca/nasa/Mars 2020 5 inch wheel",
+   "foto": "biblioteca/miniaturas/nasa-mars-2020-5-inch-wheel.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars 2020 5 inch wheel.stl",
+     "ruta": "biblioteca/nasa/Mars 2020 5 inch wheel/Mars 2020 5 inch wheel.stl",
+     "mb": 2.27,
+     "mm": [
+      5.0,
+      5.0,
+      2.9
+     ]
+    }
+   ],
+   "mm": [
+    5.0,
+    5.0,
+    2.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.3
+  },
+  {
+   "id": "nasa-mars-2020-sample-tube",
+   "nombre": "Tubo de muestras del rover Mars 2020",
+   "original": "Mars 2020 sample tube",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%202020%20sample%20tube",
+   "carpeta": "biblioteca/nasa/Mars 2020 sample tube",
+   "foto": "biblioteca/miniaturas/nasa-mars-2020-sample-tube.jpg",
+   "archivos": [
+    {
+     "nombre": "Mars 2020 sample tube.stl",
+     "ruta": "biblioteca/nasa/Mars 2020 sample tube/Mars 2020 sample tube.stl",
+     "mb": 2.12,
+     "mm": [
+      0.9,
+      1.0,
+      5.6
+     ]
+    }
+   ],
+   "mm": [
+    0.9,
+    1.0,
+    5.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.1
+  },
+  {
+   "id": "nasa-mars-reconnaissance-orbiter",
+   "nombre": "Mars Reconnaissance Orbiter",
+   "original": "Mars Reconnaissance Orbiter",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Mars%20Reconnaissance%20Orbiter",
+   "carpeta": "biblioteca/nasa/Mars Reconnaissance Orbiter",
+   "foto": "biblioteca/miniaturas/nasa-mars-reconnaissance-orbiter.jpg",
+   "archivos": [
+    {
+     "nombre": "antenna_bottom_01.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/antenna_bottom_01.stl",
+     "mb": 0.03,
+     "mm": [
+      50.6,
+      50.6,
+      9.3
+     ]
+    },
+    {
+     "nombre": "antenna_bottom_02.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/antenna_bottom_02.stl",
+     "mb": 0.05,
+     "mm": [
+      50.6,
+      50.6,
+      16.0
+     ]
+    },
+    {
+     "nombre": "bus_01.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/bus_01.stl",
+     "mb": 0.07,
+     "mm": [
+      44.7,
+      36.1,
+      26.4
+     ]
+    },
+    {
+     "nombre": "bus_02.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/bus_02.stl",
+     "mb": 0.11,
+     "mm": [
+      36.4,
+      38.4,
+      28.0
+     ]
+    },
+    {
+     "nombre": "connectors.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/connectors.stl",
+     "mb": 0.11,
+     "mm": [
+      55.4,
+      5.7,
+      4.1
+     ]
+    },
+    {
+     "nombre": "instruments_bottom.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/instruments_bottom.stl",
+     "mb": 0.09,
+     "mm": [
+      40.6,
+      40.1,
+      15.9
+     ]
+    },
+    {
+     "nombre": "solar panel_L.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/solar panel_L.stl",
+     "mb": 0.03,
+     "mm": [
+      97.5,
+      41.5,
+      3.5
+     ]
+    },
+    {
+     "nombre": "solar panel_R.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/solar panel_R.stl",
+     "mb": 0.03,
+     "mm": [
+      97.5,
+      41.5,
+      3.5
+     ]
+    },
+    {
+     "nombre": "top.stl",
+     "ruta": "biblioteca/nasa/Mars Reconnaissance Orbiter/top.stl",
+     "mb": 0.02,
+     "mm": [
+      49.3,
+      33.7,
+      14.1
+     ]
+    }
+   ],
+   "mm": [
+    97.5,
+    50.6,
+    28.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.5
+  },
+  {
+   "id": "nasa-moon",
+   "nombre": "La Luna",
+   "original": "Moon",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon",
+   "carpeta": "biblioteca/nasa/Moon",
+   "foto": "biblioteca/miniaturas/nasa-moon.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon (far side).stl",
+     "ruta": "biblioteca/nasa/Moon/Moon (far side).stl",
+     "mb": 12.36,
+     "mm": [
+      78.5,
+      78.5,
+      5.0
+     ]
+    },
+    {
+     "nombre": "Moon (near side).stl",
+     "ruta": "biblioteca/nasa/Moon/Moon (near side).stl",
+     "mb": 12.36,
+     "mm": [
+      78.4,
+      78.4,
+      3.6
+     ]
+    }
+   ],
+   "mm": [
+    78.5,
+    78.5,
+    5.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 24.7
+  },
+  {
+   "id": "nasa-moon-aristarchus-region",
+   "nombre": "Luna: Aristarchus Region",
+   "original": "Moon - Aristarchus Region",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon%20-%20Aristarchus%20Region",
+   "carpeta": "biblioteca/nasa/Moon - Aristarchus Region",
+   "foto": "biblioteca/miniaturas/nasa-moon-aristarchus-region.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon - Aristarchus Region.stl",
+     "ruta": "biblioteca/nasa/Moon - Aristarchus Region/Moon - Aristarchus Region.stl",
+     "mb": 6.49,
+     "mm": [
+      128.3,
+      85.2,
+      14.9
+     ]
+    }
+   ],
+   "mm": [
+    128.3,
+    85.2,
+    14.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 6.5
+  },
+  {
+   "id": "nasa-moon-copernicus-crater",
+   "nombre": "Luna: cráter Copernicus",
+   "original": "Moon - Copernicus Crater",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon%20-%20Copernicus%20Crater",
+   "carpeta": "biblioteca/nasa/Moon - Copernicus Crater",
+   "foto": "biblioteca/miniaturas/nasa-moon-copernicus-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon - Copernicus Crater.stl",
+     "ruta": "biblioteca/nasa/Moon - Copernicus Crater/Moon - Copernicus Crater.stl",
+     "mb": 27.78,
+     "mm": [
+      194.8,
+      143.5,
+      15.9
+     ]
+    }
+   ],
+   "mm": [
+    194.8,
+    143.5,
+    15.9
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 27.8
+  },
+  {
+   "id": "nasa-moon-gassendi-crater",
+   "nombre": "Luna: cráter Gassendi",
+   "original": "Moon - Gassendi Crater",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon%20-%20Gassendi%20Crater",
+   "carpeta": "biblioteca/nasa/Moon - Gassendi Crater",
+   "foto": "biblioteca/miniaturas/nasa-moon-gassendi-crater.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon - Gassendi Crater.stl",
+     "ruta": "biblioteca/nasa/Moon - Gassendi Crater/Moon - Gassendi Crater.stl",
+     "mb": 29.74,
+     "mm": [
+      185.4,
+      161.5,
+      16.0
+     ]
+    }
+   ],
+   "mm": [
+    185.4,
+    161.5,
+    16.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 29.7
+  },
+  {
+   "id": "nasa-moon-mount-hadley",
+   "nombre": "Luna: Mount Hadley",
+   "original": "Moon - Mount Hadley",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon%20-%20Mount%20Hadley",
+   "carpeta": "biblioteca/nasa/Moon - Mount Hadley",
+   "foto": "biblioteca/miniaturas/nasa-moon-mount-hadley.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon - Mount Hadley.stl",
+     "ruta": "biblioteca/nasa/Moon - Mount Hadley/Moon - Mount Hadley.stl",
+     "mb": 47.5,
+     "mm": [
+      304.0,
+      304.0,
+      57.0
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    57.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 47.5
+  },
+  {
+   "id": "nasa-moon-tycho",
+   "nombre": "Luna: Tycho",
+   "original": "Moon - Tycho",
+   "tema": "Espacio: la Luna",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Moon%20-%20Tycho",
+   "carpeta": "biblioteca/nasa/Moon - Tycho",
+   "foto": "biblioteca/miniaturas/nasa-moon-tycho.jpg",
+   "archivos": [
+    {
+     "nombre": "Moon - Tycho.stl",
+     "ruta": "biblioteca/nasa/Moon - Tycho/Moon - Tycho.stl",
+     "mb": 47.5,
+     "mm": [
+      304.0,
+      304.0,
+      26.3
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    26.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 47.5
+  },
+  {
+   "id": "nasa-multi-purpose-precision-maintenance-tool",
+   "nombre": "Herramienta multiusos de precisión",
+   "original": "Multi-Purpose Precision Maintenance Tool",
+   "tema": "Herramientas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Multi-Purpose%20Precision%20Maintenance%20Tool",
+   "carpeta": "biblioteca/nasa/Multi-Purpose Precision Maintenance Tool",
+   "foto": "biblioteca/miniaturas/nasa-multi-purpose-precision-maintenance-tool.jpg",
+   "archivos": [
+    {
+     "nombre": "Multi-Purpose Precision Maintenance Tool.stl",
+     "ruta": "biblioteca/nasa/Multi-Purpose Precision Maintenance Tool/Multi-Purpose Precision Maintenance Tool.stl",
+     "mb": 0.89,
+     "mm": [
+      75.0,
+      100.0,
+      13.0
+     ]
+    }
+   ],
+   "mm": [
+    75.0,
+    100.0,
+    13.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.9
+  },
+  {
+   "id": "nasa-nasa-insignia",
+   "nombre": "Logo de la NASA",
+   "original": "NASA Insignia",
+   "tema": "Emblemas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/NASA%20Insignia",
+   "carpeta": "biblioteca/nasa/NASA Insignia",
+   "foto": "biblioteca/miniaturas/nasa-nasa-insignia.jpg",
+   "archivos": [
+    {
+     "nombre": "NASA Insignia (back).stl",
+     "ruta": "biblioteca/nasa/NASA Insignia/NASA Insignia (back).stl",
+     "mb": 0.38,
+     "mm": [
+      75.7,
+      75.7,
+      37.8
+     ]
+    },
+    {
+     "nombre": "NASA Insignia (front).stl",
+     "ruta": "biblioteca/nasa/NASA Insignia/NASA Insignia (front).stl",
+     "mb": 2.38,
+     "mm": [
+      75.7,
+      75.7,
+      40.2
+     ]
+    },
+    {
+     "nombre": "NASA Insignia (stand).stl",
+     "ruta": "biblioteca/nasa/NASA Insignia/NASA Insignia (stand).stl",
+     "mb": 0.28,
+     "mm": [
+      40.0,
+      40.0,
+      5.8
+     ]
+    }
+   ],
+   "mm": [
+    75.7,
+    75.7,
+    40.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 3.0
+  },
+  {
+   "id": "nasa-niac-titan-sub",
+   "nombre": "NIAC Titan Sub",
+   "original": "NIAC Titan Sub",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/NIAC%20Titan%20Sub",
+   "carpeta": "biblioteca/nasa/NIAC Titan Sub",
+   "foto": "biblioteca/miniaturas/nasa-niac-titan-sub.jpg",
+   "archivos": [
+    {
+     "nombre": "NIAC Titan Sub (aft cone upright).stl",
+     "ruta": "biblioteca/nasa/NIAC Titan Sub/NIAC Titan Sub (aft cone upright).stl",
+     "mb": 0.08,
+     "mm": [
+      490.0,
+      989.0,
+      347.9
+     ]
+    },
+    {
+     "nombre": "NIAC Titan Sub (main body upright).stl",
+     "ruta": "biblioteca/nasa/NIAC Titan Sub/NIAC Titan Sub (main body upright).stl",
+     "mb": 2.31,
+     "mm": [
+      5535.7,
+      2003.4,
+      1134.5
+     ]
+    }
+   ],
+   "mm": [
+    5535.7,
+    2003.4,
+    1134.5
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.4
+  },
+  {
+   "id": "nasa-nancy-grace-roman-space-telescope",
+   "nombre": "Telescopio espacial Nancy Grace Roman",
+   "original": "Nancy Grace Roman Space Telescope",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Nancy%20Grace%20Roman%20Space%20Telescope",
+   "carpeta": "biblioteca/nasa/Nancy Grace Roman Space Telescope",
+   "foto": "biblioteca/miniaturas/nasa-nancy-grace-roman-space-telescope.jpg",
+   "archivos": [
+    {
+     "nombre": "Nancy Grace Roman Space Telescope.stl",
+     "ruta": "biblioteca/nasa/Nancy Grace Roman Space Telescope/Nancy Grace Roman Space Telescope.stl",
+     "mb": 27.24,
+     "mm": [
+      248.2,
+      131.1,
+      113.3
+     ]
+    }
+   ],
+   "mm": [
+    248.2,
+    131.1,
+    113.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 27.2
+  },
+  {
+   "id": "nasa-new-horizons",
+   "nombre": "New Horizons",
+   "original": "New Horizons",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/New%20Horizons",
+   "carpeta": "biblioteca/nasa/New Horizons",
+   "foto": "biblioteca/miniaturas/nasa-new-horizons.jpg",
+   "archivos": [
+    {
+     "nombre": "7399_05_rp_antenna.stl",
+     "ruta": "biblioteca/nasa/New Horizons/7399_05_rp_antenna.stl",
+     "mb": 0.51,
+     "mm": [
+      4.1,
+      2.7,
+      4.1
+     ]
+    },
+    {
+     "nombre": "7399_05_rp_body.stl",
+     "ruta": "biblioteca/nasa/New Horizons/7399_05_rp_body.stl",
+     "mb": 0.39,
+     "mm": [
+      5.4,
+      2.3,
+      4.2
+     ]
+    },
+    {
+     "nombre": "7399_05_rp_body_l.stl",
+     "ruta": "biblioteca/nasa/New Horizons/7399_05_rp_body_l.stl",
+     "mb": 0.21,
+     "mm": [
+      2.8,
+      2.3,
+      4.0
+     ]
+    },
+    {
+     "nombre": "7399_05_rp_body_r.stl",
+     "ruta": "biblioteca/nasa/New Horizons/7399_05_rp_body_r.stl",
+     "mb": 0.21,
+     "mm": [
+      2.6,
+      2.0,
+      4.2
+     ]
+    },
+    {
+     "nombre": "7399_05_rp_rtg.stl",
+     "ruta": "biblioteca/nasa/New Horizons/7399_05_rp_rtg.stl",
+     "mb": 0.21,
+     "mm": [
+      0.7,
+      2.4,
+      0.7
+     ]
+    }
+   ],
+   "mm": [
+    5.4,
+    2.7,
+    4.2
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.5
+  },
+  {
+   "id": "nasa-opportunity-landing-site",
+   "nombre": "Opportunity: lugar del aterrizaje",
+   "original": "Opportunity Landing Site",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Opportunity%20Landing%20Site",
+   "carpeta": "biblioteca/nasa/Opportunity Landing Site",
+   "foto": "biblioteca/miniaturas/nasa-opportunity-landing-site.jpg",
+   "archivos": [
+    {
+     "nombre": "Opportunity Landing Site.stl",
+     "ruta": "biblioteca/nasa/Opportunity Landing Site/Opportunity Landing Site.stl",
+     "mb": 2.76,
+     "mm": [
+      762.4,
+      558.8,
+      25.5
+     ]
+    }
+   ],
+   "mm": [
+    762.4,
+    558.8,
+    25.5
+   ],
+   "cabe": false,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.8
+  },
+  {
+   "id": "nasa-orion-capsule",
+   "nombre": "Cápsula Orión",
+   "original": "Orion Capsule",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Orion%20Capsule",
+   "carpeta": "biblioteca/nasa/Orion Capsule",
+   "foto": "biblioteca/miniaturas/nasa-orion-capsule.jpg",
+   "archivos": [
+    {
+     "nombre": "Orion Capsule (no fbc).stl",
+     "ruta": "biblioteca/nasa/Orion Capsule/Orion Capsule (no fbc).stl",
+     "mb": 2.59,
+     "mm": [
+      16.3,
+      10.6,
+      16.3
+     ]
+    },
+    {
+     "nombre": "Orion Capsule (plug).stl",
+     "ruta": "biblioteca/nasa/Orion Capsule/Orion Capsule (plug).stl",
+     "mb": 0.1,
+     "mm": [
+      2.8,
+      1.0,
+      2.8
+     ]
+    },
+    {
+     "nombre": "Orion Capsule (stand).stl",
+     "ruta": "biblioteca/nasa/Orion Capsule/Orion Capsule (stand).stl",
+     "mb": 1.48,
+     "mm": [
+      10.9,
+      6.1,
+      10.0
+     ]
+    }
+   ],
+   "mm": [
+    16.3,
+    10.6,
+    16.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 4.2
+  },
+  {
+   "id": "nasa-sn-1987a",
+   "nombre": "SN 1987A",
+   "original": "SN 1987A",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/SN%201987A",
+   "carpeta": "biblioteca/nasa/SN 1987A",
+   "foto": "biblioteca/miniaturas/nasa-sn-1987a.jpg",
+   "archivos": [
+    {
+     "nombre": "Combined.stl",
+     "ruta": "biblioteca/nasa/SN 1987A/Combined.stl",
+     "mb": 28.64,
+     "mm": [
+      0.4,
+      0.4,
+      0.3
+     ]
+    },
+    {
+     "nombre": "Ring debris.stl",
+     "ruta": "biblioteca/nasa/SN 1987A/Ring debris.stl",
+     "mb": 26.52,
+     "mm": [
+      0.4,
+      0.4,
+      0.3
+     ]
+    },
+    {
+     "nombre": "Ring.stl",
+     "ruta": "biblioteca/nasa/SN 1987A/Ring.stl",
+     "mb": 2.12,
+     "mm": [
+      0.4,
+      0.4,
+      0.0
+     ]
+    }
+   ],
+   "mm": [
+    0.4,
+    0.4,
+    0.3
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 57.3
+  },
+  {
+   "id": "nasa-sofia",
+   "nombre": "SOFIA",
+   "original": "SOFIA",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/SOFIA",
+   "carpeta": "biblioteca/nasa/SOFIA",
+   "foto": "biblioteca/miniaturas/nasa-sofia.jpg",
+   "archivos": [
+    {
+     "nombre": "Fuselage top.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Fuselage top.stl",
+     "mb": 0.68,
+     "mm": [
+      164.1,
+      32.3,
+      23.9
+     ]
+    },
+    {
+     "nombre": "Instrument.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Instrument.stl",
+     "mb": 0.02,
+     "mm": [
+      7.6,
+      8.4,
+      9.4
+     ]
+    },
+    {
+     "nombre": "Left wing.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Left wing.stl",
+     "mb": 0.19,
+     "mm": [
+      142.9,
+      153.4,
+      29.0
+     ]
+    },
+    {
+     "nombre": "Nose section.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Nose section.stl",
+     "mb": 1.97,
+     "mm": [
+      73.4,
+      30.9,
+      22.8
+     ]
+    },
+    {
+     "nombre": "Right wing.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Right wing.stl",
+     "mb": 1.59,
+     "mm": [
+      142.9,
+      148.8,
+      29.0
+     ]
+    },
+    {
+     "nombre": "Tail section.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Tail section.stl",
+     "mb": 0.2,
+     "mm": [
+      132.0,
+      126.5,
+      87.4
+     ]
+    },
+    {
+     "nombre": "Telescope cavity closed.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Telescope cavity closed.stl",
+     "mb": 0.01,
+     "mm": [
+      24.6,
+      14.9,
+      21.4
+     ]
+    },
+    {
+     "nombre": "Telescope cavity open.stl",
+     "ruta": "biblioteca/nasa/SOFIA/Telescope cavity open.stl",
+     "mb": 1.46,
+     "mm": [
+      24.6,
+      15.3,
+      21.4
+     ]
+    }
+   ],
+   "mm": [
+    164.1,
+    153.4,
+    87.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 6.1
+  },
+  {
+   "id": "nasa-saturn-v-stage-1",
+   "nombre": "Saturn V - fase 1",
+   "original": "Saturn V - Stage 1",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Saturn%20V%20-%20Stage%201",
+   "carpeta": "biblioteca/nasa/Saturn V - Stage 1",
+   "foto": "biblioteca/miniaturas/nasa-saturn-v-stage-1.jpg",
+   "archivos": [
+    {
+     "nombre": "bottom part a.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 1/bottom part a.stl",
+     "mb": 0.3,
+     "mm": [
+      89.1,
+      131.6,
+      89.1
+     ]
+    },
+    {
+     "nombre": "bottom part b.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 1/bottom part b.stl",
+     "mb": 1.79,
+     "mm": [
+      124.6,
+      121.1,
+      124.6
+     ]
+    },
+    {
+     "nombre": "top part a.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 1/top part a.stl",
+     "mb": 0.49,
+     "mm": [
+      90.1,
+      78.5,
+      90.1
+     ]
+    },
+    {
+     "nombre": "top part b.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 1/top part b.stl",
+     "mb": 0.33,
+     "mm": [
+      90.1,
+      111.9,
+      90.1
+     ]
+    }
+   ],
+   "mm": [
+    124.6,
+    131.6,
+    124.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.9
+  },
+  {
+   "id": "nasa-saturn-v-stage-2",
+   "nombre": "Saturn V - fase 2",
+   "original": "Saturn V - Stage 2",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Saturn%20V%20-%20Stage%202",
+   "carpeta": "biblioteca/nasa/Saturn V - Stage 2",
+   "foto": "biblioteca/miniaturas/nasa-saturn-v-stage-2.jpg",
+   "archivos": [
+    {
+     "nombre": "bottom.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 2/bottom.stl",
+     "mb": 1.38,
+     "mm": [
+      93.2,
+      128.7,
+      90.6
+     ]
+    },
+    {
+     "nombre": "joining cube.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 2/joining cube.stl",
+     "mb": 0.0,
+     "mm": [
+      49.6,
+      49.6,
+      49.6
+     ]
+    },
+    {
+     "nombre": "top.stl",
+     "ruta": "biblioteca/nasa/Saturn V - Stage 2/top.stl",
+     "mb": 0.51,
+     "mm": [
+      90.8,
+      135.0,
+      90.8
+     ]
+    }
+   ],
+   "mm": [
+    93.2,
+    135.0,
+    90.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.9
+  },
+  {
+   "id": "nasa-saturn-v-rocket",
+   "nombre": "Cohete Saturn V",
+   "original": "Saturn V Rocket",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Saturn%20V%20Rocket",
+   "carpeta": "biblioteca/nasa/Saturn V Rocket",
+   "foto": "biblioteca/miniaturas/nasa-saturn-v-rocket.jpg",
+   "archivos": [
+    {
+     "nombre": "S-IC bottom.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/S-IC bottom.stl",
+     "mb": 1.89,
+     "mm": [
+      124.6,
+      203.1,
+      124.6
+     ]
+    },
+    {
+     "nombre": "S-IC joining cube.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/S-IC joining cube.stl",
+     "mb": 0.0,
+     "mm": [
+      45.8,
+      45.8,
+      45.8
+     ]
+    },
+    {
+     "nombre": "S-IC top.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/S-IC top.stl",
+     "mb": 0.82,
+     "mm": [
+      90.1,
+      167.3,
+      90.1
+     ]
+    },
+    {
+     "nombre": "S-II.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/S-II.stl",
+     "mb": 0.82,
+     "mm": [
+      93.2,
+      264.7,
+      90.8
+     ]
+    },
+    {
+     "nombre": "S-IV b.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/S-IV b.stl",
+     "mb": 0.84,
+     "mm": [
+      63.5,
+      181.7,
+      66.1
+     ]
+    },
+    {
+     "nombre": "command moduel.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/command moduel.stl",
+     "mb": 0.18,
+     "mm": [
+      33.9,
+      20.1,
+      33.9
+     ]
+    },
+    {
+     "nombre": "escape tower.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/escape tower.stl",
+     "mb": 0.8,
+     "mm": [
+      38.3,
+      110.9,
+      38.4
+     ]
+    },
+    {
+     "nombre": "fin (print 4).stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/fin (print 4).stl",
+     "mb": 0.0,
+     "mm": [
+      44.9,
+      29.0,
+      5.3
+     ]
+    },
+    {
+     "nombre": "lem shroud.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/lem shroud.stl",
+     "mb": 0.06,
+     "mm": [
+      58.3,
+      63.7,
+      58.1
+     ]
+    },
+    {
+     "nombre": "service module.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/service module.stl",
+     "mb": 2.33,
+     "mm": [
+      39.9,
+      81.4,
+      42.3
+     ]
+    },
+    {
+     "nombre": "stage 1-2 coupler v2.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/stage 1-2 coupler v2.stl",
+     "mb": 0.33,
+     "mm": [
+      90.4,
+      96.9,
+      90.4
+     ]
+    },
+    {
+     "nombre": "stage 1-2 coupler.stl",
+     "ruta": "biblioteca/nasa/Saturn V Rocket/stage 1-2 coupler.stl",
+     "mb": 0.21,
+     "mm": [
+      90.4,
+      96.9,
+      90.4
+     ]
+    }
+   ],
+   "mm": [
+    124.6,
+    264.7,
+    124.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 8.3
+  },
+  {
+   "id": "nasa-solar-and-heliospheric-observatory-soho",
+   "nombre": "Solar and Heliospheric Observatory (SOHO)",
+   "original": "Solar and Heliospheric Observatory (SOHO)",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Solar%20and%20Heliospheric%20Observatory%20(SOHO)",
+   "carpeta": "biblioteca/nasa/Solar and Heliospheric Observatory (SOHO)",
+   "foto": "biblioteca/miniaturas/nasa-solar-and-heliospheric-observatory-soho.jpg",
+   "archivos": [
+    {
+     "nombre": "All parts.stl",
+     "ruta": "biblioteca/nasa/Solar and Heliospheric Observatory (SOHO)/All parts.stl",
+     "mb": 2.74,
+     "mm": [
+      175.0,
+      112.7,
+      28.8
+     ]
+    },
+    {
+     "nombre": "Part 1.stl",
+     "ruta": "biblioteca/nasa/Solar and Heliospheric Observatory (SOHO)/Part 1.stl",
+     "mb": 1.25,
+     "mm": [
+      175.0,
+      60.3,
+      13.9
+     ]
+    },
+    {
+     "nombre": "Part 2.stl",
+     "ruta": "biblioteca/nasa/Solar and Heliospheric Observatory (SOHO)/Part 2.stl",
+     "mb": 0.69,
+     "mm": [
+      41.5,
+      45.6,
+      26.7
+     ]
+    },
+    {
+     "nombre": "Part 3.stl",
+     "ruta": "biblioteca/nasa/Solar and Heliospheric Observatory (SOHO)/Part 3.stl",
+     "mb": 0.8,
+     "mm": [
+      37.2,
+      41.0,
+      28.8
+     ]
+    }
+   ],
+   "mm": [
+    175.0,
+    112.7,
+    28.8
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 5.5
+  },
+  {
+   "id": "nasa-space-launch-system-sls-block-1",
+   "nombre": "Space Launch System (SLS) Block 1",
+   "original": "Space Launch System (SLS) Block 1",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Space%20Launch%20System%20(SLS)%20Block%201",
+   "carpeta": "biblioteca/nasa/Space Launch System (SLS) Block 1",
+   "foto": "biblioteca/miniaturas/nasa-space-launch-system-sls-block-1.jpg",
+   "archivos": [
+    {
+     "nombre": "Space Launch System (SLS) Block 1.stl",
+     "ruta": "biblioteca/nasa/Space Launch System (SLS) Block 1/Space Launch System (SLS) Block 1.stl",
+     "mb": 13.72,
+     "mm": [
+      45.3,
+      23.0,
+      198.7
+     ]
+    }
+   ],
+   "mm": [
+    45.3,
+    23.0,
+    198.7
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 13.7
+  },
+  {
+   "id": "nasa-u-scorpii",
+   "nombre": "U Scorpii",
+   "original": "U Scorpii",
+   "tema": "Espacio: estrellas y nebulosas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/U%20Scorpii",
+   "carpeta": "biblioteca/nasa/U Scorpii",
+   "foto": "biblioteca/miniaturas/nasa-u-scorpii.jpg",
+   "archivos": [
+    {
+     "nombre": "U Scorpii.stl",
+     "ruta": "biblioteca/nasa/U Scorpii/U Scorpii.stl",
+     "mb": 12.29,
+     "mm": [
+      118.4,
+      125.6,
+      89.6
+     ]
+    }
+   ],
+   "mm": [
+    118.4,
+    125.6,
+    89.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 12.3
+  },
+  {
+   "id": "nasa-vesta-numisia",
+   "nombre": "Vesta: Numisia",
+   "original": "Vesta - Numisia",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Vesta%20-%20Numisia",
+   "carpeta": "biblioteca/nasa/Vesta - Numisia",
+   "foto": "biblioteca/miniaturas/nasa-vesta-numisia.jpg",
+   "archivos": [
+    {
+     "nombre": "Vesta - Numisia.stl",
+     "ruta": "biblioteca/nasa/Vesta - Numisia/Vesta - Numisia.stl",
+     "mb": 24.51,
+     "mm": [
+      304.0,
+      304.0,
+      75.6
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    75.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 24.5
+  },
+  {
+   "id": "nasa-vesta-rheasilvia",
+   "nombre": "Vesta: Rheasilvia",
+   "original": "Vesta - Rheasilvia",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Vesta%20-%20Rheasilvia",
+   "carpeta": "biblioteca/nasa/Vesta - Rheasilvia",
+   "foto": "biblioteca/miniaturas/nasa-vesta-rheasilvia.jpg",
+   "archivos": [
+    {
+     "nombre": "Vesta - Rheasilvia.stl",
+     "ruta": "biblioteca/nasa/Vesta - Rheasilvia/Vesta - Rheasilvia.stl",
+     "mb": 20.0,
+     "mm": [
+      304.0,
+      304.0,
+      68.1
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    68.1
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-vesta-snowman-craters",
+   "nombre": "Vesta: cráteres «muñeco de nieve»",
+   "original": "Vesta - Snowman Craters",
+   "tema": "Espacio: asteroides",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Vesta%20-%20Snowman%20Craters",
+   "carpeta": "biblioteca/nasa/Vesta - Snowman Craters",
+   "foto": "biblioteca/miniaturas/nasa-vesta-snowman-craters.jpg",
+   "archivos": [
+    {
+     "nombre": "Vesta - Snowman Craters.stl",
+     "ruta": "biblioteca/nasa/Vesta - Snowman Craters/Vesta - Snowman Craters.stl",
+     "mb": 20.0,
+     "mm": [
+      304.0,
+      304.0,
+      57.6
+     ]
+    }
+   ],
+   "mm": [
+    304.0,
+    304.0,
+    57.6
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 20.0
+  },
+  {
+   "id": "nasa-viking-40th-anniversary-emblem",
+   "nombre": "Emblema de los 40 años de Viking",
+   "original": "Viking 40th Anniversary Emblem",
+   "tema": "Emblemas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Viking%2040th%20Anniversary%20Emblem",
+   "carpeta": "biblioteca/nasa/Viking 40th Anniversary Emblem",
+   "foto": "biblioteca/miniaturas/nasa-viking-40th-anniversary-emblem.jpg",
+   "archivos": [
+    {
+     "nombre": "Viking 40th Anniversary Emblem.stl",
+     "ruta": "biblioteca/nasa/Viking 40th Anniversary Emblem/Viking 40th Anniversary Emblem.stl",
+     "mb": 3.54,
+     "mm": [
+      85.5,
+      85.5,
+      5.0
+     ]
+    }
+   ],
+   "mm": [
+    85.5,
+    85.5,
+    5.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 3.5
+  },
+  {
+   "id": "nasa-viking-lander",
+   "nombre": "Módulo Viking (Marte)",
+   "original": "Viking Lander",
+   "tema": "Espacio: Marte",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Viking%20Lander",
+   "carpeta": "biblioteca/nasa/Viking Lander",
+   "foto": "biblioteca/miniaturas/nasa-viking-lander.jpg",
+   "archivos": [
+    {
+     "nombre": "3D Foot x 3.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/3D Foot x 3.stl",
+     "mb": 0.09,
+     "mm": [
+      21.0,
+      21.0,
+      5.2
+     ]
+    },
+    {
+     "nombre": "Bottom.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Bottom.stl",
+     "mb": 0.29,
+     "mm": [
+      135.1,
+      87.5,
+      18.7
+     ]
+    },
+    {
+     "nombre": "Dish part A.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Dish part A.stl",
+     "mb": 0.16,
+     "mm": [
+      30.0,
+      30.0,
+      10.5
+     ]
+    },
+    {
+     "nombre": "Dish part B.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Dish part B.stl",
+     "mb": 0.05,
+     "mm": [
+      12.1,
+      37.9,
+      3.0
+     ]
+    },
+    {
+     "nombre": "Leg x 3.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Leg x 3.stl",
+     "mb": 0.26,
+     "mm": [
+      30.8,
+      64.5,
+      33.4
+     ]
+    },
+    {
+     "nombre": "Tool1 A.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Tool1 A.stl",
+     "mb": 0.03,
+     "mm": [
+      25.5,
+      9.5,
+      8.2
+     ]
+    },
+    {
+     "nombre": "Tool1 B.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Tool1 B.stl",
+     "mb": 0.02,
+     "mm": [
+      4.5,
+      73.5,
+      4.5
+     ]
+    },
+    {
+     "nombre": "Tool1 C.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Tool1 C.stl",
+     "mb": 0.1,
+     "mm": [
+      6.0,
+      6.0,
+      12.8
+     ]
+    },
+    {
+     "nombre": "Tool2.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Tool2.stl",
+     "mb": 0.04,
+     "mm": [
+      68.2,
+      4.8,
+      3.0
+     ]
+    },
+    {
+     "nombre": "Top.stl",
+     "ruta": "biblioteca/nasa/Viking Lander/Top.stl",
+     "mb": 0.72,
+     "mm": [
+      136.5,
+      85.4,
+      28.7
+     ]
+    }
+   ],
+   "mm": [
+    136.5,
+    87.5,
+    33.4
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 1.8
+  },
+  {
+   "id": "nasa-voyager",
+   "nombre": "Voyager",
+   "original": "Voyager",
+   "tema": "Espacio: naves y cohetes",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Voyager",
+   "carpeta": "biblioteca/nasa/Voyager",
+   "foto": "biblioteca/miniaturas/nasa-voyager.jpg",
+   "archivos": [
+    {
+     "nombre": "arm_left_01.stl",
+     "ruta": "biblioteca/nasa/Voyager/arm_left_01.stl",
+     "mb": 0.17,
+     "mm": [
+      33.0,
+      39.8,
+      59.4
+     ]
+    },
+    {
+     "nombre": "arm_left_02.stl",
+     "ruta": "biblioteca/nasa/Voyager/arm_left_02.stl",
+     "mb": 0.31,
+     "mm": [
+      24.2,
+      25.5,
+      59.5
+     ]
+    },
+    {
+     "nombre": "arm_right_01.stl",
+     "ruta": "biblioteca/nasa/Voyager/arm_right_01.stl",
+     "mb": 0.55,
+     "mm": [
+      53.0,
+      110.8,
+      13.9
+     ]
+    },
+    {
+     "nombre": "arm_right_02.stl",
+     "ruta": "biblioteca/nasa/Voyager/arm_right_02.stl",
+     "mb": 0.47,
+     "mm": [
+      52.9,
+      110.8,
+      12.5
+     ]
+    },
+    {
+     "nombre": "boom_01.stl",
+     "ruta": "biblioteca/nasa/Voyager/boom_01.stl",
+     "mb": 0.1,
+     "mm": [
+      159.9,
+      7.0,
+      6.5
+     ]
+    },
+    {
+     "nombre": "boom_02.stl",
+     "ruta": "biblioteca/nasa/Voyager/boom_02.stl",
+     "mb": 0.1,
+     "mm": [
+      159.9,
+      11.1,
+      7.9
+     ]
+    },
+    {
+     "nombre": "boom_03.stl",
+     "ruta": "biblioteca/nasa/Voyager/boom_03.stl",
+     "mb": 0.1,
+     "mm": [
+      163.0,
+      11.1,
+      7.9
+     ]
+    },
+    {
+     "nombre": "bus.stl",
+     "ruta": "biblioteca/nasa/Voyager/bus.stl",
+     "mb": 0.3,
+     "mm": [
+      64.8,
+      65.7,
+      31.3
+     ]
+    },
+    {
+     "nombre": "dish.stl",
+     "ruta": "biblioteca/nasa/Voyager/dish.stl",
+     "mb": 0.19,
+     "mm": [
+      127.5,
+      127.5,
+      55.5
+     ]
+    },
+    {
+     "nombre": "instrument_01.stl",
+     "ruta": "biblioteca/nasa/Voyager/instrument_01.stl",
+     "mb": 0.01,
+     "mm": [
+      10.7,
+      7.7,
+      4.9
+     ]
+    },
+    {
+     "nombre": "instrument_02.stl",
+     "ruta": "biblioteca/nasa/Voyager/instrument_02.stl",
+     "mb": 0.01,
+     "mm": [
+      10.7,
+      7.7,
+      4.9
+     ]
+    },
+    {
+     "nombre": "instrument_03.stl",
+     "ruta": "biblioteca/nasa/Voyager/instrument_03.stl",
+     "mb": 0.01,
+     "mm": [
+      15.5,
+      19.0,
+      6.9
+     ]
+    },
+    {
+     "nombre": "legs.stl",
+     "ruta": "biblioteca/nasa/Voyager/legs.stl",
+     "mb": 0.18,
+     "mm": [
+      36.4,
+      51.8,
+      31.6
+     ]
+    },
+    {
+     "nombre": "pins.stl",
+     "ruta": "biblioteca/nasa/Voyager/pins.stl",
+     "mb": 0.24,
+     "mm": [
+      42.7,
+      31.1,
+      4.1
+     ]
+    },
+    {
+     "nombre": "stand.stl",
+     "ruta": "biblioteca/nasa/Voyager/stand.stl",
+     "mb": 0.03,
+     "mm": [
+      16.2,
+      12.7,
+      32.7
+     ]
+    }
+   ],
+   "mm": [
+    163.0,
+    127.5,
+    59.5
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 2.8
+  },
+  {
+   "id": "nasa-wrench",
+   "nombre": "Llave inglesa (impresa en la Estación Espacial)",
+   "original": "Wrench",
+   "tema": "Herramientas",
+   "fuente": "NASA",
+   "autor": "NASA",
+   "licencia": "Dominio público (sin derechos de autor)",
+   "enlace": "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/Wrench",
+   "carpeta": "biblioteca/nasa/Wrench",
+   "foto": "biblioteca/miniaturas/nasa-wrench.jpg",
+   "archivos": [
+    {
+     "nombre": "Wrench.stl",
+     "ruta": "biblioteca/nasa/Wrench/Wrench.stl",
+     "mb": 0.73,
+     "mm": [
+      33.1,
+      114.2,
+      26.0
+     ]
+    }
+   ],
+   "mm": [
+    33.1,
+    114.2,
+    26.0
+   ],
+   "cabe": true,
+   "nota": "",
+   "colores": "Un color (PLA)",
+   "mb": 0.7
+  }
+ ]
+}
