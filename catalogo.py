@@ -158,17 +158,28 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
             mayor = m if not mayor else [max(x, y) for x, y in zip(mayor, m)]
         # Gramos aproximados: paredes + 15 % de relleno ≈ 40 % del volumen macizo; densidad ~1,24 g/cm³
         g = round(med['cm3'] * 1.24 * 0.4) if med.get('cm3') else None
-        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m, 'g': g})
+        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m, 'g': g,
+                     'min': minutos(g, m)})
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
     piezas = [x['mm'] for x in arch if x['mm']]
     cabe = all(all(a <= b for a, b in zip(sorted(p), sorted(MAQUINA))) for p in piezas) if piezas else None
     fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
     gramos = sum(x['g'] or 0 for x in arch) or None
+    total_min = (sum(x['min'] or 0 for x in arch) + PREPARAR_MIN) if any(x['min'] for x in arch) else None
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt,
-            'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None}
+            'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
+            'minutos': total_min}
+
+# Tiempo aproximado en la Kobra S1 Max con el perfil normal (0,2 mm): unos 8 mm³ de plástico por segundo
+# de media (con desplazamientos) y ~1,5 s más por cada capa. Más 6 min de calentar y nivelar por impresión.
+PREPARAR_MIN = 6
+def minutos(g, mm):
+    if not g: return None
+    capas = (mm[2] if mm else 0) / 0.2   # alto (Z) tal como viene el archivo
+    return max(1, round((g / 1.24 * 1000 / 8 + capas * 1.5) / 60))
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid

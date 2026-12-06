@@ -90,7 +90,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const sinTildes = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const mm = m => m ? m.map(x => Math.round(x)).join(' × ') + ' mm' : '';
 const eur = n => n == null ? '' : n.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' });
-const peso = m => m.gramos ? `≈ ${m.gramos} g · ${eur(m.euros)}` : '';
+const horas = n => n >= 60 ? Math.floor(n / 60) + ' h' + (n % 60 ? ' ' + n % 60 + ' min' : '') : n + ' min';
+const peso = m => m.gramos ? `≈ ${m.gramos} g · ${eur(m.euros)}${m.minutos ? ' · ⏱️ ' + horas(m.minutos) : ''}` : '';
 function aviso(t) { const a = $('#aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', 4000); }
 async function api(ruta) {  // las órdenes al programa llevan su cabecera
   const r = await fetch('/api/' + ruta, { headers: { 'X-Biblioteca': '1' } });
@@ -159,7 +160,7 @@ function abrirFicha(id) {
       ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
       ${m.licencia ? `<div class="fila"><span>Licencia</span><b>${esc(m.licencia)}</b></div>` : ''}
       <div class="fila"><span>Filamento</span><b>${esc(m.filamento || 'PLA')}</b></div>
-      ${m.gramos ? `<div class="fila"><span>Gasto (si imprimes todas las piezas)</span><b>${peso(m)}</b></div>` : ''}
+      ${m.gramos ? `<div class="fila"><span>Gasto y tiempo (todas las piezas)</span><b>${peso(m)}</b></div>` : ''}
       ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${mm(m.mm)} ${m.cabe === false ? '<span class="badge mal">más grande que la máquina: escálalo</span>' : '<span class="badge bien">cabe</span>'}</b></div>` : ''}
       <div class="fila"><span>Archivos</span><b>${m.archivos.length} · ${m.mb} MB</b></div>
       <p class="nota">${esc(m.filamentoTxt || '')}</p>
@@ -174,7 +175,7 @@ function abrirFicha(id) {
         ${EN_PC ? `<button class="sec" style="color:var(--bad)" onclick="quitar('${m.id}')">🗑️ Quitar</button>` : ''}
       </div>
       ${EN_PC ? '<p class="nota">💡 y ✅ salen también en la app del móvil (pestaña 💡 Diseños).</p>' : ''}
-      <div class="archivos"><b>Piezas</b>${m.archivos.map((a, i) => `<div><span>${esc(a.nombre)} <small style="color:var(--muted)">${a.mb} MB${a.mm ? ' · ' + mm(a.mm) : ''}${a.g ? ' · ≈ ' + a.g + ' g' : ''}</small></span>
+      <div class="archivos"><b>Piezas</b>${m.archivos.map((a, i) => `<div><span>${esc(a.nombre)} <small style="color:var(--muted)">${a.mb} MB${a.mm ? ' · ' + mm(a.mm) : ''}${a.g ? ' · ≈ ' + a.g + ' g' : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}</small></span>
         <span>${/\.(stl|3mf)$/i.test(a.nombre) ? `<a onclick="ver3d('${m.id}', ${i})">ver</a> · ` : ''}${EN_PC && m.archivos.length > 1 ? `<a onclick="orden('abrir','${m.id}',${i})">abrir solo esta</a>` : ''}</span></div>`).join('')}</div>
       <p class="nota">${/Varios/.test(m.colores) ? 'Ya viene con los colores: en Slicer Next elige qué bobina del ACE va a cada color y dale a «Laminar».' : 'En Slicer Next: elige el filamento, «Laminar» y «Imprimir». El peso exacto te lo da Slicer Next al laminar.'}</p>
     </div>`;

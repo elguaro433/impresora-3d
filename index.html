@@ -543,7 +543,7 @@ function fichaBiblio(id) {
     <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
     ${m.autor ? `<div class="fila"><span>Autor</span><b>${esc(m.autor)}</b></div>` : ''}
     <div class="fila"><span>Filamento</span><b>${esc(m.filamento || 'PLA')}</b></div>
-    ${m.gramos ? `<div class="fila"><span>Gasto aprox.</span><b>${m.gramos} g · ${eur(m.euros)}</b></div>` : ''}
+    ${m.gramos ? `<div class="fila"><span>Gasto aprox.</span><b>${m.gramos} g · ${eur(m.euros)}</b></div>` : ''}${m.minutos ? `<div class="fila"><span>Tiempo aprox.</span><b>⏱️ ${m.minutos >= 60 ? Math.floor(m.minutos / 60) + ' h ' + m.minutos % 60 + ' min' : m.minutos + ' min'}</b></div>` : ''}
     ${m.filamentoTxt ? `<p class="muted" style="margin:6px 0">${esc(m.filamentoTxt)}</p>` : ''}
     ${m.mm ? `<div class="fila"><span>Tamaño</span><b>${m.mm.map(Math.round).join(' × ')} mm ${m.cabe === false ? '<span class="badge mal">no cabe: escalar</span>' : ''}</b></div>` : ''}
     <div class="fila"><span>Piezas</span><b>${m.archivos.length} (${m.mb} MB)</b></div>
