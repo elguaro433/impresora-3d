@@ -13,12 +13,27 @@ MAX_MB = 80
 TEMAS = {
     'Casa y cocina': ['kitchen', 'organizer', 'wall hook', 'bathroom', 'storage box', 'drawer organizer'],
     'Juguetes y figuras': ['articulated', 'flexi', 'fidget', 'toy', 'print in place'],
+    'Animales': ['articulated animal', 'cat', 'dog figure', 'dinosaur', 'dragon', 'low poly animal'],
+    'Niños y aprender': ['educational', 'kids', 'puzzle', 'marble run', 'alphabet', 'gear toy'],
+    'Juegos de mesa': ['board game', 'chess', 'dice tower', 'card holder', 'game insert'],
+    'Maquetas y miniaturas': ['miniature', 'tabletop', 'diorama', 'scale model', 'model kit'],
     'Coche y taller': ['car phone holder', 'car accessory', 'tool holder', 'workshop', 'garage organizer'],
     'Repuestos de coche': ['car clip', 'car replacement part', 'car cup holder', 'car trim', 'car knob'],
+    'Bici, deporte y aventura': ['bike mount', 'bicycle', 'gopro mount', 'camping', 'carabiner', 'gym'],
     'Jardín y exteriores': ['planter', 'garden', 'hose', 'bird feeder', 'outdoor'],
-    'Decoración': ['vase', 'lamp', 'wall art', 'decor', 'christmas ornament'],
-    'Herramientas': ['tool', 'clamp', 'funnel', 'measuring', 'spool holder'],
+    'Decoración': ['vase', 'wall art', 'decor', 'sculpture', 'low poly'],
+    'Lámparas y luz': ['lamp', 'lamp shade', 'lithophane', 'night light', 'led'],
+    'Navidad y fiestas': ['christmas', 'christmas ornament', 'halloween', 'easter', 'advent calendar'],
+    'Regalos y llaveros': ['keychain', 'gift box', 'bookmark', 'name plate', 'coin'],
+    'Joyas y moda': ['ring', 'bracelet', 'earrings', 'pendant', 'hair clip'],
+    'Cosplay y máscaras': ['mask', 'helmet', 'cosplay', 'prop', 'sword'],
+    'Oficina y escritorio': ['desk organizer', 'pen holder', 'monitor stand', 'cable clip', 'business card holder'],
     'Móvil y gadgets': ['phone stand', 'cable organizer', 'headphone stand', 'controller holder', 'charger stand'],
+    'Electrónica': ['raspberry pi case', 'arduino', 'enclosure', 'speaker', 'battery holder'],
+    'Música': ['guitar', 'ukulele', 'guitar pick', 'instrument', 'whistle'],
+    'Mascotas': ['pet', 'cat toy', 'dog toy', 'pet feeder', 'leash'],
+    'Herramientas': ['tool', 'clamp', 'funnel', 'measuring', 'wrench'],
+    'Para la impresora 3D': ['spool holder', 'filament', 'calibration', '3d printer upgrade', 'nozzle'],
 }
 
 def token():
@@ -89,6 +104,13 @@ def traer(tid, tema, megusta=None):
     return carpeta
 
 def en_bloque(por_tema):
+    # Por rondas (10, 25, … hasta por_tema) para que todos los temas tengan modelos pronto
+    for tope in [x for x in (10, 25, 50, 100) if x < por_tema] + [por_tema]:
+        print('#### Ronda: hasta %d por tema' % tope, flush=True)
+        _ronda(tope)
+    print('FIN', flush=True)
+
+def _ronda(por_tema):
     os.makedirs(DEST, exist_ok=True)
     q = os.path.join(DEST, 'quitados.txt')
     vistos = set(bajados()) | (set(open(q).read().split()) if os.path.exists(q) else set())
@@ -114,7 +136,6 @@ def en_bloque(por_tema):
                     print('  sin archivos útiles:', h['name'], flush=True)
             except Exception as e:
                 print('  FALLO', tid, h.get('name'), e, flush=True)
-    print('FIN', flush=True)
 
 if __name__ == '__main__':
     en_bloque(int(sys.argv[1]) if len(sys.argv) > 1 else 20)
