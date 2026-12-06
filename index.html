@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Impresora 3D</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Impresora 3D">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#233e5c">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<style>
+  /* Una columna para el móvil; en pantallas grandes se centra a 760 px. */
+  :root {
+    --bg: #f3f4f7; --card: #fff; --text: #1b2230; --muted: #5d6676; --line: #e0e3ea;
+    --brand: #23578f; --brand-soft: #e3ecf7; --acc: #e0701f; --acc-soft: #fdeede;
+    --bad: #b3261e; --bad-soft: #fde7e5; --ok: #1f7a46; --ok-soft: #e2f4e8;
+    --head: #233e5c; --on-head: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161d; --card: #1b212b; --text: #e7ebf1; --muted: #a2abb9; --line: #2c3441;
+      --brand: #7fb2ea; --brand-soft: #1d3048; --acc: #f3a05f; --acc-soft: #3a2614;
+      --bad: #ff8a80; --bad-soft: #3d1d1b; --ok: #79d39f; --ok-soft: #1a3526;
+      --head: #182b40; color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .pad { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  /* Cabecera sin position:sticky (en el iPhone la capa pegajosa salía borrosa en el calendario) */
+  header { background: var(--head); color: var(--on-head); padding-top: env(safe-area-inset-top, 0px); }
+  header .pad { max-width: 760px; margin: 0 auto; padding-block: 14px 12px; }
+  header h1 { margin: 0; font-size: 21px; line-height: 1.2; }
+  header .sub { margin: 3px 0 0; font-size: 13px; opacity: .85; }
+  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 12px; }
+  nav button { background: rgba(255,255,255,.12); border: 0; color: var(--on-head); padding: 9px 2px; border-radius: 10px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; min-height: 44px; }
+  nav button.on { background: #fff; color: var(--head); }
+  main { max-width: 760px; margin: 0 auto; padding-block: 14px 60px; }
+  section { display: none; } section.on { display: block; }
+  h2 { font-size: 18px; margin: 22px 0 10px; }
+  h2:first-child { margin-top: 4px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--brand); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+  .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; min-width: 0; }
+  .kpi span { display: block; color: var(--muted); font-size: 13px; }
+  .kpi strong { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .fila { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .fila:last-child { border-bottom: 0; }
+  .fila b { font-weight: 600; text-align: right; }
+  .fila span { color: var(--muted); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 99px; padding: 2px 9px; background: var(--brand-soft); color: var(--brand); }
+  .badge.ojo { background: var(--acc-soft); color: var(--acc); }
+  .badge.mal { background: var(--bad-soft); color: var(--bad); }
+  .badge.bien { background: var(--ok-soft); color: var(--ok); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; border-radius: 10px; background: var(--brand); color: #fff; font: inherit; font-weight: 600; font-size: 15px; padding: 10px 14px; min-height: 44px; cursor: pointer; text-decoration: none; }
+  .btn.sec { background: var(--brand-soft); color: var(--brand); }
+  .btn.peq { min-height: 36px; padding: 6px 12px; font-size: 14px; }
+  .btn.ancho { width: 100%; }
+  .btn.rojo { background: var(--bad-soft); color: var(--bad); }
+  .links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .links a { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; text-decoration: none; color: var(--text); font-size: 14px; font-weight: 600; }
+  .links a small { display: block; color: var(--muted); font-weight: 400; }
+  .item { display: flex; gap: 12px; align-items: center; cursor: pointer; }
+  .item .txt { flex: 1; min-width: 0; }
+  .item h3 { margin: 0; font-size: 16px; }
+  .item p { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+  .bola { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--line); flex: none; }
+  .barra { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 6px; }
+  .barra i { display: block; height: 100%; background: var(--brand); }
+  .barra i.poco { background: var(--acc); }
+  .vacio { text-align: center; color: var(--muted); padding: 24px 10px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 4px 0 10px; }
+  .top h2 { margin: 0; }
+  ul.spec { margin: 0; padding-left: 18px; font-size: 15px; }
+  ul.spec li { margin: 3px 0; }
+  /* Formularios en hoja inferior */
+  .velo { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+  .hoja { background: var(--card); width: 100%; max-width: 560px; max-height: 92vh; overflow: auto; border-radius: 16px 16px 0 0; padding: 16px 16px calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .hoja h3 { margin: 0 0 10px; font-size: 18px; }
+  .hoja label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 3px; font-weight: 600; }
+  .hoja input, .hoja select, .hoja textarea { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
+  .hoja textarea { min-height: 70px; }
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .acciones { display: flex; gap: 8px; margin-top: 16px; }
+  .acciones .btn { flex: 1; }
+  .toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: #1b2230; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 14px; z-index: 99; max-width: 90vw; }
+  .estado { font-size: 12px; opacity: .8; }
+</style>
+</head>
+<body>
+<header>
+  <div class="pad">
+    <h1>Mi Impresora 3D</h1>
+    <p class="sub">Anycubic Kobra S1 Max Combo · <span class="estado" id="estado">…</span></p>
+    <nav>
+      <button data-t="maquina" class="on">🖨️ Máquina</button>
+      <button data-t="filamentos">🧵 Filamentos</button>
+      <button data-t="impresiones">📦 Impresiones</button>
+      <button data-t="mante">🔧 Cuidados</button>
+    </nav>
+  </div>
+</header>
+<main class="pad">
+  <section id="maquina" class="on"></section>
+  <section id="filamentos"></section>
+  <section id="impresiones"></section>
+  <section id="mante"></section>
+</main>
+
+<script>
+// ══ FICHA DE LA MÁQUINA ══ (datos públicos de la web oficial de Anycubic EU, leídos el 06/12/2026)
+// Lo personal (precio, pedido, envíos, bobinas…) NO va aquí: el repositorio es público.
+// Vive en la nube, en familias/<id>/appdata/impresora-3d, protegido con la clave familiar.
+const FICHA = [
+  ['Volumen de impresión', '350 × 350 × 350 mm'],
+  ['Tipo', 'CoreXY cerrada de fábrica'],
+  ['Cámara calefactada', 'Sí, activa hasta 65 °C'],
+  ['Boquilla', 'Hasta 350 °C, acero endurecido. Viene 0,4 mm (+ una de 0,6 mm en la caja)'],
+  ['Cama', 'Hasta 120 °C, placa PEI de acero con muelle'],
+  ['Velocidad', '300 mm/s recomendada · 600 mm/s máx.'],
+  ['Colores', 'ACE 2 Pro de 4 colores (ampliable a 16 con 4 unidades)'],
+  ['Secado del filamento', 'En el ACE 2 Pro, hasta 65 °C, mientras imprime'],
+  ['Nivelación', 'LeviQ 3.0 automática (49 puntos)'],
+  ['Cámara de vídeo', 'HD 720p con detección de fallos por IA'],
+  ['Pantalla', 'Táctil de 4,3″'],
+  ['Conexión', 'Wi‑Fi 6, cable de red, USB, app Anycubic'],
+  ['Ruido', '≤ 48 dB (modo silencioso ≤ 45 dB)'],
+  ['Altura de capa', '0,08 – 0,28 mm'],
+  ['Programas', 'Anycubic Slicer Next u Orca Slicer · archivos .STL, .OBJ, .3MF'],
+  ['Corriente', '220 V · potencia nominal 1000 W'],
+  ['Peso', 'Impresora ~25,7 kg · ACE 2 Pro ~3,7 kg'],
+  ['Medidas', 'Impresora 50,3 × 48,3 × 58,4 cm · ACE 2 Pro 36,8 × 29,2 × 23,7 cm'],
+];
+const FILAMENTOS_OK = 'PLA, PETG, TPU 95A (no por el ACE 2 Pro), PET, PLA-CF, PETG-CF, PVA, ABS, ASA, PC, PA, PA6-CF, PC-CF/GF, PET-CF';
+const CAJA = 'Kobra S1 Max, ACE 2 Pro, portabobinas, cable de señal, 4 tubos de teflón, 2 cables de corriente, detector de atascos con hub 4 en 1, tornillería, muestra de filamento, limpiador de boquilla, grasa, boquilla de 0,6 mm de acero endurecido, módulo de limpieza de boquilla, almohadilla de aparcado, bolsa de carbón activo y manuales.';
+const ENLACES = [
+  ['Guía de la impresora', 'Manual oficial', 'https://www.anycubic.com/en/SupportCenter/documentHandbook/38'],
+  ['Vídeo de desembalaje', 'Oficial', 'https://anycubic.com/en/SupportCenter/unboxingVideo/40'],
+  ['Programas y app', 'Slicer Next, app, firmware', 'https://wiki.anycubic.com/en/software-and-app'],
+  ['Wiki de Anycubic', 'Ayuda y averías', 'https://wiki.anycubic.com/en/home'],
+  ['Guía de filamentos', 'Wiki de materiales', 'https://wiki.anycubic.com/en/filament-and-resin'],
+  ['Servicio técnico', 'Pedir ayuda / garantía', 'https://anycubic.com/en/SupportCenter'],
+  ['Seguir el pedido', 'Web de Anycubic', 'https://anycubic.com/SupportCenter/logisticsTracking'],
+  ['Garantía y devolución', 'Condiciones de la tienda', 'https://eu.anycubic3d.com/pages/after-sales-service-refund-policy'],
+  ['Recambios', 'Piezas de Anycubic', 'https://www.anycubic.com/SupportCenter/accessories'],
+  ['Ficha en la tienda', 'Kobra S1 Max Combo', 'https://eu.anycubic3d.com/products/kobra-s1-max-combo'],
+];
+
+// Primeros pasos, resumidos del manual de usuario en español (págs. 3–13)
+const PASOS = [
+  ['Sacarla de la caja entre dos personas', 'Rasgar por la flecha de abajo, levantar la caja y sacarla por las asas (pesa ~25,7 kg).'],
+  ['Desbloquear el cabezal', 'Quitar la cinta de la tapa de cristal, cortar la brida del cabezal y sacar la caja de herramientas y las espumas.'],
+  ['Desbloquear la cama', 'Quitar los 3 tornillos marcados en rojo con la llave hexagonal H2.5.'],
+  ['Soporte de la bobina', 'Solo si no usas el ACE 2 Pro: 2 tornillos M4×16 en la parte de atrás.'],
+  ['Carbón activado y tapa del husillo', 'Quitar el envase al vacío del carbón, meterlo en su hueco y encajar la cubierta antipolvo del husillo.'],
+  ['Enchufar y encender', 'Idioma, región, Wi‑Fi y vincular la app Anycubic (QR de Ajustes).'],
+  ['Calibración inicial', 'La impresora hace sola: PID, compensación de vibraciones, autonivelado y reducción de ruido.'],
+  ['Actualizar el firmware', 'Ajustes › Información del dispositivo › Versión del firmware.'],
+  ['Instalar Anycubic Slicer Next en el PC', 'anycubic.com/slicerNext · entrar con la misma cuenta de la app y añadir la impresora.'],
+  ['Cargar las bobinas', 'En el ACE 2 Pro (o en el soporte). Apúntalas en la pestaña 🧵 Filamentos.'],
+  ['Primera impresión', 'Y probarla a fondo: tienes 14 días desde que llega para devolverla si falla.'],
+];
+
+// ══ DATOS ══
+const APP_VERSION = '1.0';
+let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {} };
+try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
+const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const hoyISO = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const fecha = iso => { if (!iso) return '—'; const [y, m, d] = iso.split('-'); return `${+d}/${+m}/${y}`; };
+const dias = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5);
+const sumarDias = (iso, n) => { const d = new Date(iso + 'T12:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
+const sumarAnios = (iso, n) => { const [y, m, d] = iso.split('-'); return (+y + n) + '-' + m + '-' + d; };
+const eur = n => (Math.round((+n || 0) * 100) / 100).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
+const num = (n, dec = 0) => (+n || 0).toLocaleString('es-ES', { maximumFractionDigits: dec });
+const nuevoId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+function toast(t) { const e = document.createElement('div'); e.className = 'toast'; e.textContent = t; document.body.appendChild(e); setTimeout(() => e.remove(), 2600); }
+
+// Cálculos
+const lista = k => Object.values(D[k] || {});
+const usadoDe = fid => lista('impresiones').filter(p => p.filId === fid).reduce((s, p) => s + (+p.gramos || 0), 0);
+const quedaDe = f => Math.max(0, (+f.peso || 0) - (+f.usadoAntes || 0) - usadoDe(f.id));
+const horasTotales = () => lista('impresiones').reduce((s, p) => s + (+p.horas || 0), 0);
+const costeDe = p => { const f = D.filamentos[p.filId]; return f && +f.peso ? (+f.precio || 0) / +f.peso * (+p.gramos || 0) : 0; };
+function estadoTarea(t) {
+  // Lo que falte primero (horas o días) manda
+  const h = horasTotales();
+  // Los días cuentan desde la última vez o, si nunca se hizo, desde que llegó la impresora
+  const desde = t.hecho || (D.maquina || {}).entregada;
+  if (!desde) return { toca: false, pronto: false, txt: 'Empieza a contar cuando llegue la impresora' };
+  let falta = Infinity, txt = '';
+  if (+t.cadaHoras) { const r = +t.cadaHoras - (h - (+t.horasHecho || 0)); if (r / +t.cadaHoras < falta) { falta = r / +t.cadaHoras; txt = r <= 0 ? `Toca ya (${num(-r, 1)} h de más)` : `Faltan ${num(r, 1)} h de impresión`; } }
+  if (+t.cadaDias) { const r = +t.cadaDias - dias(desde, hoyISO()); const f2 = r / +t.cadaDias; if (f2 < falta) { falta = f2; txt = r <= 0 ? `Toca ya (${-r} días de más)` : `Faltan ${r} días`; } }
+  return { toca: falta <= 0, pronto: falta > 0 && falta <= .15, txt };
+}
+
+// ══ PINTAR ══
+function pintar() {
+  pintarMaquina(); pintarFilamentos(); pintarImpresiones(); pintarMante();
+}
+
+function pintarMaquina() {
+  const m = D.maquina || {};
+  const base = m.entregada || m.comprada;
+  let garantia = '—', devol = '';
+  if (base) {
+    const fin = sumarAnios(base, 1), r = dias(hoyISO(), fin);
+    garantia = `Hasta el ${fecha(fin)} ` + (r >= 0 ? `<span class="badge bien">quedan ${r} días</span>` : '<span class="badge mal">vencida</span>');
+  }
+  if (m.entregada) {
+    const finD = sumarDias(m.entregada, 14), r = dias(hoyISO(), finD);
+    if (r >= 0) devol = `<div class="fila"><span>Devolución sin motivo</span><b>hasta el ${fecha(finD)} <span class="badge ojo">${r} días</span></b></div>`;
+  }
+  const envios = (m.envios || []).map((e, i) => `
+    <div class="fila"><span>${esc(e.que)}</span><b>${esc(e.transp || '')} ${e.num ? `<a href="#" onclick="copiar('${esc(e.num)}');return false">${esc(e.num)}</a>` : ''}</b></div>`).join('');
+  const h = horasTotales(), nImp = lista('impresiones').length;
+  const avisos = lista('mantenimiento').filter(t => estadoTarea(t).toca);
+  $('#maquina').innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><span>Horas imprimiendo</span><strong>${num(h, 1)} h</strong></div>
+      <div class="kpi"><span>Impresiones</span><strong>${nImp}</strong></div>
+    </div>
+    ${avisos.length ? `<div class="card" style="border-color:var(--acc)"><b>🔧 Toca cuidarla:</b> ${avisos.map(t => esc(t.tarea)).join(' · ')} <a href="#" onclick="ir('mante');return false">ver</a></div>` : ''}
+    <div class="top"><h2>Mi compra</h2><button class="btn sec peq" onclick="editarCompra()">✏️ Editar</button></div>
+    <div class="card">
+      <div class="fila"><span>Modelo</span><b>${esc(m.modelo || 'Anycubic Kobra S1 Max Combo (4 colores)')}</b></div>
+      <div class="fila"><span>Tienda</span><b>${esc(m.tienda || '—')}</b></div>
+      <div class="fila"><span>Comprada</span><b>${fecha(m.comprada)}</b></div>
+      <div class="fila"><span>Precio pagado</span><b>${m.precio ? eur(m.precio) : '—'}</b></div>
+      ${m.pedido ? `<div class="fila"><span>Nº de pedido</span><b><a href="#" onclick="copiar('${esc(m.pedido)}');return false">${esc(m.pedido)}</a></b></div>` : ''}
+      <div class="fila"><span>Recibida</span><b>${m.entregada ? fecha(m.entregada) : '<span class="badge ojo">en camino</span>'}</b></div>
+      <div class="fila"><span>Garantía (1 año)</span><b>${garantia}</b></div>
+      ${devol}
+      ${m.notas ? `<p class="muted" style="margin:8px 0 0">${esc(m.notas)}</p>` : ''}
+    </div>
+    ${envios ? `<h2>Envíos</h2><div class="card">${envios}<p class="muted" style="margin:6px 0 0">Toca el número para copiarlo.</p></div>` : ''}
+    ${!m.entregada ? `<button class="btn ancho" onclick="marcarRecibida()">📦 Ya la tengo: marcar como recibida hoy</button>` : ''}
+    ${(() => { const p = m.pasos || {}, n = PASOS.filter((_, i) => p[i]).length; return `
+    <div class="top"><h2>Primeros pasos</h2><span class="badge ${n === PASOS.length ? 'bien' : ''}">${n} de ${PASOS.length}</span></div>
+    <div class="card">${PASOS.map(([t, d], i) => `
+      <label class="fila" style="justify-content:flex-start;align-items:flex-start;cursor:pointer">
+        <input type="checkbox" ${p[i] ? 'checked' : ''} onchange="paso(${i}, this.checked)" style="width:22px;height:22px;flex:none;margin:2px 0 0">
+        <div style="${p[i] ? 'opacity:.55;text-decoration:line-through' : ''}"><b style="text-align:left">${t}</b><br><span style="font-size:13px">${d}</span></div>
+      </label>`).join('')}
+      <p class="muted" style="margin:8px 0 0">Del manual en español (el PDF está en el PC: Proyectos › Personal › Impresora3D › papeles).</p></div>`; })()}
+    <h2>Ficha técnica</h2>
+    <div class="card">${FICHA.map(([k, v]) => `<div class="fila"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+    <div class="card"><b>Filamentos que admite</b><p class="muted" style="margin:4px 0 0">${FILAMENTOS_OK}</p></div>
+    <div class="card"><b>Qué trae la caja</b><p class="muted" style="margin:4px 0 0">${CAJA}</p></div>
+    <h2>Enlaces útiles</h2>
+    <div class="links">${ENLACES.map(([t, s, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}<small>${s}</small></a>`).join('')}</div>
+    <p class="muted" style="text-align:center;margin-top:20px">Versión ${APP_VERSION} · <a href="#" onclick="cambiarClave();return false">Cambiar clave familiar</a></p>`;
+}
+
+function pintarFilamentos() {
+  const fs = lista('filamentos').sort((a, b) => (a.acabado ? 1 : 0) - (b.acabado ? 1 : 0) || (a.ranura || 9) - (b.ranura || 9) || (a.alta || '').localeCompare(b.alta || ''));
+  const activos = fs.filter(f => !f.acabado);
+  const totalKg = activos.reduce((s, f) => s + quedaDe(f), 0) / 1000;
+  $('#filamentos').innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><span>Bobinas</span><strong>${activos.length}</strong></div>
+      <div class="kpi"><span>Filamento que queda</span><strong>${num(totalKg, 2)} kg</strong></div>
+    </div>
+    <div class="top"><h2>Mis bobinas</h2><button class="btn peq" onclick="editarFil()">＋ Añadir</button></div>
+    ${fs.length ? fs.map(f => {
+      const q = quedaDe(f), pct = +f.peso ? Math.round(q / f.peso * 100) : 0;
+      return `<div class="card item" onclick="editarFil('${f.id}')" style="${f.acabado ? 'opacity:.55' : ''}">
+        <div class="bola" style="background:${esc(f.hex || '#ccc')}"></div>
+        <div class="txt">
+          <h3>${esc(f.material || '¿?')} · ${esc(f.color || 'color por confirmar')}</h3>
+          <p>${esc(f.marca || '')}${f.ranura ? ` · ACE ranura ${f.ranura}` : ''}${f.acabado ? ' · acabada' : ''}${f.precio ? ` · ${eur(f.precio)}` : ''}</p>
+          <div class="barra"><i class="${pct < 20 ? 'poco' : ''}" style="width:${pct}%"></i></div>
+          <p>Quedan ~${num(q)} g de ${num(f.peso)} g (${pct} %)</p>
+        </div></div>`;
+    }).join('') : '<div class="vacio">Aún no hay bobinas.</div>'}
+    <p class="muted">Lo que queda se calcula restando los gramos de cada impresión. Si pesas la bobina, corrige «Ya gastado antes».</p>`;
+}
+
+function pintarImpresiones() {
+  const ps = lista('impresiones').sort((a, b) => (b.fecha || '').localeCompare(a.fecha || '') || (b.id || '').localeCompare(a.id || ''));
+  const g = ps.reduce((s, p) => s + (+p.gramos || 0), 0), coste = ps.reduce((s, p) => s + costeDe(p), 0);
+  const bien = ps.filter(p => p.ok !== 'mal').length;
+  $('#impresiones').innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><span>Filamento gastado</span><strong>${num(g / 1000, 2)} kg</strong></div>
+      <div class="kpi"><span>Coste en filamento</span><strong>${eur(coste)}</strong></div>
+      <div class="kpi"><span>Horas</span><strong>${num(horasTotales(), 1)} h</strong></div>
+      <div class="kpi"><span>Salieron bien</span><strong>${ps.length ? Math.round(bien / ps.length * 100) + ' %' : '—'}</strong></div>
+    </div>
+    <div class="top"><h2>Diario</h2><button class="btn peq" onclick="editarImp()">＋ Nueva</button></div>
+    ${ps.length ? ps.map(p => {
+      const f = D.filamentos[p.filId];
+      return `<div class="card item" onclick="editarImp('${p.id}')">
+        <div class="bola" style="background:${esc(f && f.hex || '#ccc')}"></div>
+        <div class="txt">
+          <h3>${esc(p.nombre || 'Sin nombre')} <span class="badge ${p.ok === 'mal' ? 'mal' : 'bien'}">${p.ok === 'mal' ? 'falló' : 'bien'}</span></h3>
+          <p>${fecha(p.fecha)} · ${num(p.gramos)} g · ${num(p.horas, 1)} h${f ? ' · ' + esc(f.material + ' ' + (f.color || '')) : ''}${costeDe(p) ? ' · ' + eur(costeDe(p)) : ''}</p>
+          ${p.notas ? `<p>${esc(p.notas)}</p>` : ''}
+        </div></div>`;
+    }).join('') : '<div class="vacio">Todavía no has impreso nada. ¡Cuando llegue, a por la primera! 🎉</div>'}
+    <p class="muted">Los gramos y las horas los da Anycubic Slicer Next (o la pantalla de la impresora) al terminar.</p>`;
+}
+
+function pintarMante() {
+  const ts = lista('mantenimiento').sort((a, b) => (a.orden || 0) - (b.orden || 0));
+  $('#mante').innerHTML = `
+    <div class="top"><h2>Cuidados</h2><button class="btn peq" onclick="editarTarea()">＋ Añadir</button></div>
+    ${ts.length ? ts.map(t => {
+      const e = estadoTarea(t);
+      const cada = [+t.cadaHoras ? `cada ${t.cadaHoras} h` : '', +t.cadaDias ? `cada ${t.cadaDias} días` : ''].filter(Boolean).join(' o ');
+      return `<div class="card">
+        <div class="item" onclick="editarTarea('${t.id}')"><div class="txt">
+          <h3>${esc(t.tarea)} ${e.toca ? '<span class="badge mal">toca</span>' : e.pronto ? '<span class="badge ojo">pronto</span>' : ''}</h3>
+          <p>${cada}${t.hecho ? ' · última: ' + fecha(t.hecho) : ''} · ${e.txt}</p>
+          ${t.notas ? `<p>${esc(t.notas)}</p>` : ''}
+        </div></div>
+        <button class="btn sec peq" style="margin-top:8px" onclick="hecha('${t.id}')">✓ Hecho hoy</button>
+      </div>`;
+    }).join('') : '<div class="vacio">Sin tareas.</div>'}
+    <p class="muted">Los intervalos son orientativos: ajústalos a lo que diga el manual de la Kobra S1 Max.</p>`;
+}
+
+// ══ FORMULARIOS ══
+function hoja(html, alGuardar, alBorrar) {
+  const v = document.createElement('div'); v.className = 'velo';
+  v.innerHTML = `<form class="hoja">${html}<div class="acciones">${alBorrar ? '<button type="button" class="btn rojo" data-b>🗑️</button>' : ''}<button type="button" class="btn sec" data-c>Cancelar</button><button class="btn">Guardar</button></div></form>`;
+  document.body.appendChild(v);
+  const f = v.querySelector('form'), cerrar = () => v.remove();
+  v.addEventListener('click', e => { if (e.target === v) cerrar(); });
+  f.querySelector('[data-c]').onclick = cerrar;
+  if (alBorrar) f.querySelector('[data-b]').onclick = () => { if (confirm('¿Borrar?')) { alBorrar(); cerrar(); } };
+  f.onsubmit = e => { e.preventDefault(); const o = Object.fromEntries(new FormData(f)); if (alGuardar(o) !== false) cerrar(); };
+  return f;
+}
+const campo = (n, et, v, tipo = 'text', extra = '') => `<div><label>${et}</label><input name="${n}" type="${tipo}" value="${esc(v ?? '')}" ${extra}></div>`;
+
+function editarCompra() {
+  const m = D.maquina || {};
+  hoja(`<h3>Mi compra</h3>
+    ${campo('tienda', 'Tienda', m.tienda)}
+    <div class="dos">${campo('comprada', 'Comprada', m.comprada, 'date')}${campo('entregada', 'Recibida', m.entregada, 'date')}</div>
+    ${campo('precio', 'Precio pagado (€)', m.precio, 'number', 'step="0.01" inputmode="decimal"')}
+    ${campo('pedido', 'Nº de pedido', m.pedido)}
+    <label>Notas</label><textarea name="notas">${esc(m.notas || '')}</textarea>`,
+    o => { o.precio = +o.precio || 0; guardarMaquina(o); });
+}
+function paso(i, si) { guardarMaquina({ pasos: Object.assign({}, (D.maquina || {}).pasos, { [i]: si }) }); }
+function marcarRecibida() { guardarMaquina({ entregada: hoyISO() }); toast('¡Bienvenida a casa! 🎉 Tienes 14 días para devolverla si falla.'); }
+
+const MATERIALES = ['PLA', 'PLA High Speed', 'PLA Silk', 'PLA Matte', 'PLA-CF', 'PETG', 'PETG-CF', 'TPU 95A', 'ABS', 'ASA', 'PC', 'PA', 'PVA', 'Otro'];
+function editarFil(id) {
+  const f = id ? D.filamentos[id] : { peso: 1000, alta: hoyISO(), hex: '#888888' };
+  hoja(`<h3>${id ? 'Bobina' : 'Nueva bobina'}</h3>
+    <div class="dos"><div><label>Material</label><select name="material">${MATERIALES.map(x => `<option ${x === f.material ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
+    <div><label>Color</label><div style="display:flex;gap:6px"><input name="color" value="${esc(f.color || '')}" placeholder="Negro…"><input name="hex" type="color" value="${esc(f.hex || '#888888')}" style="width:52px;padding:2px"></div></div></div>
+    <div class="dos">${campo('marca', 'Marca', f.marca)}${campo('ranura', 'Ranura del ACE (1-4)', f.ranura, 'number', 'min="1" max="16" inputmode="numeric"')}</div>
+    <div class="dos">${campo('peso', 'Peso de la bobina (g)', f.peso, 'number', 'inputmode="numeric"')}${campo('precio', 'Precio (€)', f.precio, 'number', 'step="0.01" inputmode="decimal"')}</div>
+    <div class="dos">${campo('usadoAntes', 'Ya gastado antes (g)', f.usadoAntes, 'number', 'inputmode="numeric"')}${campo('alta', 'Comprada', f.alta, 'date')}</div>
+    <label style="display:flex;gap:8px;align-items:center;font-size:15px;color:var(--text)"><input type="checkbox" name="acabado" ${f.acabado ? 'checked' : ''} style="width:auto"> Bobina acabada</label>
+    <label>Notas</label><textarea name="notas">${esc(f.notas || '')}</textarea>`,
+    o => {
+      const nf = Object.assign({}, f, o, { id: id || nuevoId(), peso: +o.peso || 0, precio: +o.precio || 0, usadoAntes: +o.usadoAntes || 0, ranura: +o.ranura || 0, acabado: !!o.acabado });
+      guardar('filamentos', nf);
+    }, id && (() => borrar('filamentos', id)));
+}
+
+function editarImp(id) {
+  const p = id ? D.impresiones[id] : { fecha: hoyISO(), ok: 'bien' };
+  const fs = lista('filamentos').filter(f => !f.acabado || f.id === p.filId);
+  hoja(`<h3>${id ? 'Impresión' : 'Nueva impresión'}</h3>
+    ${campo('nombre', 'Qué imprimiste', p.nombre, 'text', 'placeholder="Soporte del móvil…" required')}
+    <div class="dos">${campo('fecha', 'Fecha', p.fecha, 'date')}<div><label>Resultado</label><select name="ok"><option value="bien">Bien ✅</option><option value="mal" ${p.ok === 'mal' ? 'selected' : ''}>Falló ❌</option></select></div></div>
+    <label>Filamento</label><select name="filId"><option value="">—</option>${fs.map(f => `<option value="${f.id}" ${f.id === p.filId ? 'selected' : ''}>${esc(f.material + ' · ' + (f.color || 'sin color') + (f.ranura ? ' (ranura ' + f.ranura + ')' : ''))}</option>`).join('')}</select>
+    <div class="dos">${campo('gramos', 'Gramos', p.gramos, 'number', 'step="0.1" inputmode="decimal"')}${campo('horas', 'Horas', p.horas, 'number', 'step="0.1" inputmode="decimal"')}</div>
+    <label>Notas</label><textarea name="notas" placeholder="Ajustes, qué falló…">${esc(p.notas || '')}</textarea>`,
+    o => guardar('impresiones', Object.assign({}, p, o, { id: id || nuevoId(), gramos: +o.gramos || 0, horas: +o.horas || 0 })),
+    id && (() => borrar('impresiones', id)));
+}
+
+function editarTarea(id) {
+  const t = id ? D.mantenimiento[id] : { orden: 99 };
+  hoja(`<h3>${id ? 'Cuidado' : 'Nuevo cuidado'}</h3>
+    ${campo('tarea', 'Tarea', t.tarea, 'text', 'required')}
+    <div class="dos">${campo('cadaHoras', 'Cada (horas de impresión)', t.cadaHoras, 'number', 'inputmode="numeric"')}${campo('cadaDias', 'Cada (días)', t.cadaDias, 'number', 'inputmode="numeric"')}</div>
+    ${campo('hecho', 'Última vez', t.hecho, 'date')}
+    <label>Notas</label><textarea name="notas">${esc(t.notas || '')}</textarea>`,
+    o => guardar('mantenimiento', Object.assign({}, t, o, { id: id || nuevoId(), cadaHoras: +o.cadaHoras || 0, cadaDias: +o.cadaDias || 0 })),
+    id && (() => borrar('mantenimiento', id)));
+}
+function hecha(id) {
+  const t = Object.assign({}, D.mantenimiento[id], { hecho: hoyISO(), horasHecho: Math.round(horasTotales() * 10) / 10 });
+  guardar('mantenimiento', t); toast('✓ Apuntado');
+}
+function copiar(t) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copiado: ' + t), () => prompt('Cópialo:', t)); }
+function ir(t) { document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === t)); scrollTo(0, 0); try { localStorage.setItem('imp3d_tab', t); } catch (e) {} }
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => ir(b.dataset.t));
+try { const t = localStorage.getItem('imp3d_tab'); if (t && document.getElementById(t)) ir(t); } catch (e) {}
+
+// ══ NUBE (Firebase) ══ igual que el calendario: familias/<id>/appdata/impresora-3d.
+// Cada cambio toca solo su elemento (filamentos.<id>…), con set+merge; borrar con FieldValue.delete().
+const FAM_LS = 'familiadiaz_fam';
+let FAM = null;
+try { FAM = localStorage.getItem(FAM_LS); } catch (e) {}
+const famDoc = (id, doc) => 'familias/' + id + '/appdata/' + doc;
+let db = null;
+try {
+  firebase.initializeApp({
+    apiKey: "AIzaSyCi0cdF5VqJjcsHibnLg6kvPGVN-f2b_DY",
+    authDomain: "familia-diaz-gonzalez.firebaseapp.com",
+    projectId: "familia-diaz-gonzalez",
+    storageBucket: "familia-diaz-gonzalez.firebasestorage.app",
+    messagingSenderId: "627582265304",
+    appId: "1:627582265304:web:3b5fae7e4b7919619734ad"
+  });
+  db = firebase.firestore();
+  db.enablePersistence({ synchronizeTabs: true }).catch(() => {});
+} catch (e) { console.warn('Firebase no disponible:', e); }
+const docRef = () => db.doc(famDoc(FAM, 'impresora-3d'));
+const nubeError = err => { console.warn(err); toast('No se pudo guardar en la nube: ' + (err && err.message || err)); };
+
+function guardar(k, obj) {
+  D[k] = Object.assign({}, D[k], { [obj.id]: obj }); guardarCopia(); pintar();
+  if (db && FAM) docRef().set({ [k]: { [obj.id]: obj } }, { merge: true }).catch(nubeError);
+}
+function borrar(k, id) {
+  const c = Object.assign({}, D[k]); delete c[id]; D[k] = c; guardarCopia(); pintar();
+  if (db && FAM) docRef().update({ [k + '.' + id]: firebase.firestore.FieldValue.delete() }).catch(nubeError);
+}
+function guardarMaquina(o) {
+  D.maquina = Object.assign({}, D.maquina, o); guardarCopia(); pintar();
+  if (db && FAM) docRef().set({ maquina: o }, { merge: true }).catch(nubeError);
+}
+
+// Clave familiar: la misma que en el calendario y las finanzas. Este móvil solo guarda el <id>.
+async function famDerivar(clave) {
+  const t = clave.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ');
+  const enc = new TextEncoder();
+  const k = await crypto.subtle.importKey('raw', enc.encode(t), 'PBKDF2', false, ['deriveBits']);
+  const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode('familia-diaz-gonzalez'), iterations: 210000 }, k, 256);
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+// La clave es buena si con ella existe el calendario de la familia (siempre existe)
+const comprobar = id => db.doc(famDoc(id, 'calendario-eventos')).get({ source: 'server' }).then(d => d.exists);
+function famPedir() {
+  return new Promise(resolve => {
+    const v = document.createElement('div'); v.className = 'velo'; v.style.alignItems = 'center';
+    v.innerHTML = `<form class="hoja" style="border-radius:16px;max-width:360px;margin:16px">
+      <h3>🔒 Clave familiar</h3><p class="muted" style="margin:0">Escríbela una sola vez en este móvil. Es la misma del calendario.</p>
+      <input type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Clave familiar" style="margin-top:12px">
+      <div class="muted" data-e style="min-height:20px;margin:6px 0"></div><button class="btn ancho">Entrar</button></form>`;
+    document.body.appendChild(v);
+    const f = v.querySelector('form'), inp = f.querySelector('input'), err = f.querySelector('[data-e]'), btn = f.querySelector('button');
+    f.onsubmit = async e => {
+      e.preventDefault(); if (!inp.value.trim()) return;
+      btn.disabled = true; err.style.color = ''; err.textContent = 'Comprobando…';
+      try {
+        const id = await famDerivar(inp.value);
+        if (await comprobar(id)) { try { localStorage.setItem(FAM_LS, id); } catch (e2) {} FAM = id; v.remove(); resolve(id); return; }
+        err.style.color = 'var(--bad)'; err.textContent = 'Clave incorrecta';
+      } catch (e3) { err.style.color = 'var(--bad)'; err.textContent = 'Sin conexión. Prueba otra vez.'; }
+      btn.disabled = false;
+    };
+    setTimeout(() => inp.focus(), 50);
+  });
+}
+function famListo() {
+  if (!db) return Promise.resolve(FAM);
+  if (!FAM) return famPedir();
+  return comprobar(FAM).then(ok => { if (ok) return FAM; try { localStorage.removeItem(FAM_LS); } catch (e) {} FAM = null; return famPedir(); }, () => FAM);
+}
+function cambiarClave() { if (confirm('¿Olvidar la clave en este móvil y escribirla otra vez?')) { try { localStorage.removeItem(FAM_LS); } catch (e) {} location.reload(); } }
+
+function escuchar() {
+  if (!db || !FAM) { $('#estado').textContent = 'sin nube'; return; }
+  docRef().onSnapshot(s => {
+    const d = s.data() || {};
+    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {} };
+    guardarCopia(); pintar();
+    $('#estado').textContent = s.metadata.fromCache ? 'sin conexión' : 'en la nube ✓';
+  }, err => { $('#estado').textContent = 'error de nube'; console.warn(err); });
+}
+
+pintar();
+famListo().then(escuchar);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
