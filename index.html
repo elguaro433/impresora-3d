@@ -40,7 +40,7 @@
   header .pad { max-width: 760px; margin: 0 auto; padding-block: 14px 12px; }
   header h1 { margin: 0; font-size: 21px; line-height: 1.2; }
   header .sub { margin: 3px 0 0; font-size: 13px; opacity: .85; }
-  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 12px; }
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 12px; }
   nav button { background: rgba(255,255,255,.12); border: 0; color: var(--on-head); padding: 9px 2px; border-radius: 10px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; min-height: 44px; }
   nav button.on { background: #fff; color: var(--head); }
   main { max-width: 760px; margin: 0 auto; padding-block: 14px 60px; }
@@ -95,6 +95,20 @@
   .acciones .btn { flex: 1; }
   .toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: #1b2230; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 14px; z-index: 99; max-width: 90vw; }
   .estado { font-size: 12px; opacity: .8; }
+  .preg { margin: 10px 0 4px; font-weight: 600; font-size: 15px; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+  .seg button { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 10px; font: inherit; font-size: 14px; padding: 8px 6px; min-height: 40px; cursor: pointer; }
+  .seg button.on { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; }
+  .resultado { background: var(--brand-soft); border-radius: 12px; padding: 12px 14px; margin-top: 12px; }
+  .resultado b.grande { display: block; font-size: 20px; color: var(--brand); }
+  .fil { border-left: 5px solid var(--brand); }
+  .fil h3 { margin: 0 0 2px; font-size: 16px; }
+  .fil p { margin: 3px 0; font-size: 14px; }
+  .fil .ojo { color: var(--acc); }
+  .estrellas { font-size: 13px; color: var(--muted); }
+  details.card summary { cursor: pointer; font-weight: 600; list-style: none; }
+  details.card summary::after { content: ' ▾'; color: var(--muted); }
+  details.card[open] summary::after { content: ' ▴'; }
 </style>
 </head>
 <body>
@@ -106,6 +120,8 @@
       <button data-t="maquina" class="on">🖨️ Máquina</button>
       <button data-t="filamentos">🧵 Filamentos</button>
       <button data-t="impresiones">📦 Impresiones</button>
+      <button data-t="disenos">💡 Diseños</button>
+      <button data-t="guia">📚 Guía</button>
       <button data-t="mante">🔧 Cuidados</button>
     </nav>
   </div>
@@ -114,6 +130,8 @@
   <section id="maquina" class="on"></section>
   <section id="filamentos"></section>
   <section id="impresiones"></section>
+  <section id="disenos"></section>
+  <section id="guia"></section>
   <section id="mante"></section>
 </main>
 
@@ -172,8 +190,8 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.0';
-let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {} };
+const APP_VERSION = '1.1';
+let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
 
@@ -209,7 +227,7 @@ function estadoTarea(t) {
 
 // ══ PINTAR ══
 function pintar() {
-  pintarMaquina(); pintarFilamentos(); pintarImpresiones(); pintarMante();
+  pintarMaquina(); pintarFilamentos(); pintarImpresiones(); pintarMante(); pintarDisenos(); pintarGuia();
 }
 
 function pintarMaquina() {
@@ -333,6 +351,162 @@ function pintarMante() {
     <p class="muted">Los intervalos son orientativos: ajústalos a lo que diga el manual de la Kobra S1 Max.</p>`;
 }
 
+// ══ GUÍA ══
+// Guía general de filamentos (para la Kobra S1 Max: cerrada, cámara a 65 °C, boquilla endurecida a 350 °C).
+// Las temperaturas de uso son aproximadas: cada marca da las suyas en la bobina.
+const GUIA_FIL = [
+  { m: 'PLA', col: '#4caf7a', facil: 5, para: 'Figuras, juguetes, decoración, organizadores, prototipos.', aguanta: 'Hasta ~55 °C', ojo: 'Al sol o en el coche se deforma.' },
+  { m: 'PLA Silk / Mate', col: '#c08adf', facil: 5, para: 'Decoración bonita: brillo de seda o acabado mate.', aguanta: 'Hasta ~55 °C', ojo: 'Más débil que el PLA normal.' },
+  { m: 'PETG', col: '#5aa0e6', facil: 4, para: 'Piezas útiles: soportes, ganchos, cosas del baño y la cocina, piezas que se mojan.', aguanta: 'Hasta ~70 °C', ojo: 'Coge humedad: sécalo en el ACE 2 Pro. Hace algún hilillo.' },
+  { m: 'ASA', col: '#e0701f', facil: 3, para: 'Coche y exterior: piezas para la Ford, jardín, cosas al sol.', aguanta: 'Hasta ~95 °C y rayos UV', ojo: 'Huele al imprimir: ventila (tiene filtro de carbón). Usa la cámara caliente.' },
+  { m: 'ABS', col: '#d9534f', facil: 3, para: 'Piezas resistentes al calor dentro de casa o del coche.', aguanta: 'Hasta ~95 °C', ojo: 'Al sol amarillea: para fuera, mejor ASA. Huele.' },
+  { m: 'TPU 95A (flexible)', col: '#f3c13a', facil: 3, para: 'Fundas de móvil, gomas, juntas, patas antideslizantes.', aguanta: 'Se dobla sin romperse', ojo: 'NO va por el ACE 2 Pro: ponlo en el soporte de atrás. Imprime despacio.' },
+  { m: 'PLA-CF / PETG-CF', col: '#555d68', facil: 4, para: 'Piezas rígidas con acabado mate de fibra de carbono.', aguanta: 'Como su base (PLA o PETG)', ojo: 'Gasta la boquilla: la tuya es de acero endurecido, vale.' },
+  { m: 'PA (nailon) / PC', col: '#8fa3ba', facil: 2, para: 'Piezas muy fuertes: engranajes, bisagras, herramientas.', aguanta: 'Mucho calor y golpes', ojo: 'Para más adelante: hay que secarlos bien antes.' },
+  { m: 'PVA', col: '#9ad1d4', facil: 2, para: 'Soportes que se disuelven en agua, para piezas complicadas.', aguanta: '—', ojo: 'Se estropea con la humedad: guárdalo cerrado.' },
+];
+// Asistente «¿Qué filamento uso?»
+const PREGUNTAS = [
+  ['donde', '¿Dónde va a estar?', [['casa', 'En casa'], ['sol', 'Al sol / en el coche'], ['agua', 'Con agua o humedad']]],
+  ['dobla', '¿Tiene que doblarse?', [['no', 'No'], ['si', 'Sí, flexible']]],
+  ['fuerza', '¿Va a aguantar fuerza o golpes?', [['poco', 'Poco'], ['mucho', 'Mucho']]],
+  ['bonita', '¿Lo importante es que quede bonita?', [['no', 'No'], ['si', 'Sí, decorativa']]],
+];
+let RESP = { donde: 'casa', dobla: 'no', fuerza: 'poco', bonita: 'no' };
+function recomendar(r) {
+  if (r.dobla === 'si') return ['TPU 95A (flexible)', 'Es el único que se dobla. Ponlo en el soporte de atrás, no en el ACE 2 Pro.'];
+  if (r.donde === 'sol') return ['ASA', 'Aguanta el sol y el calor del coche (~95 °C). El PLA ahí se deforma.' + (r.fuerza === 'mucho' ? ' Para aún más fuerza, rellena más (40–50 %) y pon más paredes.' : '')];
+  if (r.donde === 'agua') return ['PETG', 'No le afecta el agua y es más fuerte que el PLA.'];
+  if (r.fuerza === 'mucho') return ['PETG', 'Es más duro y menos quebradizo que el PLA. Para algo rígido, PETG-CF. Muy exigente: nailon (más adelante).'];
+  if (r.bonita === 'si') return ['PLA Silk / Mate', 'El más vistoso. Con el ACE 2 Pro puedes usar hasta 4 colores.'];
+  return ['PLA', 'El más fácil y barato. Es el que te viene con la impresora.'];
+}
+function responder(k, v) { RESP[k] = v; pintarGuia(); }
+
+// Herramientas y accesorios recomendados (lo que ya trae la caja no está)
+const HERRAMIENTAS = [
+  ['alicates', 'Alicates de corte al ras', 'Para quitar soportes y cortar filamento.', 1],
+  ['rascador', 'Rascador de plástico y cuchilla de desbarbar', 'Despegar piezas y quitar rebabas.', 1],
+  ['ipa', 'Alcohol isopropílico 99 % y paños sin pelusa', 'El manual lo pide para la cámara. También para la placa.', 1],
+  ['guantes', 'Guantes resistentes al calor', 'El manual los pide para tocar la boquilla.', 1],
+  ['bascula', 'Báscula de cocina', 'Para pesar bobinas y saber cuánto queda.', 1],
+  ['caja', 'Caja hermética con bolsitas de sílice', 'Para guardar las bobinas que no estén en el ACE.', 1],
+  ['calibre', 'Pie de rey digital', 'Medir antes de diseñar piezas para casa o el coche.', 2],
+  ['aire', 'Aire comprimido en spray', 'Limpiar ventiladores (lo dice el manual).', 2],
+  ['lijas', 'Lijas finas y limas de aguja', 'Para el acabado.', 2],
+  ['placa', 'Segunda placa PEI (de la S1 Max, 350 mm)', 'Una lisa y otra texturizada, o de repuesto.', 3],
+  ['boquillas', 'Boquillas de 0,4 mm de repuesto (oficiales)', 'Por si se atasca o se gasta una.', 3],
+  ['carbon', 'Recambio de carbón activado', 'Para cuando toque cambiarlo.', 3],
+  ['petg', 'Bobinas de PETG', 'Para piezas útiles. Mejor con carrete de plástico.', 2],
+  ['asa', 'Bobina de ASA', 'Si vas a hacer cosas para el coche o el exterior.', 2],
+];
+const PRIO = { 1: 'Ya', 2: 'Pronto', 3: 'Más adelante' };
+
+// Programas: dónde bajar modelos, cómo diseñar y cómo pasar de foto a 3D
+const PROGRAMAS = [
+  ['Para imprimir', [
+    ['Anycubic Slicer Next', 'El oficial: prepara la pieza y la manda a la impresora (PC).', 'https://wiki.anycubic.com/en/software-and-app'],
+    ['App Anycubic', 'Ver la impresión desde el móvil con la cámara.', 'https://wiki.anycubic.com/en/software-and-app'],
+  ]],
+  ['Bajar modelos gratis', [
+    ['Makeronline', 'La biblioteca de Anycubic, unida a su app y su slicer.', 'https://www.makeronline.com/'],
+    ['Printables', 'Muchos modelos útiles y bien probados.', 'https://www.printables.com/'],
+    ['MakerWorld', 'Enorme, muchos modelos multicolor.', 'https://makerworld.com/'],
+    ['Thingiverse', 'La biblioteca más antigua.', 'https://www.thingiverse.com/'],
+  ]],
+  ['Diseñar tus piezas', [
+    ['Tinkercad', 'Gratis y muy fácil: se diseña juntando formas. Funciona en el navegador y en el iPad. Para empezar.', 'https://www.tinkercad.com/'],
+    ['Onshape (gratis)', 'Piezas con medidas exactas (para casa o el coche). En el navegador.', 'https://www.onshape.com/'],
+    ['Fusion (uso personal)', 'El más completo, gratis para uso personal. Para cuando sepas más.', 'https://www.autodesk.com/products/fusion-360/personal'],
+  ]],
+  ['De una foto a 3D (con IA)', [
+    ['Makeronline: IA de imagen a 3D', 'Anycubic añadió una herramienta de foto o texto a 3D (hecha con Tripo). Mira si sigue disponible en tu cuenta.', 'https://www.makeronline.com/'],
+    ['Tripo AI', 'Sube una foto y te da un modelo 3D. Tiene plan gratis con límites.', 'https://www.tripo3d.ai/'],
+    ['Meshy', 'Parecido a Tripo. Plan gratis con límites.', 'https://www.meshy.ai/'],
+  ]],
+  ['Escanear con el iPhone', [
+    ['Scaniverse', 'Escanear objetos con el móvil. Funciona mejor en iPhone Pro (con LiDAR).', 'https://apps.apple.com/app/id1541433223'],
+  ]],
+];
+
+function pintarGuia() {
+  const [rec, por] = recomendar(RESP), g = GUIA_FIL.find(x => x.m === rec);
+  const c = D.compras || {};
+  const extras = Object.values(c).filter(x => x.texto);
+  const filaCompra = (id, t, d, hecho, propio) => `
+    <label class="fila" style="justify-content:flex-start;align-items:flex-start;cursor:pointer">
+      <input type="checkbox" ${hecho ? 'checked' : ''} onchange="tengo('${id}', this.checked)" style="width:22px;height:22px;flex:none;margin:2px 0 0">
+      <div style="flex:1;${hecho ? 'opacity:.55;text-decoration:line-through' : ''}"><b style="text-align:left">${esc(t)}</b>${d ? `<br><span style="font-size:13px">${esc(d)}</span>` : ''}</div>
+      ${propio ? `<button type="button" class="btn rojo peq" onclick="event.preventDefault();borrar('compras','${id}')">✕</button>` : ''}
+    </label>`;
+  const faltan = HERRAMIENTAS.filter(([id]) => !(c[id] && c[id].hecho)).length + extras.filter(x => !x.hecho).length;
+  $('#guia').innerHTML = `
+    <h2>¿Qué filamento uso?</h2>
+    <div class="card">
+      ${PREGUNTAS.map(([k, p, ops]) => `<div class="preg">${p}</div><div class="seg">${ops.map(([v, t]) => `<button class="${RESP[k] === v ? 'on' : ''}" onclick="responder('${k}','${v}')">${t}</button>`).join('')}</div>`).join('')}
+      <div class="resultado"><span class="muted">Te recomiendo</span><b class="grande">${rec}</b>${por}${g ? `<p class="muted" style="margin:6px 0 0">${g.ojo}</p>` : ''}</div>
+    </div>
+    <h2>Los filamentos, uno a uno</h2>
+    ${GUIA_FIL.map(f => `<div class="card fil" style="border-left-color:${f.col}">
+      <h3>${f.m} <span class="estrellas">${'●'.repeat(f.facil)}${'○'.repeat(5 - f.facil)} facilidad</span></h3>
+      <p><b>Para:</b> ${f.para}</p><p><b>Aguanta:</b> ${f.aguanta}</p><p class="ojo">⚠️ ${f.ojo}</p></div>`).join('')}
+    <p class="muted">Temperaturas de uso aproximadas. Las de impresión vienen en la etiqueta de cada bobina, y el ACE 2 Pro las lee solo en las de Anycubic. Anycubic pide no usar bobinas de cartón en el ACE 2 Pro.</p>
+    <div class="top"><h2>Herramientas para tenerla fina</h2><span class="badge ${faltan ? 'ojo' : 'bien'}">${faltan ? 'faltan ' + faltan : 'todo listo'}</span></div>
+    ${[1, 2, 3].map(p => `<div class="card"><b>${PRIO[p]}</b>${HERRAMIENTAS.filter(h => h[3] === p).map(([id, t, d]) => filaCompra(id, t, d, c[id] && c[id].hecho)).join('')}</div>`).join('')}
+    ${extras.length ? `<div class="card"><b>Mis cosas</b>${extras.map(x => filaCompra(x.id, x.texto, x.nota, x.hecho, true)).join('')}</div>` : ''}
+    <button class="btn sec ancho" onclick="nuevaCompra()">＋ Añadir algo a la lista</button>
+    <p class="muted">La caja ya trae: grasa, limpiador de boquilla, boquilla de 0,6 mm, carbón activado y las llaves.</p>
+    <h2>Programas que puedes usar</h2>
+    ${PROGRAMAS.map(([grupo, ps]) => `<div class="card"><b>${grupo}</b>${ps.map(([n, d, u]) => `<div class="fila" style="display:block"><a href="${u}" target="_blank" rel="noopener"><b>${n}</b></a><br><span style="font-size:13px">${d}</span></div>`).join('')}</div>`).join('')}
+    <p class="muted">Lo que sale de una foto con IA casi siempre hay que retocarlo antes de imprimir. Para piezas con medidas exactas, mejor diseñarlas en Tinkercad u Onshape.</p>`;
+}
+function tengo(id, si) { guardar('compras', Object.assign({}, (D.compras || {})[id], { id, hecho: si })); }
+function nuevaCompra() {
+  hoja(`<h3>Añadir a la lista</h3>${campo('texto', 'Qué', '', 'text', 'required')}${campo('nota', 'Nota (dónde, precio…)', '')}`,
+    o => guardar('compras', { id: nuevoId(), texto: o.texto, nota: o.nota, hecho: false }));
+}
+
+// ══ DISEÑOS ══ modelos que quieres imprimir o que ya imprimiste
+const FUENTES = ['Makeronline', 'Printables', 'MakerWorld', 'Thingiverse', 'Tinkercad (mío)', 'IA desde foto', 'Otro'];
+function pintarDisenos() {
+  const ds = lista('disenos').sort((a, b) => (a.estado === 'impreso' ? 1 : 0) - (b.estado === 'impreso' ? 1 : 0) || (b.alta || '').localeCompare(a.alta || ''));
+  const pend = ds.filter(d => d.estado !== 'impreso').length;
+  $('#disenos').innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><span>Por imprimir</span><strong>${pend}</strong></div>
+      <div class="kpi"><span>Ya impresos</span><strong>${ds.length - pend}</strong></div>
+    </div>
+    <div class="top"><h2>Mis diseños</h2><button class="btn peq" onclick="editarDiseno()">＋ Guardar</button></div>
+    ${ds.length ? ds.map(d => `<div class="card">
+      <div class="item" onclick="editarDiseno('${d.id}')"><div class="txt">
+        <h3>${esc(d.nombre)} <span class="badge ${d.estado === 'impreso' ? 'bien' : 'ojo'}">${d.estado === 'impreso' ? 'impreso' : 'por imprimir'}</span></h3>
+        <p>${esc(d.fuente || '')}${d.filamento ? ' · ' + esc(d.filamento) : ''}</p>
+        ${d.notas ? `<p>${esc(d.notas)}</p>` : ''}
+      </div></div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        ${d.enlace ? `<a class="btn sec peq" href="${esc(d.enlace)}" target="_blank" rel="noopener">🔗 Abrir</a>` : ''}
+        ${d.estado !== 'impreso' ? `<button class="btn sec peq" onclick="imprimirDiseno('${d.id}')">🖨️ Ya lo imprimí</button>` : ''}
+      </div></div>`).join('') : '<div class="vacio">Guarda aquí los modelos que te gusten (copia el enlace desde Makeronline, Printables…) o tus propios diseños.</div>'}
+    <p class="muted">Para buscar modelos o hacerlos desde una foto, mira «Programas» en la pestaña 📚 Guía.</p>`;
+}
+function editarDiseno(id) {
+  const d = id ? D.disenos[id] : { estado: 'quiero', alta: hoyISO() };
+  hoja(`<h3>${id ? 'Diseño' : 'Guardar diseño'}</h3>
+    ${campo('nombre', 'Nombre', d.nombre, 'text', 'required placeholder="Soporte de casco…"')}
+    ${campo('enlace', 'Enlace', d.enlace, 'url', 'placeholder="https://…"')}
+    <div class="dos"><div><label>De dónde</label><select name="fuente">${FUENTES.map(x => `<option ${x === d.fuente ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
+    <div><label>Filamento</label><select name="filamento"><option value="">—</option>${GUIA_FIL.map(f => `<option ${f.m === d.filamento ? 'selected' : ''}>${f.m}</option>`).join('')}</select></div></div>
+    <label>Estado</label><select name="estado"><option value="quiero">Por imprimir</option><option value="impreso" ${d.estado === 'impreso' ? 'selected' : ''}>Ya impreso</option></select>
+    <label>Notas</label><textarea name="notas" placeholder="Medidas, colores, ajustes…">${esc(d.notas || '')}</textarea>`,
+    o => guardar('disenos', Object.assign({}, d, o, { id: id || nuevoId() })),
+    id && (() => borrar('disenos', id)));
+}
+function imprimirDiseno(id) {
+  const d = D.disenos[id];
+  guardar('disenos', Object.assign({}, d, { estado: 'impreso' }));
+  ir('impresiones'); editarImp(null, d.nombre);
+}
+
 // ══ FORMULARIOS ══
 function hoja(html, alGuardar, alBorrar) {
   const v = document.createElement('div'); v.className = 'velo';
@@ -377,8 +551,8 @@ function editarFil(id) {
     }, id && (() => borrar('filamentos', id)));
 }
 
-function editarImp(id) {
-  const p = id ? D.impresiones[id] : { fecha: hoyISO(), ok: 'bien' };
+function editarImp(id, nombre) {
+  const p = id ? D.impresiones[id] : { fecha: hoyISO(), ok: 'bien', nombre };
   const fs = lista('filamentos').filter(f => !f.acabado || f.id === p.filId);
   hoja(`<h3>${id ? 'Impresión' : 'Nueva impresión'}</h3>
     ${campo('nombre', 'Qué imprimiste', p.nombre, 'text', 'placeholder="Soporte del móvil…" required')}
@@ -487,7 +661,7 @@ function escuchar() {
   if (!db || !FAM) { $('#estado').textContent = 'sin nube'; return; }
   docRef().onSnapshot(s => {
     const d = s.data() || {};
-    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {} };
+    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {} };
     guardarCopia(); pintar();
     $('#estado').textContent = s.metadata.fromCache ? 'sin conexión' : 'en la nube ✓';
   }, err => { $('#estado').textContent = 'error de nube'; console.warn(err); });
