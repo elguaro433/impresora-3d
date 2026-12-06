@@ -121,11 +121,11 @@ MODELO_FIL = {'PLA': 'PLA 1,75 mm (Anycubic PLA o High Speed PLA)',
               'ASA': 'ASA 1,75 mm'}
 def filamento(nombre, tema, colores):
     t = (nombre + ' ' + tema).lower()
-    if re.search(r'tpu|flexible|gasket|tyre|tire|bumper|phone case|watch strap', t): return 'TPU', 'Flexible (TPU): se dobla sin romperse.'
+    if re.search(r'\btpu\b|flexible|gasket|\btyre|\btire|bumper|phone case|watch strap', t): return 'TPU', 'Flexible (TPU): se dobla sin romperse.'
     # PETG: coche, exteriores y piezas que aguantan fuerza o calor. Lo demás (figuras, decoración, cajas…) PLA.
-    if re.search(r'coche|repuestos|jard[ií]n|car|dashboard|cup holder|vent|outdoor|garden|planter|flower ?pot|hose|bird ?feeder|bike|bicycle|gopro', t):
+    if re.search(r'coche|repuestos|jard[ií]n|\bcar\b|dashboard|cup holder|\bvent\b|outdoor|garden|planter|flower ?pot|hose|bird ?feeder|\bbike|bicycle|gopro', t):
         return 'PETG', 'PETG: aguanta agua, sol y calor. Si va al sol todo el día (o en el coche en verano), mejor ASA.'
-    if re.search(r'clamp|bracket|hinge|wrench|carabiner|vise|herramientas|spool holder|tool holder', t):
+    if re.search(r'clamp|bracket|hinge|wrench|carabiner|\bvise|herramientas|spool holder|tool holder', t):
         return 'PETG', 'PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.'
     if 'Varios' in (colores or ''): return 'PLA', 'PLA de varios colores con el ACE.'
     return 'PLA', 'PLA: el fácil de siempre, para casi todo.'
@@ -164,8 +164,9 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         if m:
             mayor = m if not mayor else [max(x, y) for x, y in zip(mayor, m)]
         g = gramos_de(med)
-        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m, 'g': g,
-                     'min': minutos(g, m)})
+        muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
+        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
+                     'g': None if muestra else g, 'min': None if muestra else minutos(g, m), 'muestra': muestra})
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
     piezas = [x['mm'] for x in arch if x['mm']]
     cabe = all(all(a <= b for a, b in zip(sorted(p), sorted(MAQUINA))) for p in piezas) if piezas else None
@@ -174,14 +175,19 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     total_min = (sum(x['min'] or 0 for x in arch) + PREPARAR_MIN) if any(x['min'] for x in arch) else None
     # Con muchos archivos suelen ser versiones distintas de lo mismo: mejor contar la pieza más grande
     mayor_min = (max(x['min'] or 0 for x in arch) + PREPARAR_MIN) if total_min else None
-    gramos_vista = gramos if len(arch) <= 4 else max(x['g'] or 0 for x in arch)
+    reales = [x for x in arch if not x['muestra']]
+    ver_todo = len(reales) <= 4
+    gramos_vista = gramos if ver_todo else max(x['g'] or 0 for x in arch)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
             'minutos': total_min, 'minutosPieza': mayor_min,
-            'verTodo': len(arch) <= 4, 'gramosVista': gramos_vista or None}
+            'verTodo': ver_todo, 'gramosVista': gramos_vista or None}
+
+# Archivos que son el modelo ya montado (para ver cómo queda), no piezas para imprimir
+MUESTRA = re.compile(r'assembly|not ?for ?print|montad|\bbuilt\b|with cans|preview|display|render|complete model|full model|\bdemo\b', re.I)
 
 # Gramos con el perfil normal de Slicer Next: cáscara (paredes + techo/suelo ≈ 0,9 mm) + 15 % de relleno
 # por dentro. PLA ≈ 1,24 g/cm³.

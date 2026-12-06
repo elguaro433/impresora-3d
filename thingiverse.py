@@ -36,6 +36,65 @@ TEMAS = {
     'Para la impresora 3D': ['spool holder', 'filament', 'calibration', '3d printer upgrade', 'nozzle'],
 }
 
+# ── A qué tema va cada modelo: por su categoría de Thingiverse, sus etiquetas y su nombre ──
+# (la búsqueda de Thingiverse devuelve de todo: no basta con la palabra buscada)
+import re
+CAT_TEMA = {
+    'Animales': ['animals', 'creatures'], 'Mascotas': ['pets'],
+    'Juegos de mesa': ['chess', 'dice', 'games'],
+    'Niños y aprender': ['puzzles', 'biology', 'engineering', 'math', 'physics & astronomy', 'chemistry', 'learning', 'math art'],
+    'Juguetes y figuras': ['construction toys', 'mechanical toys', 'playsets', 'toy & game accessories', 'toys & games', 'toys and games'],
+    'Maquetas y miniaturas': ['model robots', 'people', 'vehicles', 'buildings & structures', 'model furniture', 'food & drink', 'models', 'miniatures'],
+    'Cosplay y máscaras': ['props', 'costume'], 'Coche y taller': ['automotive'],
+    'Bici, deporte y aventura': ['sport & outdoors', 'sports & outdoors'], 'Jardín y exteriores': ['outdoor & garden'],
+    'Decoración': ['decor', 'sculptures', 'scans & replicas', 'signs & logos', '2d art', 'art', 'interactive art', 'art tools'],
+    'Regalos y llaveros': ['keychains', 'coins & badges'],
+    'Joyas y moda': ['jewelry', 'rings', 'bracelets', 'earrings', 'accessories', 'glasses', 'fashion', 'wearables'],
+    'Oficina y escritorio': ['office organization', 'office'],
+    'Móvil y gadgets': ['mobile phone', 'tablet', 'camera', 'computer', 'audio', 'video games', 'gadgets'],
+    'Electrónica': ['electronics'], 'Música': ['music'],
+    'Herramientas': ['hand tools', 'machine tools', 'tool holders & boxes', 'tools', 'parts', 'diy'],
+    'Para la impresora 3D': ['3d printer accessories', '3d printer extruders', '3d printer parts', '3d printers', '3d printing tests'],
+    'Casa y cocina': ['kitchen & dining', 'bathroom', 'containers', 'household supplies', 'household', 'organization'],
+}
+PRACTICOS = {'Casa y cocina', 'Oficina y escritorio', 'Herramientas', 'Electrónica', 'Móvil y gadgets', 'Jardín y exteriores',
+             'Para la impresora 3D', 'Coche y taller', 'Mascotas'}
+PALABRAS = [  # (tema, expresión, dónde mira: 'n' solo el nombre, 'ne' nombre y etiquetas). La primera que encaja manda.
+    ('Navidad y fiestas', r'christmas|xmas|halloween|easter|\badvent calendar|\bsanta\b|pumpkin|christmas ornament', 'n'),
+    ('Lámparas y luz', r'\blamps?\b|lampshade|lamp shade|lithophane|night ?light|\blantern', 'ne'),
+    ('Jardín y exteriores', r'planter|flower ?pot|\bgarden|bird ?feeder|\bhose\b|watering', 'n'),
+    ('Para la impresora 3D', r'calibrat|torture|printer test|benchy|spool|filament|nozzle|extruder|bed level', 'n'),
+    ('Repuestos de coche', r'\bcar\b.*\b(clip|knob|trim|replacement|part|cover|cap)\b', 'n'),
+    ('Coche y taller', r'\bcar (phone|holder|mount|accessor)|automotive|garage|workshop', 'n'),
+    ('Electrónica', r'arduino|raspberry|\bpcb\b|electronics|enclosure|resistor', 'ne'),
+    ('Mascotas', r'\bpets?\b|cat toy|dog toy|leash|pet feeder|litter', 'n'),
+    ('Música', r'guitar|ukulele|ocarina|whistle|flute|instrument|\bmusic', 'n'),
+    ('Juegos de mesa', r'chess|board ?game|\bdice\b|card game|game insert|meeple|dice tower', 'n'),
+    ('Joyas y moda', r'\bring\b|bracelet|earring|pendant|necklace|jewel|hair clip', 'n'),
+    ('Regalos y llaveros', r'keychain|key chain|key ring|gift card|bookmark|name ?plate|business card|\bcoin\b', 'n'),
+    ('Cosplay y máscaras', r'\bmask\b|helmet|cosplay|\bsword|armou?r|costume|iron ?man', 'n'),
+    ('Animales', r'\b(cats?|kitten|dogs?|puppy|dragons?|dinosaurs?|dino|t-?rex|raptor|velociraptor|turtles?|fox|bears?|octopus|lizard|sharks?|birds?|fish|elephant|owl|pangolins?|frog|snake|whale|dolphin|horse|unicorn|rabbit|bunny|lion|tiger|panda|penguin|axolotl|crab|butterfly|deer|wolf|squid|seal|cow|pig|chicken|duck|monkey|spider|hippo|giraffe|koala|sloth|hedgehog|animals?)\b', 'ne'),
+]
+def tema_de(nombre, categorias, etiquetas, por_defecto='Otros'):
+    cats = [c.lower() for c in categorias]
+    por_cat = next((t for t, l in CAT_TEMA.items() if any(c in l for c in cats)), None)
+    solo_nombre = nombre.lower(); con_etiquetas = ' '.join([nombre] + list(etiquetas)).lower()
+    reglas = PALABRAS[:3] if por_cat in PRACTICOS else PALABRAS
+    for t, r, donde in reglas:
+        if donde == 'ne' and t == 'Animales' and por_cat in ('Juegos de mesa', 'Maquetas y miniaturas'): donde = 'n'
+        if re.search(r, solo_nombre if donde == 'n' else con_etiquetas): return t
+    if por_cat: return por_cat
+    if re.search(r'groot|yoda|pokemon|figur|\btoy|flexi|articulated|print in place', con_etiquetas): return 'Juguetes y figuras'
+    return por_defecto
+
+def datos_tema(tid):
+    """(categorías, etiquetas) de Thingiverse."""
+    try: cats = [c.get('name', '') for c in api('things/%s/categories' % tid)]
+    except Exception: cats = []
+    try: tags = [g.get('name', '') for g in api('things/%s/tags' % tid)]
+    except Exception: tags = []
+    return cats, tags
+
 def token():
     return open(os.path.join(AQUI, '.thingiverse_token'), encoding='utf-8').read().strip()
 
@@ -77,7 +136,7 @@ def buscar(q, pagina=1):
              'enlace': h.get('public_url', ''), 'ya': str(h['id']) in ya}
             for h in r.get('hits', []) if not h.get('is_nsfw') and not h.get('is_private') and not h.get('is_purchased')]
 
-def traer(tid, tema, megusta=None):
+def traer(tid, tema, megusta=None, cats=None, tags=None):
     """Baja un modelo. Devuelve la carpeta, o None si no tiene archivos que sirvan."""
     tid = str(tid)
     if tid in bajados(): return bajados()[tid]
@@ -99,7 +158,8 @@ def traer(tid, tema, megusta=None):
         except Exception: pass
     json.dump({'id': tid, 'nombre': t['name'], 'autor': (t.get('creator') or {}).get('name', ''),
                'licencia': t.get('license', ''), 'enlace': t.get('public_url', ''), 'tema': tema,
-               'megusta': megusta if megusta is not None else (t.get('like_count') or 0), 'archivos': len(fs)},
+               'megusta': megusta if megusta is not None else (t.get('like_count') or 0), 'archivos': len(fs),
+               'categorias': cats or [], 'etiquetas': tags or []},
               open(os.path.join(carpeta, 'info.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return carpeta
 
@@ -117,7 +177,7 @@ def _ronda(por_tema):
     for tema, palabras in TEMAS.items():
         candidatos = {}
         for p in palabras:
-            try: r = api('search/%s?type=things&per_page=30&sort=popular' % urllib.parse.quote(p))
+            try: r = api('search/%s?type=things&per_page=30&sort=relevant' % urllib.parse.quote(p))
             except Exception as e: print('  búsqueda falló:', p, e, flush=True); continue
             for h in r.get('hits', []):
                 if h.get('is_nsfw') or h.get('is_private') or not h.get('is_published', True) or h.get('is_purchased'): continue
@@ -130,7 +190,11 @@ def _ronda(por_tema):
             if tid in vistos: continue
             vistos.add(tid)
             try:
-                if traer(tid, tema, h.get('like_count') or 0):
+                cats, tags = datos_tema(tid)
+                real = tema_de(h['name'], cats, tags, tema)
+                if real != tema:
+                    print('  no es de este tema (%s): %s' % (real, h['name']), flush=True); continue
+                if traer(tid, tema, h.get('like_count') or 0, cats, tags):
                     hechos += 1; print('  [%d/%d] %s' % (hechos, por_tema, h['name']), flush=True)
                 else:
                     print('  sin archivos útiles:', h['name'], flush=True)

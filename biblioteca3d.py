@@ -5,6 +5,7 @@ import datetime, http.server, json, os, socket, subprocess, sys, threading, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import importlib
 import catalogo, thingiverse
 
 # Nube (la misma que la app del móvil): familias/<id>/appdata/impresora-3d, campo «disenos».
@@ -40,9 +41,13 @@ NAVEGADORES = [r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
                r'C:\Program Files\Google\Chrome\Application\chrome.exe']
 ultimo_latido = time.time()
 
+def hacer_catalogo():
+    # Vuelve a cargar catalogo.py por si se ha mejorado mientras el programa estaba abierto
+    importlib.reload(catalogo); return catalogo.hacer()
+
 def leer_catalogo():
     ruta = os.path.join(AQUI, 'biblioteca', 'catalogo.json')
-    if not os.path.exists(ruta): catalogo.hacer()
+    if not os.path.exists(ruta): hacer_catalogo()
     return {m['id']: m for m in json.load(open(ruta, encoding='utf-8'))['modelos']}
 
 def ruta_segura(rel):
@@ -78,13 +83,13 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         try:
             if u.path == '/api/latido': return self.responder({'ok': True})
             if u.path == '/api/actualizar':
-                n = len(catalogo.hacer()); return self.responder({'ok': True, 'modelos': n})
+                n = len(hacer_catalogo()); return self.responder({'ok': True, 'modelos': n})
             if u.path == '/api/tv/buscar':
                 return self.responder({'ok': True, 'hits': thingiverse.buscar(q.get('q', ''), int(q.get('p', '1')))})
             if u.path == '/api/tv/traer':
                 c = thingiverse.traer(q['tv'], q.get('tema') or 'Otros')
                 if not c: return self.responder({'ok': False, 'error': 'Ese modelo no trae archivos que se puedan imprimir'})
-                catalogo.hacer(); return self.responder({'ok': True, 'id': 'tv-' + q['tv']})
+                hacer_catalogo(); return self.responder({'ok': True, 'id': 'tv-' + q['tv']})
             if u.path == '/api/descarga':  # cómo va la descarga en bloque de Thingiverse
                 log = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'descarga.log')
                 lineas = open(log, encoding='utf-8', errors='replace').read().splitlines()[-200:] if os.path.exists(log) else []
@@ -122,7 +127,7 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                           "$env:QUITAR, 'OnlyErrorDialogs', 'SendToRecycleBin')" % tipo)
                     sp.run(['powershell', '-NoProfile', '-Command', ps], env=dict(os.environ, QUITAR=o), check=True,
                            creationflags=0x08000000)
-                n = len(catalogo.hacer())
+                n = len(hacer_catalogo())
                 return self.responder({'ok': True, 'modelos': n})
             if u.path == '/api/marcar':  # estado: quiero | impreso | nada
                 did = id_diseno(m['id']); est = q.get('estado', 'quiero')
@@ -153,7 +158,7 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 nombres = json.load(open(rn, encoding='utf-8')) if os.path.exists(rn) else {}
                 nombres[catalogo.clave_nombre(m['id'])] = nuevo
                 json.dump(nombres, open(rn, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
-                catalogo.hacer(); return self.responder({'ok': True})
+                hacer_catalogo(); return self.responder({'ok': True})
             if u.path == '/api/carpeta':
                 subprocess.Popen(['explorer', ruta_segura(m['carpeta'])])
                 return self.responder({'ok': True})

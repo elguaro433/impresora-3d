@@ -43,9 +43,10 @@
   #fondo { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; z-index: 10; align-items: center; justify-content: center; padding: 24px; }
   #fondo.on { display: flex; }
   #ficha { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; width: min(1080px, 100%); max-height: 92vh; overflow: auto; display: grid; grid-template-columns: 1.1fr 1fr; }
-  #ficha .grande { background: #fff center/contain no-repeat; min-height: 460px; position: relative; }
+  #ficha .grande { background: #fff center/contain no-repeat; position: sticky; top: 0; height: min(92vh - 2px, 760px); align-self: start; }
+  #ficha .vista { position: absolute; left: 12px; bottom: 12px; z-index: 2; display: flex; gap: 8px; }
   #ficha .grande canvas { display: block; width: 100%; height: 100%; position: absolute; inset: 0; }
-  #ficha .ver3d { position: absolute; left: 12px; bottom: 12px; z-index: 2; }
+
   #ficha .datos { padding: 20px 22px; }
   #ficha h2 { margin: 0 0 2px; } #ficha .orig { color: var(--muted); margin: 0 0 12px; font-size: 13px; }
   .fila { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
@@ -66,7 +67,7 @@
   #aviso { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #24344a; padding: 10px 18px; border-radius: 10px; display: none; z-index: 20; }
   .vacio { text-align: center; color: var(--muted); padding: 60px 0; }
   .nota { color: var(--muted); font-size: 13px; }
-  @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { min-height: 320px; } }
+  @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { position: relative; height: 320px; } }
 </style>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
 </head>
@@ -164,8 +165,7 @@ function abrirFicha(id) {
   const mk = MARCAS[id] || {}, n = NUBE[id];
   const se3d = m.archivos.some(a => /\.(stl|3mf)$/i.test(a.nombre));
   $('#ficha').innerHTML = `
-    <div class="grande" id="grande" style="background-image:url('${esc(m.foto)}')">
-      ${se3d ? `<button class="ver3d" onclick="ver3d('${m.id}', 0)">🧊 Ver en 3D</button>` : ''}</div>
+    <div class="grande" id="grande" style="background-image:url('${esc(m.foto)}')"></div>
     <div class="datos"><button class="cerrar" onclick="cerrar()" title="Cerrar (Esc)">✕</button>
       <h2>${esc(m.nombre)} ${EN_PC ? `<a onclick="renombrar('${m.id}')" title="Cambiar el nombre" style="cursor:pointer;font-size:16px">✏️</a>` : ''}</h2>
       <p class="orig">${esc(m.tema)}${m.original !== m.nombre ? ' · ' + esc(m.original) : ''}</p>
@@ -182,7 +182,7 @@ function abrirFicha(id) {
         <button class="sec" onclick="estado('${m.id}','${n === 'impreso' ? 'quiero' : 'impreso'}')">${n === 'impreso' ? '↩️ No impreso' : '✅ Ya lo imprimí'}</button>` : ''}
         <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Ya no me gusta' : '❤️ Me gusta'}</button>
       </div>
-      <div class="archivos"><b>Piezas (${m.archivos.length})</b>${m.archivos.map((a, i) => `<div><span>${esc(pieza(a.nombre))}<br><small>${a.mm ? mm(a.mm) : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}${a.g ? ' · ' + a.g + ' g' : ''}</small></span>
+      <div class="archivos"><b>Piezas (${m.archivos.length})</b>${m.archivos.map((a, i) => `<div><span>${esc(pieza(a.nombre))}<br><small>${a.mm ? mm(a.mm) : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}${a.g ? ' · ' + a.g + ' g' : ''}${a.muestra ? ' · ya montado: solo para ver cómo queda' : ''}</small></span>
         <span>${/\.(stl|3mf)$/i.test(a.nombre) ? `<a onclick="ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}${EN_PC && m.archivos.length > 1 ? ` · <a onclick="orden('abrir','${m.id}',${i})">🖨️ abrir</a>` : ''}</span></div>`).join('')}</div>
       <div class="botones">
         ${EN_PC ? `<button class="sec" onclick="orden('carpeta','${m.id}')">📂 Ver carpeta</button>` : ''}
@@ -191,7 +191,20 @@ function abrirFicha(id) {
       </div>
       <p class="pie">${esc(m.fuente)}${m.autor ? ' · de ' + esc(m.autor) : ''}${/Non-Commercial/i.test(m.licencia || '') ? ' · solo para uso personal (no vender)' : ''}${EN_PC ? ' · 💡 y ✅ salen también en el móvil' : ''}</p>
     </div>`;
-  $('#fondo').classList.add('on');
+  $('#fondo').classList.add('on'); $('#ficha').scrollTop = 0; botonesVista(id, false);
+}
+// Botones encima de la imagen: 🖼️ Foto y 🧊 3D (el 3D enseña la pieza principal)
+function botonesVista(id, en3d) {
+  const m = MODELOS.find(x => x.id === id), caja = $('#grande'); if (!m || !caja) return;
+  const i = Math.max(0, m.archivos.findIndex(a => !a.muestra && /\.(stl|3mf)$/i.test(a.nombre)));
+  const se3d = m.archivos.some(a => /\.(stl|3mf)$/i.test(a.nombre));
+  let b = caja.querySelector('.vista'); if (!b) { b = document.createElement('div'); b.className = 'vista'; }
+  b.innerHTML = (m.foto ? `<button class="${en3d ? 'sec' : ''}" onclick="verFoto('${id}')">🖼️ Foto</button>` : '') + (se3d ? `<button class="${en3d ? '' : 'sec'}" onclick="ver3d('${id}', ${i})">🧊 Ver en 3D</button>` : '');
+  caja.appendChild(b);
+}
+function verFoto(id) {
+  const m = MODELOS.find(x => x.id === id), caja = $('#grande'); window.parar3d && window.parar3d();
+  caja.innerHTML = ''; caja.style.backgroundImage = `url('${m.foto}')`; botonesVista(id, false);
 }
 function cerrar() { $('#fondo').classList.remove('on'); window.parar3d && window.parar3d(); }
 async function orden(que, id, n) {
@@ -308,15 +321,19 @@ window.ver3d = (id, n) => {
     obj.rotation.x = -Math.PI / 2;  // en impresión 3D «arriba» es Z
     const b = new THREE.Box3().setFromObject(obj), c = b.getCenter(new THREE.Vector3()), t = b.getSize(new THREE.Vector3());
     obj.position.sub(c); const r = Math.max(t.x, t.y, t.z) || 1;
-    cam.position.set(r * 1.5, r * 1.1, r * 1.9); ctrl.target.set(0, 0, 0); ctrl.update();
+    const radio = t.length() / 2, ajuste = Math.min(1, cam.aspect);
+    const dist = radio / Math.sin(THREE.MathUtils.degToRad(cam.fov / 2)) / ajuste * 1.05;
+    cam.position.copy(new THREE.Vector3(0.6, 0.5, 0.75).normalize().multiplyScalar(dist)); cam.near = dist / 100; cam.far = dist * 20; cam.updateProjectionMatrix();
+    ctrl.target.set(0, 0, 0); ctrl.update();
     const suelo = new THREE.GridHelper(r * 3, 20, 0xc5cbd3, 0xdfe3e8); suelo.position.y = -t.y / 2; escena.add(suelo);
     escena.add(obj); caja.innerHTML = ''; caja.appendChild(rend.domElement);
-    const ayuda = document.createElement('div'); ayuda.textContent = 'Arrastra para girar · rueda para acercar';
-    ayuda.style.cssText = 'position:absolute;left:10px;bottom:8px;color:#667;font-size:12px'; caja.appendChild(ayuda);
+    const ayuda = document.createElement('div'); ayuda.textContent = (a.nombre.replace(/\.[^.]+$/, '')) + ' · arrastra para girar · rueda para acercar';
+    ayuda.style.cssText = 'position:absolute;left:12px;top:10px;color:#556;font-size:12.5px;background:rgba(255,255,255,.8);padding:3px 8px;border-radius:6px'; caja.appendChild(ayuda);
     const bucle = () => { anim = requestAnimationFrame(bucle); ctrl.update(); rend && rend.render(escena, cam); }; bucle();
+    window.botonesVista(id, true);
     ctrl.addEventListener('start', () => ctrl.autoRotate = false);
   };
-  const fallo = () => { caja.innerHTML = '<div style="position:absolute;inset:0;display:grid;place-items:center;color:#a33;padding:20px;text-align:center">No se pudo mostrar en 3D (¿sin internet?). Ábrelo en Slicer Next.</div>'; };
+  const fallo = () => { caja.innerHTML = '<div style="position:absolute;inset:0;display:grid;place-items:center;color:#a33;padding:20px;text-align:center">No se pudo mostrar en 3D (¿sin internet?). Ábrelo en Slicer Next.</div>'; window.botonesVista(id, true); };
   const url = a.ruta.split('/').map(encodeURIComponent).join('/');
   if (/\.stl$/i.test(a.nombre)) {
     new STLLoader().load(url, g => { g.computeVertexNormals(); colocar(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0x4f9be8, roughness: .55, metalness: .05 }))); }, undefined, fallo);
