@@ -590,6 +590,59 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-1008943",
+   "nombre": "*NEW* Strong Flex door Carabiner ddf3d Customized",
+   "original": "*NEW* Strong Flex door Carabiner ddf3d Customized",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "Charlie1982",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1008943",
+   "carpeta": "biblioteca/thingiverse/1008943 NEW Strong Flex door Carabiner ddf3d Customized",
+   "foto": "biblioteca/miniaturas/tv-1008943.jpg",
+   "archivos": [
+    {
+     "nombre": "DD001.STL",
+     "ruta": "biblioteca/thingiverse/1008943 NEW Strong Flex door Carabiner ddf3d Customized/DD001.STL",
+     "mb": 2.0,
+     "mm": [
+      14.0,
+      65.8,
+      7.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "DH006.STL",
+     "ruta": "biblioteca/thingiverse/1008943 NEW Strong Flex door Carabiner ddf3d Customized/DH006.STL",
+     "mb": 0.79,
+     "mm": [
+      52.1,
+      105.3,
+      7.0
+     ],
+     "g": 7,
+     "min": 13
+    }
+   ],
+   "mm": [
+    52.1,
+    105.3,
+    7.0
+   ],
+   "cabe": true,
+   "nota": "34316 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 9,
+   "euros": 0.2,
+   "minutos": 23,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-1068443",
    "nombre": "Reloj de sol digital",
    "original": "Digital Sundial",
@@ -757,6 +810,232 @@
    "euros": 11.0,
    "minutos": 975,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-1085472",
+   "nombre": "Smartphone Photo Studio for #3DBenchy and tiny stuff",
+   "original": "Smartphone Photo Studio for #3DBenchy and tiny stuff",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "CreativeTools",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1085472",
+   "carpeta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff",
+   "foto": "biblioteca/miniaturas/tv-1085472.jpg",
+   "archivos": [
+    {
+     "nombre": "Base_frame_and_rail_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Base_frame_and_rail_-_3DBenchy.com.stl",
+     "mb": 7.01,
+     "mm": [
+      134.0,
+      135.0,
+      114.0
+     ],
+     "g": 67,
+     "min": 127
+    },
+    {
+     "nombre": "Fixture_-_Generic_blank_insert_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Fixture_-_Generic_blank_insert_-_3DBenchy.com.stl",
+     "mb": 0.89,
+     "mm": [
+      33.1,
+      33.1,
+      20.0
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "Fixture_for_3DBenchy_in_horizontal_position_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Fixture_for_3DBenchy_in_horizontal_position_-_3DBenchy.com.stl",
+     "mb": 1.11,
+     "mm": [
+      33.1,
+      33.1,
+      80.4
+     ],
+     "g": 7,
+     "min": 22
+    },
+    {
+     "nombre": "Fixture_for_3DBenchy_in_vertical_position_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Fixture_for_3DBenchy_in_vertical_position_-_3DBenchy.com.stl",
+     "mb": 0.94,
+     "mm": [
+      41.5,
+      33.1,
+      42.0
+     ],
+     "g": 8,
+     "min": 19
+    },
+    {
+     "nombre": "Flashlight_holder_ball-joint_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Flashlight_holder_ball-joint_-_3DBenchy.com.stl",
+     "mb": 1.7,
+     "mm": [
+      66.0,
+      41.8,
+      30.0
+     ],
+     "g": 12,
+     "min": 24
+    },
+    {
+     "nombre": "Flashlight_holder_base_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Flashlight_holder_base_-_3DBenchy.com.stl",
+     "mb": 3.96,
+     "mm": [
+      81.1,
+      80.0,
+      33.3
+     ],
+     "g": 33,
+     "min": 60
+    },
+    {
+     "nombre": "Locking_bracket_for_smartphone_shelf_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Locking_bracket_for_smartphone_shelf_-_3DBenchy.com.stl",
+     "mb": 1.33,
+     "mm": [
+      56.0,
+      20.0,
+      28.5
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "Set-screw_A_for_fixture_holder_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Set-screw_A_for_fixture_holder_-_3DBenchy.com.stl",
+     "mb": 1.24,
+     "mm": [
+      14.8,
+      14.8,
+      27.0
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "Set-screw_B_for_locking_bracket_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Set-screw_B_for_locking_bracket_-_3DBenchy.com.stl",
+     "mb": 1.0,
+     "mm": [
+      22.0,
+      22.0,
+      24.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "Sliding_holder_for_fixtures_and_backgrop_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Sliding_holder_for_fixtures_and_backgrop_-_3DBenchy.com.stl",
+     "mb": 3.0,
+     "mm": [
+      80.0,
+      100.0,
+      41.0
+     ],
+     "g": 30,
+     "min": 56
+    },
+    {
+     "nombre": "Smartphone_shelf_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Smartphone_shelf_-_3DBenchy.com.stl",
+     "mb": 1.66,
+     "mm": [
+      151.6,
+      41.0,
+      16.7
+     ],
+     "g": 17,
+     "min": 31
+    },
+    {
+     "nombre": "Turntable_beam_-_3DBenchy.com.stl",
+     "ruta": "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/Turntable_beam_-_3DBenchy.com.stl",
+     "mb": 3.97,
+     "mm": [
+      158.5,
+      59.9,
+      62.3
+     ],
+     "g": 43,
+     "min": 80
+    }
+   ],
+   "mm": [
+    158.5,
+    135.0,
+    114.0
+   ],
+   "cabe": true,
+   "nota": "26556 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 27.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 226,
+   "euros": 4.52,
+   "minutos": 453,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1134277",
+   "nombre": "Wip: Tiny articulated bot",
+   "original": "Wip: Tiny articulated bot",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "BQEducacion",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1134277",
+   "carpeta": "biblioteca/thingiverse/1134277 Wip Tiny articulated bot",
+   "foto": "biblioteca/miniaturas/tv-1134277.jpg",
+   "archivos": [
+    {
+     "nombre": "wip_more_supports_.stl",
+     "ruta": "biblioteca/thingiverse/1134277 Wip Tiny articulated bot/wip_more_supports_.stl",
+     "mb": 11.68,
+     "mm": [
+      78.8,
+      52.4,
+      50.8
+     ],
+     "g": 35,
+     "min": 65
+    },
+    {
+     "nombre": "wip_robotito_.stl",
+     "ruta": "biblioteca/thingiverse/1134277 Wip Tiny articulated bot/wip_robotito_.stl",
+     "mb": 11.69,
+     "mm": [
+      78.8,
+      52.4,
+      50.9
+     ],
+     "g": 35,
+     "min": 65
+    }
+   ],
+   "mm": [
+    78.8,
+    52.4,
+    50.9
+   ],
+   "cabe": true,
+   "nota": "24519 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 23.4,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 70,
+   "euros": 1.4,
+   "minutos": 136,
+   "sinTraducir": true
   },
   {
    "id": "tv-1179160",
@@ -1027,6 +1306,59 @@
    "sinTraducir": true
   },
   {
+   "id": "tv-128136",
+   "nombre": "Car Seatback Trash Bag Hooks",
+   "original": "Car Seatback Trash Bag Hooks",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "YoungBuck",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:128136",
+   "carpeta": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks",
+   "foto": "biblioteca/miniaturas/tv-128136.jpg",
+   "archivos": [
+    {
+     "nombre": "bag_hooks.STL",
+     "ruta": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/bag_hooks.STL",
+     "mb": 1.41,
+     "mm": [
+      107.9,
+      31.0,
+      90.5
+     ],
+     "g": 37,
+     "min": 73
+    },
+    {
+     "nombre": "bag_hooks_norkless.STL",
+     "ruta": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/bag_hooks_norkless.STL",
+     "mb": 1.4,
+     "mm": [
+      107.9,
+      29.0,
+      90.5
+     ],
+     "g": 37,
+     "min": 73
+    }
+   ],
+   "mm": [
+    107.9,
+    31.0,
+    90.5
+   ],
+   "cabe": true,
+   "nota": "18993 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 74,
+   "euros": 1.63,
+   "minutos": 152,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-1294085",
    "nombre": "Cubistand Pencil Pen Brush Holder Stand",
    "original": "Cubistand Pencil Pen Brush Holder Stand",
@@ -1270,6 +1602,280 @@
    "gramos": 10,
    "euros": 0.2,
    "minutos": 34,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1327093",
+   "nombre": "3D Printable Jet Engine",
+   "original": "3D Printable Jet Engine",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Catiav5ftw",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:1327093",
+   "carpeta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine",
+   "foto": "biblioteca/miniaturas/tv-1327093.jpg",
+   "archivos": [
+    {
+     "nombre": "Fan_Casing.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Fan_Casing.stl",
+     "mb": 1.87,
+     "mm": [
+      64.0,
+      160.3,
+      203.5
+     ],
+     "g": 30,
+     "min": 76
+    },
+    {
+     "nombre": "Fan_Rev_B.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Fan_Rev_B.stl",
+     "mb": 10.66,
+     "mm": [
+      34.2,
+      180.0,
+      180.0
+     ],
+     "g": 57,
+     "min": 118
+    },
+    {
+     "nombre": "Fan_Stator_Casing_and_Suppport_Rev_B.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Fan_Stator_Casing_and_Suppport_Rev_B.stl",
+     "mb": 10.94,
+     "mm": [
+      32.6,
+      200.7,
+      203.5
+     ],
+     "g": 54,
+     "min": 116
+    },
+    {
+     "nombre": "Flat_Stripe_Rev_B.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Flat_Stripe_Rev_B.stl",
+     "mb": 0.09,
+     "mm": [
+      0.6,
+      71.2,
+      77.1
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "LP_Spool_Connector_Rev_B.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/LP_Spool_Connector_Rev_B.stl",
+     "mb": 0.0,
+     "mm": [
+      44.0,
+      11.1,
+      9.6
+     ],
+     "g": 2,
+     "min": 5
+    },
+    {
+     "nombre": "Spinner_Cone.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Spinner_Cone.stl",
+     "mb": 0.3,
+     "mm": [
+      40.4,
+      49.9,
+      49.9
+     ],
+     "g": 4,
+     "min": 13
+    },
+    {
+     "nombre": "Spinner_Tip_Rev_A.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Spinner_Tip_Rev_A.stl",
+     "mb": 0.02,
+     "mm": [
+      16.3,
+      9.9,
+      9.9
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "Stand.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Stand.stl",
+     "mb": 0.68,
+     "mm": [
+      235.0,
+      119.7,
+      88.3
+     ],
+     "g": 189,
+     "min": 329
+    },
+    {
+     "nombre": "Stand_-_7mm_Shrink_to_Fit_Ultimaker.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Stand_-_7mm_Shrink_to_Fit_Ultimaker.stl",
+     "mb": 4.78,
+     "mm": [
+      228.0,
+      119.7,
+      88.4
+     ],
+     "g": 187,
+     "min": 325
+    },
+    {
+     "nombre": "Stand_-_Cut_in_Half_-_Connector.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Stand_-_Cut_in_Half_-_Connector.stl",
+     "mb": 0.12,
+     "mm": [
+      77.0,
+      57.0,
+      5.0
+     ],
+     "g": 11,
+     "min": 19
+    },
+    {
+     "nombre": "Stand_-_Cut_in_Half_-_Part_1.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Stand_-_Cut_in_Half_-_Part_1.stl",
+     "mb": 0.3,
+     "mm": [
+      117.5,
+      119.7,
+      45.4
+     ],
+     "g": 76,
+     "min": 133
+    },
+    {
+     "nombre": "Stand_-_Cut_in_Half_-_Part_2.stl",
+     "ruta": "biblioteca/thingiverse/1327093 3D Printable Jet Engine/Stand_-_Cut_in_Half_-_Part_2.stl",
+     "mb": 3.0,
+     "mm": [
+      117.5,
+      119.7,
+      88.3
+     ],
+     "g": 99,
+     "min": 177
+    }
+   ],
+   "mm": [
+    235.0,
+    200.7,
+    203.5
+   ],
+   "cabe": true,
+   "nota": "40077 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 32.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 709,
+   "euros": 14.18,
+   "minutos": 1317,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1348371",
+   "nombre": "BUSINESS CARD CASES",
+   "original": "BUSINESS CARD CASES",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "YSoft_be3D",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1348371",
+   "carpeta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES",
+   "foto": "biblioteca/miniaturas/tv-1348371.jpg",
+   "archivos": [
+    {
+     "nombre": "DIAMOND_CASE_85x55.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/DIAMOND_CASE_85x55.stl",
+     "mb": 0.28,
+     "mm": [
+      12.8,
+      64.0,
+      91.0
+     ],
+     "g": 10,
+     "min": 28
+    },
+    {
+     "nombre": "DIAMOND_CASE_90x50.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/DIAMOND_CASE_90x50.stl",
+     "mb": 0.25,
+     "mm": [
+      12.8,
+      58.7,
+      96.0
+     ],
+     "g": 9,
+     "min": 27
+    },
+    {
+     "nombre": "HEXAGONAL_CASE_85x55.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/HEXAGONAL_CASE_85x55.stl",
+     "mb": 0.36,
+     "mm": [
+      12.8,
+      62.4,
+      91.0
+     ],
+     "g": 10,
+     "min": 28
+    },
+    {
+     "nombre": "HEXAGONAL_CASE_90x50.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/HEXAGONAL_CASE_90x50.stl",
+     "mb": 0.2,
+     "mm": [
+      12.8,
+      59.4,
+      96.0
+     ],
+     "g": 10,
+     "min": 29
+    },
+    {
+     "nombre": "SPRING_85X55.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/SPRING_85X55.stl",
+     "mb": 0.09,
+     "mm": [
+      8.9,
+      87.0,
+      57.0
+     ],
+     "g": 4,
+     "min": 14
+    },
+    {
+     "nombre": "SPRING_90x50.stl",
+     "ruta": "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/SPRING_90x50.stl",
+     "mb": 0.09,
+     "mm": [
+      8.9,
+      92.0,
+      52.0
+     ],
+     "g": 3,
+     "min": 12
+    }
+   ],
+   "mm": [
+    12.8,
+    92.0,
+    96.0
+   ],
+   "cabe": true,
+   "nota": "20628 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 46,
+   "euros": 1.01,
+   "minutos": 144,
    "sinTraducir": true
   },
   {
@@ -1796,6 +2402,393 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-1596180",
+   "nombre": "Sliding Door bolt Print fully assembled",
+   "original": "Sliding Door bolt Print fully assembled",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "Sagittario",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1596180",
+   "carpeta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled",
+   "foto": "biblioteca/miniaturas/tv-1596180.jpg",
+   "archivos": [
+    {
+     "nombre": "Assembled_sliding_door_bolt-_reduced_contact_bar.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/Assembled_sliding_door_bolt-_reduced_contact_bar.stl",
+     "mb": 1.2,
+     "mm": [
+      50.1,
+      74.6,
+      100.0
+     ],
+     "g": 31,
+     "min": 65
+    },
+    {
+     "nombre": "Assembled_sliding_door_bolt_complete_no_support.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/Assembled_sliding_door_bolt_complete_no_support.stl",
+     "mb": 0.94,
+     "mm": [
+      50.1,
+      74.6,
+      100.0
+     ],
+     "g": 32,
+     "min": 66
+    },
+    {
+     "nombre": "Assembled_sliding_door_bolt_improved_ball_support.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/Assembled_sliding_door_bolt_improved_ball_support.stl",
+     "mb": 0.85,
+     "mm": [
+      50.0,
+      32.7,
+      100.0
+     ],
+     "g": 27,
+     "min": 58
+    },
+    {
+     "nombre": "Assembled_sliding_door_bolt_improved_ball_support_complete.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/Assembled_sliding_door_bolt_improved_ball_support_complete.stl",
+     "mb": 1.0,
+     "mm": [
+      50.1,
+      74.6,
+      100.0
+     ],
+     "g": 33,
+     "min": 68
+    },
+    {
+     "nombre": "Assembled_sliding_door_bolt_improved_clearance_no_support.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/Assembled_sliding_door_bolt_improved_clearance_no_support.stl",
+     "mb": 1.14,
+     "mm": [
+      50.1,
+      74.6,
+      100.0
+     ],
+     "g": 31,
+     "min": 65
+    },
+    {
+     "nombre": "sliding_bolt_bar.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_bar.stl",
+     "mb": 0.3,
+     "mm": [
+      16.5,
+      100.0,
+      8.5
+     ],
+     "g": 7,
+     "min": 13
+    },
+    {
+     "nombre": "sliding_bolt_body_csk.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_body_csk.stl",
+     "mb": 0.25,
+     "mm": [
+      50.0,
+      100.0,
+      18.0
+     ],
+     "g": 20,
+     "min": 36
+    },
+    {
+     "nombre": "sliding_bolt_main_body.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_main_body.stl",
+     "mb": 0.5,
+     "mm": [
+      50.0,
+      100.0,
+      18.0
+     ],
+     "g": 20,
+     "min": 36
+    },
+    {
+     "nombre": "sliding_bolt_pin.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_pin.stl",
+     "mb": 0.45,
+     "mm": [
+      12.0,
+      12.0,
+      25.0
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "sliding_bolt_receiver.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_receiver.stl",
+     "mb": 0.28,
+     "mm": [
+      50.0,
+      25.0,
+      18.0
+     ],
+     "g": 5,
+     "min": 11
+    },
+    {
+     "nombre": "sliding_bolt_receiver_csk.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_receiver_csk.stl",
+     "mb": 0.14,
+     "mm": [
+      50.0,
+      25.0,
+      18.0
+     ],
+     "g": 5,
+     "min": 11
+    },
+    {
+     "nombre": "sliding_bolt_release_tool.stl",
+     "ruta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/sliding_bolt_release_tool.stl",
+     "mb": 0.02,
+     "mm": [
+      54.0,
+      49.5,
+      7.0
+     ],
+     "g": 6,
+     "min": 11
+    }
+   ],
+   "mm": [
+    54.0,
+    100.0,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "28890 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 218,
+   "euros": 4.8,
+   "minutos": 451,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1624412",
+   "nombre": "Cute Dragon - more easy printing",
+   "original": "Cute Dragon - more easy printing",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Sebastian_v650",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1624412",
+   "carpeta": "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing",
+   "foto": "biblioteca/miniaturas/tv-1624412.jpg",
+   "archivos": [
+    {
+     "nombre": "dragon.stl",
+     "ruta": "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing/dragon.stl",
+     "mb": 7.7,
+     "mm": [
+      48.1,
+      51.4,
+      42.1
+     ],
+     "g": 9,
+     "min": 20
+    }
+   ],
+   "mm": [
+    48.1,
+    51.4,
+    42.1
+   ],
+   "cabe": true,
+   "nota": "30059 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 9,
+   "euros": 0.18,
+   "minutos": 26,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1661962",
+   "nombre": "Printable \"Precision\" Measuring Tools",
+   "original": "Printable \"Precision\" Measuring Tools",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "jhoward679",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:1661962",
+   "carpeta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools",
+   "foto": "biblioteca/miniaturas/tv-1661962.jpg",
+   "archivos": [
+    {
+     "nombre": "Copy_of_speed_bevel.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/Copy_of_speed_bevel.stl",
+     "mb": 1.63,
+     "mm": [
+      171.1,
+      177.0,
+      22.5
+     ],
+     "g": 22,
+     "min": 40
+    },
+    {
+     "nombre": "caliper_inch_level.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/caliper_inch_level.stl",
+     "mb": 0.74,
+     "mm": [
+      173.4,
+      135.3,
+      7.0
+     ],
+     "g": 9,
+     "min": 16
+    },
+    {
+     "nombre": "feeler_gauge_1-10_mm_1.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/feeler_gauge_1-10_mm_1.stl",
+     "mb": 0.41,
+     "mm": [
+      129.2,
+      86.6,
+      10.0
+     ],
+     "g": 18,
+     "min": 31
+    },
+    {
+     "nombre": "feeler_gauge_inch.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/feeler_gauge_inch.stl",
+     "mb": 0.29,
+     "mm": [
+      77.0,
+      86.9,
+      12.7
+     ],
+     "g": 10,
+     "min": 18
+    },
+    {
+     "nombre": "fillet_gauge_10mm_-_20mm.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fillet_gauge_10mm_-_20mm.stl",
+     "mb": 0.78,
+     "mm": [
+      171.3,
+      121.7,
+      2.0
+     ],
+     "g": 11,
+     "min": 19
+    },
+    {
+     "nombre": "fillet_gauge_convexconcave_mm.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fillet_gauge_convexconcave_mm.stl",
+     "mb": 0.74,
+     "mm": [
+      119.5,
+      177.6,
+      2.0
+     ],
+     "g": 11,
+     "min": 19
+    },
+    {
+     "nombre": "fillet_gauge_inch.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fillet_gauge_inch.stl",
+     "mb": 0.59,
+     "mm": [
+      159.8,
+      113.5,
+      2.0
+     ],
+     "g": 9,
+     "min": 15
+    },
+    {
+     "nombre": "hole_gauge_inch_2.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/hole_gauge_inch_2.stl",
+     "mb": 1.1,
+     "mm": [
+      98.8,
+      145.1,
+      31.2
+     ],
+     "g": 112,
+     "min": 192
+    },
+    {
+     "nombre": "hole_gauge_mm_3.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/hole_gauge_mm_3.stl",
+     "mb": 1.65,
+     "mm": [
+      63.1,
+      132.0,
+      40.0
+     ],
+     "g": 64,
+     "min": 113
+    },
+    {
+     "nombre": "simple_calipers_with_depth_gauge.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/simple_calipers_with_depth_gauge.stl",
+     "mb": 0.29,
+     "mm": [
+      102.2,
+      170.8,
+      6.9
+     ],
+     "g": 8,
+     "min": 14
+    },
+    {
+     "nombre": "simple_protractor.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/simple_protractor.stl",
+     "mb": 0.73,
+     "mm": [
+      120.0,
+      88.1,
+      8.6
+     ],
+     "g": 6,
+     "min": 11
+    },
+    {
+     "nombre": "simple_ruler_with_v_block.stl",
+     "ruta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/simple_ruler_with_v_block.stl",
+     "mb": 0.48,
+     "mm": [
+      37.5,
+      152.5,
+      6.4
+     ],
+     "g": 7,
+     "min": 13
+    }
+   ],
+   "mm": [
+    173.4,
+    177.6,
+    40.0
+   ],
+   "cabe": true,
+   "nota": "22566 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 9.4,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 287,
+   "euros": 6.31,
+   "minutos": 507,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-1666929",
    "nombre": "Organizador de cosas pequeñas",
    "original": "Small items organizer",
@@ -1895,6 +2888,148 @@
    "euros": 2.96,
    "minutos": 281,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-1673030",
+   "nombre": "G-Clamp fully printable",
+   "original": "G-Clamp fully printable",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "joehann",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:1673030",
+   "carpeta": "biblioteca/thingiverse/1673030 G-Clamp fully printable",
+   "foto": "biblioteca/miniaturas/tv-1673030.jpg",
+   "archivos": [
+    {
+     "nombre": "clamp_frame.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/clamp_frame.stl",
+     "mb": 1.99,
+     "mm": [
+      61.0,
+      35.0,
+      20.0
+     ],
+     "g": 10,
+     "min": 19
+    },
+    {
+     "nombre": "clamp_frame_long.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/clamp_frame_long.stl",
+     "mb": 1.99,
+     "mm": [
+      71.0,
+      35.0,
+      20.0
+     ],
+     "g": 11,
+     "min": 21
+    },
+    {
+     "nombre": "clamp_protector.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/clamp_protector.stl",
+     "mb": 1.65,
+     "mm": [
+      20.0,
+      20.0,
+      8.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "clamp_protector_0.6_loose.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/clamp_protector_0.6_loose.stl",
+     "mb": 1.65,
+     "mm": [
+      20.0,
+      20.0,
+      8.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "screw_and_knurled_knobHD.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/screw_and_knurled_knobHD.stl",
+     "mb": 2.04,
+     "mm": [
+      19.8,
+      19.8,
+      71.3
+     ],
+     "g": 5,
+     "min": 17
+    },
+    {
+     "nombre": "thread_and_knurling_knob_longHD.stl",
+     "ruta": "biblioteca/thingiverse/1673030 G-Clamp fully printable/thread_and_knurling_knob_longHD.stl",
+     "mb": 2.17,
+     "mm": [
+      19.8,
+      19.8,
+      81.3
+     ],
+     "g": 6,
+     "min": 20
+    }
+   ],
+   "mm": [
+    71.0,
+    35.0,
+    81.3
+   ],
+   "cabe": true,
+   "nota": "38821 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 11.5,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 34,
+   "euros": 0.75,
+   "minutos": 89,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-1725308",
+   "nombre": "Soldering Fingers",
+   "original": "Soldering Fingers",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "mistertech",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:1725308",
+   "carpeta": "biblioteca/thingiverse/1725308 Soldering Fingers",
+   "foto": "biblioteca/miniaturas/tv-1725308.jpg",
+   "archivos": [
+    {
+     "nombre": "Soldering_Fingers.stl",
+     "ruta": "biblioteca/thingiverse/1725308 Soldering Fingers/Soldering_Fingers.stl",
+     "mb": 1.13,
+     "mm": [
+      56.5,
+      66.9,
+      36.2
+     ],
+     "g": 16,
+     "min": 31
+    }
+   ],
+   "mm": [
+    56.5,
+    66.9,
+    36.2
+   ],
+   "cabe": true,
+   "nota": "41605 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 16,
+   "euros": 0.35,
+   "minutos": 37,
+   "sinTraducir": true
   },
   {
    "id": "tv-1762299",
@@ -2123,6 +3258,179 @@
    "sinTraducir": true
   },
   {
+   "id": "tv-1779274",
+   "nombre": "Iron Man MK6 MK 6 Suit ",
+   "original": "Iron Man MK6 MK 6 Suit ",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "DaDave",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:1779274",
+   "carpeta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit",
+   "foto": "biblioteca/miniaturas/tv-1779274.jpg",
+   "archivos": [
+    {
+     "nombre": "helm_bd_pt08.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_bd_pt08.stl",
+     "mb": 8.09,
+     "mm": [
+      185.5,
+      105.4,
+      237.2
+     ],
+     "g": 96,
+     "min": 191
+    },
+    {
+     "nombre": "helm_pt01.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt01.stl",
+     "mb": 0.75,
+     "mm": [
+      189.9,
+      121.4,
+      143.8
+     ],
+     "g": 68,
+     "min": 132
+    },
+    {
+     "nombre": "helm_pt02.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt02.stl",
+     "mb": 0.78,
+     "mm": [
+      24.1,
+      182.1,
+      90.1
+     ],
+     "g": 24,
+     "min": 52
+    },
+    {
+     "nombre": "helm_pt03.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt03.stl",
+     "mb": 1.87,
+     "mm": [
+      33.2,
+      191.7,
+      122.6
+     ],
+     "g": 46,
+     "min": 93
+    },
+    {
+     "nombre": "helm_pt04.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt04.stl",
+     "mb": 0.69,
+     "mm": [
+      22.8,
+      174.6,
+      83.4
+     ],
+     "g": 22,
+     "min": 47
+    },
+    {
+     "nombre": "helm_pt05.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt05.stl",
+     "mb": 2.01,
+     "mm": [
+      35.6,
+      190.9,
+      127.3
+     ],
+     "g": 53,
+     "min": 105
+    },
+    {
+     "nombre": "helm_pt06.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt06.stl",
+     "mb": 1.47,
+     "mm": [
+      84.9,
+      233.9,
+      150.3
+     ],
+     "g": 69,
+     "min": 135
+    },
+    {
+     "nombre": "helm_pt07.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt07.stl",
+     "mb": 1.37,
+     "mm": [
+      63.1,
+      164.8,
+      150.3
+     ],
+     "g": 51,
+     "min": 104
+    },
+    {
+     "nombre": "helm_pt08.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt08.stl",
+     "mb": 4.0,
+     "mm": [
+      185.5,
+      105.6,
+      237.2
+     ],
+     "g": 96,
+     "min": 191
+    },
+    {
+     "nombre": "helm_pt09.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/helm_pt09.stl",
+     "mb": 2.67,
+     "mm": [
+      72.4,
+      61.5,
+      11.1
+     ],
+     "g": 5,
+     "min": 10
+    },
+    {
+     "nombre": "neck_pt1.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/neck_pt1.stl",
+     "mb": 1.45,
+     "mm": [
+      90.4,
+      31.7,
+      69.3
+     ],
+     "g": 10,
+     "min": 25
+    },
+    {
+     "nombre": "neck_pt2.stl",
+     "ruta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/neck_pt2.stl",
+     "mb": 0.87,
+     "mm": [
+      123.2,
+      74.2,
+      124.6
+     ],
+     "g": 36,
+     "min": 76
+    }
+   ],
+   "mm": [
+    189.9,
+    233.9,
+    237.2
+   ],
+   "cabe": true,
+   "nota": "22280 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 26.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 576,
+   "euros": 11.52,
+   "minutos": 1167,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-1819242",
    "nombre": "Origami Carabiner by ddf3d.com",
    "original": "Origami Carabiner by ddf3d.com",
@@ -2313,6 +3621,292 @@
    "sinTraducir": true
   },
   {
+   "id": "tv-196037",
+   "nombre": "Venus de Milo",
+   "original": "Venus de Milo",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "CosmoWenman",
+   "licencia": "Creative Commons - Public Domain Dedication",
+   "enlace": "https://www.thingiverse.com/thing:196037",
+   "carpeta": "biblioteca/thingiverse/196037 Venus de Milo",
+   "foto": "biblioteca/miniaturas/tv-196037.jpg",
+   "archivos": [
+    {
+     "nombre": "20131013_Venus1.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus1.stl",
+     "mb": 30.06,
+     "mm": [
+      162.7,
+      130.8,
+      142.1
+     ],
+     "g": 546,
+     "min": 935
+    },
+    {
+     "nombre": "20131013_Venus2.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus2.stl",
+     "mb": 58.81,
+     "mm": [
+      146.5,
+      116.8,
+      145.0
+     ],
+     "g": 591,
+     "min": 1011
+    },
+    {
+     "nombre": "20131013_Venus3.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus3.stl",
+     "mb": 18.41,
+     "mm": [
+      115.3,
+      94.2,
+      122.3
+     ],
+     "g": 310,
+     "min": 536
+    },
+    {
+     "nombre": "20131013_Venus4.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus4.stl",
+     "mb": 24.95,
+     "mm": [
+      100.1,
+      73.7,
+      78.7
+     ],
+     "g": 50,
+     "min": 94
+    },
+    {
+     "nombre": "20131013_Venus5head_complete.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus5head_complete.stl",
+     "mb": 23.99,
+     "mm": [
+      54.9,
+      68.4,
+      44.4
+     ],
+     "g": 37,
+     "min": 68
+    },
+    {
+     "nombre": "20131013_Venus6_crown_only.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus6_crown_only.stl",
+     "mb": 11.69,
+     "mm": [
+      54.9,
+      46.4,
+      25.9
+     ],
+     "g": 12,
+     "min": 23
+    },
+    {
+     "nombre": "20131013_Venus7_face_only.stl",
+     "ruta": "biblioteca/thingiverse/196037 Venus de Milo/20131013_Venus7_face_only.stl",
+     "mb": 12.54,
+     "mm": [
+      56.4,
+      48.2,
+      46.1
+     ],
+     "g": 25,
+     "min": 48
+    }
+   ],
+   "mm": [
+    162.7,
+    130.8,
+    145.0
+   ],
+   "cabe": true,
+   "nota": "20419 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 180.4,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 1571,
+   "euros": 34.56,
+   "minutos": 2721,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-196038",
+   "nombre": "Winged Victory of Samothrace",
+   "original": "Winged Victory of Samothrace",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "CosmoWenman",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:196038",
+   "carpeta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace",
+   "foto": "biblioteca/miniaturas/tv-196038.jpg",
+   "archivos": [
+    {
+     "nombre": "20131015WV0Base.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV0Base.stl",
+     "mb": 12.72,
+     "mm": [
+      173.8,
+      135.1,
+      41.0
+     ],
+     "g": 320,
+     "min": 543
+    },
+    {
+     "nombre": "20131015WV1Feet.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV1Feet.stl",
+     "mb": 25.65,
+     "mm": [
+      155.5,
+      100.4,
+      106.0
+     ],
+     "g": 353,
+     "min": 606
+    },
+    {
+     "nombre": "20131015WV2.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV2.stl",
+     "mb": 27.61,
+     "mm": [
+      220.1,
+      120.2,
+      73.5
+     ],
+     "g": 286,
+     "min": 490
+    },
+    {
+     "nombre": "20131015WV2_Manual_Supports.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV2_Manual_Supports.stl",
+     "mb": 27.69,
+     "mm": [
+      220.1,
+      120.2,
+      73.5
+     ],
+     "g": 289,
+     "min": 495
+    },
+    {
+     "nombre": "20131015WV3body.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV3body.stl",
+     "mb": 52.98,
+     "mm": [
+      121.1,
+      103.2,
+      140.0
+     ],
+     "g": 441,
+     "min": 758
+    },
+    {
+     "nombre": "20131015WV3body_Manual_Supports.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV3body_Manual_Supports.stl",
+     "mb": 53.03,
+     "mm": [
+      123.1,
+      103.2,
+      140.0
+     ],
+     "g": 443,
+     "min": 762
+    },
+    {
+     "nombre": "20131015WV3cloaktail.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV3cloaktail.stl",
+     "mb": 10.78,
+     "mm": [
+      107.9,
+      56.2,
+      74.7
+     ],
+     "g": 27,
+     "min": 55
+    },
+    {
+     "nombre": "20131015WV4.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WV4.stl",
+     "mb": 31.32,
+     "mm": [
+      125.0,
+      101.6,
+      79.7
+     ],
+     "g": 221,
+     "min": 381
+    },
+    {
+     "nombre": "20131015WVwingL1.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WVwingL1.stl",
+     "mb": 43.01,
+     "mm": [
+      147.4,
+      56.7,
+      127.2
+     ],
+     "g": 103,
+     "min": 189
+    },
+    {
+     "nombre": "20131015WVwingR1.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WVwingR1.stl",
+     "mb": 22.28,
+     "mm": [
+      155.9,
+      46.6,
+      107.1
+     ],
+     "g": 75,
+     "min": 139
+    },
+    {
+     "nombre": "20131015WVwingR2.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20131015WVwingR2.stl",
+     "mb": 23.73,
+     "mm": [
+      116.5,
+      47.9,
+      131.6
+     ],
+     "g": 37,
+     "min": 79
+    },
+    {
+     "nombre": "20171020WV3body_decimated75pcnt.stl",
+     "ruta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/20171020WV3body_decimated75pcnt.stl",
+     "mb": 39.73,
+     "mm": [
+      121.1,
+      103.2,
+      140.0
+     ],
+     "g": 441,
+     "min": 758
+    }
+   ],
+   "mm": [
+    220.1,
+    135.1,
+    140.0
+   ],
+   "cabe": true,
+   "nota": "11950 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 370.5,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 3036,
+   "euros": 66.79,
+   "minutos": 5261,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-201097",
    "nombre": "Labyrinth Gift Box",
    "original": "Labyrinth Gift Box",
@@ -2476,6 +4070,398 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-2064269",
+   "nombre": "Yet ANOTHER Machine Vise",
+   "original": "Yet ANOTHER Machine Vise",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "TheGoofy",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2064269",
+   "carpeta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise",
+   "foto": "biblioteca/miniaturas/tv-2064269.jpg",
+   "archivos": [
+    {
+     "nombre": "Vise_Base_A.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Base_A.stl",
+     "mb": 0.82,
+     "mm": [
+      158.0,
+      44.0,
+      44.9
+     ],
+     "g": 49,
+     "min": 88
+    },
+    {
+     "nombre": "Vise_Base_B.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Base_B.stl",
+     "mb": 0.83,
+     "mm": [
+      158.0,
+      44.0,
+      35.0
+     ],
+     "g": 46,
+     "min": 82
+    },
+    {
+     "nombre": "Vise_Base_Clip.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Base_Clip.stl",
+     "mb": 0.01,
+     "mm": [
+      5.7,
+      70.0,
+      2.8
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "Vise_Base_Jaw_Plate.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Base_Jaw_Plate.stl",
+     "mb": 0.06,
+     "mm": [
+      6.9,
+      70.0,
+      26.0
+     ],
+     "g": 5,
+     "min": 12
+    },
+    {
+     "nombre": "Vise_Handle.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Handle.stl",
+     "mb": 0.93,
+     "mm": [
+      35.5,
+      35.5,
+      67.0
+     ],
+     "g": 11,
+     "min": 27
+    },
+    {
+     "nombre": "Vise_Main_Gear.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Main_Gear.stl",
+     "mb": 0.92,
+     "mm": [
+      29.8,
+      29.8,
+      12.0
+     ],
+     "g": 3,
+     "min": 7
+    },
+    {
+     "nombre": "Vise_Sliding_Jaw.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Sliding_Jaw.stl",
+     "mb": 3.67,
+     "mm": [
+      38.2,
+      64.9,
+      101.8
+     ],
+     "g": 22,
+     "min": 50
+    },
+    {
+     "nombre": "Vise_Sliding_Jaw_Plate.stl",
+     "ruta": "biblioteca/thingiverse/2064269 Yet ANOTHER Machine Vise/Vise_Sliding_Jaw_Plate.stl",
+     "mb": 0.06,
+     "mm": [
+      15.0,
+      70.0,
+      26.0
+     ],
+     "g": 4,
+     "min": 10
+    }
+   ],
+   "mm": [
+    158.0,
+    70.0,
+    101.8
+   ],
+   "cabe": true,
+   "nota": "41042 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 140,
+   "euros": 3.08,
+   "minutos": 282,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2064359",
+   "nombre": "Save pangolins",
+   "original": "Save pangolins",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "amaochan",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:2064359",
+   "carpeta": "biblioteca/thingiverse/2064359 Save pangolins",
+   "foto": "biblioteca/miniaturas/tv-2064359.jpg",
+   "archivos": [
+    {
+     "nombre": "Base.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/Base.stl",
+     "mb": 0.54,
+     "mm": [
+      89.5,
+      51.3,
+      56.6
+     ],
+     "g": 47,
+     "min": 86
+    },
+    {
+     "nombre": "Left_forelimb-abs.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/Left_forelimb-abs.stl",
+     "mb": 0.26,
+     "mm": [
+      31.9,
+      9.7,
+      22.3
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "Left_forelimb-pla.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/Left_forelimb-pla.stl",
+     "mb": 0.27,
+     "mm": [
+      31.9,
+      9.7,
+      22.3
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "left_hind_leg-abs.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/left_hind_leg-abs.stl",
+     "mb": 0.1,
+     "mm": [
+      19.5,
+      12.0,
+      27.0
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "left_hind_leg-pla.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/left_hind_leg-pla.stl",
+     "mb": 0.1,
+     "mm": [
+      19.5,
+      12.0,
+      27.0
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "pangolin_body-b.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/pangolin_body-b.stl",
+     "mb": 0.6,
+     "mm": [
+      49.1,
+      63.1,
+      45.6
+     ],
+     "g": 27,
+     "min": 51
+    },
+    {
+     "nombre": "pangolin_body-c.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/pangolin_body-c.stl",
+     "mb": 0.4,
+     "mm": [
+      45.5,
+      56.6,
+      40.6
+     ],
+     "g": 23,
+     "min": 44
+    },
+    {
+     "nombre": "pangolin_body-d.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/pangolin_body-d.stl",
+     "mb": 1.01,
+     "mm": [
+      93.4,
+      40.7,
+      28.6
+     ],
+     "g": 18,
+     "min": 34
+    },
+    {
+     "nombre": "right_forelimb-abs.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/right_forelimb-abs.stl",
+     "mb": 0.18,
+     "mm": [
+      31.9,
+      9.7,
+      22.3
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "right_forelimb-pla.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/right_forelimb-pla.stl",
+     "mb": 0.27,
+     "mm": [
+      31.9,
+      9.7,
+      22.3
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "right_hind_leg-abs.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/right_hind_leg-abs.stl",
+     "mb": 0.05,
+     "mm": [
+      19.5,
+      12.0,
+      27.0
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "right_hind_leg-pla.stl",
+     "ruta": "biblioteca/thingiverse/2064359 Save pangolins/right_hind_leg-pla.stl",
+     "mb": 0.06,
+     "mm": [
+      19.5,
+      12.0,
+      27.0
+     ],
+     "g": 1,
+     "min": 5
+    }
+   ],
+   "mm": [
+    93.4,
+    63.1,
+    56.6
+   ],
+   "cabe": true,
+   "nota": "43057 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 123,
+   "euros": 2.46,
+   "minutos": 257,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2120591",
+   "nombre": "Phone Stand",
+   "original": "Phone Stand",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "GoAftens",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2120591",
+   "carpeta": "biblioteca/thingiverse/2120591 Phone Stand",
+   "foto": "biblioteca/miniaturas/tv-2120591.jpg",
+   "archivos": [
+    {
+     "nombre": "Phone_Stand03.STL",
+     "ruta": "biblioteca/thingiverse/2120591 Phone Stand/Phone_Stand03.STL",
+     "mb": 0.07,
+     "mm": [
+      83.6,
+      67.0,
+      85.0
+     ],
+     "g": 43,
+     "min": 83
+    }
+   ],
+   "mm": [
+    83.6,
+    67.0,
+    85.0
+   ],
+   "cabe": true,
+   "nota": "38099 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 43,
+   "euros": 0.95,
+   "minutos": 89,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2137647",
+   "nombre": "Boucle 50 mm x 55 mm Sac à dos Quechua Forclaz 30 L - Backpack buckle 50 mm x 55 mm",
+   "original": "Boucle 50 mm x 55 mm Sac à dos Quechua Forclaz 30 L - Backpack buckle 50 mm x 55 mm",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "bebenlebricolo",
+   "licencia": "GNU - GPL",
+   "enlace": "https://www.thingiverse.com/thing:2137647",
+   "carpeta": "biblioteca/thingiverse/2137647 Boucle 50 mm x 55 mm Sac à dos Quechua Forclaz 30 L - Backpack buckle 50",
+   "foto": "biblioteca/miniaturas/tv-2137647.jpg",
+   "archivos": [
+    {
+     "nombre": "Boucle_Male_55_mm_Renforcee_Quechua_V1_Rev_2.stl",
+     "ruta": "biblioteca/thingiverse/2137647 Boucle 50 mm x 55 mm Sac à dos Quechua Forclaz 30 L - Backpack buckle 50/Boucle_Male_55_mm_Renforcee_Quechua_V1_Rev_2.stl",
+     "mb": 1.44,
+     "mm": [
+      51.0,
+      48.0,
+      9.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "Boucle_femelle_55_mm_sac_quechua_V1_Rev_2.stl",
+     "ruta": "biblioteca/thingiverse/2137647 Boucle 50 mm x 55 mm Sac à dos Quechua Forclaz 30 L - Backpack buckle 50/Boucle_femelle_55_mm_sac_quechua_V1_Rev_2.stl",
+     "mb": 1.78,
+     "mm": [
+      55.2,
+      50.5,
+      11.0
+     ],
+     "g": 4,
+     "min": 8
+    }
+   ],
+   "mm": [
+    55.2,
+    50.5,
+    11.0
+   ],
+   "cabe": true,
+   "nota": "24625 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.2,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 6,
+   "euros": 0.13,
+   "minutos": 18,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-2194278",
    "nombre": "Sistema de soportes modulares",
    "original": "Modular Mounting System",
@@ -2515,6 +4501,352 @@
    "euros": 0.02,
    "minutos": 10,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-2238443",
+   "nombre": "Squishy Turtle",
+   "original": "Squishy Turtle",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "jakejake",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:2238443",
+   "carpeta": "biblioteca/thingiverse/2238443 Squishy Turtle",
+   "foto": "biblioteca/miniaturas/tv-2238443.jpg",
+   "archivos": [
+    {
+     "nombre": "HClip.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/HClip.STL",
+     "mb": 0.04,
+     "mm": [
+      13.7,
+      11.4,
+      4.2
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "Head.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Head.STL",
+     "mb": 0.69,
+     "mm": [
+      17.2,
+      74.2,
+      14.5
+     ],
+     "g": 2,
+     "min": 5
+    },
+    {
+     "nombre": "Head85.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Head85.STL",
+     "mb": 0.69,
+     "mm": [
+      17.2,
+      14.5,
+      74.2
+     ],
+     "g": 2,
+     "min": 13
+    },
+    {
+     "nombre": "Head9.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Head9.STL",
+     "mb": 0.69,
+     "mm": [
+      17.2,
+      14.5,
+      74.2
+     ],
+     "g": 2,
+     "min": 13
+    },
+    {
+     "nombre": "Head95.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Head95.STL",
+     "mb": 0.69,
+     "mm": [
+      17.2,
+      14.5,
+      74.2
+     ],
+     "g": 2,
+     "min": 13
+    },
+    {
+     "nombre": "Line_Top.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Line_Top.STL",
+     "mb": 3.67,
+     "mm": [
+      63.5,
+      61.2,
+      24.6
+     ],
+     "g": 13,
+     "min": 25
+    },
+    {
+     "nombre": "Lopoly_Top.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Lopoly_Top.STL",
+     "mb": 0.14,
+     "mm": [
+      63.5,
+      63.7,
+      24.9
+     ],
+     "g": 13,
+     "min": 25
+    },
+    {
+     "nombre": "Original_Top.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Original_Top.STL",
+     "mb": 1.39,
+     "mm": [
+      63.5,
+      61.2,
+      24.1
+     ],
+     "g": 13,
+     "min": 25
+    },
+    {
+     "nombre": "Plain_Shell.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Plain_Shell.STL",
+     "mb": 0.32,
+     "mm": [
+      63.5,
+      24.1,
+      61.2
+     ],
+     "g": 13,
+     "min": 29
+    },
+    {
+     "nombre": "Spikey_Top.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Spikey_Top.STL",
+     "mb": 0.14,
+     "mm": [
+      71.8,
+      64.9,
+      28.3
+     ],
+     "g": 19,
+     "min": 35
+    },
+    {
+     "nombre": "Spikey_Top_2.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Spikey_Top_2.STL",
+     "mb": 1.03,
+     "mm": [
+      63.8,
+      60.9,
+      24.6
+     ],
+     "g": 13,
+     "min": 25
+    },
+    {
+     "nombre": "Spiral_Top.STL",
+     "ruta": "biblioteca/thingiverse/2238443 Squishy Turtle/Spiral_Top.STL",
+     "mb": 2.34,
+     "mm": [
+      63.5,
+      61.2,
+      24.1
+     ],
+     "g": 14,
+     "min": 27
+    }
+   ],
+   "mm": [
+    71.8,
+    74.2,
+    74.2
+   ],
+   "cabe": true,
+   "nota": "30679 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 11.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 106,
+   "euros": 2.12,
+   "minutos": 241,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2349232",
+   "nombre": "Drawing Robot - Arduino Uno + CNC Shield + GRBL",
+   "original": "Drawing Robot - Arduino Uno + CNC Shield + GRBL",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "henryarnold",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2349232",
+   "carpeta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL",
+   "foto": "biblioteca/miniaturas/tv-2349232.jpg",
+   "archivos": [
+    {
+     "nombre": "Base_Slide_Heavy_Duty_V4.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Base_Slide_Heavy_Duty_V4.stl",
+     "mb": 0.31,
+     "mm": [
+      60.1,
+      73.6,
+      13.4
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Bottom_XY_clamshell_V2.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Bottom_XY_clamshell_V2.stl",
+     "mb": 0.63,
+     "mm": [
+      102.0,
+      77.0,
+      25.0
+     ],
+     "g": 20,
+     "min": 37
+    },
+    {
+     "nombre": "Pen_Holder_V2.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Pen_Holder_V2.stl",
+     "mb": 0.31,
+     "mm": [
+      38.5,
+      45.0,
+      29.5
+     ],
+     "g": 4,
+     "min": 10
+    },
+    {
+     "nombre": "Slider_Heavy_Duty_V5.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Slider_Heavy_Duty_V5.stl",
+     "mb": 0.37,
+     "mm": [
+      47.0,
+      19.2,
+      45.2
+     ],
+     "g": 4,
+     "min": 12
+    },
+    {
+     "nombre": "Top_XY_clamshell_V4.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Top_XY_clamshell_V4.stl",
+     "mb": 0.63,
+     "mm": [
+      102.0,
+      77.0,
+      12.5
+     ],
+     "g": 17,
+     "min": 30
+    },
+    {
+     "nombre": "X_support_L.STL",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/X_support_L.STL",
+     "mb": 0.25,
+     "mm": [
+      95.0,
+      55.0,
+      50.0
+     ],
+     "g": 20,
+     "min": 40
+    },
+    {
+     "nombre": "X_support_R.STL",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/X_support_R.STL",
+     "mb": 0.25,
+     "mm": [
+      95.0,
+      55.0,
+      50.0
+     ],
+     "g": 20,
+     "min": 40
+    },
+    {
+     "nombre": "Y_Back.STL",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Y_Back.STL",
+     "mb": 0.23,
+     "mm": [
+      60.0,
+      25.0,
+      10.0
+     ],
+     "g": 6,
+     "min": 11
+    },
+    {
+     "nombre": "Y_Front.STL",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/Y_Front.STL",
+     "mb": 0.14,
+     "mm": [
+      60.0,
+      43.0,
+      10.0
+     ],
+     "g": 6,
+     "min": 11
+    },
+    {
+     "nombre": "base_slide_heavy_duty_HA.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/base_slide_heavy_duty_HA.stl",
+     "mb": 0.24,
+     "mm": [
+      60.0,
+      68.5,
+      11.1
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "pen_holder.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/pen_holder.stl",
+     "mb": 0.29,
+     "mm": [
+      29.4,
+      45.0,
+      29.5
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "slider.stl",
+     "ruta": "biblioteca/thingiverse/2349232 Drawing Robot - Arduino Uno + CNC Shield + GRBL/slider.stl",
+     "mb": 0.31,
+     "mm": [
+      49.7,
+      15.5,
+      45.0
+     ],
+     "g": 3,
+     "min": 11
+    }
+   ],
+   "mm": [
+    102.0,
+    77.0,
+    50.0
+   ],
+   "cabe": true,
+   "nota": "11802 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 4.0,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 112,
+   "euros": 2.46,
+   "minutos": 235,
+   "sinTraducir": true
   },
   {
    "id": "tv-2369887",
@@ -2764,6 +5096,506 @@
    "gramos": 419,
    "euros": 8.38,
    "minutos": 767,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2403756",
+   "nombre": "Hand-Screw Clamp",
+   "original": "Hand-Screw Clamp",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "jakejake",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2403756",
+   "carpeta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp",
+   "foto": "biblioteca/miniaturas/tv-2403756.jpg",
+   "archivos": [
+    {
+     "nombre": "Jaw1.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Jaw1.STL",
+     "mb": 0.13,
+     "mm": [
+      91.0,
+      19.0,
+      30.7
+     ],
+     "g": 9,
+     "min": 19
+    },
+    {
+     "nombre": "Jaw2.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Jaw2.STL",
+     "mb": 0.13,
+     "mm": [
+      91.0,
+      19.1,
+      30.7
+     ],
+     "g": 9,
+     "min": 19
+    },
+    {
+     "nombre": "Knobx2.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Knobx2.STL",
+     "mb": 0.75,
+     "mm": [
+      29.6,
+      29.6,
+      20.3
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "Padx2.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Padx2.STL",
+     "mb": 0.04,
+     "mm": [
+      25.4,
+      25.6,
+      22.4
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "Pinx4.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Pinx4.STL",
+     "mb": 0.02,
+     "mm": [
+      8.1,
+      16.5,
+      5.1
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "SlidingHingex4.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/SlidingHingex4.STL",
+     "mb": 0.02,
+     "mm": [
+      7.4,
+      48.3,
+      7.5
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Threadsx2.STL",
+     "ruta": "biblioteca/thingiverse/2403756 Hand-Screw Clamp/Threadsx2.STL",
+     "mb": 0.23,
+     "mm": [
+      15.7,
+      88.9,
+      7.6
+     ],
+     "g": 4,
+     "min": 8
+    }
+   ],
+   "mm": [
+    91.0,
+    88.9,
+    30.7
+   ],
+   "cabe": true,
+   "nota": "42600 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 28,
+   "euros": 0.62,
+   "minutos": 69,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2404850",
+   "nombre": "Customizable Sanding Stick",
+   "original": "Customizable Sanding Stick",
+   "tema": "Jardín y exteriores",
+   "fuente": "Thingiverse",
+   "autor": "mightynozzle",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2404850",
+   "carpeta": "biblioteca/thingiverse/2404850 Customizable Sanding Stick",
+   "foto": "biblioteca/miniaturas/tv-2404850.jpg",
+   "archivos": [
+    {
+     "nombre": "customized_sanding_stick_10.0_10.0_45.0_round_base_wedge_half_base_5.0_2.0.stl",
+     "ruta": "biblioteca/thingiverse/2404850 Customizable Sanding Stick/customized_sanding_stick_10.0_10.0_45.0_round_base_wedge_half_base_5.0_2.0.stl",
+     "mb": 0.82,
+     "mm": [
+      87.7,
+      40.0,
+      10.0
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "customized_sanding_stick_20.0_12.0_40.0_round_base_round_base.stl",
+     "ruta": "biblioteca/thingiverse/2404850 Customizable Sanding Stick/customized_sanding_stick_20.0_12.0_40.0_round_base_round_base.stl",
+     "mb": 0.86,
+     "mm": [
+      58.0,
+      61.0,
+      12.0
+     ],
+     "g": 6,
+     "min": 12
+    }
+   ],
+   "mm": [
+    87.7,
+    61.0,
+    12.0
+   ],
+   "cabe": true,
+   "nota": "42311 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.7,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 9,
+   "euros": 0.2,
+   "minutos": 24,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2448971",
+   "nombre": "Articulating, Wall-Mounted, Magnetic Phone Mount",
+   "original": "Articulating, Wall-Mounted, Magnetic Phone Mount",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "doctriam",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2448971",
+   "carpeta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount",
+   "foto": "biblioteca/miniaturas/tv-2448971.jpg",
+   "archivos": [
+    {
+     "nombre": "Arm_-_Threaded.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Arm_-_Threaded.stl",
+     "mb": 0.7,
+     "mm": [
+      140.0,
+      26.3,
+      30.0
+     ],
+     "g": 15,
+     "min": 29
+    },
+    {
+     "nombre": "Arm_-_Unthreaded.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Arm_-_Unthreaded.stl",
+     "mb": 1.11,
+     "mm": [
+      140.0,
+      30.0,
+      11.2
+     ],
+     "g": 11,
+     "min": 20
+    },
+    {
+     "nombre": "Knob.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Knob.stl",
+     "mb": 1.45,
+     "mm": [
+      29.2,
+      30.0,
+      11.4
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "Mag_Mount_-_Cap.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Mag_Mount_-_Cap.stl",
+     "mb": 1.11,
+     "mm": [
+      57.4,
+      57.6,
+      5.9
+     ],
+     "g": 4,
+     "min": 7
+    },
+    {
+     "nombre": "Mag_Mount_-_Magnet_Holder.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Mag_Mount_-_Magnet_Holder.stl",
+     "mb": 1.07,
+     "mm": [
+      50.2,
+      50.2,
+      47.6
+     ],
+     "g": 9,
+     "min": 21
+    },
+    {
+     "nombre": "Short_Arm_-_Threaded.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Short_Arm_-_Threaded.stl",
+     "mb": 6.01,
+     "mm": [
+      90.0,
+      26.3,
+      30.0
+     ],
+     "g": 12,
+     "min": 24
+    },
+    {
+     "nombre": "Short_Arm_-_Unthreaded.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Short_Arm_-_Unthreaded.stl",
+     "mb": 1.17,
+     "mm": [
+      90.0,
+      30.0,
+      11.2
+     ],
+     "g": 9,
+     "min": 17
+    },
+    {
+     "nombre": "Wall_Mount.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Wall_Mount.stl",
+     "mb": 0.4,
+     "mm": [
+      70.6,
+      50.6,
+      26.3
+     ],
+     "g": 12,
+     "min": 23
+    },
+    {
+     "nombre": "Wall_Mount_-_Arm_requires_support.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Wall_Mount_-_Arm_requires_support.stl",
+     "mb": 0.91,
+     "mm": [
+      60.0,
+      26.3,
+      30.0
+     ],
+     "g": 8,
+     "min": 17
+    },
+    {
+     "nombre": "Wall_Mount_-_Bolt.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Wall_Mount_-_Bolt.stl",
+     "mb": 0.71,
+     "mm": [
+      23.7,
+      23.7,
+      70.9
+     ],
+     "g": 7,
+     "min": 21
+    },
+    {
+     "nombre": "Wall_Mount_-_Nut.stl",
+     "ruta": "biblioteca/thingiverse/2448971 Articulating, Wall-Mounted, Magnetic Phone Mount/Wall_Mount_-_Nut.stl",
+     "mb": 1.65,
+     "mm": [
+      23.7,
+      23.7,
+      10.0
+     ],
+     "g": 1,
+     "min": 3
+    }
+   ],
+   "mm": [
+    140.0,
+    57.6,
+    70.9
+   ],
+   "cabe": true,
+   "nota": "26635 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 16.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 91,
+   "euros": 2.0,
+   "minutos": 194,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2480288",
+   "nombre": "Pokemon Tretta - Mini collection box ",
+   "original": "Pokemon Tretta - Mini collection box ",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "cycstudio",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2480288",
+   "carpeta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box",
+   "foto": "biblioteca/miniaturas/tv-2480288.jpg",
+   "archivos": [
+    {
+     "nombre": "miniCollectionBox_button.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_button.stl",
+     "mb": 0.57,
+     "mm": [
+      19.7,
+      39.5,
+      9.9
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "miniCollectionBox_coreJoint.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_coreJoint.stl",
+     "mb": 0.56,
+     "mm": [
+      31.4,
+      34.2,
+      21.0
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "miniCollectionBox_general-inside.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_general-inside.stl",
+     "mb": 2.22,
+     "mm": [
+      66.2,
+      147.3,
+      40.0
+     ],
+     "g": 47,
+     "min": 84
+    },
+    {
+     "nombre": "miniCollectionBox_generalB-cover.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_generalB-cover.stl",
+     "mb": 2.57,
+     "mm": [
+      71.9,
+      74.8,
+      35.5
+     ],
+     "g": 14,
+     "min": 28
+    },
+    {
+     "nombre": "miniCollectionBox_masterballA-cover1.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_masterballA-cover1.stl",
+     "mb": 2.73,
+     "mm": [
+      71.9,
+      74.8,
+      35.5
+     ],
+     "g": 13,
+     "min": 26
+    },
+    {
+     "nombre": "miniCollectionBox_masterballA-cover2.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_masterballA-cover2.stl",
+     "mb": 1.21,
+     "mm": [
+      73.1,
+      34.8,
+      6.3
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "miniCollectionBox_masterballA-cover3.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_masterballA-cover3.stl",
+     "mb": 0.17,
+     "mm": [
+      4.1,
+      23.2,
+      15.5
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "miniCollectionBox_pokeballA-cover.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_pokeballA-cover.stl",
+     "mb": 2.75,
+     "mm": [
+      71.9,
+      74.8,
+      35.5
+     ],
+     "g": 14,
+     "min": 28
+    },
+    {
+     "nombre": "miniCollectionBox_superballA-cover1.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_superballA-cover1.stl",
+     "mb": 3.36,
+     "mm": [
+      71.9,
+      74.8,
+      35.5
+     ],
+     "g": 13,
+     "min": 26
+    },
+    {
+     "nombre": "miniCollectionBox_superballA-cover2.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_superballA-cover2.stl",
+     "mb": 1.74,
+     "mm": [
+      64.9,
+      55.7,
+      13.4
+     ],
+     "g": 3,
+     "min": 7
+    },
+    {
+     "nombre": "miniCollectionBox_ultraballA-cover1.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_ultraballA-cover1.stl",
+     "mb": 3.09,
+     "mm": [
+      71.9,
+      74.8,
+      34.9
+     ],
+     "g": 11,
+     "min": 23
+    },
+    {
+     "nombre": "miniCollectionBox_ultraballA-cover2.stl",
+     "ruta": "biblioteca/thingiverse/2480288 Pokemon Tretta - Mini collection box/miniCollectionBox_ultraballA-cover2.stl",
+     "mb": 2.64,
+     "mm": [
+      70.2,
+      54.4,
+      36.5
+     ],
+     "g": 4,
+     "min": 11
+    }
+   ],
+   "mm": [
+    73.1,
+    147.3,
+    40.0
+   ],
+   "cabe": true,
+   "nota": "19690 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 23.6,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 125,
+   "euros": 2.5,
+   "minutos": 254,
    "sinTraducir": true
   },
   {
@@ -3065,6 +5897,179 @@
    "gramos": 164,
    "euros": 3.28,
    "minutos": 338,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2725597",
+   "nombre": "Repeating mini crossbow",
+   "original": "Repeating mini crossbow",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "DIYPark",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:2725597",
+   "carpeta": "biblioteca/thingiverse/2725597 Repeating mini crossbow",
+   "foto": "biblioteca/miniaturas/tv-2725597.jpg",
+   "archivos": [
+    {
+     "nombre": "crossbow_body_left_hole2.2mm.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_body_left_hole2.2mm.stl",
+     "mb": 3.78,
+     "mm": [
+      112.4,
+      32.4,
+      6.8
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "crossbow_body_middle1_hole2.2mm.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_body_middle1_hole2.2mm.stl",
+     "mb": 0.28,
+     "mm": [
+      74.3,
+      9.0,
+      3.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "crossbow_body_middle2_hole2.2mm.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_body_middle2_hole2.2mm.stl",
+     "mb": 0.84,
+     "mm": [
+      112.4,
+      31.2,
+      3.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "crossbow_body_right_hole2.2mm.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_body_right_hole2.2mm.stl",
+     "mb": 4.16,
+     "mm": [
+      112.4,
+      32.4,
+      6.8
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "crossbow_front.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_front.stl",
+     "mb": 0.69,
+     "mm": [
+      29.0,
+      12.1,
+      10.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "crossbow_handle_cover.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_handle_cover.stl",
+     "mb": 0.73,
+     "mm": [
+      9.1,
+      32.0,
+      17.2
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "crossbow_limbs_Type_A.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_limbs_Type_A.stl",
+     "mb": 0.81,
+     "mm": [
+      120.3,
+      13.7,
+      6.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "crossbow_limbs_Type_B.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_limbs_Type_B.stl",
+     "mb": 0.79,
+     "mm": [
+      127.1,
+      13.8,
+      6.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "crossbow_rail.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_rail.stl",
+     "mb": 0.02,
+     "mm": [
+      2.7,
+      60.3,
+      2.7
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "crossbow_slider.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_slider.stl",
+     "mb": 0.69,
+     "mm": [
+      15.0,
+      13.8,
+      17.0
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "crossbow_stand1.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_stand1.stl",
+     "mb": 0.04,
+     "mm": [
+      43.9,
+      43.9,
+      6.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "crossbow_trigger.stl",
+     "ruta": "biblioteca/thingiverse/2725597 Repeating mini crossbow/crossbow_trigger.stl",
+     "mb": 0.25,
+     "mm": [
+      40.7,
+      15.3,
+      2.6
+     ],
+     "g": 0,
+     "min": null
+    }
+   ],
+   "mm": [
+    127.1,
+    60.3,
+    17.2
+   ],
+   "cabe": true,
+   "nota": "25903 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 13.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 11,
+   "euros": 0.22,
+   "minutos": 31,
    "sinTraducir": true
   },
   {
@@ -3455,6 +6460,47 @@
    "sinTraducir": true
   },
   {
+   "id": "tv-2755765",
+   "nombre": "Updated 12 Hole Ocarina",
+   "original": "Updated 12 Hole Ocarina",
+   "tema": "Jardín y exteriores",
+   "fuente": "Thingiverse",
+   "autor": "RobSoundtrack",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2755765",
+   "carpeta": "biblioteca/thingiverse/2755765 Updated 12 Hole Ocarina",
+   "foto": "biblioteca/miniaturas/tv-2755765.jpg",
+   "archivos": [
+    {
+     "nombre": "ella_oc_a015R.stl",
+     "ruta": "biblioteca/thingiverse/2755765 Updated 12 Hole Ocarina/ella_oc_a015R.stl",
+     "mb": 8.81,
+     "mm": [
+      48.0,
+      80.1,
+      135.0
+     ],
+     "g": 40,
+     "min": 84
+    }
+   ],
+   "mm": [
+    48.0,
+    80.1,
+    135.0
+   ],
+   "cabe": true,
+   "nota": "35835 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 8.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 40,
+   "euros": 0.88,
+   "minutos": 90,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-2823006",
    "nombre": "Air Spinner",
    "original": "Air Spinner",
@@ -3517,6 +6563,744 @@
    "gramos": 23,
    "euros": 0.46,
    "minutos": 49,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2918926",
+   "nombre": "Geometric Concrete Pot Mold",
+   "original": "Geometric Concrete Pot Mold",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "esparapse",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:2918926",
+   "carpeta": "biblioteca/thingiverse/2918926 Geometric Concrete Pot Mold",
+   "foto": "biblioteca/miniaturas/tv-2918926.jpg",
+   "archivos": [
+    {
+     "nombre": "FLEX.stl",
+     "ruta": "biblioteca/thingiverse/2918926 Geometric Concrete Pot Mold/FLEX.stl",
+     "mb": 0.08,
+     "mm": [
+      74.4,
+      74.4,
+      63.2
+     ],
+     "g": 75,
+     "min": 134
+    },
+    {
+     "nombre": "LOCK.stl",
+     "ruta": "biblioteca/thingiverse/2918926 Geometric Concrete Pot Mold/LOCK.stl",
+     "mb": 0.0,
+     "mm": [
+      5.3,
+      9.6,
+      6.3
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "SIDES.stl",
+     "ruta": "biblioteca/thingiverse/2918926 Geometric Concrete Pot Mold/SIDES.stl",
+     "mb": 0.04,
+     "mm": [
+      122.5,
+      57.5,
+      81.6
+     ],
+     "g": 19,
+     "min": 42
+    }
+   ],
+   "mm": [
+    122.5,
+    74.4,
+    81.6
+   ],
+   "cabe": true,
+   "nota": "16396 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 94,
+   "euros": 2.07,
+   "minutos": 182,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2932245",
+   "nombre": "Boite Micro SD",
+   "original": "Boite Micro SD",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "Snipou",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:2932245",
+   "carpeta": "biblioteca/thingiverse/2932245 Boite Micro SD",
+   "foto": "biblioteca/miniaturas/tv-2932245.jpg",
+   "archivos": [
+    {
+     "nombre": "Porte_carte_SD_Boite.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_Boite.stl",
+     "mb": 1.76,
+     "mm": [
+      34.4,
+      17.0,
+      41.9
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "Porte_carte_SD_MicroSD.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_MicroSD.stl",
+     "mb": 0.04,
+     "mm": [
+      33.5,
+      1.9,
+      44.0
+     ],
+     "g": 1,
+     "min": 7
+    },
+    {
+     "nombre": "Porte_carte_SD_MicroSD_2.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_MicroSD_2.stl",
+     "mb": 0.04,
+     "mm": [
+      33.5,
+      1.9,
+      44.0
+     ],
+     "g": 1,
+     "min": 7
+    },
+    {
+     "nombre": "Porte_carte_SD_MicroSD_3.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_MicroSD_3.stl",
+     "mb": 0.04,
+     "mm": [
+      33.5,
+      1.9,
+      44.0
+     ],
+     "g": 1,
+     "min": 7
+    },
+    {
+     "nombre": "Porte_carte_SD_SD.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_SD.stl",
+     "mb": 0.04,
+     "mm": [
+      33.5,
+      2.8,
+      44.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "Porte_carte_SD_SD_2.stl",
+     "ruta": "biblioteca/thingiverse/2932245 Boite Micro SD/Porte_carte_SD_SD_2.stl",
+     "mb": 0.04,
+     "mm": [
+      33.5,
+      2.8,
+      44.0
+     ],
+     "g": 0,
+     "min": null
+    }
+   ],
+   "mm": [
+    34.4,
+    17.0,
+    44.0
+   ],
+   "cabe": true,
+   "nota": "18702 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 6,
+   "euros": 0.12,
+   "minutos": 37,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2957550",
+   "nombre": "Corner Brackets For System20 2020 / 2040 Extrusion",
+   "original": "Corner Brackets For System20 2020 / 2040 Extrusion",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "mce076",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2957550",
+   "carpeta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion",
+   "foto": "biblioteca/miniaturas/tv-2957550.jpg",
+   "archivos": [
+    {
+     "nombre": "System20_Bracket_20mm.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_20mm.stl",
+     "mb": 0.08,
+     "mm": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "System20_Bracket_20mm_Single_Sided.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_20mm_Single_Sided.stl",
+     "mb": 0.08,
+     "mm": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "System20_Bracket_24-40mm.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_24-40mm.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      24.0,
+      40.0
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "System20_Bracket_24-40mm_Single_Sided_Left.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_24-40mm_Single_Sided_Left.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      24.0,
+      40.0
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "System20_Bracket_24-40mm_Single_Sided_Right.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_24-40mm_Single_Sided_Right.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      24.0,
+      40.0
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "System20_Bracket_24mm.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_24mm.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      24.0,
+      24.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "System20_Bracket_24mm_Single_Sided.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_24mm_Single_Sided.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      24.0,
+      24.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "System20_Bracket_28mm.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_28mm.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      28.0,
+      28.0
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "System20_Bracket_28mm_Single_Sided.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_28mm_Single_Sided.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      28.0,
+      28.0
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "System20_Bracket_28mm_Single_Sided_Slide_Mount.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_28mm_Single_Sided_Slide_Mount.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      28.0,
+      28.0
+     ],
+     "g": 2,
+     "min": 7
+    },
+    {
+     "nombre": "System20_Bracket_28mm_Slide_Mount.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_28mm_Slide_Mount.stl",
+     "mb": 0.07,
+     "mm": [
+      20.0,
+      28.0,
+      28.0
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "System20_Bracket_40mm_Square.stl",
+     "ruta": "biblioteca/thingiverse/2957550 Corner Brackets For System20 2020  2040 Extrusion/System20_Bracket_40mm_Square.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      40.0,
+      40.0
+     ],
+     "g": 4,
+     "min": 12
+    }
+   ],
+   "mm": [
+    20.0,
+    40.0,
+    40.0
+   ],
+   "cabe": true,
+   "nota": "29777 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 32,
+   "euros": 0.7,
+   "minutos": 106,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-2999036",
+   "nombre": "Low Poly Planter  - Wide Top",
+   "original": "Low Poly Planter  - Wide Top",
+   "tema": "Jardín y exteriores",
+   "fuente": "Thingiverse",
+   "autor": "OmNomNomagon",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2999036",
+   "carpeta": "biblioteca/thingiverse/2999036 Low Poly Planter  - Wide Top",
+   "foto": "biblioteca/miniaturas/tv-2999036.jpg",
+   "archivos": [
+    {
+     "nombre": "Low_Poly_Planter.stl",
+     "ruta": "biblioteca/thingiverse/2999036 Low Poly Planter  - Wide Top/Low_Poly_Planter.stl",
+     "mb": 0.02,
+     "mm": [
+      96.0,
+      96.0,
+      48.0
+     ],
+     "g": 16,
+     "min": 33
+    },
+    {
+     "nombre": "Low_Poly_Planter_Mini.stl",
+     "ruta": "biblioteca/thingiverse/2999036 Low Poly Planter  - Wide Top/Low_Poly_Planter_Mini.stl",
+     "mb": 0.02,
+     "mm": [
+      65.0,
+      65.0,
+      35.0
+     ],
+     "g": 5,
+     "min": 13
+    },
+    {
+     "nombre": "Low_Poly_Planter_Vase_Mode_Solid.stl",
+     "ruta": "biblioteca/thingiverse/2999036 Low Poly Planter  - Wide Top/Low_Poly_Planter_Vase_Mode_Solid.stl",
+     "mb": 0.01,
+     "mm": [
+      96.0,
+      96.0,
+      48.0
+     ],
+     "g": 121,
+     "min": 209
+    }
+   ],
+   "mm": [
+    96.0,
+    96.0,
+    48.0
+   ],
+   "cabe": true,
+   "nota": "40093 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 142,
+   "euros": 3.12,
+   "minutos": 261,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-3004773",
+   "nombre": "DIY Dremel CNC",
+   "original": "DIY Dremel CNC",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "NikodemBartnik",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:3004773",
+   "carpeta": "biblioteca/thingiverse/3004773 DIY Dremel CNC",
+   "foto": "biblioteca/miniaturas/tv-3004773.jpg",
+   "archivos": [
+    {
+     "nombre": "case.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/case.stl",
+     "mb": 0.41,
+     "mm": [
+      79.6,
+      89.4,
+      46.0
+     ],
+     "g": 20,
+     "min": 39
+    },
+    {
+     "nombre": "case_top.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/case_top.stl",
+     "mb": 0.38,
+     "mm": [
+      79.6,
+      74.4,
+      2.0
+     ],
+     "g": 5,
+     "min": 9
+    },
+    {
+     "nombre": "corner_connector.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/corner_connector.stl",
+     "mb": 0.4,
+     "mm": [
+      29.8,
+      29.8,
+      20.0
+     ],
+     "g": 4,
+     "min": 9
+    },
+    {
+     "nombre": "coupler.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/coupler.stl",
+     "mb": 0.71,
+     "mm": [
+      19.0,
+      19.0,
+      29.0
+     ],
+     "g": 3,
+     "min": 9
+    },
+    {
+     "nombre": "spindle_carriage.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/spindle_carriage.stl",
+     "mb": 0.82,
+     "mm": [
+      70.0,
+      70.0,
+      144.0
+     ],
+     "g": 142,
+     "min": 257
+    },
+    {
+     "nombre": "x_axis_carriage_left.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/x_axis_carriage_left.stl",
+     "mb": 0.68,
+     "mm": [
+      50.0,
+      30.0,
+      123.0
+     ],
+     "g": 68,
+     "min": 130
+    },
+    {
+     "nombre": "x_axis_carriage_right.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/x_axis_carriage_right.stl",
+     "mb": 0.78,
+     "mm": [
+      50.0,
+      30.0,
+      123.0
+     ],
+     "g": 62,
+     "min": 120
+    },
+    {
+     "nombre": "y_axis_motor_holder_left.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/y_axis_motor_holder_left.stl",
+     "mb": 0.59,
+     "mm": [
+      50.0,
+      50.0,
+      85.0
+     ],
+     "g": 21,
+     "min": 46
+    },
+    {
+     "nombre": "y_axis_motor_holder_right.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/y_axis_motor_holder_right.stl",
+     "mb": 0.62,
+     "mm": [
+      50.0,
+      50.0,
+      85.0
+     ],
+     "g": 21,
+     "min": 46
+    },
+    {
+     "nombre": "y_axis_rod_holder_left.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/y_axis_rod_holder_left.stl",
+     "mb": 1.03,
+     "mm": [
+      50.0,
+      40.0,
+      85.0
+     ],
+     "g": 29,
+     "min": 59
+    },
+    {
+     "nombre": "y_axis_rod_holder_right.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/y_axis_rod_holder_right.stl",
+     "mb": 1.05,
+     "mm": [
+      50.0,
+      40.0,
+      85.0
+     ],
+     "g": 29,
+     "min": 59
+    },
+    {
+     "nombre": "z_axis_carriage.stl",
+     "ruta": "biblioteca/thingiverse/3004773 DIY Dremel CNC/z_axis_carriage.stl",
+     "mb": 1.53,
+     "mm": [
+      86.0,
+      80.0,
+      79.6
+     ],
+     "g": 72,
+     "min": 131
+    }
+   ],
+   "mm": [
+    86.0,
+    89.4,
+    144.0
+   ],
+   "cabe": true,
+   "nota": "29326 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 9.0,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 476,
+   "euros": 10.47,
+   "minutos": 920,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-3045130",
+   "nombre": "Sweeping 2-line name plate (text)",
+   "original": "Sweeping 2-line name plate (text)",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "makkuro",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:3045130",
+   "carpeta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)",
+   "foto": "biblioteca/miniaturas/tv-3045130.jpg",
+   "archivos": [
+    {
+     "nombre": "HappyMothersDay2021.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/HappyMothersDay2021.stl",
+     "mb": 46.57,
+     "mm": [
+      111.4,
+      42.3,
+      36.4
+     ],
+     "g": 18,
+     "min": 35
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VG.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VG.stl",
+     "mb": 4.45,
+     "mm": [
+      118.0,
+      42.7,
+      38.8
+     ],
+     "g": 13,
+     "min": 27
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VH_FontBangers_Whateveritisimagainstit.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VH_FontBangers_Whateveritisimagainstit.stl",
+     "mb": 20.04,
+     "mm": [
+      118.6,
+      44.0,
+      37.2
+     ],
+     "g": 30,
+     "min": 55
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VK_upsideDown2.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VK_upsideDown2.stl",
+     "mb": 3.08,
+     "mm": [
+      123.9,
+      25.9,
+      42.7
+     ],
+     "g": 7,
+     "min": 17
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VT_King.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VT_King.stl",
+     "mb": 5.16,
+     "mm": [
+      65.9,
+      33.8,
+      24.4
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VT_MrHappy.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VT_MrHappy.stl",
+     "mb": 6.24,
+     "mm": [
+      83.8,
+      42.5,
+      36.5
+     ],
+     "g": 16,
+     "min": 31
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VT_YourMamasName_Heart.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VT_YourMamasName_Heart.stl",
+     "mb": 13.89,
+     "mm": [
+      133.8,
+      42.6,
+      36.5
+     ],
+     "g": 31,
+     "min": 57
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VU_ImWithStupid.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VU_ImWithStupid.stl",
+     "mb": 3.54,
+     "mm": [
+      107.6,
+      48.5,
+      40.9
+     ],
+     "g": 18,
+     "min": 35
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VW_Flat_is_Boring.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VW_Flat_is_Boring.stl",
+     "mb": 8.79,
+     "mm": [
+      64.5,
+      42.4,
+      36.2
+     ],
+     "g": 14,
+     "min": 28
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VW_twoFonts.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VW_twoFonts.stl",
+     "mb": 6.49,
+     "mm": [
+      79.6,
+      41.8,
+      36.1
+     ],
+     "g": 12,
+     "min": 25
+    },
+    {
+     "nombre": "Sweeping_Name_Plate_2line_VZD_Pedestal_Example.stl",
+     "ruta": "biblioteca/thingiverse/3045130 Sweeping 2-line name plate (text)/Sweeping_Name_Plate_2line_VZD_Pedestal_Example.stl",
+     "mb": 14.34,
+     "mm": [
+      115.5,
+      49.8,
+      40.5
+     ],
+     "g": 30,
+     "min": 55
+    }
+   ],
+   "mm": [
+    133.8,
+    49.8,
+    42.7
+   ],
+   "cabe": true,
+   "nota": "22327 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 132.6,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 191,
+   "euros": 4.2,
+   "minutos": 377,
    "sinTraducir": true
   },
   {
@@ -3943,6 +7727,95 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-3159240",
+   "nombre": "Sanding Tool",
+   "original": "Sanding Tool",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "Perinski",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:3159240",
+   "carpeta": "biblioteca/thingiverse/3159240 Sanding Tool",
+   "foto": "biblioteca/miniaturas/tv-3159240.jpg",
+   "archivos": [
+    {
+     "nombre": "Knob-bolt-m4.STL",
+     "ruta": "biblioteca/thingiverse/3159240 Sanding Tool/Knob-bolt-m4.STL",
+     "mb": 1.25,
+     "mm": [
+      18.0,
+      12.0,
+      18.0
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "base.STL",
+     "ruta": "biblioteca/thingiverse/3159240 Sanding Tool/base.STL",
+     "mb": 3.0,
+     "mm": [
+      66.7,
+      23.9,
+      30.0
+     ],
+     "g": 11,
+     "min": 22
+    },
+    {
+     "nombre": "base_half.STL",
+     "ruta": "biblioteca/thingiverse/3159240 Sanding Tool/base_half.STL",
+     "mb": 1.59,
+     "mm": [
+      66.7,
+      23.9,
+      15.0
+     ],
+     "g": 5,
+     "min": 10
+    },
+    {
+     "nombre": "cup.STL",
+     "ruta": "biblioteca/thingiverse/3159240 Sanding Tool/cup.STL",
+     "mb": 0.03,
+     "mm": [
+      7.4,
+      7.4,
+      2.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "pinch.STL",
+     "ruta": "biblioteca/thingiverse/3159240 Sanding Tool/pinch.STL",
+     "mb": 1.46,
+     "mm": [
+      14.6,
+      21.9,
+      30.0
+     ],
+     "g": 3,
+     "min": 9
+    }
+   ],
+   "mm": [
+    66.7,
+    23.9,
+    30.0
+   ],
+   "cabe": true,
+   "nota": "22762 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 20,
+   "euros": 0.44,
+   "minutos": 51,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-3238736",
    "nombre": "Bag Clip with Screw Cap",
    "original": "Bag Clip with Screw Cap",
@@ -4115,6 +7988,179 @@
    "euros": 0.52,
    "minutos": 56,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-3302314",
+   "nombre": "Sand Belt Stand for Dremel 3000/4000",
+   "original": "Sand Belt Stand for Dremel 3000/4000",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "Balthartur",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:3302314",
+   "carpeta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000",
+   "foto": "biblioteca/miniaturas/tv-3302314.jpg",
+   "archivos": [
+    {
+     "nombre": "Arm-1.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Arm-1.stl",
+     "mb": 0.07,
+     "mm": [
+      64.5,
+      42.5,
+      11.0
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "Arm-2.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Arm-2.stl",
+     "mb": 0.07,
+     "mm": [
+      64.5,
+      42.5,
+      11.0
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "Base-3000.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Base-3000.stl",
+     "mb": 0.69,
+     "mm": [
+      187.9,
+      39.0,
+      214.9
+     ],
+     "g": 54,
+     "min": 118
+    },
+    {
+     "nombre": "Base-4000.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Base-4000.stl",
+     "mb": 0.68,
+     "mm": [
+      187.9,
+      39.0,
+      232.6
+     ],
+     "g": 56,
+     "min": 123
+    },
+    {
+     "nombre": "Coupler.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Coupler.stl",
+     "mb": 0.04,
+     "mm": [
+      29.2,
+      29.2,
+      6.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "Cylinder-1.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Cylinder-1.stl",
+     "mb": 0.16,
+     "mm": [
+      42.5,
+      42.5,
+      66.0
+     ],
+     "g": 39,
+     "min": 74
+    },
+    {
+     "nombre": "Cylinder-2.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Cylinder-2.stl",
+     "mb": 0.19,
+     "mm": [
+      42.5,
+      42.5,
+      66.0
+     ],
+     "g": 40,
+     "min": 75
+    },
+    {
+     "nombre": "Hinge.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Hinge.stl",
+     "mb": 0.1,
+     "mm": [
+      17.5,
+      15.9,
+      11.5
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Holder-1.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Holder-1.stl",
+     "mb": 0.99,
+     "mm": [
+      44.9,
+      16.0,
+      17.0
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "Holder-2-3000.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Holder-2-3000.stl",
+     "mb": 0.11,
+     "mm": [
+      66.6,
+      19.5,
+      19.6
+     ],
+     "g": 4,
+     "min": 9
+    },
+    {
+     "nombre": "Table-Side.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Table-Side.stl",
+     "mb": 0.21,
+     "mm": [
+      156.2,
+      52.5,
+      21.6
+     ],
+     "g": 21,
+     "min": 38
+    },
+    {
+     "nombre": "Table.stl",
+     "ruta": "biblioteca/thingiverse/3302314 Sand Belt Stand for Dremel 30004000/Table.stl",
+     "mb": 0.24,
+     "mm": [
+      108.6,
+      52.5,
+      77.0
+     ],
+     "g": 50,
+     "min": 94
+    }
+   ],
+   "mm": [
+    187.9,
+    52.5,
+    232.6
+   ],
+   "cabe": true,
+   "nota": "24228 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.5,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 275,
+   "euros": 6.05,
+   "minutos": 562,
+   "sinTraducir": true
   },
   {
    "id": "tv-3308710",
@@ -4331,6 +8377,71 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-3434805",
+   "nombre": "Greek Meander Lamp",
+   "original": "Greek Meander Lamp",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Hultis",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:3434805",
+   "carpeta": "biblioteca/thingiverse/3434805 Greek Meander Lamp",
+   "foto": "biblioteca/miniaturas/tv-3434805.jpg",
+   "archivos": [
+    {
+     "nombre": "bottom.stl",
+     "ruta": "biblioteca/thingiverse/3434805 Greek Meander Lamp/bottom.stl",
+     "mb": 0.04,
+     "mm": [
+      70.8,
+      81.7,
+      7.2
+     ],
+     "g": 10,
+     "min": 18
+    },
+    {
+     "nombre": "part1.stl",
+     "ruta": "biblioteca/thingiverse/3434805 Greek Meander Lamp/part1.stl",
+     "mb": 0.33,
+     "mm": [
+      251.1,
+      250.9,
+      3.2
+     ],
+     "g": 30,
+     "min": 51
+    },
+    {
+     "nombre": "part2.stl",
+     "ruta": "biblioteca/thingiverse/3434805 Greek Meander Lamp/part2.stl",
+     "mb": 0.37,
+     "mm": [
+      251.2,
+      251.2,
+      3.2
+     ],
+     "g": 37,
+     "min": 63
+    }
+   ],
+   "mm": [
+    251.2,
+    251.2,
+    7.2
+   ],
+   "cabe": true,
+   "nota": "29617 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 77,
+   "euros": 1.54,
+   "minutos": 138,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-3495390",
    "nombre": "Pulpito",
    "original": "Cute Mini Octopus ",
@@ -4466,6 +8577,91 @@
    "euros": 1.56,
    "minutos": 170,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-362357",
+   "nombre": "Velociraptor Business Card",
+   "original": "Velociraptor Business Card",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "Cleven",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:362357",
+   "carpeta": "biblioteca/thingiverse/362357 Velociraptor Business Card",
+   "foto": "biblioteca/miniaturas/tv-362357.jpg",
+   "archivos": [
+    {
+     "nombre": "FinalCardmirror.stl",
+     "ruta": "biblioteca/thingiverse/362357 Velociraptor Business Card/FinalCardmirror.stl",
+     "mb": 0.3,
+     "mm": [
+      63.8,
+      102.9,
+      1.1
+     ],
+     "g": 2,
+     "min": 3
+    },
+    {
+     "nombre": "finalraptornormaltail.stl",
+     "ruta": "biblioteca/thingiverse/362357 Velociraptor Business Card/finalraptornormaltail.stl",
+     "mb": 0.3,
+     "mm": [
+      63.8,
+      102.9,
+      1.1
+     ],
+     "g": 2,
+     "min": 3
+    },
+    {
+     "nombre": "fullassembly.stl",
+     "ruta": "biblioteca/thingiverse/362357 Velociraptor Business Card/fullassembly.stl",
+     "mb": 0.37,
+     "mm": [
+      93.7,
+      29.0,
+      61.5
+     ],
+     "g": 1,
+     "min": 9
+    },
+    {
+     "nombre": "normaltail.stp",
+     "ruta": "biblioteca/thingiverse/362357 Velociraptor Business Card/normaltail.stp",
+     "mb": 3.54,
+     "mm": null,
+     "g": null,
+     "min": null
+    },
+    {
+     "nombre": "rap.stl",
+     "ruta": "biblioteca/thingiverse/362357 Velociraptor Business Card/rap.stl",
+     "mb": 0.34,
+     "mm": [
+      71.0,
+      113.1,
+      1.0
+     ],
+     "g": 2,
+     "min": 3
+    }
+   ],
+   "mm": [
+    93.7,
+    113.1,
+    61.5
+   ],
+   "cabe": true,
+   "nota": "25872 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 4.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 7,
+   "euros": 0.15,
+   "minutos": 24,
+   "sinTraducir": true
   },
   {
    "id": "tv-36321",
@@ -4763,6 +8959,179 @@
    "gramos": 14,
    "euros": 0.28,
    "minutos": 68,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-3703555",
+   "nombre": "WALL-E Robot Replica",
+   "original": "WALL-E Robot Replica",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "chillibasket",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:3703555",
+   "carpeta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica",
+   "foto": "biblioteca/miniaturas/tv-3703555.jpg",
+   "archivos": [
+    {
+     "nombre": "Wall-E_Assembly_NotForPrinting.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/Wall-E_Assembly_NotForPrinting.stl",
+     "mb": 18.59,
+     "mm": [
+      291.5,
+      231.6,
+      336.8
+     ],
+     "g": 1271,
+     "min": 2178
+    },
+    {
+     "nombre": "arm-barrel-end-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-barrel-end-x2.stl",
+     "mb": 0.03,
+     "mm": [
+      19.0,
+      19.0,
+      10.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "arm-barrel-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-barrel-x2.stl",
+     "mb": 0.08,
+     "mm": [
+      24.1,
+      92.0,
+      24.0
+     ],
+     "g": 9,
+     "min": 18
+    },
+    {
+     "nombre": "arm-hinge-axle-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-hinge-axle-x2.stl",
+     "mb": 0.01,
+     "mm": [
+      13.2,
+      13.2,
+      23.0
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "arm-hinge-inner-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-hinge-inner-x2.stl",
+     "mb": 0.03,
+     "mm": [
+      25.0,
+      25.0,
+      19.5
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "arm-hinge-outer-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-hinge-outer-x2.stl",
+     "mb": 0.17,
+     "mm": [
+      20.0,
+      22.0,
+      28.8
+     ],
+     "g": 1,
+     "min": 5
+    },
+    {
+     "nombre": "arm-piston-x2.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-piston-x2.stl",
+     "mb": 0.03,
+     "mm": [
+      16.7,
+      17.0,
+      74.0
+     ],
+     "g": 6,
+     "min": 19
+    },
+    {
+     "nombre": "arm-servo-bracket-left.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-servo-bracket-left.stl",
+     "mb": 0.04,
+     "mm": [
+      53.2,
+      16.5,
+      22.7
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "arm-servo-bracket-right.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/arm-servo-bracket-right.stl",
+     "mb": 0.04,
+     "mm": [
+      53.2,
+      16.5,
+      22.8
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "body-back.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/body-back.stl",
+     "mb": 0.24,
+     "mm": [
+      141.9,
+      143.0,
+      40.3
+     ],
+     "g": 186,
+     "min": 318
+    },
+    {
+     "nombre": "body-bottom.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/body-bottom.stl",
+     "mb": 0.15,
+     "mm": [
+      156.0,
+      161.3,
+      5.0
+     ],
+     "g": 49,
+     "min": 83
+    },
+    {
+     "nombre": "body-front.stl",
+     "ruta": "biblioteca/thingiverse/3703555 WALL-E Robot Replica/body-front.stl",
+     "mb": 0.11,
+     "mm": [
+      141.9,
+      143.0,
+      23.2
+     ],
+     "g": 28,
+     "min": 50
+    }
+   ],
+   "mm": [
+    291.5,
+    231.6,
+    336.8
+   ],
+   "cabe": true,
+   "nota": "22873 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 19.5,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 1559,
+   "euros": 34.3,
+   "minutos": 2703,
    "sinTraducir": true
   },
   {
@@ -5189,6 +9558,119 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-4038181",
+   "nombre": "Baby Yoda - Free Sample",
+   "original": "Baby Yoda - Free Sample",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "MarVin_Miniatures",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4038181",
+   "carpeta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample",
+   "foto": "biblioteca/miniaturas/tv-4038181.jpg",
+   "archivos": [
+    {
+     "nombre": "Baby_Yoda_v2.2.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/Baby_Yoda_v2.2.stl",
+     "mb": 77.83,
+     "mm": [
+      76.9,
+      67.6,
+      90.0
+     ],
+     "g": 62,
+     "min": 115
+    },
+    {
+     "nombre": "base_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/base_v1.0.stl",
+     "mb": 2.23,
+     "mm": [
+      115.1,
+      23.4,
+      115.1
+     ],
+     "g": 111,
+     "min": 201
+    },
+    {
+     "nombre": "body_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/body_v1.0.stl",
+     "mb": 26.61,
+     "mm": [
+      107.1,
+      112.2,
+      101.5
+     ],
+     "g": 254,
+     "min": 439
+    },
+    {
+     "nombre": "eyes_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/eyes_v1.0.stl",
+     "mb": 0.82,
+     "mm": [
+      47.1,
+      12.2,
+      20.8
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "hands_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/hands_v1.0.stl",
+     "mb": 7.1,
+     "mm": [
+      96.7,
+      80.1,
+      106.0
+     ],
+     "g": 4,
+     "min": 20
+    },
+    {
+     "nombre": "head_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/head_v1.0.stl",
+     "mb": 19.22,
+     "mm": [
+      148.7,
+      63.1,
+      86.4
+     ],
+     "g": 70,
+     "min": 128
+    },
+    {
+     "nombre": "nails_v1.0.stl",
+     "ruta": "biblioteca/thingiverse/4038181 Baby Yoda - Free Sample/nails_v1.0.stl",
+     "mb": 0.5,
+     "mm": [
+      91.8,
+      81.2,
+      104.0
+     ],
+     "g": 0,
+     "min": null
+    }
+   ],
+   "mm": [
+    148.7,
+    112.2,
+    115.1
+   ],
+   "cabe": true,
+   "nota": "42655 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 134.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 502,
+   "euros": 11.04,
+   "minutos": 913,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-404028",
    "nombre": "Jabonera",
    "original": "Soap holder",
@@ -5443,6 +9925,179 @@
    "sinTraducir": true
   },
   {
+   "id": "tv-411193",
+   "nombre": "Pokeball (with button-release lid)",
+   "original": "Pokeball (with button-release lid)",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Intentional3D",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:411193",
+   "carpeta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)",
+   "foto": "biblioteca/miniaturas/tv-411193.jpg",
+   "archivos": [
+    {
+     "nombre": "Bottom__white_.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Bottom__white_.stl",
+     "mb": 0.84,
+     "mm": [
+      101.3,
+      98.4,
+      45.9
+     ],
+     "g": 25,
+     "min": 48
+    },
+    {
+     "nombre": "Button__white_.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Button__white_.stl",
+     "mb": 0.17,
+     "mm": [
+      50.9,
+      28.8,
+      19.7
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "Lid__red_.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Lid__red_.stl",
+     "mb": 0.85,
+     "mm": [
+      101.3,
+      99.1,
+      48.7
+     ],
+     "g": 25,
+     "min": 48
+    },
+    {
+     "nombre": "Loop_Bottom_ALTERNATE.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Loop_Bottom_ALTERNATE.stl",
+     "mb": 0.25,
+     "mm": [
+      98.2,
+      96.3,
+      17.4
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Loop_Bottom__black_.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Loop_Bottom__black_.stl",
+     "mb": 0.2,
+     "mm": [
+      98.2,
+      96.3,
+      17.4
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Loop_Top_ALTERNATE.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Loop_Top_ALTERNATE.stl",
+     "mb": 0.25,
+     "mm": [
+      98.2,
+      98.6,
+      17.4
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Loop_Top__black_.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Loop_Top__black_.stl",
+     "mb": 0.21,
+     "mm": [
+      98.2,
+      98.6,
+      17.4
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Stand.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/Stand.stl",
+     "mb": 0.17,
+     "mm": [
+      98.8,
+      98.8,
+      17.5
+     ],
+     "g": 11,
+     "min": 21
+    },
+    {
+     "nombre": "greatball.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/greatball.stl",
+     "mb": 1.73,
+     "mm": [
+      101.2,
+      99.1,
+      48.7
+     ],
+     "g": 28,
+     "min": 53
+    },
+    {
+     "nombre": "greatball_part2.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/greatball_part2.stl",
+     "mb": 1.51,
+     "mm": [
+      30.4,
+      74.2,
+      24.7
+     ],
+     "g": 6,
+     "min": 13
+    },
+    {
+     "nombre": "ultraball.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/ultraball.stl",
+     "mb": 1.82,
+     "mm": [
+      101.2,
+      99.1,
+      47.2
+     ],
+     "g": 26,
+     "min": 50
+    },
+    {
+     "nombre": "ultraball_part2.stl",
+     "ruta": "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/ultraball_part2.stl",
+     "mb": 1.24,
+     "mm": [
+      79.4,
+      90.2,
+      45.9
+     ],
+     "g": 4,
+     "min": 12
+    }
+   ],
+   "mm": [
+    101.3,
+    99.1,
+    48.7
+   ],
+   "cabe": true,
+   "nota": "24407 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 9.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 151,
+   "euros": 3.02,
+   "minutos": 305,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-421886",
    "nombre": "Customizable drawer box with hex pattern sides",
    "original": "Customizable drawer box with hex pattern sides",
@@ -5541,6 +10196,780 @@
    "gramos": 92,
    "euros": 1.84,
    "minutos": 195,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-456900",
+   "nombre": "Flexing battery holders with integrated spring",
+   "original": "Flexing battery holders with integrated spring",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "enif",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:456900",
+   "carpeta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring",
+   "foto": "biblioteca/miniaturas/tv-456900.jpg",
+   "archivos": [
+    {
+     "nombre": "flexbatter18650Px1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatter18650Px1.stl",
+     "mb": 0.51,
+     "mm": [
+      81.2,
+      22.9,
+      17.2
+     ],
+     "g": 5,
+     "min": 11
+    },
+    {
+     "nombre": "flexbatter18650x1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatter18650x1.stl",
+     "mb": 0.51,
+     "mm": [
+      79.2,
+      22.9,
+      17.2
+     ],
+     "g": 5,
+     "min": 11
+    },
+    {
+     "nombre": "flexbatter18650x2.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatter18650x2.stl",
+     "mb": 1.0,
+     "mm": [
+      79.2,
+      44.6,
+      17.2
+     ],
+     "g": 9,
+     "min": 17
+    },
+    {
+     "nombre": "flexbatter18650x3.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatter18650x3.stl",
+     "mb": 1.5,
+     "mm": [
+      79.2,
+      66.4,
+      17.2
+     ],
+     "g": 13,
+     "min": 24
+    },
+    {
+     "nombre": "flexbatterAAAx1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAAx1.stl",
+     "mb": 0.5,
+     "mm": [
+      57.2,
+      14.9,
+      12.1
+     ],
+     "g": 2,
+     "min": 5
+    },
+    {
+     "nombre": "flexbatterAAAx2.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAAx2.stl",
+     "mb": 0.99,
+     "mm": [
+      57.2,
+      28.7,
+      12.1
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "flexbatterAAAx3.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAAx3.stl",
+     "mb": 1.47,
+     "mm": [
+      57.2,
+      42.5,
+      12.1
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "flexbatterAAx1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAx1.stl",
+     "mb": 0.55,
+     "mm": [
+      64.0,
+      18.9,
+      14.9
+     ],
+     "g": 3,
+     "min": 7
+    },
+    {
+     "nombre": "flexbatterAAx2.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAx2.stl",
+     "mb": 1.1,
+     "mm": [
+      64.0,
+      36.6,
+      14.9
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "flexbatterAAx3.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterAAx3.stl",
+     "mb": 1.64,
+     "mm": [
+      64.0,
+      54.4,
+      14.9
+     ],
+     "g": 8,
+     "min": 15
+    },
+    {
+     "nombre": "flexbatterCR123Ax1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterCR123Ax1.stl",
+     "mb": 0.5,
+     "mm": [
+      48.0,
+      21.2,
+      15.9
+     ],
+     "g": 3,
+     "min": 7
+    },
+    {
+     "nombre": "flexbatterCx1.stl",
+     "ruta": "biblioteca/thingiverse/456900 Flexing battery holders with integrated spring/flexbatterCx1.stl",
+     "mb": 0.51,
+     "mm": [
+      68.9,
+      30.9,
+      23.2
+     ],
+     "g": 6,
+     "min": 13
+    }
+   ],
+   "mm": [
+    81.2,
+    66.4,
+    23.2
+   ],
+   "cabe": true,
+   "nota": "33226 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 10.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 70,
+   "euros": 1.54,
+   "minutos": 148,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-4635654",
+   "nombre": "Metric screw measuring device - M2/2.5/3/4/5 4-50mm - repost",
+   "original": "Metric screw measuring device - M2/2.5/3/4/5 4-50mm - repost",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "cmh",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:4635654",
+   "carpeta": "biblioteca/thingiverse/4635654 Metric screw measuring device - M22.5345 4-50mm - repost",
+   "foto": "biblioteca/miniaturas/tv-4635654.jpg",
+   "archivos": [
+    {
+     "nombre": "Metric_screw_measuring_device-sanitized.stl",
+     "ruta": "biblioteca/thingiverse/4635654 Metric screw measuring device - M22.5345 4-50mm - repost/Metric_screw_measuring_device-sanitized.stl",
+     "mb": 0.85,
+     "mm": [
+      58.0,
+      10.4,
+      52.0
+     ],
+     "g": 13,
+     "min": 28
+    },
+    {
+     "nombre": "Metric_screw_measuring_device.stl",
+     "ruta": "biblioteca/thingiverse/4635654 Metric screw measuring device - M22.5345 4-50mm - repost/Metric_screw_measuring_device.stl",
+     "mb": 1.26,
+     "mm": [
+      52.0,
+      68.8,
+      10.4
+     ],
+     "g": 13,
+     "min": 23
+    },
+    {
+     "nombre": "Metric_screw_measuring_device_-_thread_markings.stl",
+     "ruta": "biblioteca/thingiverse/4635654 Metric screw measuring device - M22.5345 4-50mm - repost/Metric_screw_measuring_device_-_thread_markings.stl",
+     "mb": 2.19,
+     "mm": [
+      58.0,
+      52.0,
+      10.4
+     ],
+     "g": 13,
+     "min": 23
+    },
+    {
+     "nombre": "metric_small_screw_measuring_device_with_threads.stl",
+     "ruta": "biblioteca/thingiverse/4635654 Metric screw measuring device - M22.5345 4-50mm - repost/metric_small_screw_measuring_device_with_threads.stl",
+     "mb": 3.34,
+     "mm": [
+      58.0,
+      10.4,
+      52.0
+     ],
+     "g": 13,
+     "min": 28
+    }
+   ],
+   "mm": [
+    58.0,
+    68.8,
+    52.0
+   ],
+   "cabe": true,
+   "nota": "8318 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.6,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 52,
+   "euros": 1.14,
+   "minutos": 108,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-470700",
+   "nombre": "Spiral Chess Set",
+   "original": "Spiral Chess Set",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "BigBadBison",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:470700",
+   "carpeta": "biblioteca/thingiverse/470700 Spiral Chess Set",
+   "foto": "biblioteca/miniaturas/tv-470700.jpg",
+   "archivos": [
+    {
+     "nombre": "Bishop.stl",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/Bishop.stl",
+     "mb": 1.15,
+     "mm": [
+      35.0,
+      35.0,
+      74.0
+     ],
+     "g": 9,
+     "min": 24
+    },
+    {
+     "nombre": "King.STL",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/King.STL",
+     "mb": 1.13,
+     "mm": [
+      40.0,
+      40.0,
+      104.0
+     ],
+     "g": 16,
+     "min": 40
+    },
+    {
+     "nombre": "Knight.STL",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/Knight.STL",
+     "mb": 0.89,
+     "mm": [
+      36.0,
+      36.0,
+      63.6
+     ],
+     "g": 10,
+     "min": 25
+    },
+    {
+     "nombre": "Pawn.stl",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/Pawn.stl",
+     "mb": 0.96,
+     "mm": [
+      30.0,
+      30.0,
+      49.0
+     ],
+     "g": 6,
+     "min": 16
+    },
+    {
+     "nombre": "Queen.STL",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/Queen.STL",
+     "mb": 1.09,
+     "mm": [
+      36.0,
+      36.0,
+      85.1
+     ],
+     "g": 12,
+     "min": 31
+    },
+    {
+     "nombre": "Rook2.STL",
+     "ruta": "biblioteca/thingiverse/470700 Spiral Chess Set/Rook2.STL",
+     "mb": 1.89,
+     "mm": [
+      35.0,
+      35.0,
+      60.0
+     ],
+     "g": 10,
+     "min": 24
+    }
+   ],
+   "mm": [
+    40.0,
+    40.0,
+    104.0
+   ],
+   "cabe": true,
+   "nota": "23065 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 63,
+   "euros": 1.26,
+   "minutos": 166,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-4821342",
+   "nombre": "Bearings - Print-in-Place 5 Sizes: 608, 609, 6000, 6002, 6004",
+   "original": "Bearings - Print-in-Place 5 Sizes: 608, 609, 6000, 6002, 6004",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "guppyk",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:4821342",
+   "carpeta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004",
+   "foto": "biblioteca/miniaturas/tv-4821342.jpg",
+   "archivos": [
+    {
+     "nombre": "Bearing_6000_V02_tolMax.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6000_V02_tolMax.stl",
+     "mb": 5.22,
+     "mm": [
+      26.0,
+      26.0,
+      8.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Bearing_6000_V02_tolMin.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6000_V02_tolMin.stl",
+     "mb": 5.31,
+     "mm": [
+      26.0,
+      26.0,
+      8.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "Bearing_6002_V02_tolMax.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6002_V02_tolMax.stl",
+     "mb": 5.16,
+     "mm": [
+      32.0,
+      32.0,
+      9.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "Bearing_6002_V02_tolMin.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6002_V02_tolMin.stl",
+     "mb": 5.07,
+     "mm": [
+      32.0,
+      32.0,
+      9.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "Bearing_6004_V02_tolMax.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6004_V02_tolMax.stl",
+     "mb": 5.77,
+     "mm": [
+      42.0,
+      42.0,
+      12.0
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Bearing_6004_V02_tolMin.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_6004_V02_tolMin.stl",
+     "mb": 5.73,
+     "mm": [
+      42.0,
+      42.0,
+      12.0
+     ],
+     "g": 6,
+     "min": 12
+    },
+    {
+     "nombre": "Bearing_608_V02_tolMax.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_608_V02_tolMax.stl",
+     "mb": 5.84,
+     "mm": [
+      22.0,
+      22.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Bearing_608_V02_tolMin.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_608_V02_tolMin.stl",
+     "mb": 5.81,
+     "mm": [
+      22.0,
+      22.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Bearing_608_V02_tolUltra.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_608_V02_tolUltra.stl",
+     "mb": 5.87,
+     "mm": [
+      22.0,
+      22.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Bearing_609_V02_tolMax.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_609_V02_tolMax.stl",
+     "mb": 5.63,
+     "mm": [
+      24.0,
+      24.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Bearing_609_V02_tolMin.stl",
+     "ruta": "biblioteca/thingiverse/4821342 Bearings - Print-in-Place 5 Sizes 608, 609, 6000, 6002, 6004/Bearing_609_V02_tolMin.stl",
+     "mb": 5.71,
+     "mm": [
+      24.0,
+      24.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 3
+    }
+   ],
+   "mm": [
+    42.0,
+    42.0,
+    12.0
+   ],
+   "cabe": true,
+   "nota": "14963 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 61.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 24,
+   "euros": 0.53,
+   "minutos": 60,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-511668",
+   "nombre": "Hovership MHQ2",
+   "original": "Hovership MHQ2",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "Hovership",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:511668",
+   "carpeta": "biblioteca/thingiverse/511668 Hovership MHQ2",
+   "foto": "biblioteca/miniaturas/tv-511668.jpg",
+   "archivos": [
+    {
+     "nombre": "arm-rugged_low-wall-v2.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/arm-rugged_low-wall-v2.STL",
+     "mb": 0.6,
+     "mm": [
+      37.2,
+      101.1,
+      8.8
+     ],
+     "g": 5,
+     "min": 10
+    },
+    {
+     "nombre": "arm-v3.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/arm-v3.STL",
+     "mb": 0.25,
+     "mm": [
+      32.0,
+      98.6,
+      7.3
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "arm-xl.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/arm-xl.STL",
+     "mb": 0.33,
+     "mm": [
+      32.0,
+      116.1,
+      7.6
+     ],
+     "g": 6,
+     "min": 11
+    },
+    {
+     "nombre": "base-upper_7mm-vibe-mount.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/base-upper_7mm-vibe-mount.STL",
+     "mb": 0.37,
+     "mm": [
+      70.0,
+      199.8,
+      9.6
+     ],
+     "g": 9,
+     "min": 16
+    },
+    {
+     "nombre": "base_lower.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/base_lower.STL",
+     "mb": 0.36,
+     "mm": [
+      70.0,
+      199.8,
+      7.3
+     ],
+     "g": 19,
+     "min": 33
+    },
+    {
+     "nombre": "clean-lower.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/clean-lower.STL",
+     "mb": 0.58,
+     "mm": [
+      63.2,
+      230.0,
+      13.8
+     ],
+     "g": 12,
+     "min": 22
+    },
+    {
+     "nombre": "clean-lower_7mm-vibe-mount_short.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/clean-lower_7mm-vibe-mount_short.STL",
+     "mb": 0.58,
+     "mm": [
+      63.2,
+      224.0,
+      13.8
+     ],
+     "g": 12,
+     "min": 22
+    },
+    {
+     "nombre": "clean-upper.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/clean-upper.STL",
+     "mb": 0.38,
+     "mm": [
+      58.0,
+      160.0,
+      2.0
+     ],
+     "g": 7,
+     "min": 12
+    },
+    {
+     "nombre": "landing.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/landing.STL",
+     "mb": 0.07,
+     "mm": [
+      103.2,
+      35.0,
+      12.0
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "tilt-10.STL",
+     "ruta": "biblioteca/thingiverse/511668 Hovership MHQ2/tilt-10.STL",
+     "mb": 0.0,
+     "mm": [
+      36.0,
+      16.2,
+      8.0
+     ],
+     "g": 1,
+     "min": 3
+    }
+   ],
+   "mm": [
+    103.2,
+    230.0,
+    13.8
+   ],
+   "cabe": true,
+   "nota": "9096 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.5,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 79,
+   "euros": 1.74,
+   "minutos": 151,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-5167157",
+   "nombre": "Screw Lock Carabiner",
+   "original": "Screw Lock Carabiner",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "hmn3d",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:5167157",
+   "carpeta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner",
+   "foto": "biblioteca/miniaturas/tv-5167157.jpg",
+   "archivos": [
+    {
+     "nombre": "arch.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/arch.stl",
+     "mb": 0.86,
+     "mm": [
+      69.2,
+      91.9,
+      12.0
+     ],
+     "g": 17,
+     "min": 30
+    },
+    {
+     "nombre": "arm.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/arm.stl",
+     "mb": 0.26,
+     "mm": [
+      14.6,
+      36.2,
+      6.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "lock_ring.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/lock_ring.stl",
+     "mb": 0.03,
+     "mm": [
+      7.0,
+      6.6,
+      0.8
+     ],
+     "g": null,
+     "min": null
+    },
+    {
+     "nombre": "nut.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/nut.stl",
+     "mb": 0.99,
+     "mm": [
+      21.9,
+      21.9,
+      17.0
+     ],
+     "g": 1,
+     "min": 4
+    },
+    {
+     "nombre": "ornament_left.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/ornament_left.stl",
+     "mb": 0.0,
+     "mm": [
+      18.6,
+      24.1,
+      4.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "ornament_right.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/ornament_right.stl",
+     "mb": 0.0,
+     "mm": [
+      18.6,
+      24.1,
+      4.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "pin.stl",
+     "ruta": "biblioteca/thingiverse/5167157 Screw Lock Carabiner/pin.stl",
+     "mb": 0.07,
+     "mm": [
+      7.0,
+      7.0,
+      15.3
+     ],
+     "g": 0,
+     "min": null
+    }
+   ],
+   "mm": [
+    69.2,
+    91.9,
+    17.0
+   ],
+   "cabe": true,
+   "nota": "8846 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.2,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 19,
+   "euros": 0.42,
+   "minutos": 42,
    "sinTraducir": true
   },
   {
@@ -5705,6 +11134,370 @@
    "sinTraducir": false
   },
   {
+   "id": "tv-570288",
+   "nombre": "Spiral Vase",
+   "original": "Spiral Vase",
+   "tema": "Jardín y exteriores",
+   "fuente": "Thingiverse",
+   "autor": "BigBadBison",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:570288",
+   "carpeta": "biblioteca/thingiverse/570288 Spiral Vase",
+   "foto": "biblioteca/miniaturas/tv-570288.jpg",
+   "archivos": [
+    {
+     "nombre": "Double_Spiral_Vase1.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Double_Spiral_Vase1.STL",
+     "mb": 3.39,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 62,
+     "min": 123
+    },
+    {
+     "nombre": "Double_Spiral_Vase1_SOLID.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Double_Spiral_Vase1_SOLID.STL",
+     "mb": 3.19,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 235,
+     "min": 414
+    },
+    {
+     "nombre": "Double_Spiral_Vase2.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Double_Spiral_Vase2.STL",
+     "mb": 2.67,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 62,
+     "min": 123
+    },
+    {
+     "nombre": "Double_Spiral_Vase2_SOLID.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Double_Spiral_Vase2_SOLID.STL",
+     "mb": 2.49,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 235,
+     "min": 414
+    },
+    {
+     "nombre": "Spiral_Vase1.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Spiral_Vase1.STL",
+     "mb": 2.27,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 56,
+     "min": 113
+    },
+    {
+     "nombre": "Spiral_Vase1_SOLID.STL",
+     "ruta": "biblioteca/thingiverse/570288 Spiral Vase/Spiral_Vase1_SOLID.STL",
+     "mb": 2.09,
+     "mm": [
+      85.3,
+      85.3,
+      150.0
+     ],
+     "g": 229,
+     "min": 403
+    }
+   ],
+   "mm": [
+    85.3,
+    85.3,
+    150.0
+   ],
+   "cabe": true,
+   "nota": "38495 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 16.1,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 879,
+   "euros": 19.34,
+   "minutos": 1596,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-584714",
+   "nombre": "Voronoi lamp",
+   "original": "Voronoi lamp",
+   "tema": "Jardín y exteriores",
+   "fuente": "Thingiverse",
+   "autor": "Markellov",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:584714",
+   "carpeta": "biblioteca/thingiverse/584714 Voronoi lamp",
+   "foto": "biblioteca/miniaturas/tv-584714.jpg",
+   "archivos": [
+    {
+     "nombre": "vlamp.stl",
+     "ruta": "biblioteca/thingiverse/584714 Voronoi lamp/vlamp.stl",
+     "mb": 59.75,
+     "mm": [
+      152.2,
+      300.0,
+      157.3
+     ],
+     "g": 1005,
+     "min": 1708
+    }
+   ],
+   "mm": [
+    152.2,
+    300.0,
+    157.3
+   ],
+   "cabe": true,
+   "nota": "44277 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 59.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 1005,
+   "euros": 22.11,
+   "minutos": 1714,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-607518",
+   "nombre": "Octopus Stand Version Three",
+   "original": "Octopus Stand Version Three",
+   "tema": "Coche y taller",
+   "fuente": "Thingiverse",
+   "autor": "notcolinforreal",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:607518",
+   "carpeta": "biblioteca/thingiverse/607518 Octopus Stand Version Three",
+   "foto": "biblioteca/miniaturas/tv-607518.jpg",
+   "archivos": [
+    {
+     "nombre": "OcotoArm-v3-Final-11mmCase.stl",
+     "ruta": "biblioteca/thingiverse/607518 Octopus Stand Version Three/OcotoArm-v3-Final-11mmCase.stl",
+     "mb": 1.16,
+     "mm": [
+      79.3,
+      75.5,
+      39.0
+     ],
+     "g": 13,
+     "min": 27
+    },
+    {
+     "nombre": "OcotoArm-v3-Old-Tighter.stl",
+     "ruta": "biblioteca/thingiverse/607518 Octopus Stand Version Three/OcotoArm-v3-Old-Tighter.stl",
+     "mb": 1.17,
+     "mm": [
+      79.5,
+      74.7,
+      41.3
+     ],
+     "g": 16,
+     "min": 32
+    }
+   ],
+   "mm": [
+    79.5,
+    75.5,
+    41.3
+   ],
+   "cabe": true,
+   "nota": "22484 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 29,
+   "euros": 0.64,
+   "minutos": 65,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-633436",
+   "nombre": "Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)",
+   "original": "Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "Dranoweb",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:633436",
+   "carpeta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)",
+   "foto": "biblioteca/miniaturas/tv-633436.jpg",
+   "archivos": [
+    {
+     "nombre": "1XSD-2XMicroSD-1XRaspiAdaptor-assembled-holes.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/1XSD-2XMicroSD-1XRaspiAdaptor-assembled-holes.stl",
+     "mb": 0.06,
+     "mm": [
+      108.0,
+      31.0,
+      4.5
+     ],
+     "g": 4,
+     "min": 7
+    },
+    {
+     "nombre": "1XSD-2XMicroSD-1XRaspiAdaptor.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/1XSD-2XMicroSD-1XRaspiAdaptor.stl",
+     "mb": 0.03,
+     "mm": [
+      108.0,
+      31.0,
+      4.5
+     ],
+     "g": 4,
+     "min": 7
+    },
+    {
+     "nombre": "2XMSDuo-assembled-holes.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/2XMSDuo-assembled-holes.stl",
+     "mb": 0.04,
+     "mm": [
+      108.0,
+      31.0,
+      4.0
+     ],
+     "g": 4,
+     "min": 7
+    },
+    {
+     "nombre": "2XMSDuo.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/2XMSDuo.stl",
+     "mb": 0.02,
+     "mm": [
+      108.0,
+      31.0,
+      4.0
+     ],
+     "g": 5,
+     "min": 9
+    },
+    {
+     "nombre": "2XSD-assembled-holes.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/2XSD-assembled-holes.stl",
+     "mb": 0.0,
+     "mm": null,
+     "g": null,
+     "min": null
+    },
+    {
+     "nombre": "2XSD.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/2XSD.stl",
+     "mb": 0.02,
+     "mm": [
+      108.0,
+      31.0,
+      4.7
+     ],
+     "g": 5,
+     "min": 9
+    },
+    {
+     "nombre": "8XMicroSD.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/8XMicroSD.stl",
+     "mb": 0.03,
+     "mm": [
+      108.0,
+      31.0,
+      3.5
+     ],
+     "g": 4,
+     "min": 7
+    },
+    {
+     "nombre": "card_reader.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/card_reader.stl",
+     "mb": 0.04,
+     "mm": [
+      108.0,
+      31.0,
+      18.0
+     ],
+     "g": 13,
+     "min": 24
+    },
+    {
+     "nombre": "card_reader_assembled-holes.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/card_reader_assembled-holes.stl",
+     "mb": 0.05,
+     "mm": [
+      108.0,
+      31.0,
+      18.0
+     ],
+     "g": 12,
+     "min": 22
+    },
+    {
+     "nombre": "outer_side_1.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/outer_side_1.stl",
+     "mb": 0.1,
+     "mm": [
+      108.0,
+      31.0,
+      5.0
+     ],
+     "g": 7,
+     "min": 12
+    },
+    {
+     "nombre": "outer_side_1_with_text.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/outer_side_1_with_text.stl",
+     "mb": 0.18,
+     "mm": [
+      108.0,
+      31.0,
+      5.0
+     ],
+     "g": 7,
+     "min": 12
+    },
+    {
+     "nombre": "outer_side_2.stl",
+     "ruta": "biblioteca/thingiverse/633436 Swiss Army Style SD Holder (Expandable)(Raspberry adaptors)/outer_side_2.stl",
+     "mb": 0.13,
+     "mm": [
+      108.0,
+      38.7,
+      5.0
+     ],
+     "g": 8,
+     "min": 14
+    }
+   ],
+   "mm": [
+    108.0,
+    38.7,
+    18.0
+   ],
+   "cabe": true,
+   "nota": "23312 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.7,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.",
+   "gramos": 73,
+   "euros": 1.61,
+   "minutos": 136,
+   "sinTraducir": true
+  },
+  {
    "id": "tv-647425",
    "nombre": "Caja apilable",
    "original": "Stackable Box V4",
@@ -5780,6 +11573,489 @@
    "euros": 1.12,
    "minutos": 119,
    "sinTraducir": false
+  },
+  {
+   "id": "tv-670704",
+   "nombre": "Table saw for Dremel 4000 (with drill bracket Fixed) ",
+   "original": "Table saw for Dremel 4000 (with drill bracket Fixed) ",
+   "tema": "Repuestos de coche",
+   "fuente": "Thingiverse",
+   "autor": "oikos",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:670704",
+   "carpeta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)",
+   "foto": "biblioteca/miniaturas/tv-670704.jpg",
+   "archivos": [
+    {
+     "nombre": "All_motor_bracket.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/All_motor_bracket.STL",
+     "mb": 0.38,
+     "mm": [
+      63.5,
+      26.3,
+      142.4
+     ],
+     "g": 59,
+     "min": 117
+    },
+    {
+     "nombre": "Fixing_Cutting_table.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Fixing_Cutting_table.STL",
+     "mb": 0.23,
+     "mm": [
+      45.1,
+      97.6,
+      20.0
+     ],
+     "g": 7,
+     "min": 14
+    },
+    {
+     "nombre": "Guide.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Guide.STL",
+     "mb": 0.21,
+     "mm": [
+      122.6,
+      19.3,
+      10.0
+     ],
+     "g": 4,
+     "min": 8
+    },
+    {
+     "nombre": "Guide_rapporteur.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Guide_rapporteur.STL",
+     "mb": 0.03,
+     "mm": [
+      17.5,
+      9.3,
+      2.9
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "M3_scroll_wheel.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/M3_scroll_wheel.STL",
+     "mb": 0.06,
+     "mm": [
+      9.8,
+      9.9,
+      4.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "Plateau_rallonge_avec_rail.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Plateau_rallonge_avec_rail.STL",
+     "mb": 0.03,
+     "mm": [
+      110.0,
+      49.3,
+      45.0
+     ],
+     "g": 15,
+     "min": 31
+    },
+    {
+     "nombre": "Protége_etincelle_trou.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Protége_etincelle_trou.STL",
+     "mb": 0.13,
+     "mm": [
+      123.7,
+      69.9,
+      55.0
+     ],
+     "g": 16,
+     "min": 34
+    },
+    {
+     "nombre": "Support_dremel.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Support_dremel.STL",
+     "mb": 0.47,
+     "mm": [
+      63.5,
+      44.8,
+      142.4
+     ],
+     "g": 64,
+     "min": 125
+    },
+    {
+     "nombre": "Table_de_découpe_pour_dremel.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/Table_de_découpe_pour_dremel.STL",
+     "mb": 0.09,
+     "mm": [
+      110.0,
+      61.0,
+      45.0
+     ],
+     "g": 28,
+     "min": 53
+    },
+    {
+     "nombre": "embout_axe.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/embout_axe.STL",
+     "mb": 0.01,
+     "mm": [
+      7.7,
+      7.7,
+      17.0
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "protractor_free_angle.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/protractor_free_angle.STL",
+     "mb": 0.04,
+     "mm": [
+      36.0,
+      30.0,
+      8.0
+     ],
+     "g": 2,
+     "min": 4
+    },
+    {
+     "nombre": "rapporteur_angle_encoche.STL",
+     "ruta": "biblioteca/thingiverse/670704 Table saw for Dremel 4000 (with drill bracket Fixed)/rapporteur_angle_encoche.STL",
+     "mb": 0.1,
+     "mm": [
+      21.0,
+      30.0,
+      6.0
+     ],
+     "g": 1,
+     "min": 2
+    }
+   ],
+   "mm": [
+    123.7,
+    97.6,
+    142.4
+   ],
+   "cabe": true,
+   "nota": "35384 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.8,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 196,
+   "euros": 4.31,
+   "minutos": 394,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-713815",
+   "nombre": "Working 5 speed transmission model for Toyota 22RE engine",
+   "original": "Working 5 speed transmission model for Toyota 22RE engine",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "ericthepoolboy",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:713815",
+   "carpeta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine",
+   "foto": "biblioteca/miniaturas/tv-713815.jpg",
+   "archivos": [
+    {
+     "nombre": "2_shift_fork_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/2_shift_fork_-_Scaled.stl",
+     "mb": 0.03,
+     "mm": [
+      13.3,
+      12.9,
+      10.9
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "4_shift_fork_2_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/4_shift_fork_2_-_Scaled.stl",
+     "mb": 0.04,
+     "mm": [
+      17.9,
+      12.5,
+      13.3
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "5th_gear_Shift_collar_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/5th_gear_Shift_collar_-_Scaled.stl",
+     "mb": 0.16,
+     "mm": [
+      33.8,
+      33.8,
+      8.9
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Front_bearing_retainer_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Front_bearing_retainer_-_Scaled.stl",
+     "mb": 0.5,
+     "mm": [
+      35.9,
+      55.9,
+      16.4
+     ],
+     "g": 4,
+     "min": 9
+    },
+    {
+     "nombre": "Gear_1_Counter_Shaft_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_1_Counter_Shaft_-_Scaled.stl",
+     "mb": 0.76,
+     "mm": [
+      32.3,
+      32.3,
+      24.9
+     ],
+     "g": 3,
+     "min": 8
+    },
+    {
+     "nombre": "Gear_1_Top_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_1_Top_-_Scaled.stl",
+     "mb": 0.95,
+     "mm": [
+      28.7,
+      28.7,
+      16.0
+     ],
+     "g": 2,
+     "min": 5
+    },
+    {
+     "nombre": "Gear_2_Counter_shaft_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_2_Counter_shaft_-_Scaled.stl",
+     "mb": 0.59,
+     "mm": [
+      26.3,
+      26.2,
+      8.4
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "Gear_2_Top_-_Sclaed.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_2_Top_-_Sclaed.stl",
+     "mb": 1.03,
+     "mm": [
+      29.0,
+      29.0,
+      12.6
+     ],
+     "g": 3,
+     "min": 7
+    },
+    {
+     "nombre": "Gear_3_Counter_shaft_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_3_Counter_shaft_-_Scaled.stl",
+     "mb": 0.69,
+     "mm": [
+      22.6,
+      22.6,
+      23.6
+     ],
+     "g": 2,
+     "min": 6
+    },
+    {
+     "nombre": "Gear_3_Top_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_3_Top_-_Scaled.stl",
+     "mb": 1.04,
+     "mm": [
+      32.3,
+      32.3,
+      11.4
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "Gear_4_Counter_shaft_-_Scaled.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/Gear_4_Counter_shaft_-_Scaled.stl",
+     "mb": 0.66,
+     "mm": [
+      16.5,
+      16.4,
+      8.5
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "R_shift_fork_-_Sclaed.stl",
+     "ruta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/R_shift_fork_-_Sclaed.stl",
+     "mb": 0.44,
+     "mm": [
+      44.8,
+      42.0,
+      10.4
+     ],
+     "g": 3,
+     "min": 6
+    }
+   ],
+   "mm": [
+    44.8,
+    55.9,
+    24.9
+   ],
+   "cabe": true,
+   "nota": "25943 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 6.9,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 24,
+   "euros": 0.48,
+   "minutos": 65,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-714484",
+   "nombre": "Touring Bike Business Card",
+   "original": "Touring Bike Business Card",
+   "tema": "Bici, deporte y aventura",
+   "fuente": "Thingiverse",
+   "autor": "CyberCyclist",
+   "licencia": "Creative Commons - Public Domain Dedication",
+   "enlace": "https://www.thingiverse.com/thing:714484",
+   "carpeta": "biblioteca/thingiverse/714484 Touring Bike Business Card",
+   "foto": "biblioteca/miniaturas/tv-714484.jpg",
+   "archivos": [
+    {
+     "nombre": "TouringBike_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/TouringBike_V3.3.stl",
+     "mb": 0.29,
+     "mm": [
+      91.0,
+      55.0,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "TouringBike_V3.3_indivisual.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/TouringBike_V3.3_indivisual.stl",
+     "mb": 0.24,
+     "mm": [
+      85.0,
+      49.2,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "TouringBike_antiwarp_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/TouringBike_antiwarp_V3.3.stl",
+     "mb": 0.28,
+     "mm": [
+      107.0,
+      71.0,
+      1.0
+     ],
+     "g": 2,
+     "min": 3
+    },
+    {
+     "nombre": "Xmas_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/Xmas_V3.3.stl",
+     "mb": 0.37,
+     "mm": [
+      91.0,
+      55.0,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "Xmas_V3.3_indivisual.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/Xmas_V3.3_indivisual.stl",
+     "mb": 0.34,
+     "mm": [
+      85.4,
+      49.6,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "Xmas_antiwarp_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/Xmas_antiwarp_V3.3.stl",
+     "mb": 0.37,
+     "mm": [
+      107.0,
+      71.0,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "noPlate_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/noPlate_V3.3.stl",
+     "mb": 0.28,
+     "mm": [
+      91.0,
+      55.0,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "noPlate_antiwarp_V3.3.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/noPlate_antiwarp_V3.3.stl",
+     "mb": 0.28,
+     "mm": [
+      107.0,
+      71.0,
+      1.0
+     ],
+     "g": 1,
+     "min": 2
+    },
+    {
+     "nombre": "not_for_print.stl",
+     "ruta": "biblioteca/thingiverse/714484 Touring Bike Business Card/not_for_print.stl",
+     "mb": 0.26,
+     "mm": [
+      69.1,
+      23.0,
+      40.2
+     ],
+     "g": 1,
+     "min": 7
+    }
+   ],
+   "mm": [
+    107.0,
+    71.0,
+    40.2
+   ],
+   "cabe": true,
+   "nota": "21390 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.7,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: aguanta agua y calor. Si va al sol todo el día (o dentro del coche en verano), mejor ASA.",
+   "gramos": 10,
+   "euros": 0.22,
+   "minutos": 30,
+   "sinTraducir": true
   },
   {
    "id": "tv-763622",
@@ -6147,6 +12423,179 @@
    "gramos": 4,
    "euros": 0.09,
    "minutos": 14,
+   "sinTraducir": true
+  },
+  {
+   "id": "tv-919380",
+   "nombre": "Formosan Black Bear",
+   "original": "Formosan Black Bear",
+   "tema": "Juegos de mesa",
+   "fuente": "Thingiverse",
+   "autor": "amaochan",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:919380",
+   "carpeta": "biblioteca/thingiverse/919380 Formosan Black Bear",
+   "foto": "biblioteca/miniaturas/tv-919380.jpg",
+   "archivos": [
+    {
+     "nombre": "black_bear-Chest_VW.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Chest_VW.stl",
+     "mb": 0.02,
+     "mm": [
+      21.2,
+      35.2,
+      5.8
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "black_bear-Hand_joints.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Hand_joints.stl",
+     "mb": 0.09,
+     "mm": [
+      11.2,
+      14.9,
+      5.4
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "black_bear-Left_foot.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Left_foot.stl",
+     "mb": 0.07,
+     "mm": [
+      25.6,
+      13.3,
+      36.0
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "black_bear-Left_hand.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Left_hand.stl",
+     "mb": 0.07,
+     "mm": [
+      50.2,
+      21.4,
+      11.2
+     ],
+     "g": 3,
+     "min": 6
+    },
+    {
+     "nombre": "black_bear-MouthW.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-MouthW.stl",
+     "mb": 0.49,
+     "mm": [
+      22.8,
+      18.5,
+      11.8
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "black_bear-Nose.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Nose.stl",
+     "mb": 0.03,
+     "mm": [
+      7.0,
+      11.7,
+      8.3
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "black_bear-Right_foot.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-Right_foot.stl",
+     "mb": 0.07,
+     "mm": [
+      25.6,
+      13.3,
+      36.0
+     ],
+     "g": 3,
+     "min": 10
+    },
+    {
+     "nombre": "black_bear-all_black.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-all_black.stl",
+     "mb": 1.82,
+     "mm": [
+      110.2,
+      106.5,
+      71.6
+     ],
+     "g": 91,
+     "min": 162
+    },
+    {
+     "nombre": "black_bear-all_white.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-all_white.stl",
+     "mb": 0.61,
+     "mm": [
+      62.2,
+      35.2,
+      11.8
+     ],
+     "g": 1,
+     "min": 3
+    },
+    {
+     "nombre": "black_bear-eyeW.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-eyeW.stl",
+     "mb": 0.11,
+     "mm": [
+      5.6,
+      17.5,
+      1.8
+     ],
+     "g": 0,
+     "min": null
+    },
+    {
+     "nombre": "black_bear-head.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear-head.stl",
+     "mb": 0.64,
+     "mm": [
+      45.2,
+      49.5,
+      39.3
+     ],
+     "g": 21,
+     "min": 40
+    },
+    {
+     "nombre": "black_bear_Right_hand.stl",
+     "ruta": "biblioteca/thingiverse/919380 Formosan Black Bear/black_bear_Right_hand.stl",
+     "mb": 0.07,
+     "mm": [
+      50.2,
+      21.4,
+      11.2
+     ],
+     "g": 3,
+     "min": 6
+    }
+   ],
+   "mm": [
+    110.2,
+    106.5,
+    71.6
+   ],
+   "cabe": true,
+   "nota": "18988 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 4.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre.",
+   "gramos": 126,
+   "euros": 2.52,
+   "minutos": 246,
    "sinTraducir": true
   },
   {

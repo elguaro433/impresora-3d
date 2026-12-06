@@ -53,6 +53,10 @@ def ruta_segura(rel):
 class Manejador(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **k): super().__init__(*a, directory=AQUI, **k)
     def log_message(self, *a): pass
+    def end_headers(self):
+        # Que la ventana pida siempre la página y el catálogo nuevos (no la copia guardada)
+        if not self.path.startswith('/biblioteca/miniaturas/'): self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
     def responder(self, datos, codigo=200):
         cuerpo = json.dumps(datos, ensure_ascii=False).encode('utf-8')
         self.send_response(codigo); self.send_header('Content-Type', 'application/json; charset=utf-8')
