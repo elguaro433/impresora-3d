@@ -143,12 +143,16 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
             if u.path == '/api/malla':  # un 3MF convertido a STL para el visor 3D
                 import numpy as np, struct
                 ruta = ruta_segura(m['archivos'][int(q.get('n', '0'))]['ruta'])
-                mallas = list(catalogo._mallas_3mf(ruta))
-                if not mallas: return self.send_error(404)
-                t = np.concatenate(mallas).astype('<f4')
+                t, col = catalogo.malla_3mf_colocada(ruta)
+                if t is None: return self.send_error(404)
                 reg = np.zeros(len(t), dtype=np.dtype([('n', '<3f4'), ('v', '<9f4'), ('a', '<u2')]))
-                reg['v'] = t.reshape(-1, 9)
-                cuerpo = b'\0' * 80 + struct.pack('<I', len(t)) + reg.tobytes()
+                reg['v'] = t.astype('<f4').reshape(-1, 9)
+                cab = b'3MF de la Biblioteca 3D'
+                if col is not None:  # color de cada triángulo (formato «COLOR=» de los STL), ya en lineal
+                    c5 = np.round((col ** 2.2) * 31).astype(int)
+                    reg['a'] = c5[:, 0] | (c5[:, 1] << 5) | (c5[:, 2] << 10)
+                    cab += b' COLOR=\xc8\xc8\xc8\xff'
+                cuerpo = cab.ljust(80, b' ') + struct.pack('<I', len(t)) + reg.tobytes()
                 self.send_response(200); self.send_header('Content-Type', 'application/octet-stream')
                 self.send_header('Content-Length', str(len(cuerpo))); self.end_headers(); self.wfile.write(cuerpo)
                 return

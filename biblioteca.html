@@ -61,6 +61,10 @@
   .caja { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
   .caja small { display: block; color: var(--muted); font-size: 12px; } .caja b { font-size: 17px; display: block; margin-top: 2px; }
   .caja i { font-style: normal; font-size: 12px; color: var(--muted); }
+  .kobra { background: #13202e; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 10px 0; font-size: 13.5px; }
+  .kobra h4 { margin: 0 0 6px; font-size: 14.5px; } .kobra .ok, .kobra .ojo { padding: 3px 0; } .kobra .ojo { color: var(--acc); }
+  .perfiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+  .perfiles div { background: var(--card); border-radius: 8px; padding: 6px 8px; } .perfiles small { display: block; color: var(--muted); font-size: 11.5px; }
   .pie { color: var(--muted); font-size: 12px; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 8px; }
   .archivos small { color: var(--muted); }
   #ficha .datos { min-width: 0; }
@@ -127,7 +131,7 @@ function pintarTemas() {
   if (MODO !== 'mis') return;
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
-  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
+  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
   $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
 }
 function visibles() {
@@ -137,7 +141,8 @@ function visibles() {
     const mk = MARCAS[m.id] || {};
     if (filtro === 'fav' && !mk.fav) return false;
     if ((filtro === 'quiero' || filtro === 'impreso') && NUBE[m.id] !== filtro) return false;
-    if (filtro === 'color' && !/Varios/.test(m.colores)) return false;
+    if (filtro === 'color' && !(m.nColores > 1)) return false;
+    if (filtro === 'avisos' && !(m.kobra && m.kobra.avisos.length)) return false;
     if (['PLA', 'PETG', 'TPU'].includes(filtro) && m.filamento !== filtro) return false;
     if (['anycubic', 'tv', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
     const txt = sinTildes([m.nombre, m.original, m.tema, m.autor, m.nota, m.filamento].join(' '));
@@ -157,7 +162,7 @@ function pintar() {
       <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
-      ${m.cabe === false ? '<span class="badge mal">No cabe entero</span>' : ''}${/Varios/.test(m.colores) ? '<span class="badge">🎨 Colores</span>' : ''}</div></div>`;
+      ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
   }).join('') : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>';
 }
 function abrirFicha(id) {
@@ -175,7 +180,7 @@ function abrirFicha(id) {
         <div class="caja"><small>🧵 ${esc(m.filamento || 'PLA')}</small><b>${gramosV(m) ? gramosV(m) + ' g' : '—'}</b><i>${gramosV(m) ? '≈ ' + peso(m).split(' · ')[1] : ''}</i></div>
         <div class="caja"><small>📏 Tamaño</small><b style="font-size:14px">${m.mm ? mm(m.mm) : '—'}</b>${m.cabe === false ? '<span class="badge mal">no cabe: escálalo</span>' : m.mm ? '<span class="badge bien">cabe</span>' : ''}</div>
       </div>
-      <p class="nota"><b style="color:var(--text)">🧵 Filamento: ${esc(m.filamentoModelo || 'PLA 1,75 mm')}</b><br>${esc(m.filamentoTxt || '')} Tiempo y gramos calculados para tu Kobra S1 Max (perfil normal 0,2 mm); el exacto te lo da Slicer Next al laminar.</p>
+      ${kobraHTML(m)}
       <div class="botones">
         ${EN_PC ? `<button onclick="orden('abrir','${m.id}')">🖨️ Abrir en Slicer Next</button>` : ''}
         ${EN_PC ? `<button class="sec" onclick="estado('${m.id}','${n === 'quiero' ? 'nada' : 'quiero'}')">${n === 'quiero' ? '↩️ Ya no lo quiero' : '💡 Quiero imprimirlo'}</button>
@@ -205,6 +210,19 @@ function botonesVista(id, en3d) {
 function verFoto(id) {
   const m = MODELOS.find(x => x.id === id), caja = $('#grande'); window.parar3d && window.parar3d();
   caja.innerHTML = ''; caja.style.backgroundImage = `url('${m.foto}')`; botonesVista(id, false);
+}
+// ¿Sirve para la Kobra S1 Max Combo? Cabe, filamento, colores del ACE Pro y tiempo según el perfil
+function kobraHTML(m) {
+  const k = m.kobra || { avisos: [], tiempos: [] }, ok = s => `<div class="ok">✅ ${s}</div>`, ojo = s => `<div class="ojo">⚠️ ${s}</div>`;
+  const lineas = [
+    m.cabe === false ? '' : ok(`Cabe en la cama (350 × 350 × 350 mm)${m.mm ? ': ' + mm(m.mm) : ''}`),
+    ok(`Filamento: <b>${esc(m.filamentoModelo || 'PLA 1,75 mm')}</b>. ${esc(m.filamentoTxt || '')}`),
+    m.nColores > 1 && m.nColores <= 4 ? ok(`${m.nColores} colores: el ACE Pro los cambia solo (pon una bobina en cada hueco)`) : '',
+    m.nColores <= 1 ? ok('Un solo color: sirve cualquier bobina') : '',
+    ...(k.consejos || []).map(c => `<div class="ok">💡 ${esc(c)}</div>`), ...k.avisos.map(c => ojo(esc(c)))];
+  const t = k.tiempos.length ? `<div class="perfiles">${k.tiempos.map(p => `<div><small>${p.perfil}</small><b>${horas(p.min)}</b></div>`).join('')}</div>
+    <p class="nota">«Rápido» usa capas gordas (se notan más las rayas); «Fino» queda más liso. Con «High Speed PLA» puedes usar el rápido sin perder calidad. El tiempo exacto te lo da Slicer Next al laminar.</p>` : '';
+  return `<div class="kobra"><h4>${k.apto === false ? '⚠️' : '✅'} Para tu Kobra S1 Max</h4>${lineas.join('')}${t}</div>`;
 }
 function cerrar() { $('#fondo').classList.remove('on'); window.parar3d && window.parar3d(); }
 async function orden(que, id, n) {
@@ -349,7 +367,12 @@ window.ver3d = (id, n) => {
   } else {
     // Los 3MF (sobre todo los de varios colores) los convierte el programa a STL
     const ld = new STLLoader(); ld.setRequestHeader({ 'X-Biblioteca': '1' });
-    ld.load(`/api/malla?id=${encodeURIComponent(id)}&n=${m.archivos.indexOf(a)}`, g => { g.computeVertexNormals(); colocar(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0x4f9be8, roughness: .55, metalness: .05 }))); }, undefined,
+    // Cada pieza viene colocada como en Slicer Next y, si el 3MF los trae, con los colores de sus bobinas
+    ld.load(`/api/malla?id=${encodeURIComponent(id)}&n=${m.archivos.indexOf(a)}`, g => {
+      g.computeVertexNormals();
+      const mat = g.hasColors ? new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .6, metalness: 0 }) : new THREE.MeshStandardMaterial({ color: 0x4f9be8, roughness: .55, metalness: .05 });
+      colocar(new THREE.Mesh(g, mat));
+    }, undefined,
       () => new ThreeMFLoader().load(url, grupo => colocar(grupo), undefined, fallo));
   }
 };

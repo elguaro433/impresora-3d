@@ -86,6 +86,115 @@ def _mallas_3mf(ruta):
             t = np.array(re.findall(rb'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"', m), dtype=int)
             if len(v) and len(t): yield v[t]
 
+# ── Un 3MF tal como se ve en Slicer Next: cada pieza en su sitio y con su color ──
+def _matriz(txt):
+    import numpy as np
+    try:
+        v = [float(x) for x in (txt or b'').split()]
+        if len(v) == 12: return np.array(v).reshape(4, 3)
+    except ValueError: pass
+    return np.vstack([np.eye(3), np.zeros(3)])
+
+def _estado_pintura(s):
+    """Bambu/Anycubic guardan el color pintado de cada triángulo en «paint_color». Devuelve el nº de filamento (0 = el de la pieza)."""
+    i = len(s) - 1
+    while i >= 0:
+        n = int(s[i], 16)
+        if n & 3 == 0:  # hoja: este trozo es de un solo color
+            st = n >> 2
+            if st == 3 and i > 0: st = int(s[i - 1], 16) + 3
+            return st
+        i -= 1  # triángulo partido: miramos el primer trozo
+    return 0
+
+def malla_3mf_colocada(ruta):
+    """(triángulos Nx3x3 colocados, colores Nx3 entre 0 y 1 o None)."""
+    import numpy as np
+    z = zipfile.ZipFile(ruta)
+    modelos = {'/' + n: z.read(n) for n in z.namelist() if n.lower().endswith('.model')}
+    if not modelos: return None, None
+    principal = next((p for p in modelos if p.lower() == '/3d/3dmodel.model'), next(iter(modelos)))
+    objetos = {}
+    for path, xml in modelos.items():
+        for o in re.finditer(rb'<object\b([^>]*)>(.*?)</object>', xml, re.S):
+            oid = re.search(rb'\bid="(\d+)"', o.group(1)).group(1).decode()
+            mm = re.search(rb'<mesh>(.*?)</mesh>', o.group(2), re.S)
+            if mm:
+                v = np.array(re.findall(rb'<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"', mm.group(1)), dtype=float)
+                tr = re.findall(rb'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"([^>]*)>', mm.group(1))
+                if len(v) and tr:
+                    idx = np.array([t[:3] for t in tr], dtype=int)
+                    pint = []
+                    for t in tr:
+                        p = re.search(rb'paint_color="([0-9A-Fa-f]+)"', t[3])
+                        pint.append(_estado_pintura(p.group(1).decode()) if p else 0)
+                    objetos[(path, oid)] = ('malla', v[idx], np.array(pint))
+            else:
+                comps = []
+                for c in re.finditer(rb'<component\b([^>]*)/?>', o.group(2)):
+                    a = c.group(1)
+                    cid = re.search(rb'objectid="(\d+)"', a).group(1).decode()
+                    cp = re.search(rb'p:path="([^"]+)"', a)
+                    tf = re.search(rb'transform="([^"]+)"', a)
+                    comps.append((cp.group(1).decode() if cp else path, cid, _matriz(tf.group(1) if tf else None)))
+                objetos[(path, oid)] = ('piezas', comps)
+    # Filamento de cada pieza y colores de las bobinas (Metadata de Slicer Next / Bambu)
+    extrusor, colores = {}, None
+    try:
+        cfg = z.read('Metadata/model_settings.config')
+        for o in re.finditer(rb'<(object|part) id="(\d+)"[^>]*>(.*?)(?=<object |<part |</object>)', cfg, re.S):
+            e = re.search(rb'key="extruder" value="(\d+)"', o.group(3))
+            if e: extrusor[o.group(2).decode()] = int(e.group(1))
+    except KeyError: pass
+    try:
+        ps = json.loads(z.read('Metadata/project_settings.config'))
+        colores = [tuple(int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)) for c in ps.get('filament_colour', []) if len(c) >= 7]
+    except Exception: pass
+    tris, cols = [], []
+    def poner(clave, M, ext, prof=0):
+        ob = objetos.get(clave)
+        if not ob or prof > 8: return
+        ext = extrusor.get(clave[1], ext)
+        if ob[0] == 'malla':
+            t = ob[1].reshape(-1, 3) @ M[:3] + M[3]
+            tris.append(t.reshape(-1, 3, 3))
+            cols.append(np.where(ob[2] > 0, ob[2], ext or 1))
+        else:
+            for cp, cid, Mc in ob[1]:
+                Mt = np.vstack([Mc[:3] @ M[:3], Mc[3] @ M[:3] + M[3]])
+                poner((cp, cid), Mt, ext, prof + 1)
+    grupos = []  # una entrada por pieza del «build»
+    for a in re.findall(rb'<item\b([^>]*)/?>', modelos[principal]):
+        if b'printable="0"' in a: continue
+        oid = re.search(rb'objectid="(\d+)"', a).group(1).decode()
+        tf = re.search(rb'transform="([^"]+)"', a)
+        antes = len(tris)
+        poner((principal, oid), _matriz(tf.group(1) if tf else None), 0)
+        if len(tris) > antes: grupos.append((antes, len(tris)))
+    # Las piezas pueden estar repartidas en varias placas, muy lejos unas de otras:
+    # se juntan en filas sobre la cama (como «Ordenar» en el slicer), cada una apoyada en el suelo.
+    if len(grupos) > 1:
+        cajas = []
+        for i, j in grupos:
+            p = np.concatenate([t.reshape(-1, 3) for t in tris[i:j]])
+            cajas.append((p.min(0), p.max(0)))
+        ancho_fila = max(250, (sum((mx - mn)[0] * (mx - mn)[1] for mn, mx in cajas) ** .5) * 1.3)
+        x = y = alto_fila = 0; hueco = 8
+        for (i, j), (mn, mx) in sorted(zip(grupos, cajas), key=lambda g: -(g[1][1] - g[1][0])[1]):
+            w, h = (mx - mn)[:2]
+            if x > 0 and x + w > ancho_fila: x, y, alto_fila = 0, y + alto_fila + hueco, 0
+            mover = np.array([x - mn[0], y - mn[1], -mn[2]])
+            for k in range(i, j): tris[k] = tris[k] + mover
+            x += w + hueco; alto_fila = max(alto_fila, h)
+    if not tris:  # sin «build»: todas las mallas tal cual
+        for clave, ob in objetos.items():
+            if ob[0] == 'malla': tris.append(ob[1]); cols.append(np.ones(len(ob[1]), dtype=int))
+    if not tris: return None, None
+    T = np.concatenate(tris); E = np.concatenate(cols)
+    if not colores: return T, None
+    paleta = np.array(colores + [colores[0]] * 16)
+    return T, paleta[np.clip(E - 1, 0, len(paleta) - 1)]
+
 def medir(ruta):
     """{'mm': [x, y, z], 'cm3': volumen} de un STL o 3MF; None si no se puede."""
     try:
@@ -158,6 +267,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     except Exception as e:
         print('  sin miniatura:', id_, e); mini = None
     arch, mayor = [], None
+    fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
     for a in archivos:
         med = medir_con_cache(a) or {}
         m = med.get('mm')
@@ -166,11 +276,12 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         g = gramos_de(med)
         muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
-                     'g': None if muestra else g, 'min': None if muestra else minutos(g, m), 'muestra': muestra})
+                     'g': None if muestra else g, 'min': None if muestra else minutos(g, m, fil), 'muestra': muestra,
+                     'cabe': cabe_en_maquina(m)})
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
-    piezas = [x['mm'] for x in arch if x['mm']]
-    cabe = all(all(a <= b for a, b in zip(sorted(p), sorted(MAQUINA))) for p in piezas) if piezas else None
-    fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
+    piezas = [x for x in arch if x['mm'] and not x['muestra']]
+    cabe = all(x['cabe'] for x in piezas) if piezas else None
+    ncol = max([colores_3mf(a) for a in archivos if a.lower().endswith('.3mf')] or [1])
     gramos = sum(x['g'] or 0 for x in arch) or None
     total_min = (sum(x['min'] or 0 for x in arch) + PREPARAR_MIN) if any(x['min'] for x in arch) else None
     # Con muchos archivos suelen ser versiones distintas de lo mismo: mejor contar la pieza más grande
@@ -184,7 +295,40 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
             'minutos': total_min, 'minutosPieza': mayor_min,
-            'verTodo': ver_todo, 'gramosVista': gramos_vista or None}
+            'verTodo': ver_todo, 'gramosVista': gramos_vista or None,
+            'nColores': ncol, 'kobra': kobra(arch, cabe, fil, ncol, mayor_min if not ver_todo else total_min)}
+
+# ── ¿Sirve para la Kobra S1 Max Combo? (cama 350 × 350 × 350, boquilla 0,4, ACE Pro de 4 bobinas, hasta 320 °C) ──
+def cabe_en_maquina(mm):
+    return all(a <= b for a, b in zip(sorted(mm), sorted(MAQUINA))) if mm else None
+
+def colores_3mf(ruta):
+    """Cuántos filamentos (colores) usa un 3MF preparado en Slicer Next / Bambu."""
+    try:
+        ps = json.loads(zipfile.ZipFile(ruta).read('Metadata/project_settings.config'))
+        return max(1, len(ps.get('filament_colour', [])))
+    except Exception:
+        return 1
+
+# Perfiles de Slicer Next: cuánto tarda cada uno comparado con el normal (0,20 mm)
+PERFILES = [('Rápido (0,28 mm)', 0.65), ('Normal (0,20 mm)', 1.0), ('Fino (0,12 mm)', 1.7)]
+def kobra(arch, cabe, fil, ncol, minutos_vista):
+    avisos = []
+    if cabe is False:
+        grandes = [x['nombre'] for x in arch if x['cabe'] is False and not x['muestra']]
+        avisos.append('Mide más de 35 cm (%s): en Slicer Next escálalo o córtalo en trozos.' % ', '.join(grandes[:3]))
+    if ncol > 4:
+        avisos.append('Usa %d colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano.' % ncol)
+    if fil == 'TPU':
+        avisos.append('TPU: mételo directo a la impresora (no por el ACE) y usa el perfil de TPU, más lento.')
+    consejos = []
+    if fil == 'PETG':
+        consejos.append('PETG: placa limpia (sin grasa) y perfil de PETG de Slicer Next; va algo más lento que el PLA.')
+    if minutos_vista and minutos_vista > 24 * 60:
+        avisos.append('Impresión de más de un día: mejor con el perfil «Rápido» o por trozos.')
+    tiempos = [{'perfil': p, 'min': round(minutos_vista * f)} for p, f in PERFILES] if minutos_vista else []
+    return {'apto': cabe is not False, 'avisos': avisos, 'consejos': consejos, 'tiempos': tiempos,
+            'ace': ncol > 1, 'colores': ncol}
 
 # Archivos que son el modelo ya montado (para ver cómo queda), no piezas para imprimir
 MUESTRA = re.compile(r'assembly|not ?for ?print|montad|\bbuilt\b|with cans|preview|display|render|complete model|full model|\bdemo\b', re.I)
@@ -200,10 +344,12 @@ def gramos_de(med):
 # Tiempo aproximado en la Kobra S1 Max con el perfil normal (0,2 mm): unos 9 mm³ de plástico por segundo
 # de media (paredes de fuera más despacio, desplazamientos…) y ~2 s más por cada capa. Más 6 min de calentar y nivelar por impresión.
 PREPARAR_MIN = 6
-def minutos(g, mm):
+# El PETG, el ASA y sobre todo el TPU se imprimen más despacio que el PLA.
+VELOCIDAD_FIL = {'PLA': 1.0, 'PETG': 1.3, 'ASA': 1.2, 'TPU': 2.5}
+def minutos(g, mm, fil='PLA'):
     if not g: return None
     capas = (mm[2] if mm else 0) / 0.2   # alto (Z) tal como viene el archivo
-    return max(1, round((g / 1.24 * 1000 / 9 + capas * 2) / 60))
+    return max(1, round((g / 1.24 * 1000 / 9 + capas * 2) / 60 * VELOCIDAD_FIL.get(fil, 1)))
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
