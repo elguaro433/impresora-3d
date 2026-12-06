@@ -33,13 +33,17 @@ def api(ruta, crudo=False):
         _ultima[0] = time.time()
     url = ruta if ruta.startswith('http') else 'https://api.thingiverse.com/' + ruta
     req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token(), 'User-Agent': 'Biblioteca3D/1.0'})
-    for _ in range(3):
+    for _ in range(12):
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 datos = r.read()
                 return datos if crudo else json.loads(datos)
         except urllib.error.HTTPError as e:
-            if e.code == 429: time.sleep(60); continue
+            # Las descargas de archivos tienen su propio límite: Thingiverse dice cuánto esperar
+            if e.code == 429:
+                try: espera = int(e.headers.get('Retry-After') or 30)
+                except ValueError: espera = 30
+                time.sleep(min(espera, 120) + 2); continue
             raise
     raise RuntimeError('Thingiverse dice que hay demasiadas peticiones; prueba en un rato')
 

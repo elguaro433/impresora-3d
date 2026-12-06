@@ -170,8 +170,13 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt,
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None}
 
+def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
+    return mid[3:] if mid.startswith('tv-') else mid
+
 def hacer():
     os.makedirs(MINI, exist_ok=True)
+    rn = os.path.join(BIB, 'nombres_es.json')
+    nombres = json.load(open(rn, encoding='utf-8')) if os.path.exists(rn) else {}
     cache = os.path.join(BIB, 'medidas_cache.json')
     if os.path.exists(cache) and not _CACHE:
         try: _CACHE.update(json.load(open(cache, encoding='utf-8')))
@@ -243,6 +248,11 @@ def hacer():
         if os.path.exists(txt): enlace = open(txt, encoding='utf-8').read().strip()
         id_ = 'mio-' + re.sub(r'[^a-z0-9]+', '-', m.lower()).strip('-')
         salida.append(ficha(id_, m, m, 'Mis modelos', 'Míos', '', '', enlace, c, arch, foto))
+    # Nombres en castellano (los de Thingiverse los traduce Claude; desde el programa se pueden cambiar)
+    for x in salida:
+        es = nombres.get(clave_nombre(x['id']))
+        if es: x['nombre'] = es
+        x['sinTraducir'] = x['id'].startswith('tv-') and not es
     # Miniaturas que ya no se usan
     vivas = {os.path.basename(x['foto']) for x in salida if x['foto']}
     for f in os.listdir(MINI):

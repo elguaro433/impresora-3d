@@ -129,6 +129,14 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 self.send_response(200); self.send_header('Content-Type', 'application/octet-stream')
                 self.send_header('Content-Length', str(len(cuerpo))); self.end_headers(); self.wfile.write(cuerpo)
                 return
+            if u.path == '/api/renombrar':
+                nuevo = q.get('nombre', '').strip()[:120]
+                if not nuevo: return self.responder({'ok': False, 'error': 'Falta el nombre'})
+                rn = os.path.join(AQUI, 'biblioteca', 'nombres_es.json')
+                nombres = json.load(open(rn, encoding='utf-8')) if os.path.exists(rn) else {}
+                nombres[catalogo.clave_nombre(m['id'])] = nuevo
+                json.dump(nombres, open(rn, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+                catalogo.hacer(); return self.responder({'ok': True})
             if u.path == '/api/carpeta':
                 subprocess.Popen(['explorer', ruta_segura(m['carpeta'])])
                 return self.responder({'ok': True})

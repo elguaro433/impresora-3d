@@ -110,7 +110,7 @@ function pintarTemas() {
   if (MODO !== 'mis') return;
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
-  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['PETG', 'PETG'], ['TPU', 'TPU'], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['nasa', 'De la NASA'], ['mio', 'Míos']];
+  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['PETG', 'PETG'], ['TPU', 'TPU'], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
   $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
 }
 function visibles() {
@@ -151,7 +151,7 @@ function abrirFicha(id) {
     <div class="grande" id="grande" style="background-image:url('${esc(m.foto)}')">
       ${se3d ? `<button class="ver3d" onclick="ver3d('${m.id}', 0)">🧊 Ver en 3D</button>` : ''}</div>
     <div class="datos"><button class="cerrar" onclick="cerrar()">✕</button>
-      <h2>${esc(m.nombre)}</h2><p class="orig">${esc(m.original)}</p>
+      <h2>${esc(m.nombre)} ${EN_PC ? `<a onclick="renombrar('${m.id}')" title="Cambiar el nombre" style="cursor:pointer;font-size:16px">✏️</a>` : ''}</h2><p class="orig">${m.original !== m.nombre ? esc(m.original) : ''}</p>
       ${m.nota ? `<p class="nota">${esc(m.nota)}</p>` : ''}
       <div class="fila"><span>Tema</span><b>${esc(m.tema)}</b></div>
       <div class="fila"><span>De dónde</span><b>${esc(m.fuente)}</b></div>
@@ -194,6 +194,13 @@ async function estado(id, est) {
     pintar(); abrirFicha(id);
     aviso(est === 'quiero' ? '💡 Apuntado para imprimir (también en el móvil)' : est === 'impreso' ? '✅ Marcado como impreso' : 'Quitado de «por imprimir»');
   } catch (e) { aviso('⚠️ Sin conexión con la nube'); }
+}
+async function renombrar(id) {
+  const m = MODELOS.find(x => x.id === id);
+  const nuevo = prompt('Nombre en castellano:', m.nombre); if (!nuevo || nuevo === m.nombre) return;
+  const r = await api(`renombrar?id=${encodeURIComponent(id)}&nombre=${encodeURIComponent(nuevo)}`);
+  if (!r.ok) return aviso('⚠️ ' + r.error);
+  await cargar(); abrirFicha(id); aviso('✓ Nombre cambiado');
 }
 async function quitar(id) {
   const m = MODELOS.find(x => x.id === id);
