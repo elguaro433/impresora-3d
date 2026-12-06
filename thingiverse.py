@@ -154,6 +154,13 @@ def _descripcion(t):
               texto_limpio(t.get('instructions_html') or t.get('instructions') or '')]
     return '\n'.join(p for p in partes if p)[:2500]
 
+def _fotos(tid, carpeta):
+    # Varias fotos y, de portada, una de verdad del objeto entero (no el render azul de una pieza)
+    try:
+        import fotos; return fotos.traer_fotos(tid, carpeta)
+    except Exception as e:
+        print('   sin fotos extra:', e, flush=True); return {}
+
 def traer(tid, tema, megusta=None, cats=None, tags=None):
     """Baja un modelo. Devuelve la carpeta, o None si no tiene archivos que sirvan."""
     tid = str(tid)
@@ -177,7 +184,7 @@ def traer(tid, tema, megusta=None, cats=None, tags=None):
                'licencia': t.get('license', ''), 'enlace': t.get('public_url', ''), 'tema': tema,
                'megusta': megusta if megusta is not None else (t.get('like_count') or 0), 'archivos': len(fs),
                'categorias': cats or [], 'etiquetas': tags or [],
-               'descripcion': _descripcion(t)},
+               'descripcion': _descripcion(t), **_fotos(tid, carpeta)},
               open(os.path.join(carpeta, 'info.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return carpeta
 

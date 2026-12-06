@@ -300,7 +300,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     soportes = max([x['sop'] for x in usar] or [0])
     dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
-            'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '',
+            'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': rel(mini) if mini else '', 'fotoGrande': rel(foto) if foto and os.path.exists(foto) else '',
             'archivos': arch, 'mm': mayor, 'cabe': cabe, 'nota': nota, 'colores': colores,
             'mb': round(sum(x['mb'] for x in arch), 1), 'filamento': fil, 'filamentoTxt': fil_txt, 'filamentoModelo': MODELO_FIL[fil],
             'gramos': gramos, 'euros': round(gramos * PRECIO_KG[fil] / 1000, 2) if gramos else None,
@@ -312,16 +312,37 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
 
 # ── Cuántas tiradas (camas llenas) hacen falta para imprimir todas las piezas ──
 def colocar_en_camas(huellas, cama=MAQUINA[0], hueco=6):
-    """huellas: [(ancho, fondo)]. Devuelve [(nº de cama, x, y)] por pieza, en filas (como «Ordenar»)."""
+    """huellas: [(ancho, fondo)]. Devuelve [(nº de cama, x, y)] por pieza (lado largo en X).
+    Rellena los huecos libres antes de empezar otra cama (como hace «Ordenar» en Slicer Next)."""
     sitio = [None] * len(huellas)
-    orden = sorted(range(len(huellas)), key=lambda i: -max(huellas[i]))
-    n, x, y, alto = 0, 0, 0, 0
+    lado = cama + hueco                      # cada pieza ocupa su tamaño + el hueco; en el borde no hace falta hueco
+    camas = []                               # por cama: lista de rectángulos libres (x, y, ancho, fondo)
+    orden = sorted(range(len(huellas)), key=lambda i: -(huellas[i][0] * huellas[i][1]))
     for i in orden:
-        w, h = sorted(huellas[i], reverse=True)  # la pieza se puede girar
-        w, h = min(w, cama), min(h, cama)
-        if x > 0 and x + w > cama: x, y, alto = 0, y + alto + hueco, 0
-        if y > 0 and y + h > cama: n, x, y, alto = n + 1, 0, 0, 0
-        sitio[i] = (n, x, y); x += w + hueco; alto = max(alto, h)
+        w, h = sorted(huellas[i], reverse=True)
+        w, h = min(w, cama) + hueco, min(h, cama) + hueco
+        mejor = None
+        for n, libres in enumerate(camas):
+            for (x, y, a, f) in libres:
+                if w <= a and h <= f:
+                    nota = (min(a - w, f - h), y, x)          # el hueco que mejor encaja
+                    if mejor is None or (n, nota) < (mejor[0], mejor[1]): mejor = (n, nota, x, y)
+            if mejor: break
+        if mejor is None:
+            camas.append([(0, 0, lado, lado)]); n, x, y = len(camas) - 1, 0, 0
+        else:
+            n, _, x, y = mejor
+        sitio[i] = (n, x, y)
+        # Partir los rectángulos libres que pisa la pieza
+        nuevos = []
+        for (fx, fy, a, f) in camas[n]:
+            if x >= fx + a or x + w <= fx or y >= fy + f or y + h <= fy: nuevos.append((fx, fy, a, f)); continue
+            if x > fx: nuevos.append((fx, fy, x - fx, f))
+            if x + w < fx + a: nuevos.append((x + w, fy, fx + a - x - w, f))
+            if y > fy: nuevos.append((fx, fy, a, y - fy))
+            if y + h < fy + f: nuevos.append((fx, y + h, a, fy + f - y - h))
+        camas[n] = [r for r in nuevos if not any(o != r and o[0] <= r[0] and o[1] <= r[1] and o[0] + o[2] >= r[0] + r[2]
+                                                  and o[1] + o[3] >= r[1] + r[3] for o in nuevos)]
     return sitio
 
 def tiradas(usar):
@@ -453,6 +474,8 @@ def hacer():
             arch = sorted(os.path.join(c, f) for f in os.listdir(c) if f.lower().endswith(MODELOS))
             if not arch: continue
             foto = os.path.join(c, 'foto.jpg') if os.path.exists(os.path.join(c, 'foto.jpg')) else None
+            # Portada elegida por fotos.py: una foto de verdad del objeto entero (no el render azul de una pieza)
+            if info.get('portada') and os.path.exists(os.path.join(c, info['portada'])): foto = os.path.join(c, info['portada'])
             presentes.add(info['id'])
             salida.append(ficha('tv-' + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], 'Thingiverse',
                                 info.get('autor', ''), info.get('licencia', ''), info.get('enlace', ''), c, arch, foto,
@@ -460,6 +483,7 @@ def hacer():
             salida[-1]['descripcion'] = info.get('descripcion', '')[:1200]
             salida[-1]['megusta'] = info.get('megusta', 0)
             salida[-1]['llegada'] = int(os.path.getmtime(inf))
+            salida[-1]['fotos'] = [os.path.relpath(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
             total = info.get('archivos') or 0
             if total > len(arch):  # el descargador solo baja los 12 primeros
                 salida[-1]['faltan'] = total - len(arch)

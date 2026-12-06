@@ -45,6 +45,9 @@
   .fondo2 { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; z-index: 15; align-items: center; justify-content: center; padding: 24px; }
   #ficha { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; width: min(1080px, 100%); max-height: 92vh; overflow: auto; display: grid; grid-template-columns: 1.1fr 1fr; }
   #ficha .grande { background: #fff center/contain no-repeat; position: sticky; top: 0; height: min(92vh - 2px, 760px); align-self: start; }
+  #ficha .galeria { position: absolute; left: 12px; right: 12px; bottom: 64px; z-index: 2; display: flex; gap: 6px; overflow-x: auto; padding: 2px; }
+  #ficha .galeria button { flex: 0 0 58px; height: 58px; border-radius: 8px; border: 2px solid #fff; background: #ddd center/cover no-repeat; cursor: pointer; padding: 0; box-shadow: 0 1px 4px rgba(0,0,0,.25); opacity: .8; }
+  #ficha .galeria button.on { border-color: #3b82f6; opacity: 1; }
   #ficha .vista { position: absolute; left: 12px; bottom: 12px; z-index: 2; display: flex; gap: 8px; }
   #ficha .grande canvas { display: block; width: 100%; height: 100%; position: absolute; inset: 0; }
 
@@ -252,7 +255,7 @@ function abrirFicha(id) {
   const mk = MARCAS[id] || {}, n = NUBE[id];
   const texto = m.resumen || m.descripcion || '';
   $('#ficha').innerHTML = `
-    <div class="grande" id="grande" style="background-image:url('${esc(m.foto)}')"></div>
+    <div class="grande" id="grande" style="background-image:url('${urlDe(fotoDe(m))}')"></div>
     <div class="datos"><button class="cerrar" onclick="cerrar()" title="Cerrar (Esc)">✕</button>
       <h2>${esc(m.nombre)} ${EN_PC ? `<a onclick="renombrar('${m.id}')" title="Cambiar el nombre" style="cursor:pointer;font-size:16px">✏️</a>` : ''}</h2>
       <p class="orig">${esc(m.tema)}${m.original !== m.nombre ? ' · ' + esc(m.original) : ''}</p>
@@ -276,7 +279,7 @@ function abrirFicha(id) {
       <p class="pie">${esc(m.fuente)}${m.autor ? ' · de ' + esc(m.autor) : ''}${/Non-Commercial/i.test(m.licencia || '') ? ' · solo para uso personal (no vender)' : ''}${EN_PC ? ' · 💡 y ✅ salen también en el móvil' : ''}</p>
     </div>`;
   pintarCalculo(m);
-  $('#fondo').classList.add('on'); $('#ficha').scrollTop = 0; botonesVista(id, false);
+  $('#fondo').classList.add('on'); $('#ficha').scrollTop = 0; verFoto(id);
 }
 // Lo que cambia al marcar o desmarcar piezas: tiempo, gramos, tiradas, perfiles y la lista
 function pintarCalculo(m) {
@@ -353,9 +356,20 @@ function verCama(id) {
   s.forEach((v, i) => { if (/\.(stl|3mf)$/i.test(m.archivos[i].nombre)) for (let k = 0; k < v; k++) ns.push(i); });
   window.ver3d(id, 0, `/api/cama?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`);
 }
-function verFoto(id) {
+// La foto grande: la portada (foto de verdad del objeto entero) y, debajo, todas las demás para elegir
+const urlDe = p => (p || '').split('/').map(encodeURIComponent).join('/');
+const fotoDe = m => m.fotoGrande || m.foto;
+function verFoto(id, n) {
   const m = MODELOS.find(x => x.id === id), caja = $('#grande'); window.parar3d && window.parar3d();
-  caja.innerHTML = ''; caja.style.backgroundImage = `url('${m.foto}')`; botonesVista(id, false);
+  const fotos = (m.fotos && m.fotos.length) ? m.fotos : [fotoDe(m)];
+  n = n || 0;
+  caja.innerHTML = ''; caja.style.backgroundImage = `url('${urlDe(fotos[n])}')`;
+  if (fotos.length > 1) {
+    const g = document.createElement('div'); g.className = 'galeria';
+    g.innerHTML = fotos.map((f, k) => `<button class="${k === n ? 'on' : ''}" style="background-image:url('${urlDe(f)}')" onclick="verFoto('${id}', ${k})" title="Foto ${k + 1} de ${fotos.length}"></button>`).join('');
+    caja.appendChild(g);
+  }
+  botonesVista(id, false);
 }
 function cerrar() { $('#fondo').classList.remove('on'); window.parar3d && window.parar3d(); }
 async function orden(que, id, n) {
