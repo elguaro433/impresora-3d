@@ -54,9 +54,9 @@ def traer_fotos(tid, carpeta):
     orden = buenas + [x for x in lista if x not in buenas]
     return {'fotos': [x['f'] for x in orden], 'portada': portada}
 
-def main(solo=None):
+def main(solo=None, reves=False):
     import thingiverse as tv
-    for m in sorted(os.listdir(tv.DEST)):
+    for m in sorted(os.listdir(tv.DEST), reverse=reves):
         c = os.path.join(tv.DEST, m); inf = os.path.join(c, 'info.json')
         if not os.path.exists(inf): continue
         info = json.load(open(inf, encoding='utf-8'))
@@ -73,4 +73,5 @@ def main(solo=None):
     print('FIN', flush=True)
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    arg = sys.argv[1] if len(sys.argv) > 1 else None
+    main(None if arg == 'reves' else arg, reves=arg == 'reves')   # «reves»: empieza por el final (para ir el doble de rápido)

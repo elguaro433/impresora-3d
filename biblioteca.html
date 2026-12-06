@@ -449,12 +449,13 @@ async function traerTV(i) {
 }
 
 // Si la página se ha mejorado, se recarga sola (cuando no hay ninguna ficha abierta)
-let VERSION_PAG = null;
+let VERSION_PAG = null, VERSION_CAT = null;
 async function latido() {
   try {
-    const r = await api('latido');
-    if (VERSION_PAG === null) VERSION_PAG = r.v;
-    else if (r.v && r.v !== VERSION_PAG && !$('#fondo').classList.contains('on')) location.reload();
+    const r = await api('latido'), abierta = $('#fondo').classList.contains('on');
+    if (VERSION_PAG === null) { VERSION_PAG = r.v; VERSION_CAT = r.c; }
+    else if (r.v && r.v !== VERSION_PAG && !abierta) location.reload();
+    else if (r.c && r.c !== VERSION_CAT && !abierta) { VERSION_CAT = r.c; cargar(); }  // fotos o modelos nuevos: se ven solos
   } catch (e) {}
 }
 async function descarga(seguir) {

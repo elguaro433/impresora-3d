@@ -83,7 +83,9 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         ultimo_latido = time.time()
         try:
             if u.path == '/api/latido':  # 'v' cambia cuando la página se mejora: la ventana se recarga sola
-                return self.responder({'ok': True, 'v': int(os.path.getmtime(os.path.join(AQUI, 'biblioteca.html')))})
+                cat = os.path.join(AQUI, 'biblioteca', 'catalogo.json')   # 'c' cambia cuando hay fotos o modelos nuevos
+                return self.responder({'ok': True, 'v': int(os.path.getmtime(os.path.join(AQUI, 'biblioteca.html'))),
+                                       'c': int(os.path.getmtime(cat)) if os.path.exists(cat) else 0})
             if u.path == '/api/actualizar':
                 n = len(hacer_catalogo()); return self.responder({'ok': True, 'modelos': n})
             if u.path == '/api/tv/buscar':
