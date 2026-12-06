@@ -1218,7 +1218,7 @@
    },
    "descripcion": "About The Design\n Hello Reddit!\nThere's a big uptick of traffic and downloads from this post on Reddit. Please feel free to modify and it to your heart's content! It's licensed to the world under Creative Commons. I'd just ask that if you modify it, please credit my design, and please don't sell it for a profit. Thanks and happy printing!\nHistory\n These stackable battery holders are a design I did years ago for an employer and were a Quirky.com community selected design. I retained the licensing and rights to the design, and have given it away for everyone to use under CC attribution non-commercial. \nFeatures\n Easily wall-mounted on two screws. Stackable and will sit on a table. Three simple parts How to Assemble\n There are three sizes available. Each size has three files. Download the files for your size. I recommend printing and then hot-gluing the parts together. They are friction fit and include tabs to ensure a tight, permanent lock.",
    "megusta": 58503,
-   "llegada": 1796593293,
+   "llegada": 1796593662,
    "fotos": [
     "biblioteca/thingiverse/1004996 Stackable Battery Holders/fotos/00.jpg",
     "biblioteca/thingiverse/1004996 Stackable Battery Holders/fotos/01.jpg",
@@ -1343,7 +1343,7 @@
    },
    "descripcion": "So glad to share the design to you\nNEW Strong Flex door Carabiner \nCheck out new ORIGAMI Carabiner ! (thing:1819242)\nIt's a long process to make the previous design as perfect as it should be, and now the core design feature was mature enough to face on the new usability challenge. \nThe new design come with only 2 parts, hook and door, very easy to assembly and easy to make different scale for your need. \nScaled capacity of 75% to 120%\nDoor Flexible Strength = 3 (check out the selflex introduce on http://www.ddf3d.com/)\nCheck out the assembly film here:\nhttps://www.youtube.com/watch?v=7wZM2DuAc4U \nCheck out the printable operation film here:\nhttps://www.youtube.com/watch?v=tjnVmANtvWk \nCheck out more cool design on\nhttp://www.ddf3d.com/ \nDesign for general FDM 3D printer print by PLA or ABS material.\nNo additional support need, easy to print.\nFast print design make general print time around 45-100 min. \nWhen print on scale 1, infill 50%, nozzle 0.4mm, shell loop 3, general can load 15-35kg load.\nThe design can print without support and raft set.\nLayer high from 0.15mm~0.3mm is fine.\nInfill better to use over 50%. \nHope you will like it ;)",
    "megusta": 34316,
-   "llegada": 1796593297,
+   "llegada": 1796593662,
    "fotos": [
     "biblioteca/thingiverse/1008943 NEW Strong Flex door Carabiner ddf3d Customized/fotos/00.jpg",
     "biblioteca/thingiverse/1008943 NEW Strong Flex door Carabiner ddf3d Customized/fotos/01.jpg",
@@ -1363,7 +1363,7 @@
    "enlace": "https://www.thingiverse.com/thing:1015178",
    "carpeta": "biblioteca/thingiverse/1015178 Artichoke Lamp Shade",
    "foto": "biblioteca/miniaturas/tv-1015178.jpg?v=1796593314",
-   "fotoGrande": "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/01.jpg",
+   "fotoGrande": "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "artichoke_lamp_shade_v1.0.stl",
@@ -1440,10 +1440,10 @@
    },
    "descripcion": "Inspired by the geometry of an artichoke and Louis Poulsen's great lighting studies and diagrams. This beautiful lamp shade is perfect for the home or business. You can use any standard hanging light cord and a low temp bulb (such as a cfl bulb.) We purchased a standard lamp base with a 12 ft cord from amazon and it screws in the top hole with no issues. \n40% infill, high cooling, slow speed. May be tricky on some printers so you may need support for some of the lower fins. \nNotes:\nThe model was created in 3ds Max 2011 but due to the inch/mm unit issues the model is scaled up by 2540%.\nCheck out http://www.gcreate.com for information on our Large Format gMax 1.5 + 3D Printers\nThe file was made in 3ds Max 2011. We started with two sets of fins offset by 30 degrees. These fins were designed to hide the light source while allowing for reflected light. The profiles were also created to allow for printing on an FFF printer. \nAfter several passes at the perfect shape, the entire model was arrayed radially to create the full lamp shade. We finished by using a boolean union to make it manifold.",
    "megusta": 20676,
-   "llegada": 1796593302,
+   "llegada": 1796593662,
    "fotos": [
-    "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/01.jpg",
     "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/00.jpg",
+    "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/01.jpg",
     "biblioteca/thingiverse/1015178 Artichoke Lamp Shade/fotos/02.jpg"
    ],
    "sinTraducir": false,
@@ -1798,7 +1798,7 @@
    },
    "descripcion": "The episode in [ENGLISH]: http://www.mojoptix.com/?p=108\nL'épisode en [FRANCAIS]: http://www.mojoptix.com/?p=75\nNote: To see more inventions and contraptions, suscribe to Mojoptix on Youtube !\n[ ENGLISH ]\nTadam !\nA Sundial displaying the time inside its shadow, with actual digits ! There is a tiny bit of magic inside...\nNo batteries, no motor, no electronics... It's all just a really super-fancy shadow show. The shape of the sundial has been mathematically designed to only let through the right sunrays at the right time/angle. This allows to display the actual time with sunlit digits inside the sundial's shadow.\nThe sundial displays time (with actual digits !!) from 10:00 until 16:00, updating every 20 minutes.\nYou can precisely adjust the displayed time simply by rotating the gnomon (the magic box that displays time). So you can even adjust for Daylight Saving Time.\nYou'll also need :\n--- an (empty !) jam jar\n--- 3x M6 screws, flat head, length = 20 mm\n--- 1x M6 screw, flat head, length = 50 mm\n--- 4x M6 nuts\n--- 4x M6 washer, outside diameter < 14mm\n[ FRANCAIS ]\nTadam !\nUn cadran solaire qui affiche l'heure dans son ombre avec des vrais chiffres ! C'est un peu magique.\nSans piles",
    "megusta": 67807,
-   "llegada": 1796593313,
+   "llegada": 1796593662,
    "fotos": [
     "biblioteca/thingiverse/1068443 Digital Sundial/fotos/00.jpg",
     "biblioteca/thingiverse/1068443 Digital Sundial/fotos/01.jpg",
@@ -2342,7 +2342,7 @@
    },
    "descripcion": "Creative Tools Creative Tools supplies 3D printer and 3D scanner products incl filaments, accessories and support and also 3D software for leading CAD, modeling, animation, and rendering.\nDESCRIPTION\nThis 3D-printable camera rig for smartphones is designed to create a repeatable way to photograph #3DBenchy models at fixed angle positions. An included turntable attachment makes it is also possible to record 360° videos.\nPlease watch the video and visit the links below for assembly instructions and demonstration:\nhttps://youtu.be/hlATeBRlB9E\nhttp://wp.me/p6xTQ3-ek\nINTERACTIVE VR VIEW\nSee in Sketchfab at https://skfb.ly/HYMW\nThe base frame and phone shelf are easily adjustable to fit most common smartphone models. A sliding fixture holder allows for adjustment of the object-to-camera distance as well as the focus and framing of the image.\nA rubber-band-activated lever makes it easy to insert and remove the smartphone from the shelf and keeps it in place during photography.\nFIXTURES\nThe following fixtures are included in this kit:\nVertical fixture for eight positions at 45° intervals (for #3DBenchy)\nHorizontal fixture for top-bottom positions at 45° intervals (for #3DBenchy)\nCrank-actu",
    "megusta": 26556,
-   "llegada": 1796593325,
+   "llegada": 1796593662,
    "fotos": [
     "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/fotos/00.jpg",
     "biblioteca/thingiverse/1085472 Smartphone Photo Studio for #3DBenchy and tiny stuff/fotos/01.jpg",
@@ -2747,7 +2747,7 @@
    },
    "descripcion": "This Refrigerator Can Holder holds 10x 330ml drinks cans (see printing notes, below, if your cans are a different size). You put the cans in the front at the top, they roll to the back, drop to the bottom then roll to the front so you can always take the coldest can. When you replenish your supply, just roll them in from the top -- no need to resort the cans on the shelf to put the warm ones to the back.\nThis optimal design doesn't waste a millimetre of space so it is suitable for a small bar fridge where space is at a premium. It hooks onto the ridge at the back of the shelf and uses the back wall of the fridge as part of the holder. Placed in the middle of the shelf, it also acts as a useful \"book-end\" that makes stacking bottles on the shelf beside it easier.\nUpdate This was originally designed for a small bar fridge. If you have a larger (deeper) fridge, there's now an alternate rear side wall with a slot for inserting a back wall. Print \"Can Holder Walls rear with backwall x2.stl\" instead and print one extra top support to use as a back wall (Can_Holder_Supports_top_x3.stl).\nNote that this Can Holder is intended to be assembled from the 14 individual pieces. The STL files Can_",
    "megusta": 21743,
-   "llegada": 1796593336,
+   "llegada": 1796593662,
    "fotos": [
     "biblioteca/thingiverse/1121142 Refrigerator Beer  Pop Can Holder  Dispenser/fotos/00.jpg",
     "biblioteca/thingiverse/1121142 Refrigerator Beer  Pop Can Holder  Dispenser/fotos/02.jpg",
@@ -2870,7 +2870,7 @@
    },
    "descripcion": "Print this little articulated robot.\nNo additional supports.\nMore Here: http://diwo.bq.com/wip-robot-articulado-imprimible/\nYou can see what the inside of wip\nAuthor: http://www.soniaverdu.es/",
    "megusta": 24519,
-   "llegada": 1796593344,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1134277 Wip Tiny articulated bot/fotos/00.jpg",
     "biblioteca/thingiverse/1134277 Wip Tiny articulated bot/fotos/01.jpg",
@@ -2989,7 +2989,7 @@
    },
    "descripcion": "Update\nBy popular demand I have added a de-badged version of the V29. It is labeled V29D in the thing files section. I originally put the version number on the whistle to tell them all apart as I was developing them. I kept it on the final design because as I went through version after version it became part of the whistles story for me. A few people have asked for a version without the text and recently Fusion 360 posted a video where they, among other things, removed the lettering from the V29 using Meshmixer. I was thrilled to see my design on my absolute favorite youtube channel and I decided to trust your feedback. Enjoy!\nI posted their video bellow.\nThe MakeItLoud V29 got its name because it is the 29th version I designed for this challenge. It is a survival whistle that is a completely original design. I designed it to be rugged, easy to make and carry, have a great design and most importantly be very loud. It is designed to be able to get you noticed in all conditions.\nFor ruggedness testing I spiked it into the pavement as hard as I could repeatedly. Then I ran it over with my car twice. Finally left it in a glass of water for two hours to make sure that it would not sink ",
    "megusta": 81982,
-   "llegada": 1796593355,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1179160 V29/fotos/00.jpg",
     "biblioteca/thingiverse/1179160 V29/fotos/01.jpg",
@@ -2998,8 +2998,8 @@
     "biblioteca/thingiverse/1179160 V29/fotos/04.jpg",
     "biblioteca/thingiverse/1179160 V29/fotos/05.jpg",
     "biblioteca/thingiverse/1179160 V29/fotos/06.jpg",
-    "biblioteca/thingiverse/1179160 V29/fotos/08.jpg",
-    "biblioteca/thingiverse/1179160 V29/fotos/07.jpg"
+    "biblioteca/thingiverse/1179160 V29/fotos/07.jpg",
+    "biblioteca/thingiverse/1179160 V29/fotos/08.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Silbato muy potente (V29). Hay versión sin el texto «V29» (la V29D)."
@@ -3015,7 +3015,7 @@
    "enlace": "https://www.thingiverse.com/thing:1182945",
    "carpeta": "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!",
    "foto": "biblioteca/miniaturas/tv-1182945.jpg?v=1796593375",
-   "fotoGrande": "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/00.jpg",
+   "fotoGrande": "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/01.jpg",
    "archivos": [
     {
      "nombre": "1_cable_corners.stl",
@@ -3211,18 +3211,18 @@
    },
    "descripcion": "If you're after a solution to keep the cables in your home or office close in to walls and corners this may be the answer. 'Cable Corners' keep your cables in corners and the straight section link cables along walls to keep them tucked away. No screws / nails / sticky tape required. Just form the cables into the required shape, push them in and you're done...\nThese are all quick and easy prints of practical things that help keep cables tidy and safely secured out of harms way. The .stl's provided include files to accept 1 / 2 / 3 / 4 standard size power, HDMI, network or HDMI cables. Just form the cable to the shape required (90 degree corner) then push them down into the slots. Once in place the cable/s will settle into its new shape and stay in that position. \nUnlike the wind on cable conduit that requires cables to be wound in and don't conform to tight 90 degree corners, Cable Corners (and Straights) , make it quick and easy to insert and remove cables. . \nCable corners work with almost all common cable sizes up to 7.25mm diameter. If your cables/s are oversize just scale the print up to suit. \nThis is a simple solution to an everyday issue in many office and homes.... tidy up ",
    "megusta": 31291,
-   "llegada": 1796593366,
+   "llegada": 1796593663,
    "fotos": [
-    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/00.jpg",
+    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/01.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/02.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/03.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/04.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/05.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/06.jpg",
+    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/07.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/08.jpg",
     "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/09.jpg",
-    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/01.jpg",
-    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/07.jpg"
+    "biblioteca/thingiverse/1182945 Cable Corners... keep cables in corners!/fotos/00.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Esquineros y tramos rectos para llevar los cables pegados a la pared y las esquinas, sin tornillos ni cinta. Hay versiones para 1, 2, 3 y 4 cables."
@@ -3352,11 +3352,11 @@
    },
    "descripcion": "Easy Print, Chip Bag Clip\nNew Version 7 in 3 sizes. \nSmall clip = 2.4 grams\nMedium clip = 8.1 grams\nLarge clip = 15.7 grams",
    "megusta": 25625,
-   "llegada": 1796593371,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1212828 Chip Bag Clip V7/fotos/00.jpg",
-    "biblioteca/thingiverse/1212828 Chip Bag Clip V7/fotos/01.jpg",
     "biblioteca/thingiverse/1212828 Chip Bag Clip V7/fotos/02.jpg",
+    "biblioteca/thingiverse/1212828 Chip Bag Clip V7/fotos/01.jpg",
     "biblioteca/thingiverse/1212828 Chip Bag Clip V7/fotos/03.jpg"
    ],
    "sinTraducir": false,
@@ -3447,7 +3447,7 @@
    },
    "descripcion": "This is a simple calibration test cube for your 3D printer with X, Y & Z written on the axis.\nTo further calibrate your 3D printer print one out and you can then measure this models dimensions against the expected dimensions. \nOnce this is done you are able, if your 3D printer allows it, to adjust your Steps per mm in your printers firmware.\nif:\ne= expected dimension\no = observed dimension\ns = current number of steps per mm\nthen:\n(e/o) x s = your new number of steps per mm\nIn part though this is the result of a guide on how to make your own 3D printer calibration cube using Freecad ( https://www.idig3dprinting.co.uk/news/how-to-guides/create-a-3d-printer-calibration-cube-in-freecad/ )\nSo why not have a go at making your own!",
    "megusta": 50780,
-   "llegada": 1796593374,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1278865 XYZ 20mm Calibration Cube/fotos/00.jpg",
     "biblioteca/thingiverse/1278865 XYZ 20mm Calibration Cube/fotos/01.jpg"
@@ -3466,7 +3466,7 @@
    "enlace": "https://www.thingiverse.com/thing:128136",
    "carpeta": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks",
    "foto": "biblioteca/miniaturas/tv-128136.jpg?v=1796593401",
-   "fotoGrande": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/03.jpg",
+   "fotoGrande": "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/01.jpg",
    "archivos": [
     {
      "nombre": "bag_hooks.STL",
@@ -3565,13 +3565,13 @@
    },
    "descripcion": "I like to keep my car clean, and I've found the best spot for me to put a stray wrapper or empty can or cup while I'm piloting the scow is in a bag behind the passenger's seat. I used to have a reuseable bag in my VW Beetle that I'd throw stuff in, but to empty it, you'd have to take the seat cushion up and off... which in a Beetle means sliding the seat all the way back, then tipping it all the way forward... with a full bag of trash.\nThese hooks snap onto the 17mm diameter uprights of my seat cushion in my Ford and drape over the back of the seat to hold a standard plastic bag, or a small reuseable. It's not the most amazing aesthetic solution ever, but it does keep it classy in my ride.\nThis is palleted for an Up! Mini... just orient the little 2mm spacer norker down towards the build platform and hit 'place'. Derafting is not difficult.\nJust hook over the cushion upright and give it a little tug and it should snap on. It's sized for 17mm, so anything smaller should work OK. If you're fussy you could scale it to fit, since none of the other features are critical.\nThese parts didn't need to be mirror image; they both could have been the same part... but it looks nicer this way.",
    "megusta": 18993,
-   "llegada": 1796593382,
+   "llegada": 1796593663,
    "fotos": [
-    "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/03.jpg",
-    "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/00.jpg",
     "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/01.jpg",
     "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/02.jpg",
+    "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/03.jpg",
     "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/04.jpg",
+    "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/00.jpg",
     "biblioteca/thingiverse/128136 Car Seatback Trash Bag Hooks/fotos/05.jpg"
    ],
    "sinTraducir": false,
@@ -3684,7 +3684,7 @@
    },
    "descripcion": "This is a small box to store up to 18 Micro SD Cards.\nI always lost them - as they are so small - and therefore decided to design this Box.\nThere is a new design for 12 Micro SD Cards, which is holding the cards with small springs. This solves the issue of too tight slots, discussed here several times.\nhttps://www.thingiverse.com/thing:3370116 \nThere is also a new version for 6 cards, which you can find here:\nhttps://www.thingiverse.com/thing:3354442",
    "megusta": 10631,
-   "llegada": 1796593388,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1289250 Micro SD Card Holder/fotos/00.jpg",
     "biblioteca/thingiverse/1289250 Micro SD Card Holder/fotos/03.jpg",
@@ -3706,7 +3706,7 @@
    "enlace": "https://www.thingiverse.com/thing:1294085",
    "carpeta": "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand",
    "foto": "biblioteca/miniaturas/tv-1294085.jpg?v=1796593401",
-   "fotoGrande": "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/01.jpg",
+   "fotoGrande": "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "cubistand_base.stl",
@@ -3842,10 +3842,10 @@
    },
    "descripcion": "Simple Modern Paint Brush Stand.",
    "megusta": 24136,
-   "llegada": 1796593396,
+   "llegada": 1796593663,
    "fotos": [
-    "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/01.jpg",
     "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/00.jpg",
+    "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/01.jpg",
     "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/02.jpg",
     "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/03.jpg",
     "biblioteca/thingiverse/1294085 Cubistand Pencil Pen Brush Holder Stand/fotos/04.jpg",
@@ -4461,18 +4461,18 @@
    },
    "descripcion": "Ethernet Cable Runners provide a simple solution to keep your Ethernet cables neat, under control and easy to access, insert and remove. \nThe range accommodates from 2 to 16 cables. Each slot only ever accepts up to 2 cables. This ensures you can easily access and remove inner cables...the maximum that can be outside it is one. \nThere are also three types. The standard type is for use unsecured along the floor or across a desk. The other two types have two types to secure the Ethernet Cable Runners with a cable / zip tie. Type \"T\" has the slot aligned inline with the cables direction. Type \"T90\" has the slot rotated 90 degrees from the cable direction. The slot is suitable for use with medium size cable ties. This allow bunches on cables to be run along under shelves / racking. Refer to the images for more information. \nI have also provided a screw mounting version of the range at http://www.thingiverse.com/thing:1471789. This should make it easier for people to find the type best suited to the need. \nThey are all small blocks that print quickly so are an easy and cost effective solution to an everyday issue in offices and at home. Print lots and a range so you've always got the ri",
    "megusta": 28669,
-   "llegada": 1796593407,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/00.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/01.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/02.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/03.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/04.jpg",
+    "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/05.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/06.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/07.jpg",
     "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/08.jpg",
-    "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/09.jpg",
-    "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/05.jpg"
+    "biblioteca/thingiverse/1320948 Ethernet Cable Runners/fotos/09.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Separadores para llevar ordenados los cables de red (de 2 a 16 cables). Hay versión suelta y versiones para sujetar con brida."
@@ -5349,7 +5349,7 @@
    },
    "descripcion": "A cutaway model of a 2-spool high bypass turbofan. I designed the whole engine from scratch with cues to certain existing engines. For example, I think Rolls-Royce makes the best-looking fans, so there's some resemblance there... Since originally uploading this in 2016, the popularity of this model has grown far beyond expectations. The model has appeared in numerous publications, additive manufacturing expos/conferences, and is (for better or worse) being made and sold by a number of 3rd parties. However, rest assured that this is one of the official sources for this model. A bunch of remixes of this engine are out there, mostly here in Thingiverse at the moment, if you are so inclined.\nI've tweaked several parts that originally had custom supports. These supports worked fine for some printers/filaments/slicers but not for others. So I redesigned those parts so there are no supports required. With that said, certain parts (fan stator casing, for example) have typical overhangs that still require normal supports that you'll need to apply in your slicer. \nEach part was designed with a specific printing orientation in mind (see \"Individual Components with Orientations.zip\" for pictur",
    "megusta": 40077,
-   "llegada": 1796593419,
+   "llegada": 1796593663,
    "fotos": [
     "biblioteca/thingiverse/1327093 3D Printable Jet Engine/fotos/00.jpg",
     "biblioteca/thingiverse/1327093 3D Printable Jet Engine/fotos/01.jpg",
@@ -5553,7 +5553,7 @@
    },
    "descripcion": "We redesigned the case to fit 85 mm x 55 mm business cards! Two options now together with 90 mm x 50 mm! More to come!\nPrint our card cases with hexagonal and diamond texture, designed to fit standard European 90 mm x 50 mm business cards. \nThe model has two parts, the casing and inner clever spring. Load the spring with business cards, snap it into the casing and you are ready to go! In case you run out of cards, easily remove the spring with your thumb and load it again as before. \nDownload, print, assemble and let's go make some business! \nDesigned by the be3D Creative Team:\nTomáš Kubata - Designer\nMartin Žampach - Creative Director",
    "megusta": 20628,
-   "llegada": 1796593430,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/00.jpg",
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/01.jpg",
@@ -5561,10 +5561,10 @@
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/03.jpg",
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/04.jpg",
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/05.jpg",
-    "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/09.jpg",
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/06.jpg",
     "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/07.jpg",
-    "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/08.jpg"
+    "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/08.jpg",
+    "biblioteca/thingiverse/1348371 BUSINESS CARD CASES/fotos/09.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Tarjetero para tarjetas de visita (90 × 50 u 85 × 55 mm). Dos piezas: la caja y un muelle impreso que empuja las tarjetas."
@@ -5714,7 +5714,7 @@
    },
    "descripcion": "Parametric hook, universal and very strong.\nHow to use this file to make your own customized hook :\nTo customize the model, simply download the .SCAD file and open it with OpenScad (for some reasons it seems the thingiverse \"customizer\" doesn't work anymore).\nIn the Openscad editor, change the numbers corresponding to the different parameters, to obtain the hook you want (it's millimeters). Press F5 to preview, F6 to render, then > File > \"STL export\". That's it, your custom model is ready to print. I also wrote a tutorial about this : How to customize a SCAD file\nDesigning a parametric SCAD model is labor intensive.\nIf you like this one, please consider to buy me a coffee ;)\nDetails :\nI’ve been looking a while for a parametric hook modeling, but I didn’t found any available model that ideally combines strength and customizing possibilities. So I tried to create the model I wanted. This is a universal and very strong parametric hook, easily 3D printable ﻿as a \"finished product\".\nI did a \"stress test\" with my parametric hook in its default configuration. The hook had been printed in PLA, with 2 perimeters, 0.2 mm layer height, and 20% infill.\nIt supported a weight of almost 50 Kg, a",
    "megusta": 40063,
-   "llegada": 1796593441,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/00.jpg",
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/01.jpg",
@@ -5723,8 +5723,8 @@
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/04.jpg",
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/05.jpg",
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/06.jpg",
-    "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/07.jpg",
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/08.jpg",
+    "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/07.jpg",
     "biblioteca/thingiverse/1367661 Customizable U-Hook/fotos/09.jpg"
    ],
    "sinTraducir": false,
@@ -5879,18 +5879,18 @@
    },
    "descripcion": "The 3D Printed Marble Machine #3 - Designed by Tulio Laanen\nVideo: https://www.youtube.com/watch?v=vzHpN0FxvqU&ab_channel=TulioLaanen\nRead more about the design choices on:\nhttps://www.behance.net/gallery/108139725/The-3D-Printed-Marble-Machine-3\nMade one yourself and want to share your photos and videos?\nPlease mention my name as the original designer in your title or description.\nThat way you can easily support a designer!\nDon't have a 3D printer? Order your own marble machine directly from Glistco.com for only $36.55! https://bit.ly/2zZAiqZ. (Glistco is the only official reseller.)\n My work is free to download.However, If you enjoy my work, please consider showing your support.\nDonate here:http://bit.ly/1GovCl0\nOr click on the \"tip designer\" button.\nCheck out my other 3D Printed Marble Machines as well:\nThe 3D Printed Marble Machine #2: http://bit.ly/217cgLH\nWebsite: http://tuliolaanen.com\nContact: tuliolaanen@gmail.com\nPlease act accordingly to the creative commons license.",
    "megusta": 43068,
-   "llegada": 1796593453,
+   "llegada": 1796593704,
    "fotos": [
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/00.jpg",
+    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/04.jpg",
+    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/07.jpg",
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/01.jpg",
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/02.jpg",
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/03.jpg",
-    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/04.jpg",
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/05.jpg",
     "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/06.jpg",
-    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/07.jpg",
-    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/09.jpg",
-    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/08.jpg"
+    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/08.jpg",
+    "biblioteca/thingiverse/1385312 The 3D Printed Marble Machine #3/fotos/09.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Máquina de canicas que funciona con manivela. Tiene muchas piezas y hay que montarla (mira el vídeo del autor)."
@@ -5982,7 +5982,7 @@
    },
    "descripcion": "SUPPORT ME ON PATREON, SO I CAN MAKE MORE COOL 3D PRINTABLES: \nhttp://patreon.com/join/philnelson\n--\nDon't have a 3D printer? Order a print online in multiple colors and materials\nA remix of the excellent little skull vase by garage.\nMade by @philnelson of extrafuture.com.\nIf you like this style, check out the Robosnake eyepatch.",
    "megusta": 49759,
-   "llegada": 1796593457,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/1388237 Wireframe Skull Pencil Holder (For The Love of Dog)/fotos/00.jpg",
     "biblioteca/thingiverse/1388237 Wireframe Skull Pencil Holder (For The Love of Dog)/fotos/01.jpg"
@@ -6209,16 +6209,16 @@
    },
    "descripcion": "Please consider supporting me on Patreon: https://www.patreon.com/DanielNoree\nAfter watching the infamous video from a few years back where Z-Corp prints a fully working wrench i decided i wanted to do the same thing on my own printer. \nNow, i am not talking about a \"print-several-pieces-and-then-assemble\" version which there are already a ton of on the internet.\nWhat i wanted to do was something i could print and that would actually be fully working straight out of the printer.\nI like to think i came pretty close. All you need to do is to remove the internal support and your done! \nKeep in mind this is a proof of concept, i just wanted to see if i could do it. \nUpdated 2013-10-16: Added \"Printable Wrench W Longer Screw\" which has a longer \"screw\" (3mm). \nUpdated 2013-08-30: I have added two new files. One with a slightly bigger gap between moving parts. This one has 0,55mm gap instead of 0,35mm. Let me know if it works out (in particular with PLA). I have also added a STEP file with no support for anyone who maight want it. \nHere is a short video: https://youtu.be/Eq_JI3yctJ8 \nExperimantal \"heavy duty\" version: https://www.youmagine.com/designs/printable-wrench-reworked \nPlease co",
    "megusta": 34001,
-   "llegada": 1796593466,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/00.jpg",
     "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/01.jpg",
-    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/06.jpg",
-    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/07.jpg",
     "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/02.jpg",
     "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/03.jpg",
     "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/04.jpg",
-    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/05.jpg"
+    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/05.jpg",
+    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/06.jpg",
+    "biblioteca/thingiverse/139268 Fully assembled 3D printable wrench/fotos/07.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Llave inglesa que sale montada de la impresora: solo hay que quitar el soporte de dentro. Es una prueba, no una herramienta de verdad."
@@ -6308,7 +6308,7 @@
    },
    "descripcion": "This is a chain style can holder, you can connect them as much as you need.\nMove one side slightly up to make inclain that prevent the can from falling down (it works fine even if its level).",
    "megusta": 36867,
-   "llegada": 1796593470,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/1436529 Spray-can holder/fotos/00.jpg",
     "biblioteca/thingiverse/1436529 Spray-can holder/fotos/01.jpg",
@@ -6545,7 +6545,7 @@
    },
    "descripcion": "",
    "megusta": 10201,
-   "llegada": 1796593482,
+   "llegada": 1796593664,
    "fotos": [
     "biblioteca/thingiverse/1482617 Pokemon Chess/fotos/00.jpg",
     "biblioteca/thingiverse/1482617 Pokemon Chess/fotos/01.jpg",
@@ -6571,8 +6571,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1505544",
    "carpeta": "biblioteca/thingiverse/1505544 Puzzle Chess Board",
-   "foto": "biblioteca/miniaturas/tv-1505544.jpg?v=1796591460",
-   "fotoGrande": "biblioteca/thingiverse/1505544 Puzzle Chess Board/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1505544.jpg?v=1796593508",
+   "fotoGrande": "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/04.jpg",
    "archivos": [
     {
      "nombre": "Puzzle_Board_Bishop.stl",
@@ -6828,8 +6828,19 @@
    },
    "descripcion": "This is my first design that I have uploaded. I wanted to create a unique set of chess pieces and board to go with them.",
    "megusta": 13419,
-   "llegada": 1796591987,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/04.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/05.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/06.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/00.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/01.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/02.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/03.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/07.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/08.jpg",
+    "biblioteca/thingiverse/1505544 Puzzle Chess Board/fotos/09.jpg"
+   ],
    "sinTraducir": true,
    "resumen": "Ajedrez con piezas originales y tablero de puzle."
   },
@@ -6843,8 +6854,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:1545913",
    "carpeta": "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat",
-   "foto": "biblioteca/miniaturas/tv-1545913.jpg?v=1796584350",
-   "fotoGrande": "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1545913.jpg?v=1796593508",
+   "fotoGrande": "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "calicat.stl",
@@ -6918,8 +6929,15 @@
    },
    "descripcion": "Cali Cat is designed to be the purrfect initial calibration and benchmarking print. It is a simple, standard test to ensure you have the basics down before proceeding to advanced prints. Cali Cat is the alternative to boring calibration cubes. It's a test print you can enjoy keeping. It consists of linear dimensioning tests of a calibration cube and more:\nLinear dimensioning: Body 20x20mm, Height: 35mm, Tail 5x5mm\nInclines and overhangs: 45º\nPrints in under 1 hour.\nCalibrate your printer and grow an army of cats in the process!\nCompare your print results with these two great resources for tweaking tips:\nhttps://www.simplify3d.com/support/print-quality-troubleshooting/\nhttp://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide\nAlternatively you can post your problems on reddit /r/FixMyPrint for additional advice:\nhttps://www.reddit.com/r/FixMyPrint\nAlternative official link:\nhttps://www.printables.com/model/1252907-cali-cat-the-calibration-cat\nIntegration into OrcaSlicer as a handy model. coming soon",
    "megusta": 27717,
-   "llegada": 1796591988,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/00.jpg",
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/01.jpg",
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/02.jpg",
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/03.jpg",
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/04.jpg",
+    "biblioteca/thingiverse/1545913 Cali Cat - The Calibration Cat/fotos/05.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Gato de calibración: mide 20 × 20 mm de cuerpo y 35 mm de alto, con voladizos de 45°. Sirve para probar la impresora y se imprime en menos de una hora."
   },
@@ -6933,8 +6951,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1559232",
    "carpeta": "biblioteca/thingiverse/1559232 Venus Box",
-   "foto": "biblioteca/miniaturas/tv-1559232.jpg?v=1796585358",
-   "fotoGrande": "biblioteca/thingiverse/1559232 Venus Box/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1559232.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1559232 Venus Box/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "CAM.STEP",
@@ -7215,8 +7233,19 @@
    },
    "descripcion": "Original design as a challenge to develop a unique opening box. When done, resembled one of Bender's eyes. A co-worker said it looked like a Venus Fly trap, so named it \"Venus Box\".\nA cam actuates 4 doors by rotating the spherical cover (or base). Remains securely open or closed. 4 inch diameter, the whole thing snaps together, and prints without supports.\nPrint Cam at 0.3 or lower, with 2 shells and 20% infill.\nPrint Cover at 0.3 or lower, 2 shells, 20% infill.\nPrint the doors at 0.2 or lower, with 3 shells and 20% infill. \nNOTE: Trim the triangular nuggets off the door hinges, they're only there to help the build.\nSlide the doors together, posts go into the hooked holes, don't snap these together.\nIf you print the Cam at 0.3, use sand paper, file or soldering iron to smooth out the stair steps on the 4 lower race faces (cam tracks) before assembling.\nEnjoy :)\nEDIT 5/20/16: Added Parasolid files\nEDIT 5/24/16: Added \"NT\" (no trim) door files, without the triangular build helper nuggets.\nEDIT 6/13/16: Added COVER2.STL that has more snap, print only if your cover is loose.\nEDIT 6/14/16: Thingiverse Featured. \"elegant Venus Box\" :)\nEDIT 1/9/17: Added COVER3.STL for even a tighter fit ",
    "megusta": 48933,
-   "llegada": 1796591989,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/00.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/01.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/02.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/03.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/04.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/05.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/06.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/07.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/08.jpg",
+    "biblioteca/thingiverse/1559232 Venus Box/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Caja redonda que se abre girando la tapa: 4 puertas se abren a la vez. Se encaja sin pegamento y no necesita soportes. Las puertas mejor a 0,2 mm."
   },
@@ -7230,8 +7259,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:1587568",
    "carpeta": "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand",
-   "foto": "biblioteca/miniaturas/tv-1587568.jpg?v=1796583306",
-   "fotoGrande": "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1587568.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "caracol.stl",
@@ -7387,8 +7416,19 @@
    },
    "descripcion": "keychains for use with your smartphone.\nSmall, practical and fun keychain with different forms of animals. In addition making a keychain, you can use it to stand the smartphone.\nhttps://youtu.be/l-9AErgYxBw\nI used this filament: http://recreus.com/es/\nAdvise: choose print the hook for the headset plug only if you are flexible filament, rigid filaments may break and stay inside the smartphone\nDownload Bat Keychain: http://www.thingiverse.com/thing:1843400\nDog and Bunny: http://www.thingiverse.com/thing:2034631\nTortoise:",
    "megusta": 36332,
-   "llegada": 1796591990,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/00.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/01.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/02.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/03.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/04.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/05.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/06.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/07.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/08.jpg",
+    "biblioteca/thingiverse/1587568 Keychain  Smartphone Stand/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Llaveros con forma de animal que también sirven de soporte para el móvil. El enganche para el conector de cascos solo en filamento flexible."
   },
@@ -7402,8 +7442,8 @@
    "licencia": "Creative Commons - Attribution - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:1596180",
    "carpeta": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled",
-   "foto": "biblioteca/miniaturas/tv-1596180.jpg?v=1796588078",
-   "fotoGrande": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1596180.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Assembled_sliding_door_bolt-_reduced_contact_bar.stl",
@@ -7704,8 +7744,19 @@
    },
    "descripcion": "Make sure to check out http://www.thingiverse.com/thing:2165626 for add-ons for this thing. This includes alternative fixings and spacers for the main bolt and standard receiver.\nUpdate 6 July 2020.\nI've added a sliding bolt release tool. Print 100% infill.\nPlace part with hole on a solid surface, put bolt in bolt shaped recess in this part then put other part with protrusion over back of bolt and tap with a small hammer to release.\nI hope this makes sense, just let me know if this works for you.\nIt should get the bolt moving and is safer than trying to find random items and causing injury,\nI've added a fully assembled door bolt to print.\neither complete or just the bolt itself.\nI've included a reduced contact sliding bar version to help with prints that seem to be fused together, please let me know if this helps.\nSupports not required unless using the no support versions.\nI've added two versions with improved support for the ball handle, the previous ones the ball appears to be distorted but not unusable.\nIf anyone prints these two with improved ball support, can you let me know if this fixes the problem, my printer is out of action for the next week or so.\nPrint at least 3 perime",
    "megusta": 28890,
-   "llegada": 1796591991,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/00.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/01.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/02.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/03.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/04.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/05.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/06.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/07.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/08.jpg",
+    "biblioteca/thingiverse/1596180 Sliding Door bolt Print fully assembled/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Pestillo de puerta corredero que sale ya montado de la impresora."
   },
@@ -7719,8 +7770,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:1624412",
    "carpeta": "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing",
-   "foto": "biblioteca/miniaturas/tv-1624412.jpg?v=1796587411",
-   "fotoGrande": "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1624412.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "dragon.stl",
@@ -7796,8 +7847,11 @@
    },
    "descripcion": "The original cute dragon is a nice modell, but quite hard to print. I made a few changes so it can be printed out of the box without trouble:\n.) Scaled it down a bit (it was too big for my purpose)\n.) Cut the feets a tiny little bit to get a flat surface so it can be printed.\n.) Add manual support in Meshmixer to make it printable without tons of support material and hughe cleanup.",
    "megusta": 30059,
-   "llegada": 1796591992,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing/fotos/00.jpg",
+    "biblioteca/thingiverse/1624412 Cute Dragon - more easy printing/fotos/01.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Dragón pequeño y simpático, adaptado para imprimirlo fácil: base plana y soportes ya puestos."
   },
@@ -7811,8 +7865,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1661962",
    "carpeta": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools",
-   "foto": "biblioteca/miniaturas/tv-1661962.jpg?v=1796588974",
-   "fotoGrande": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1661962.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Copy_of_speed_bevel.stl",
@@ -8113,8 +8167,19 @@
    },
    "descripcion": "this is a wip. i will be tweaking and adding files and information as i go. any comments questions or suggestions are welcome. these are a set of \"precision\" tools that are printable.\nWARNING: do not scale this project it will mess up the measurements. if something does not fit on your build platform you can either copy my original from tinker cad and adjust it to fit, or ask and i can see if i can break up the sets into smaller sets to accommodate.\ni am new to 3d printing having just built my kit last month and just started to design a few weeks after that, so any hints tips or advice is more than welcome. constructive criticism helps me construct better.\nafter i built my 3d printer it took all of 3 seconds before the kids in my family wanted in. i am more than happy to share and teach, however i start to get teary eyed at the thought my expensive precision tools being destroyed by hyperactive 6 year old. being a tinkerer i have a large set of precision tools and know the importance of \"the right tool for the job\". i have also had more than one tool broken by someone abusing it because they didn't know how to use it properly or didn't care to. so now i can print a set for each kid",
    "megusta": 22566,
-   "llegada": 1796591993,
-   "fotos": [],
+   "llegada": 1796593665,
+   "fotos": [
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/00.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/01.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/02.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/03.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/04.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/05.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/06.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/07.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/08.jpg",
+    "biblioteca/thingiverse/1661962 Printable Precision Measuring Tools/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Juego de herramientas de medir imprimibles (reglas, escuadras…). No lo escales, que las medidas dejan de valer."
   },
@@ -8128,8 +8193,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1666929",
    "carpeta": "biblioteca/thingiverse/1666929 Small items organizer",
-   "foto": "biblioteca/miniaturas/tv-1666929.jpg?v=1796583306",
-   "fotoGrande": "biblioteca/thingiverse/1666929 Small items organizer/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1666929.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1666929 Small items organizer/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Drawer_16_compartments.stl",
@@ -8310,8 +8375,16 @@
    },
    "descripcion": "There is a few component organizers out there already, just thought I would share my version.\nHope it helps someones workshop to be a bit more tidy :)\nEDIT:\nThere is now also a drawer with 8 compartments thanks to Milnei, take a look. :)\nhttp://www.thingiverse.com/thing:1773014",
    "megusta": 35139,
-   "llegada": 1796591994,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/00.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/01.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/02.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/03.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/04.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/05.jpg",
+    "biblioteca/thingiverse/1666929 Small items organizer/fotos/06.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Organizador con cajones para piezas pequeñas del taller."
   },
@@ -8325,8 +8398,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1673030",
    "carpeta": "biblioteca/thingiverse/1673030 G-Clamp fully printable",
-   "foto": "biblioteca/miniaturas/tv-1673030.jpg?v=1796587799",
-   "fotoGrande": "biblioteca/thingiverse/1673030 G-Clamp fully printable/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1673030.jpg?v=1796593573",
+   "fotoGrande": "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "clamp_frame.stl",
@@ -8505,8 +8578,16 @@
    },
    "descripcion": "Small G-Clamp fully printable without support.\nAdditional a larger frame and screw is provided which adds another centimeter.\nThe protector can be reused for the larger clamp.\nThe screw has a fair amount of space, so it should fit without problems into the frame screw hole. Should anyone still have an issue let me know and i can provide an additional version.\nThe best way to mount the protector is to use the clamp itself by closing the clamp until the screw ball and protector ball joint clicks together or use your thumb.\nFor my requirements i used only 25% (~3 hour print) because i need just to hold things in place while the glue is drying. For more force 100% infill is recommended and don't forget it's not made of steel.\nEnjoy :)\nSmall clamp:\nclamp_frame.stl\nscrew_and_knurled_knobHD.stl\nclamp_protector.stl\nLarge clamp (+1cm):\nclamp_frame_long.stl\nscrew_and_knurled_knob_longHD.stl\nclamp_protector.stl\nThank you very much !\nhttps://www.youtube.com/watch?v=lfK4BUvXvtM\nhttps://www.youtube.com/watch?v=0dpuJq3Hnjc\nhttps://www.youtube.com/watch?v=IRyOMQM2dF8",
    "megusta": 38821,
-   "llegada": 1796591995,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/00.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/01.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/02.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/03.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/04.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/05.jpg",
+    "biblioteca/thingiverse/1673030 G-Clamp fully printable/fotos/06.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Sargento (mordaza en G) pequeño, imprimible entero sin soportes. Hay un marco y un tornillo más largos."
   },
@@ -8520,8 +8601,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:1725308",
    "carpeta": "biblioteca/thingiverse/1725308 Soldering Fingers",
-   "foto": "biblioteca/miniaturas/tv-1725308.jpg?v=1796587411",
-   "fotoGrande": "biblioteca/thingiverse/1725308 Soldering Fingers/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1725308.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Soldering_Fingers.stl",
@@ -8595,8 +8676,15 @@
    },
    "descripcion": "While this isn't strictly a remix, I wanted to give \"idig3d\" credit for the inspiration. I created a soldering helping hands http://www.thingiverse.com/thing:1635453 but when I saw idig3d's version, I liked the simplicity and faster build time. I thought I'd create one that was similar but had additional grooves and a tapered top. Here is my interpretation.\nNote: In the pictures, it looks like it's floating a bit. That's because I put little adhesive rubber feet so it won't slide along my workspace while soldering. \nI have recently created this helping hands as well. https://www.thingiverse.com/thing:2757071\nPlease share comments and makes!\nCheck out my other designs! https://www.thingiverse.com/mistertech/designs\n This design has been stolen and sold on Amazon, eBay, and other commercial sites. Thingiverse Tips are appreciated",
    "megusta": 41605,
-   "llegada": 1796591996,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/00.jpg",
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/01.jpg",
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/02.jpg",
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/03.jpg",
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/04.jpg",
+    "biblioteca/thingiverse/1725308 Soldering Fingers/fotos/05.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Base para soldar: sujeta los cables o placas mientras sueldas."
   },
@@ -8610,8 +8698,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:1732292",
    "carpeta": "biblioteca/thingiverse/1732292 Customizable Chess Board",
-   "foto": "biblioteca/miniaturas/tv-1732292.jpg?v=1796592179",
-   "fotoGrande": "biblioteca/thingiverse/1732292 Customizable Chess Board/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1732292.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "ChessBoard_CenterColor01.stl",
@@ -8807,8 +8895,19 @@
    },
    "descripcion": "",
    "megusta": 8313,
-   "llegada": 1796592035,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/00.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/01.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/02.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/03.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/04.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/05.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/06.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/07.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/08.jpg",
+    "biblioteca/thingiverse/1732292 Customizable Chess Board/fotos/09.jpg"
+   ],
    "sinTraducir": true,
    "resumen": ""
   },
@@ -8822,8 +8921,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:1762299",
    "carpeta": "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates",
-   "foto": "biblioteca/miniaturas/tv-1762299.jpg?v=1796585359",
-   "fotoGrande": "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1762299.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "V2_Cog.stl",
@@ -9124,8 +9223,19 @@
    },
    "descripcion": "Firstly, a big thank you to Thingiverse for featuring this design!\nSecondly, since it has been featured i'm getting asked lots of questions, please bear with me, i will try and answer them as quickly as i can.. sorry in advance if i forget!\nSadly Autodesk have decided to retire Remake and rebrand it as Recap Photo, which needs a premium subscription. This puts it way out of most peoples grasp.\nFear Not!\nThere is a free personal version of 3DF Zephyr available for you to play with.\nThe work flow is very similar to Remake.\nhttps://www.3dflow.net/3df-zephyr-free/\nThe idea is that you use your phones onboard camera to take the pictures while the turn table rotates. This is acheived by using the headphones that were supplied new in the box\nThe volume controllers trigger the camera remotely, taking 55 pictures for every complete rotation of the turntable.\nFull project tutorial available here\nhttps://www.hackster.io/daveclarke/3d-scanner-turntable-for-cell-phones-64fdb8\nAnyone wanting the Fusion360 CAD files, they can be downloaded here\nhttp://a360.co/2eKZHq5",
    "megusta": 76237,
-   "llegada": 1796591997,
-   "fotos": [],
+   "llegada": 1796593704,
+   "fotos": [
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/00.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/03.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/05.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/06.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/07.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/01.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/02.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/04.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/08.jpg",
+    "biblioteca/thingiverse/1762299 The $30 3D scanner V7 updates/fotos/09.jpg"
+   ],
    "faltan": 9,
    "sinTraducir": false,
    "resumen": "Escáner 3D casero con el móvil: un plato giratorio y el móvil hacen las fotos. Hace falta un programa en el ordenador para convertir las fotos en modelo 3D."
@@ -9140,8 +9250,8 @@
    "licencia": "Creative Commons - Attribution - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:1763518",
    "carpeta": "biblioteca/thingiverse/1763518 Micro Catapult",
-   "foto": "biblioteca/miniaturas/tv-1763518.jpg?v=1796585359",
-   "fotoGrande": "biblioteca/thingiverse/1763518 Micro Catapult/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1763518.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1763518 Micro Catapult/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Micro_Catapult_INC._TOL..STL",
@@ -9235,8 +9345,15 @@
    },
    "descripcion": "Inspired by a Stratasys sample print, I decided to re-draw and improve the desktop, micro catapult. It can throw a small bit of paper, chunks of raft, and pretty much anything you can fit inside. Selected ammunition can be thrown around 2 metres, plenty to hit unaware victims at another desk!\nIt's a Print-In-Place model, without the need for any support material. It also takes advantage of the material properties, meaning that there are no external parts or hardware, it's just the material that allows it to flex and store energy. I was pleasantly surprised to find that the ABS/PC I printed it in doesn't break or retain a memory from being fired over 100 times. \nhttps://youtu.be/hgZHc_a9KLI\nUPDATE 7-01-2017: I've now uploaded 'Micro_Catapult_INC._TOL..stl' which is a file with looser tolerances, for anyone having trouble with the original.",
    "megusta": 37239,
-   "llegada": 1796591998,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/00.jpg",
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/01.jpg",
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/02.jpg",
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/04.jpg",
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/03.jpg",
+    "biblioteca/thingiverse/1763518 Micro Catapult/fotos/05.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Catapulta de escritorio que sale montada (sin soportes). Lanza bolitas de papel a unos 2 metros."
   },
@@ -9250,8 +9367,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:1779274",
    "carpeta": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit",
-   "foto": "biblioteca/miniaturas/tv-1779274.jpg?v=1796586972",
-   "fotoGrande": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1779274.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/04.jpg",
    "archivos": [
     {
      "nombre": "helm_bd_pt08.stl",
@@ -9552,8 +9669,19 @@
    },
    "descripcion": "update 07.01.2018: uploaded sketch for back and helmet.\nHere are my files for a complete Iron Man MK6 suit.\nIt looks great, but it is NOT comfortable.\nAnd because it is halloweentime I added a battledamaged mask for the helmet.\nHere is a video of the moving faceplate. Special thanks to \"redeathray\" for checking my code and helping me.\nhttps://youtu.be/Wdb1UWU4UAY\nhttps://youtu.be/P-KLNkn2KAA\nhttps://youtu.be/ZY1E9p6GItU\nThe pictures show me trying out all parts.The electronics are not yet completed, but I think you are more interrested in the files.\nOne picture shows a small version of the MK6 helmet as battledamaged. I gonne use it as decoration for Halloween.\nI prefere the MK3 helmet to wear. I like the look more.\nYou can download it from \"jhon De Sousa\" on the following link:\nhttp://www.thingiverse.com/thing:260152\nMost parts are founded on the following 24cm high Iron Man MK6 shell figure from \"RohitVen\". I asked him to rework and publish his files as a costume and he agreed to.\nhttp://www.thingiverse.com/thing:1026995\nThe gloves are made of a Papakura file. The glove is originaly made by \"zabana\" and remixed by \"darkside501st\". Below the original link for the glove:\nhttp://www",
    "megusta": 22280,
-   "llegada": 1796591999,
-   "fotos": [],
+   "llegada": 1796593666,
+   "fotos": [
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/04.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/05.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/06.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/07.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/08.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/09.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/00.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/01.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/02.jpg",
+    "biblioteca/thingiverse/1779274 Iron Man MK6 MK 6 Suit/fotos/03.jpg"
+   ],
    "faltan": 78,
    "sinTraducir": false,
    "resumen": "Traje completo de Iron Man MK6 a tamaño real: muchísimas piezas grandes. Es un proyecto largo."
@@ -9568,8 +9696,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:1819242",
    "carpeta": "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com",
-   "foto": "biblioteca/miniaturas/tv-1819242.jpg?v=1796585359",
-   "fotoGrande": "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-1819242.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "DD007.STL",
@@ -9667,8 +9795,17 @@
    },
    "descripcion": "Announce ORIGAMI Carabiner !\nThis is the design based on \"selflex level 7\" customized to special size.\nPerfectly hook on your back pack or key for your daily life.\nThe design is simplified and strong, print without support and raft in short time.\nLayer Texture design\nCustomized your own texture by different layer height.\nFor bring tactile and visual new feelings.\nThe design come with only 2 parts, hook and door, very easy to assembly and easy to make different scale for your need.\nDoor Flexible Strength = 7 (check out the selflex introduce on http://www.ddf3d.com/design)\nDownload more cool design:\nhttp://www.ddf3d.com/goods\nVisit our website:\nhttp://www.ddf3d.com/\nDesign for general FDM 3D printer print by PLA or ABS material.\nNo additional support need, easy to print.\nFast print design make general print time around 45-100 min.\nWhen print on scale 1, infill 50%, nozzle 0.4mm, shell loop 3, general can load 15-35kg load.\nThe design can print without support and raft set.\nLayer high from 0.15mm~0.3mm is fine.\nInfill better to use over 50%.\ncheers ;)\nddf3d.com",
    "megusta": 43545,
-   "llegada": 1796592001,
-   "fotos": [],
+   "llegada": 1796593667,
+   "fotos": [
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/00.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/01.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/02.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/03.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/04.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/05.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/06.jpg",
+    "biblioteca/thingiverse/1819242 Origami Carabiner by ddf3d.com/fotos/07.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Mosquetón tipo origami para la mochila o las llaves. Dos piezas (gancho y puerta), sin soportes y rápido de imprimir."
   },
@@ -9682,8 +9819,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:19104",
    "carpeta": "biblioteca/thingiverse/19104 Cellular Lamp",
-   "foto": "biblioteca/miniaturas/tv-19104.jpg?v=1796590047",
-   "fotoGrande": "biblioteca/thingiverse/19104 Cellular Lamp/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-19104.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/19104 Cellular Lamp/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "bigmakerbottable4.stl",
@@ -9779,8 +9916,17 @@
    },
    "descripcion": "A big cellular thing. Use this as a lampshade for an LED light or as a sculpture. \nMany people have printed the bracelets I uploaded so I decided to give you something bigger. \nHere's the model on Cell Cycle:\nhttp://n-e-r-v-o-u-s.com/cellCycle/?l=4276\nI've uploaded a new version (cellularThing_optimizedForMakerbot.stl) that is optimized for a MakerBot Replicator. The bottom of the model is sliced off to make it completely flat, the thinnest members of the structure have been thickened.\nRecommended printing settings:\nShells: 3\nInfill: none\nSupport: none\nFeed Rate: 40 or less",
    "megusta": 46668,
-   "llegada": 1796592002,
-   "fotos": [],
+   "llegada": 1796593667,
+   "fotos": [
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/00.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/01.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/02.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/03.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/04.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/07.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/05.jpg",
+    "biblioteca/thingiverse/19104 Cellular Lamp/fotos/06.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Lámpara o escultura de celdas. Usa una luz LED. El autor recomienda 3 paredes, sin relleno y sin soportes."
   },
@@ -9794,8 +9940,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:193647",
    "carpeta": "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory",
-   "foto": "biblioteca/miniaturas/tv-193647.jpg?v=1796585359",
-   "fotoGrande": "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-193647.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "NutJoiner18x9.stl",
@@ -10034,8 +10180,19 @@
    },
    "descripcion": "Generate your own nuts, bolts, washers and threaded rod by simply typing the required parameters into customizer. Great for replacing metal equivalents in many applications such as the ROLLER RING | Universal Filament Spool Holder http://www.thingiverse.com/thing:176442. \nIncludes options to generate WingNuts for easy hand tightening and removal. Now includes socket cap, socket button and socket countersunk head types with support for socket, phillips and slot drives. You can also join threaded rod to form unlimited lengths by creating a custom extended joiner nut. Uses the PolyScrewThread library from http://www.thingiverse.com/thing:8796\nNEW Updated version 6/3/2016: added extended options to control number of facets on nuts, square sockets (or any number of facets) and socket depth control.\nNEW Updated version 1/1/2017: modified library code to remove dependence on deprecated 'assign' statement.\nGo Nuts! :)\nPlease support my designs by downloading and liking here - all the clicks help :) https://makerworld.com/en/models/55381#profileId-92304",
    "megusta": 52072,
-   "llegada": 1796592003,
-   "fotos": [],
+   "llegada": 1796593667,
+   "fotos": [
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/00.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/05.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/01.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/02.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/03.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/04.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/06.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/07.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/08.jpg",
+    "biblioteca/thingiverse/193647 NUT JOB  Nut, Bolt, Washer and Threaded Rod Factory/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Generador de tuercas, tornillos, arandelas y varillas roscadas. Incluye tuercas de mariposa."
   },
@@ -10049,8 +10206,8 @@
    "licencia": "Creative Commons - Public Domain Dedication",
    "enlace": "https://www.thingiverse.com/thing:196037",
    "carpeta": "biblioteca/thingiverse/196037 Venus de Milo",
-   "foto": "biblioteca/miniaturas/tv-196037.jpg?v=1796588974",
-   "fotoGrande": "biblioteca/thingiverse/196037 Venus de Milo/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-196037.jpg?v=1796593702",
+   "fotoGrande": "biblioteca/thingiverse/196037 Venus de Milo/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "20131013_Venus1.stl",
@@ -10248,8 +10405,19 @@
    },
    "descripcion": "Update 6/23/14: I used a compilation of photos of other people's prints of this model in a presentation to LACMA on February 3, 2014. Here's an adaptation of my presentation: 3D Printing, 3D Capture, and Opportunities for Design Custodians. Please share it with anyone you think might be interested -- Thanks. \n\"Supreme western works of art, like Oedipus Rex and Hamlet, preserve their indeterminacy through all interpretation. They are morally ungraspable. Even the Venus de Milo gained everything by losing her arms.\" -- Camille Paglia, Sexual Personae: Art and Decadence from Nefertiti to Emily Dickinson \nIn the 19th century, important works of sculptural art were reproduced in plaster. Artisans carefully made molds of the ancient originals, and high-quality reproductions were then cast in plaster to be bought, sold, and traded by museums, universities, art schools, and private collectors everywhere. Plaster casts of the 2nd century BC Venus de Milo were very popular, and would have been found in cast collections all over the world. \nBut the plaster cast tradition faded in the early 1900s. Cast collections were broken up, sold off piece by piece, and in some cases actually physically d",
    "megusta": 20419,
-   "llegada": 1796592004,
-   "fotos": [],
+   "llegada": 1796593686,
+   "fotos": [
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/00.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/01.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/02.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/03.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/04.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/05.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/06.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/07.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/08.jpg",
+    "biblioteca/thingiverse/196037 Venus de Milo/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Escultura de la Venus de Milo escaneada en el museo."
   },
@@ -10263,8 +10431,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:196038",
    "carpeta": "biblioteca/thingiverse/196038 Winged Victory of Samothrace",
-   "foto": "biblioteca/miniaturas/tv-196038.jpg?v=1796589720",
-   "fotoGrande": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-196038.jpg?v=1796593702",
+   "fotoGrande": "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "20131015WV0Base.stl",
@@ -10565,8 +10733,19 @@
    },
    "descripcion": "Update 6/23/14: I used a compilation of photos of other people's prints of this model in a presentation to LACMA on February 3, 2014. Here's an adaptation of my presentation: 3D Printing, 3D Capture, and Opportunities for Design Custodians. Please share it with anyone you think might be interested — Thanks. \n\"No classical education is needed to appreciate the personification, nor is it hard to grasp the drama of the figure's action given its superb position--and this is so despite the absence of arms and head; indeed perhaps its maimed condition has helped make the life it retains seem more miraculous.\"—Francis Haskell and Nicholas Penny, Taste and the Antique: The Lure of Classical Sculpture, 1500-1900 \nAn iconic beacon of martial glamour, Winged Victory, the Nike of Samothrace is widely considered Hellenistic sculpture's greatest masterpiece. It was made between 200 and 190 BC, and more than a century ago important works of sculptural art like it were reproduced in plaster to be bought, sold, and traded by museums, universities, art schools, and private collectors around the world. In 1891, high-fidelity, full-scale, nine-foot-tall plaster casts of Winged Victory could be purchas",
    "megusta": 11950,
-   "llegada": 1796592005,
-   "fotos": [],
+   "llegada": 1796593698,
+   "fotos": [
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/00.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/01.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/02.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/03.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/04.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/05.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/06.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/07.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/08.jpg",
+    "biblioteca/thingiverse/196038 Winged Victory of Samothrace/fotos/09.jpg"
+   ],
    "faltan": 1,
    "sinTraducir": false,
    "resumen": "Escultura de la Victoria de Samotracia escaneada en el museo."
@@ -10581,8 +10760,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:201097",
    "carpeta": "biblioteca/thingiverse/201097 Labyrinth Gift Box",
-   "foto": "biblioteca/miniaturas/tv-201097.jpg?v=1796585359",
-   "fotoGrande": "biblioteca/thingiverse/201097 Labyrinth Gift Box/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-201097.jpg?v=1796593702",
+   "fotoGrande": "biblioteca/thingiverse/201097 Labyrinth Gift Box/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "labyrinthGiftBox_bottom.STL",
@@ -10676,8 +10855,12 @@
    },
    "descripcion": "Time for Christmas, time for a less boring package for the cash my nephews will get. Last year it took them all of 5 seconds to get at their cash, hopefully this one will take them a little bit longer. There's only one correct path and I tried to make it so that it's easy to slide past the correct exits, time will tell if it's effective. \nAs always, please post pictures if you decide to make one. I've spent more hours than I care to count on this one so it's the least you can do dammit ;) \nUpdate: Well, Christmas is over and I'm happy to report that it was the first gift received but the last one opened for the day. One was still closed when I left. I'll call that a success :)",
    "megusta": 49710,
-   "llegada": 1796592006,
-   "fotos": [],
+   "llegada": 1796593702,
+   "fotos": [
+    "biblioteca/thingiverse/201097 Labyrinth Gift Box/fotos/00.jpg",
+    "biblioteca/thingiverse/201097 Labyrinth Gift Box/fotos/01.jpg",
+    "biblioteca/thingiverse/201097 Labyrinth Gift Box/fotos/02.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Caja regalo con laberinto: hay que encontrar el camino para abrirla. Ideal para meter dinero de regalo."
   },
@@ -10691,8 +10874,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:2014307",
    "carpeta": "biblioteca/thingiverse/2014307 Baby Groot",
-   "foto": "biblioteca/miniaturas/tv-2014307.jpg?v=1796584350",
-   "fotoGrande": "biblioteca/thingiverse/2014307 Baby Groot/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-2014307.jpg?v=1796593711",
+   "fotoGrande": "biblioteca/thingiverse/2014307 Baby Groot/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Body_lower_detail.stl",
@@ -10804,8 +10987,15 @@
    },
    "descripcion": "Hello, my version of baby Groot from the upcoming blockbuster movie \"Guardians of the Galaxy 2\". The model resembles the baby groots appearance in the trailers of the movie.\nI recommend using the high detail version to capture all the details i put on. But if your slicer freezes/crashes, use low detail version, as the high detail version has several million polygons and requires more RAM/computing power to be sliced. There are 2 versions of the model, one with brim and one without brim. Use the version with the brim for better adhesion. You will have to remove the brim after print to assemble it. Last thing: The model may be rotated once imported. Thats because Zbrush takes Y-coordinate to be the up-direction. Don't forget it to rotate by 90 as in the photos. Happy printing.\nPost update: Uploaded a non-separated version as some users wanted (height 15cm, untested, should be printed fine).\n(Edit 3): As many people wishes per pm, i added the waving version (Tested and printed fine).\n(Edit 4): I received a comment on the waving version and am told, that one hand is smaller that the other, and a Thingiverse user Devine (https://www.thingiverse.com/Devine/about) was very kind to send me",
    "megusta": 54950,
-   "llegada": 1796592007,
-   "fotos": [],
+   "llegada": 1796593709,
+   "fotos": [
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/00.jpg",
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/01.jpg",
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/02.jpg",
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/05.jpg",
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/03.jpg",
+    "biblioteca/thingiverse/2014307 Baby Groot/fotos/04.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Baby Groot (Guardianes de la Galaxia). Hay versión con mucho detalle y otra más ligera si el programa va lento, con y sin borde (brim)."
   },
@@ -25709,17 +25899,17 @@
    },
    "descripcion": "Soap holder printed with PLA, two pieces detachable and washable.\nYou can realize the plate directly by the .stl with hexagonal pattern or by playing with Slic3r's infill pattern and create your own!\nSlic3r settings we used for the grid: \nhoneycomb infill (10% or less) rotated 45° \nno top/no bottom \n3 perimeters (vertical shells) \nprinted on a machine with 0.7mm nozzle size (that's why the infill look really large)",
    "megusta": 41601,
-   "llegada": 1796593368,
+   "llegada": 1796593667,
    "fotos": [
     "biblioteca/thingiverse/404028 Soap holder/fotos/04.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/05.jpg",
-    "biblioteca/thingiverse/404028 Soap holder/fotos/06.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/07.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/08.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/00.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/01.jpg",
     "biblioteca/thingiverse/404028 Soap holder/fotos/02.jpg",
-    "biblioteca/thingiverse/404028 Soap holder/fotos/03.jpg"
+    "biblioteca/thingiverse/404028 Soap holder/fotos/03.jpg",
+    "biblioteca/thingiverse/404028 Soap holder/fotos/06.jpg"
    ],
    "sinTraducir": false,
    "resumen": "Jabonera de 2 piezas que se separan para lavarla."
@@ -26671,7 +26861,7 @@
    },
    "descripcion": "Fulfill your childhood dreams of becoming a Pokemon Master with this full sized Pokeball! This model features a hinged lid that opens when the button is pressed and locks shut to allow you to store things inside the ball. It also includes a stand to display your Pokeball.\nOnce you print all the parts, check out our video on assembly:\nhttp://youtu.be/jvgK3_UdLdg \nEDIT: We have added alternate lids for the great ball, ultra ball, and master ball. \nEDIT [9/8/2015]: We have added scaled down (20% smaller) versions of all of the parts with modified tolerances for optimal for printing at smaller scales.\nInstructions: You will need: \nAll 6 printed parts \nSuper Glue \nA small spring ~1.75 cm long (you can find these in ball point pens and mechanical pencils) \nSandpaper \nAn extra piece of 1.75 mm thick filament ~2.75 cm long\n.\nFollow this link for a video on how to assemble the Pokeball http://youtu.be/jvgK3_UdLdg\n.\nWe printed all of the parts using a 0.2 mm layer height and 10% infill. We used support material for all of the parts. Make sure that you carefully remove all of the support material and sand down the rim of the lid (this is important to get the lid to lock correctly). Make sure ",
    "megusta": 24407,
-   "llegada": 1796593259,
+   "llegada": 1796593667,
    "fotos": [
     "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/fotos/06.jpg",
     "biblioteca/thingiverse/411193 Pokeball (with button-release lid)/fotos/08.jpg",
@@ -26876,7 +27066,7 @@
    },
    "descripcion": "This is an early test of a little chest of drawers, but this time with a hexagonal pattern on the sides. \nIt's inspired by FatalError3141's original (and compatible with his drawers) and is based on my own customizable version of the same. \nI haven't published it as a customizer yet, and it is work-in-progress, because my math on the hex pattern is really shoddy! When I clean it up I'll set it up as a customizer. \nIn the meantime, you can download the OpenSCAD file and fiddle with it to your heart's content. \nUpdate: Added a slight bump to the inside of the drawer box, and two matching dimples in the bottom of the drawers. This helps the drawers \"lock\" when in the closed position, and prevents them from falling out when opened. \nStill working on the hex math, will make it a customizer when that is done.",
    "megusta": 24735,
-   "llegada": 1796593268,
+   "llegada": 1796593667,
    "fotos": [
     "biblioteca/thingiverse/421886 Customizable drawer box with hex pattern sides/fotos/05.jpg",
     "biblioteca/thingiverse/421886 Customizable drawer box with hex pattern sides/fotos/06.jpg",
@@ -32856,8 +33046,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:713815",
    "carpeta": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine",
-   "foto": "biblioteca/miniaturas/tv-713815.jpg?v=1796587412",
-   "fotoGrande": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-713815.jpg?v=1796593703",
+   "fotoGrande": "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "2_shift_fork_-_Scaled.stl",
@@ -33155,8 +33345,19 @@
    },
    "descripcion": "All my models are printed on a Prusa i3 kit. You can find the one I use by clicking the link below. You can get 15% off by using code \"GBTE\"\nTronxy Prusa I3\nThis is the 5 speed transmission that comes bolted to the back of a 22RE. This is the 4WD version of the transmission so it has a mounting surface to bolt a transfer case to. The transfer case will be the next thing I will upload \nFully working. All 5 speeds plus reverse. It uses a good amount of 3mm rod and 623zz bearings. M2.5 x 5mm set screws and nuts were used due to the small size of some of the parts. \nhttp://youtu.be/SB34I33Bqrg\nUpdate: 03/16/2015\nUpdated assembly drawings \nUpdate: 03/15/2015\nShift linkage.stl file updated for more clearance. The old one will still work you just might have to modify it, \nUpdate: 03/12/2015\nTransmission housing cover 1 had a problem with the source file not laying flat. New file has been uploaded.\nThanks pointing this out RossRobotics \nThe assembly diagrams are not that great. This model is more complex than the engine and is pretty much one giant assembly so it's hard to convey that through multiple assembly diagrams. There are a bunch of photos showing the parts and the locations but as",
    "megusta": 25943,
-   "llegada": 1796592100,
-   "fotos": [],
+   "llegada": 1796593701,
+   "fotos": [
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/00.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/01.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/07.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/08.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/09.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/02.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/03.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/04.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/05.jpg",
+    "biblioteca/thingiverse/713815 Working 5 speed transmission model for Toyota 22RE engine/fotos/06.jpg"
+   ],
    "faltan": 28,
    "sinTraducir": false,
    "resumen": "Caja de cambios de 5 marchas que funciona (Toyota 22RE). Hacen falta varillas de 3 mm, rodamientos 623zz y tornillos M2,5."
@@ -33171,8 +33372,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:714312",
    "carpeta": "biblioteca/thingiverse/714312 Folding DNA model kit",
-   "foto": "biblioteca/miniaturas/tv-714312.jpg?v=1796591357",
-   "fotoGrande": "biblioteca/thingiverse/714312 Folding DNA model kit/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-714312.jpg?v=1796593703",
+   "fotoGrande": "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Adenine_base.stl",
@@ -33409,8 +33610,19 @@
    },
    "descripcion": "DNA model kit \nDNA (Deoxyribonucleic acid) is the remarkable molecule at the core of all living things on Earth. And yet, despite its universal role in every second of our lives, few of us really appreciate its elegance and function. \nThis DNA scale model is intended for educational use to show its key structural features including base pairing, the classic double helix, along with the major and minor grooves. Since the model is modular, the more pieces you print, the longer you can make the model! This flexible model can also be separated into single DNA strands to help illustrate such things as base pairing, codons or even DNA replication and mutations. Use different colours for different bases and backbone to highlight the base pairing. An affordable model perfect for the classroom. \nFun fact: Each cell in our body contains a copy of our genome which is approximately 3 billion base pairs long. That means if you want to make a scale model of the DNA in just one of your cells you will need to print enough DNA to go around the Earth's equator about one and a quarter times. And you thought Kansas was a long way to walk. (dna model scale approximately 1:50,000,000)\nEdit- 5/01/2016: R",
    "megusta": 5829,
-   "llegada": 1796592101,
-   "fotos": [],
+   "llegada": 1796593690,
+   "fotos": [
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/00.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/01.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/02.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/03.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/04.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/05.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/06.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/07.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/08.jpg",
+    "biblioteca/thingiverse/714312 Folding DNA model kit/fotos/09.jpg"
+   ],
    "sinTraducir": true,
    "resumen": "Kit de ADN plegable para aprender: bases, esqueleto y fosfatos. Cuantas más piezas imprimes, más larga sale la cadena."
   },
@@ -33424,8 +33636,8 @@
    "licencia": "Creative Commons - Public Domain Dedication",
    "enlace": "https://www.thingiverse.com/thing:714484",
    "carpeta": "biblioteca/thingiverse/714484 Touring Bike Business Card",
-   "foto": "biblioteca/miniaturas/tv-714484.jpg?v=1796588978",
-   "fotoGrande": "biblioteca/thingiverse/714484 Touring Bike Business Card/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-714484.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "TouringBike_V3.3.stl",
@@ -33664,8 +33876,19 @@
    },
    "descripcion": "LARGE sized model\nBusiness card with touring bike plastic model, japanese size(a bit larger than U.S. card). Small plate for your name. Optimized for FDM printer with 0.4mm nozzle.\nIt's better to fix parts with instant glue in each assemble steps.\nInspired by Velociraptor Business Card.\nhttp://www.thingiverse.com/thing:362357\nTouringBike_V3.3.stl\nWith name plate.\nNoPlate_V3.3.stl\nWithout name plate. A bit easier to cut out parts.\nXmas_v3.3.stl\nChristmas version.\nTouringBIke_V3.3_Individual.stl\nXmas_v3.3_Individual.stl\nNo need to cut out parts.\nFilament: ABS,PLA\nSettings: No raft, No Support (, pre-heat recommended for ABS )\n2015-04-13\nReplaced the files with more loose model, Version 2. Version 1 files were archived in zip file.\n2020-12-06\nUploaded Version 3. Easier to assemble, more secure fixation with snap-fit structure.\nAnd uploaded .f3d file. ( 123D Design -> Fusion 360 )\n2020-12-24\nV3.1. Fine-tuned the snap-fit points.\n2022-10-10\nV3.2. The bottom edges are chamfered so that even if the bottom layer is crushed during printing, the mating between parts is hardly affected. (Feedback from the Halloween version in Remix)\n2023-09-29\nV3.3. Fixing between rear carrier and bag has bee",
    "megusta": 21390,
-   "llegada": 1796592102,
-   "fotos": [],
+   "llegada": 1796593667,
+   "fotos": [
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/00.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/01.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/03.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/04.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/05.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/02.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/06.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/07.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/08.jpg",
+    "biblioteca/thingiverse/714484 Touring Bike Business Card/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Tarjeta de visita que se monta en una bici de carretera. Pegar cada paso con pegamento rápido."
   },
@@ -33679,8 +33902,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:7197669",
    "carpeta": "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard",
-   "foto": "biblioteca/miniaturas/tv-7197669.jpg?v=1796592181",
-   "fotoGrande": "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-7197669.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "240z-black.stl",
@@ -33837,8 +34060,19 @@
    },
    "descripcion": "",
    "megusta": 7055,
-   "llegada": 1796592121,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/00.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/01.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/02.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/03.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/04.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/05.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/06.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/07.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/08.jpg",
+    "biblioteca/thingiverse/7197669 Nissan 240Z Kitcard/fotos/09.jpg"
+   ],
    "sinTraducir": true,
    "resumen": ""
   },
@@ -33852,8 +34086,8 @@
    "licencia": "Creative Commons - Attribution - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:7207486",
    "carpeta": "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)",
-   "foto": "biblioteca/miniaturas/tv-7207486.jpg?v=1796592289",
-   "fotoGrande": "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-7207486.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Spray_Bottle_Holder_Extended_Rack.stl",
@@ -34033,8 +34267,16 @@
    },
    "descripcion": "",
    "megusta": 2196,
-   "llegada": 1796592253,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/00.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/01.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/02.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/03.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/04.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/05.jpg",
+    "biblioteca/thingiverse/7207486 Spray Bottle Holder Wall Mount  Rack (Adapted Design)/fotos/06.jpg"
+   ],
    "sinTraducir": true,
    "resumen": ""
   },
@@ -34048,8 +34290,8 @@
    "licencia": "Creative Commons - Public Domain Dedication",
    "enlace": "https://www.thingiverse.com/thing:763622",
    "carpeta": "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se",
-   "foto": "biblioteca/miniaturas/tv-763622.jpg?v=1796583957",
-   "fotoGrande": "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-763622.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "3DBenchy.stl",
@@ -34347,8 +34589,19 @@
    },
    "descripcion": "As of February 14, 2025, the 3DBenchy model has been released into the public domain.\nFor more details, please visit the link below:\nhttps://www.3dbenchy.com/3dbenchy-sets-sail-into-the-public-domain/\nCreative Tools Creative Tools supplies 3D printer and 3D scanner products incl filaments, accessories and support and also 3D software for leading CAD, modeling, animation, and rendering.\n#3DBenchy is a 3D model designed by us at Creative Tools specifically for testing and benchmarking 3D printers. It is a small recognisable object that you can download for free, make and share. \nIt is designed to 3D-print quickly and be a fun tool for calibrating your 3D printer. There is a single-part STL file for 3D printing the boat in one material, and a multi-part STL assembly to suitable for multi-material/printhead 3D printing. \nDocumenting the results\nYou can use the Smartphone Photo Studio for 3DBenchy to easily take photos and share the results of your 3D print. http://www.thingiverse.com/thing:1085472\nMakes\nIf you desire, please take pictures and post them here as makes with a short description of your 3D-print settings. For more information about 3D-print settings please read this post. \n",
    "megusta": 91476,
-   "llegada": 1796592103,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/00.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/01.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/02.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/03.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/04.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/05.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/06.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/07.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/08.jpg",
+    "biblioteca/thingiverse/763622 #3DBenchy - The jolly 3D printing torture-test by CreativeTools.se/fotos/09.jpg"
+   ],
    "faltan": 11,
    "sinTraducir": false,
    "resumen": "Benchy, el barquito de prueba de impresoras. Viene entero (1 pieza) o en 11 partes para varios colores: imprime una de las dos opciones."
@@ -34363,8 +34616,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:780404",
    "carpeta": "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory",
-   "foto": "biblioteca/miniaturas/tv-780404.jpg?v=1796592276",
-   "fotoGrande": "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-780404.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "M_valve_cap.stl",
@@ -34442,8 +34695,15 @@
    },
    "descripcion": "",
    "megusta": 2953,
-   "llegada": 1796592225,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/00.jpg",
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/01.jpg",
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/02.jpg",
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/03.jpg",
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/04.jpg",
+    "biblioteca/thingiverse/780404 Tire Valve Caps - Car  Bike Accessory/fotos/05.jpg"
+   ],
    "sinTraducir": true,
    "resumen": ""
   },
@@ -34457,8 +34717,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:903411",
    "carpeta": "biblioteca/thingiverse/903411 Self-Watering Planter (Small)",
-   "foto": "biblioteca/miniaturas/tv-903411.jpg?v=1796583957",
-   "fotoGrande": "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-903411.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/02.jpg",
    "archivos": [
     {
      "nombre": "self_watering_planter_small_pot.STL",
@@ -34557,8 +34817,17 @@
    },
    "descripcion": "Introducing the first design from Parallel Goods. \nThis Self-Watering Planter is exactly the growing environment your plants need, while giving you flexibility in your watering routine. It’s super easy to use: just plant your favorite herb or other water-intensive plant, add water, and you’re all set. \nThe Self-Watering Planter was designed to be 3D printed, easy to setup, use and clean; while at the same time allow for customization through mixing and matching different colors for the pot and reservoir. Be sure to check out the Instructions tab to make sure you get the most out this Self-Watering Planter. \nThis Self-Watering Planter is part of our 2015 Desk Collection, with more great designs available at parallelgoods.co. \nFollow us on Thingiverse, join our Thingiverse Group, and follow us on Twitter and Instagram @parallelgoods and stay tuned!\nThis Self-Watering Planter was design to be printed in PLA, and we went through many iterations and lots of experimentation to develop settings which would allow for a water tight print. All of our testing and development was done in PLA to ensure success across a wide variety of printers, without causing too much of an impact to the envir",
    "megusta": 73566,
-   "llegada": 1796592105,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/02.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/03.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/04.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/05.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/00.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/01.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/06.jpg",
+    "biblioteca/thingiverse/903411 Self-Watering Planter (Small)/fotos/07.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Maceta que se riega sola con depósito de agua. Ideal para hierbas aromáticas."
   },
@@ -34572,8 +34841,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:905849",
    "carpeta": "biblioteca/thingiverse/905849 Spirograph",
-   "foto": "biblioteca/miniaturas/tv-905849.jpg?v=1796585732",
-   "fotoGrande": "biblioteca/thingiverse/905849 Spirograph/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-905849.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/905849 Spirograph/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "spirographB.stl",
@@ -34750,8 +35019,19 @@
    },
    "descripcion": "This is a fun toy for drawing geometric figures\nThe working principle you can see at this video:\nhttps://www.youtube.com/watch?v=j8jZ3I_e5eM\nYou can find more of my spirograph designs here:\nhttps://www.myminifactory.com/users/3domas",
    "megusta": 27057,
-   "llegada": 1796592106,
-   "fotos": [],
+   "llegada": 1796593668,
+   "fotos": [
+    "biblioteca/thingiverse/905849 Spirograph/fotos/00.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/07.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/08.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/09.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/01.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/02.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/03.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/04.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/05.jpg",
+    "biblioteca/thingiverse/905849 Spirograph/fotos/06.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Espirógrafo para dibujar figuras geométricas."
   },
@@ -34765,8 +35045,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:910216",
    "carpeta": "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit",
-   "foto": "biblioteca/miniaturas/tv-910216.jpg?v=1796584351",
-   "fotoGrande": "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-910216.jpg?v=1796593686",
+   "fotoGrande": "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "sharkz.stl",
@@ -34840,8 +35120,19 @@
    },
    "descripcion": "Fun one piece print that can be used for a variety of purposes from holding notes to keeping bags closed and even as pegs for your clothes line (Refer to images). \nThis is a quick and easy print (as long as your machine does bridges reasonably well) that will come off the build plate ready to bite... refer to the instructions for print details. \nAlso check out my other similar designs: \n'Bugz' http://www.thingiverse.com/thing:1904654\n'Minisaurs' https://www.thingiverse.com/thing:2476792\n'Z-REX' http://www.thingiverse.com/thing:1594269\n'Ratz' http://www.thingiverse.com/thing:1532944\n'Crocz' http://www.thingiverse.com/thing:941177 \n'Woodpeckerz' http://www.thingiverse.com/thing:1155168\n'Eaglez' http://www.thingiverse.com/thing:963892 \n'Catz' http://www.thingiverse.com/thing:988088 \n'Scorpionz' http://www.thingiverse.com/thing:1001286 \nNote: If you like these check out the rest of my designs!\nTips: Tips are not expected but are appreciated as they help offset my filament costs as much as anything else. However, as I live outside the USA tips cannot be sent to me via PayPal.Me as that service is not supported in my region and this is beyond Thingverse's control. If you feel like sendin",
    "megusta": 24813,
-   "llegada": 1796592107,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/00.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/01.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/02.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/03.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/04.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/05.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/06.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/07.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/08.jpg",
+    "biblioteca/thingiverse/910216 SHARKZ... Fun Multipurpose Clips  Holders  Pegs with moving jaws that bit/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Pinzas con forma de tiburón: para notas, cerrar bolsas o tender la ropa. Salen de una pieza."
   },
@@ -34855,8 +35146,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
    "enlace": "https://www.thingiverse.com/thing:919380",
    "carpeta": "biblioteca/thingiverse/919380 Formosan Black Bear",
-   "foto": "biblioteca/miniaturas/tv-919380.jpg?v=1796586973",
-   "fotoGrande": "biblioteca/thingiverse/919380 Formosan Black Bear/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-919380.jpg?v=1796593574",
+   "fotoGrande": "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "black_bear-Chest_VW.stl",
@@ -35155,8 +35446,19 @@
    },
    "descripcion": "Design Software - SketchUp\nmy settings\nABS\nsupport angle 40 deg\nz resolution 0.15mm\nscale 100% \nhttps://amaochan.work/work/\nhttps://www.facebook.com/paperworkers\nWatch the video: https://youtu.be/7eYV7p-IQDg \n台灣黑熊目前現存族群數量不多，出沒於台灣中央山脈是臺灣特有的亞洲黑熊亞種，胸前有V字型斑紋是它的特徵。 \n我會創作這隻黑熊是因為發生在台灣真實的黑熊事件。\n台北市立動物園裡有一隻名叫「小三」的母台灣黑熊。因為被捕獸夾給夾斷了右前腳，只剩三隻腳所以被取名為「小三」。這隻可憐的黑熊之後借給了高雄的壽山動物園，竟然於2013年的12月在高雄壽山動物園內當著群眾面前被另一隻黑熊咬死。高雄壽山動物園隱瞞這個不幸消息，直到一個月後才對外發布這個悲劇。這個新聞讓我很難過，所以我設計了這隻黑熊，以紀念這不幸的事件。 \nThe number of living Formosan black bear population is currently small, spotted in Taiwan Taiwan's Central Mountain Range is a unique subspecies of the Asian black bear, chest V-shaped markings are its characteristics. \nI will create only black bears were glad to hear the story of a Formosan black bear.\nTaipei Zoo has one called \"mini three\" female Formosan black bear. Because arrested beast clip to clip off the right front leg, leaving three feet so was named the \"mini three.\" After this poor black bear lent Kaohsiung Shoushan Zoo, even in December 2013 by another black bear killed in Kaohsiung Shoushan Zoo. Kaohsiung Shoushan Zoo conceal this unfortunate news released until a month after the tragedy.The news made me very sad,",
    "megusta": 18988,
-   "llegada": 1796592108,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/00.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/01.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/02.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/03.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/04.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/05.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/06.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/07.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/08.jpg",
+    "biblioteca/thingiverse/919380 Formosan Black Bear/fotos/09.jpg"
+   ],
    "faltan": 4,
    "sinTraducir": false,
    "resumen": "Oso negro de Formosa (Taiwán). El autor usa soportes a 40°."
@@ -35171,8 +35473,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:919475",
    "carpeta": "biblioteca/thingiverse/919475 fillenium malcon",
-   "foto": "biblioteca/miniaturas/tv-919475.jpg?v=1796585361",
-   "fotoGrande": "biblioteca/thingiverse/919475 fillenium malcon/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-919475.jpg?v=1796593574",
+   "fotoGrande": "biblioteca/thingiverse/919475 fillenium malcon/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Falcon-prints-with-no-supports-fixed-bottom.stl",
@@ -35350,8 +35652,19 @@
    },
    "descripcion": "*New file here**\nHigher details, new designs here! \nFan recreation of a space ship thing that I love. \nPrints in place with no supports needed.\nYou may need to increase the raft radius if the model is falling over mid print.\nAdditionally, if you are using a printer with a moving build plate. Rotating it 90º can help with it falling over.",
    "megusta": 43968,
-   "llegada": 1796592109,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/00.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/01.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/02.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/03.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/04.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/05.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/06.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/07.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/08.jpg",
+    "biblioteca/thingiverse/919475 fillenium malcon/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Nave espacial que se imprime sin soportes. Si se cae a mitad, pon un borde más ancho."
   },
@@ -35365,8 +35678,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:937740",
    "carpeta": "biblioteca/thingiverse/937740 Low Poly Fox",
-   "foto": "biblioteca/miniaturas/tv-937740.jpg?v=1796590161",
-   "fotoGrande": "biblioteca/thingiverse/937740 Low Poly Fox/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-937740.jpg?v=1796593574",
+   "fotoGrande": "biblioteca/thingiverse/937740 Low Poly Fox/fotos/01.jpg",
    "archivos": [
     {
      "nombre": "fox.stl",
@@ -35440,8 +35753,12 @@
    },
    "descripcion": "Simple low polygon fox\n10% infill\n0.2mm layer height\nchin support",
    "megusta": 21593,
-   "llegada": 1796592110,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/937740 Low Poly Fox/fotos/01.jpg",
+    "biblioteca/thingiverse/937740 Low Poly Fox/fotos/02.jpg",
+    "biblioteca/thingiverse/937740 Low Poly Fox/fotos/00.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Zorro low poly, 10 % de relleno y 0,2 mm de capa; soporte en la barbilla."
   },
@@ -35455,8 +35772,8 @@
    "licencia": "Creative Commons - Attribution - Non-Commercial",
    "enlace": "https://www.thingiverse.com/thing:961176",
    "carpeta": "biblioteca/thingiverse/961176 Cable management Hive",
-   "foto": "biblioteca/miniaturas/tv-961176.jpg?v=1796584351",
-   "fotoGrande": "biblioteca/thingiverse/961176 Cable management Hive/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-961176.jpg?v=1796593574",
+   "fotoGrande": "biblioteca/thingiverse/961176 Cable management Hive/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Cable_management_hive_large.stl",
@@ -35571,8 +35888,15 @@
    },
    "descripcion": "My desktop is always a mess, full of cables everywhere. I created this little cable holder hive. It is meant to be used with small cables, but you can always scale it. Enjoy.\nUPDATE:\nSince this item is far more popular than I expected I decided to upload 2 new versions for larger cables.\nUPDATE 2 (26/10/2017)\nModel has been modified so that the hive has the same wall thickness everywhere. \nSmall size is now 120mm tall\nMedium size is now 140mm tall\nLarge size is now 180mm tall\nI believe medium size is the best choice.\nCHECK ALSO our super popular business card embosser system:\nhttps://www.thingiverse.com/thing:4222048\nSince this is a very simple design, these settings are more than enough: \nInfill: 0.4\nLayer height: 0.3\nSupport : NO\nBottom solid layers: 3",
    "megusta": 30246,
-   "llegada": 1796592111,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/00.jpg",
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/01.jpg",
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/02.jpg",
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/03.jpg",
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/04.jpg",
+    "biblioteca/thingiverse/961176 Cable management Hive/fotos/05.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Panal para tener los cables del escritorio ordenados. 3 tamaños: el mediano es el mejor."
   },
@@ -35586,8 +35910,8 @@
    "licencia": "Creative Commons - Attribution - Share Alike",
    "enlace": "https://www.thingiverse.com/thing:998999",
    "carpeta": "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer",
-   "foto": "biblioteca/miniaturas/tv-998999.jpg?v=1796583309",
-   "fotoGrande": "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/foto.jpg",
+   "foto": "biblioteca/miniaturas/tv-998999.jpg?v=1796593574",
+   "fotoGrande": "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/00.jpg",
    "archivos": [
     {
      "nombre": "Seca_elefante_1.STL",
@@ -35684,8 +36008,19 @@
    },
    "descripcion": "Jumbo Cutlery Drainer \nhttps://youtu.be/WbLJR4EU1kg \n05/09/2015 \nNEW MODEL \"Seca_elefante_1_1\", THE IMPROVEMENTS ARE: \nELEPHANT TAIL \n5 DEGREES MORE IN BASE TO IMPROVE THE DRAIN",
    "megusta": 31301,
-   "llegada": 1796592112,
-   "fotos": [],
+   "llegada": 1796593669,
+   "fotos": [
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/00.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/01.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/02.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/03.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/04.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/05.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/06.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/07.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/08.jpg",
+    "biblioteca/thingiverse/998999 Jumbo Elephant Cutlery Drainer/fotos/09.jpg"
+   ],
    "sinTraducir": false,
    "resumen": "Escurridor de cubiertos con forma de elefante."
   }

@@ -7,13 +7,19 @@ import os, re, io, sys, json
 MAX_FOTOS = 10
 
 def es_render(datos):
-    """Thingiverse dibuja sola cada pieza: azul (#4f9be8 o parecido) sobre suelo gris con cuadrícula."""
+    """Thingiverse dibuja sola cada pieza: azul sobre suelo gris. Una foto de verdad tiene más colores;
+    el render solo tiene gris (fondo) y azul (pieza)."""
+    import colorsys
     from PIL import Image
-    im = Image.open(io.BytesIO(datos)).convert('RGB'); im.thumbnail((160, 160))
+    im = Image.open(io.BytesIO(datos)).convert('RGB'); im.thumbnail((120, 120))
     px = list(im.get_flattened_data() if hasattr(im, 'get_flattened_data') else im.getdata()); n = len(px) or 1
-    azul = sum(1 for r, g, b in px if b > 150 and b - r > 60 and b - g > 15 and r < 140) / n
-    gris = sum(1 for r, g, b in px if abs(r - g) < 8 and abs(g - b) < 8 and 150 < r < 245) / n
-    return azul > 0.04 and gris > 0.35 and azul + gris > 0.6
+    azul = otro = 0
+    for r, g, b in px:
+        h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        if s < 0.12 or v < 0.08: continue          # gris, blanco o negro
+        if 0.53 < h < 0.66: azul += 1
+        else: otro += 1
+    return otro / n < 0.01 and azul / n > 0.03
 
 def _palabras(s):
     return set(w for w in re.split(r'[^a-z0-9]+', s.lower()) if len(w) > 2)
@@ -48,11 +54,30 @@ def traer_fotos(tid, carpeta):
             os.replace(ruta + '.parte', ruta)
         pieza = de_pieza(im.get('name') or '', archivos)
         lista.append({'f': 'fotos/' + nombre, 'render': render, 'pieza': pieza, 'nombre': im.get('name') or ''})
+    return elegir(lista)
+
+def elegir(lista):
     # Portada: la primera foto de verdad del objeto entero; si no hay, un render que no sea de una sola pieza
-    buenas = [x for x in lista if not x['render'] and not x['pieza']] or [x for x in lista if not x['pieza']] or lista
+    buenas = [x for x in lista if not x['render'] and not x['pieza']] or [x for x in lista if not x['render']]              or [x for x in lista if not x['pieza']] or lista
     portada = buenas[0]['f'] if buenas else ''
     orden = buenas + [x for x in lista if x not in buenas]
-    return {'fotos': [x['f'] for x in orden], 'portada': portada}
+    return {'fotos': [x['f'] for x in orden], 'portada': portada, 'detalle': lista}
+
+def reelegir():
+    """Vuelve a elegir la portada con las fotos ya bajadas (si se mejora es_render)."""
+    import thingiverse as tv
+    for m in sorted(os.listdir(tv.DEST)):
+        c = os.path.join(tv.DEST, m); inf = os.path.join(c, 'info.json')
+        if not os.path.exists(inf): continue
+        info = json.load(open(inf, encoding='utf-8'))
+        if 'fotos' not in info: continue
+        if 'detalle' not in info:  # bajadas antes de guardar el detalle: sin nombre de la foto
+            info['detalle'] = [{'f': f, 'pieza': False, 'nombre': ''} for f in sorted(info['fotos'])]
+        for x in info['detalle']:
+            x['render'] = es_render(open(os.path.join(c, x['f']), 'rb').read())
+        antes = info['portada']; info.update(elegir(info['detalle']))
+        json.dump(info, open(inf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        if info['portada'] != antes: print('%s: %s -> %s' % (info['nombre'][:40], antes, info['portada']), flush=True)
 
 def main(solo=None, reves=False):
     import thingiverse as tv
@@ -74,4 +99,5 @@ def main(solo=None, reves=False):
 
 if __name__ == '__main__':
     arg = sys.argv[1] if len(sys.argv) > 1 else None
-    main(None if arg == 'reves' else arg, reves=arg == 'reves')   # «reves»: empieza por el final (para ir el doble de rápido)
+    if arg == 'reelegir': reelegir()
+    else: main(None if arg == 'reves' else arg, reves=arg == 'reves')   # «reves»: empieza por el final (para ir el doble de rápido)

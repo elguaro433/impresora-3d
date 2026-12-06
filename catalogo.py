@@ -476,7 +476,8 @@ def hacer():
             if not arch: continue
             foto = os.path.join(c, 'foto.jpg') if os.path.exists(os.path.join(c, 'foto.jpg')) else None
             # Portada elegida por fotos.py: una foto de verdad del objeto entero (no el render azul de una pieza)
-            if info.get('portada') and os.path.exists(os.path.join(c, info['portada'])): foto = os.path.join(c, info['portada'])
+            portada = info.get('portada_fija') or info.get('portada')   # portada_fija: elegida a mano, manda sobre la automática
+            if portada and os.path.exists(os.path.join(c, portada)): foto = os.path.join(c, portada)
             presentes.add(info['id'])
             salida.append(ficha('tv-' + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], 'Thingiverse',
                                 info.get('autor', ''), info.get('licencia', ''), info.get('enlace', ''), c, arch, foto,
