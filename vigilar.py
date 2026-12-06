@@ -28,9 +28,14 @@ def terminada():
     except OSError:
         return False
 
+def catalogo():
+    r = subprocess.run(['python', os.path.join(AQUI, 'catalogo.py')], cwd=AQUI, capture_output=True, text=True,
+                       env=dict(os.environ, PYTHONIOENCODING='utf-8'), creationflags=0x08000000)
+    apuntar((r.stdout.strip().splitlines() or ['catálogo: error'])[-1])
+
 def main():
     apuntar('vigilante en marcha')
-    reinicios = 0
+    reinicios = vueltas = 0
     while not terminada():
         ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)  # que no se duerma
         if not descargando():
@@ -39,7 +44,10 @@ def main():
             reinicios += 1
             apuntar('la descarga estaba parada: la arranco otra vez (%d)' % reinicios)
             subprocess.Popen(['wscript', VBS], creationflags=0x08000000)
+        vueltas += 1
+        if vueltas % 3 == 0: catalogo()  # cada 15 min: los modelos nuevos salen solos en la Biblioteca
         time.sleep(300)
+    catalogo()
     ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS)
     apuntar('descarga terminada: el PC ya puede dormirse')
 
