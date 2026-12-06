@@ -81,7 +81,8 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         if self.headers.get('X-Biblioteca') != '1': return self.send_error(403)
         ultimo_latido = time.time()
         try:
-            if u.path == '/api/latido': return self.responder({'ok': True})
+            if u.path == '/api/latido':  # 'v' cambia cuando la página se mejora: la ventana se recarga sola
+                return self.responder({'ok': True, 'v': int(os.path.getmtime(os.path.join(AQUI, 'biblioteca.html')))})
             if u.path == '/api/actualizar':
                 n = len(hacer_catalogo()); return self.responder({'ok': True, 'modelos': n})
             if u.path == '/api/tv/buscar':

@@ -283,6 +283,15 @@ async function traerTV(i) {
   } catch (e) { aviso('⚠️ No se pudo bajar'); b.disabled = false; b.textContent = '➕ Traer'; }
 }
 
+// Si la página se ha mejorado, se recarga sola (cuando no hay ninguna ficha abierta)
+let VERSION_PAG = null;
+async function latido() {
+  try {
+    const r = await api('latido');
+    if (VERSION_PAG === null) VERSION_PAG = r.v;
+    else if (r.v && r.v !== VERSION_PAG && !$('#fondo').classList.contains('on')) location.reload();
+  } catch (e) {}
+}
 async function descarga(seguir) {
   try {
     const r = await api('descarga' + (seguir ? '?seguir=1' : '')); const b = $('#b-desc'); b.hidden = false;
@@ -295,7 +304,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); })
 $('#buscar').addEventListener('input', () => MODO === 'mis' && pintar());
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 if (!EN_PC) $('#p-tv').hidden = true;
-if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(() => api('latido').catch(() => {}), 30000); setInterval(cargarNube, 60000); }
+if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
 cargar().then(cargarNube);
 </script>
 <script type="module">
