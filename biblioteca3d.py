@@ -155,8 +155,10 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                     ruta = ruta_segura(m['archivos'][i]['ruta'])
                     if ruta.lower().endswith('.stl'): t, col = catalogo._malla_stl(open(ruta, 'rb').read()), None
                     elif ruta.lower().endswith('.3mf'): t, col = catalogo.malla_3mf_colocada(ruta)
+                    elif ruta.lower().endswith('.obj'): t, col = catalogo._malla_obj(ruta), None
                     else: continue
                     if t is None or not len(t): continue
+                    t = t * float(m['archivos'][i].get('esc') or 1)   # archivos en pulgadas o cm: a su tamaño real
                     if col is None: col = np.tile(PALETA[i % len(PALETA)], (len(t), 1))
                     mallas.append((t, col))
                 if not mallas: return self.send_error(404)

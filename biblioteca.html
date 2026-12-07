@@ -331,7 +331,7 @@ function pintarCalculo(m) {
     return `<label class="pz ${c.s[i] ? '' : 'off'}"><input type="checkbox" ${c.s[i] ? 'checked' : ''} ${a.rol === 'cad' ? 'disabled' : ''} onchange="cambiarPieza('${m.id}', ${i}, this.checked)">
       <span class="pz-txt">${esc(nom)}${a.veces > 1 ? ` <span class="badge bien">×${a.veces}: imprímela ${a.veces} veces</span>` : ''}${r[0] ? ` <span class="badge ${r[1]}">${r[0]}</span>` : ''}${(a.sop || 0) > 2 ? ' <span class="badge ojo">soportes</span>' : ''}
       <small>${a.es ? esc(pieza(a.nombre)) + ' · ' : ''}${a.mm ? mm(a.mm) : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}${a.g ? ' · ' + a.g + ' g' : ''}</small></span>
-      <span class="pz-bot">${/\.(stl|3mf)$/i.test(a.nombre) ? `<a onclick="event.preventDefault();ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}</span></label>`;
+      <span class="pz-bot">${/\.(stl|3mf|obj)$/i.test(a.nombre) ? `<a onclick="event.preventDefault();ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}</span></label>`;
   };
   const idx = m.archivos.map((a, i) => i);
   let html;
@@ -363,8 +363,8 @@ function pasosHTML(m) {
 // Botones encima de la imagen: 🖼️ Foto, 🧊 3D (la pieza principal) y 🧩 La cama (todas las piezas marcadas)
 function botonesVista(id, en3d) {
   const m = MODELOS.find(x => x.id === id), caja = $('#grande'); if (!m || !caja) return;
-  const i = Math.max(0, m.archivos.findIndex((a, k) => seleccion(m)[k] && /\.(stl|3mf)$/i.test(a.nombre)));
-  const se3d = m.archivos.some(a => /\.(stl|3mf)$/i.test(a.nombre));
+  const i = Math.max(0, m.archivos.findIndex((a, k) => seleccion(m)[k] && /\.(stl|3mf|obj)$/i.test(a.nombre)));
+  const se3d = m.archivos.some(a => /\.(stl|3mf|obj)$/i.test(a.nombre));
   let b = caja.querySelector('.vista'); if (!b) { b = document.createElement('div'); b.className = 'vista'; }
   b.innerHTML = (m.foto ? `<button class="${en3d === false ? '' : 'sec'}" onclick="verFoto('${id}')">🖼️ Foto</button>` : '')
     + (se3d ? `<button class="${en3d === true ? '' : 'sec'}" onclick="ver3d('${id}', ${i})">🧊 Ver en 3D</button>` : '')
@@ -373,7 +373,7 @@ function botonesVista(id, en3d) {
 }
 function verCama(id) {
   const m = MODELOS.find(x => x.id === id), s = seleccion(m), ns = [];
-  s.forEach((v, i) => { if (/\.(stl|3mf)$/i.test(m.archivos[i].nombre)) for (let k = 0; k < v; k++) ns.push(i); });
+  s.forEach((v, i) => { if (/\.(stl|3mf|obj)$/i.test(m.archivos[i].nombre)) for (let k = 0; k < v; k++) ns.push(i); });
   window.ver3d(id, 0, `/api/cama?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`);
 }
 // La foto grande: la portada (foto de verdad del objeto entero) y, debajo, todas las demás para elegir
@@ -499,6 +499,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
 import { ThreeMFLoader } from 'three/addons/loaders/3MFLoader.js';
+import { OBJLoader } from 'three/addons/loaders/OBJLoader.js';
 let anim = null, rend = null;
 window.parar3d = () => { if (anim) cancelAnimationFrame(anim); anim = null; if (rend) { rend.dispose(); rend = null; } };
 window.ver3d = (id, n, urlCama) => {
@@ -528,7 +529,7 @@ window.ver3d = (id, n, urlCama) => {
         placa.rotation.x = -Math.PI / 2; placa.position.set(-t.x / 2 + k * 390 + 175, -t.y / 2 - 0.2, t.z / 2 - 175); escena.add(placa);
       }
     }
-    const ayuda = document.createElement('div'); ayuda.textContent = urlCama ? 'Todas las piezas marcadas en la cama de 350 × 350 · arrastra para girar' : (a.nombre.replace(/\.[^.]+$/, '')) + ' · arrastra para girar · rueda para acercar';
+    const ayuda = document.createElement('div'); ayuda.textContent = urlCama ? 'Todas las piezas marcadas en la cama de 350 × 350 · arrastra para girar' : (a.es || a.nombre.replace(/\.[^.]+$/, '')) + ' · arrastra para girar · rueda para acercar';
     ayuda.style.cssText = 'position:absolute;left:12px;top:10px;color:#556;font-size:12.5px;background:rgba(255,255,255,.8);padding:3px 8px;border-radius:6px'; caja.appendChild(ayuda);
     const bucle = () => { anim = requestAnimationFrame(bucle); ctrl.update(); rend && rend.render(escena, cam); }; bucle();
     window.botonesVista(id, urlCama ? 'cama' : true);
@@ -539,6 +540,8 @@ window.ver3d = (id, n, urlCama) => {
   if (urlCama) {
     const ld = new STLLoader(); ld.setRequestHeader({ 'X-Biblioteca': '1' });
     ld.load(urlCama, g => { g.computeVertexNormals(); colocar(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .6 }))); }, undefined, fallo);
+  } else if (/\.obj$/i.test(a.nombre)) {
+    new OBJLoader().load(url, grupo => { grupo.traverse(o => { if (o.isMesh) { o.geometry.computeVertexNormals(); o.material = new THREE.MeshStandardMaterial({ color: 0x4f9be8, roughness: .55, metalness: .05 }); } }); colocar(grupo); }, undefined, fallo);
   } else if (/\.stl$/i.test(a.nombre)) {
     new STLLoader().load(url, g => { g.computeVertexNormals(); colocar(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0x4f9be8, roughness: .55, metalness: .05 }))); }, undefined, fallo);
   } else {

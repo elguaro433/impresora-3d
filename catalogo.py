@@ -295,6 +295,7 @@ def foto_de_3mf(ruta):
     except Exception: pass
     return None
 
+_PIEZAS_ES = {}
 def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta, archivos, foto, nota='', colores=''):
     rel = lambda p: os.path.relpath(p, AQUI).replace('\\', '/')
     mini = os.path.join(MINI, id_ + '.jpg')
@@ -309,6 +310,9 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         print('  sin miniatura:', id_, e); mini = None
     arch, mayor = [], None
     fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
+    rf = os.path.join(BIB, 'filamentos_es.json')   # plástico puesto a mano tras leer la descripción del autor
+    f_fil = (json.load(open(rf, encoding='utf-8')) if os.path.exists(rf) else {}).get(id_[3:] if id_.startswith('tv-') else id_)
+    if f_fil: fil, fil_txt = f_fil
     es_jarron = bool(re.search(r'\bvases?\b|jarr[oó]n', original + ' ' + nombre, re.I))
     meds = {a: dict(medir_con_cache(a) or {}) for a in archivos}
     # Si TODAS las piezas miden menos de 8 mm, el modelo viene en pulgadas (o en metros si < 1 mm).
@@ -344,11 +348,29 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
             g = max(1, round(med['cm2'] * 0.045 * 1.24))
         muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
         if muestra and todo_muestra: muestra = False   # un único «Shark_Assembly.stl»: es lo que se imprime
+        mins = None if muestra else minutos(g, m, fil)
+        lam = None if muestra else laminado(a, med)
+        if lam:   # tiempo y gramos reales del Anycubic Slicer Next (laminado en PLA)
+            mins = max(1, round(lam['min'] * VELOCIDAD_FIL.get(fil, 1)))
+            if lam.get('g'): g = max(1, round(lam['g']))
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
-                     'g': None if muestra else g, 'min': None if muestra else minutos(g, m, fil), 'muestra': muestra,
-                     'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0})
+                     'g': None if muestra else g, 'min': mins, 'muestra': muestra, 'laminado': bool(lam),
+                     'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0, 'esc': med.get('esc', 1)})
     # Para qué es cada archivo (principal, x2, otra versión, repuesto, montado) y cuáles se imprimen
     info_piezas = piezas.analizar(arch, original)
+    # Nombre en castellano de cada pieza: puesto a mano (biblioteca/piezas_es.json, por ruta);
+    # si el modelo tiene un solo archivo, la pieza se llama como el modelo; «1», «B»… → «Pieza 1», «Pieza B»
+    if not _PIEZAS_ES:
+        rp = os.path.join(BIB, 'piezas_es.json')
+        _PIEZAS_ES.update(json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else {'': ''})
+    for x in arch:
+        mano = _PIEZAS_ES.get(x['ruta'])
+        if mano: x['es'] = mano
+        elif len(arch) == 1: x['es'] = nombre
+        elif not x.get('es'):
+            corto = ' '.join(piezas.palabras(x['nombre']))
+            m_ = re.fullmatch(r'(?i)(?:part|piece|parte)?\s*([\dA-Z]{1,2})', corto)
+            if m_: x['es'] = 'Pieza ' + m_.group(1)
     usar = [x for x in arch if x['imprimir']]
     medidas = [x['mm'] for x in (usar or arch) if x['mm']]
     if medidas: mayor = [max(v) for v in zip(*medidas)]
@@ -485,10 +507,24 @@ def gramos_de(med):
 PREPARAR_MIN = 6
 # El PETG, el ASA y sobre todo el TPU se imprimen más despacio que el PLA.
 VELOCIDAD_FIL = {'PLA': 1.0, 'PETG': 1.3, 'ASA': 1.2, 'TPU': 2.5}
+# Ajuste medido (07/12/2026) contra el Anycubic Slicer Next en 518 piezas: la cuenta de arriba
+# se quedaba corta, el laminador da de media 1,5 veces más. Solo se usa si la pieza no está laminada.
+AJUSTE_LAMINADOR = 1.5
 def minutos(g, mm, fil='PLA'):
     if not g: return None
     capas = (mm[2] if mm else 0) / 0.2   # alto (Z) tal como viene el archivo
-    return max(1, round((g / 1.24 * 1000 / 9 + capas * 2) / 60 * VELOCIDAD_FIL.get(fil, 1)))
+    return max(1, round((g / 1.24 * 1000 / 9 + capas * 2) / 60 * VELOCIDAD_FIL.get(fil, 1) * AJUSTE_LAMINADOR))
+
+# Resultados del laminador (biblioteca/laminado_cache.json): ruta|tamaño|fecha|escala|soportes → {ok, min, g}
+_LAMINADO = {}
+def laminado(ruta, med):
+    if not _LAMINADO:
+        rl = os.path.join(BIB, 'laminado_cache.json')
+        _LAMINADO.update(json.load(open(rl, encoding='utf-8')) if os.path.exists(rl) else {'': {}})
+    st = os.stat(ruta)
+    k = '%s|%d|%d|%g|%d' % (os.path.relpath(ruta, AQUI).replace('\\', '/'),st.st_size, int(st.st_mtime), med.get('esc', 1), (med.get('sop') or 0) > 2)
+    r = _LAMINADO.get(k)
+    return r if r and r.get('ok') and r.get('min') else None
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
