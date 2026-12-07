@@ -198,7 +198,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.5';
+const APP_VERSION = '1.6';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -511,7 +511,7 @@ function pintarDisenos() {
     <p class="muted">Para buscar modelos o hacerlos desde una foto, mira «Programas» en la pestaña 📚 Guía.</p>`;
 }
 // ══ BIBLIOTECA: los modelos que están en el PC (biblioteca/catalogo.json). Aquí solo foto y referencia. ══
-let BIB = null, bibTema = 'Todos', bibBusca = '';
+let BIB = null, bibTema = 'Todos', bibBusca = '', bibSec = '';
 async function cargarBiblio() {
   try { BIB = (await (await fetch('biblioteca/catalogo.json')).json()).modelos; } catch (e) { BIB = []; }
   pintarBiblio();
@@ -521,15 +521,21 @@ function pintarBiblio() {
   if (!BIB) { el.innerHTML = '<div class="vacio">Cargando…</div>'; return; }
   const temas = ['Todos', ...new Set(BIB.map(m => m.tema))];
   const q = bibBusca.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!q || (m.nombre + ' ' + m.original + ' ' + m.tema).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q)));
+  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!bibSec || (m.secciones || []).includes(bibSec)) && (!q || (m.nombre + ' ' + m.original + ' ' + m.tema).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q)));
+  // Secciones (07/12): tendencias, novedades, recién bajados, clásicos; cada una con su orden
+  const ORD = { tendencia: (a, b) => (b.ritmo || 0) - (a.ritmo || 0), novedad: (a, b) => (b.publicado || '').localeCompare(a.publicado || ''),
+                reciente: (a, b) => (b.llegada || 0) - (a.llegada || 0), top: (a, b) => (b.megusta || 0) - (a.megusta || 0) };
+  if (ORD[bibSec]) v.sort(ORD[bibSec]);
+  const SECS = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos']];
   el.innerHTML = `
     <div class="card"><b>🗂️ ${BIB.length} modelos gratis en el PC</b><p class="muted" style="margin:4px 0 0">Están en el ordenador (programa «Biblioteca 3D» del menú Inicio). Aquí los ves para elegir; con «Quiero imprimirlo» se apunta en 💡 Diseños.</p></div>
     <input type="search" placeholder="Buscar: panda, cohete, Marte…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
+    <div style="display:flex;gap:6px;overflow-x:auto;margin-bottom:8px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:6px 10px;font-size:13px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
     <select onchange="bibTema=this.value;pintarBiblio()" style="width:100%;margin-bottom:10px">${temas.map(t => `<option ${t === bibTema ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${v.map(m => `
       <div class="card" style="padding:0;overflow:hidden;margin:0" onclick="fichaBiblio('${m.id}')">
         ${m.foto ? `<img src="${esc(m.foto)}" alt="" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:contain;background:#fff;display:block">` : ''}
-        <div style="padding:8px 10px"><b style="font-size:14px">${esc(m.nombre)}</b><p class="muted" style="margin:2px 0 0;font-size:12px">${esc(m.tema)}</p></div>
+        <div style="padding:8px 10px"><b style="font-size:14px">${esc(m.nombre)}</b><p class="muted" style="margin:2px 0 0;font-size:12px">${esc(m.tema)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p></div>
       </div>`).join('') || '<div class="vacio">Nada con eso.</div>'}</div>`;
 }
 function fichaBiblio(id) {

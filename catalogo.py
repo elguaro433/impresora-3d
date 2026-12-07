@@ -526,6 +526,46 @@ def laminado(ruta, med):
     r = _LAMINADO.get(k)
     return r if r and r.get('ok') and r.get('min') else None
 
+# ── Cuándo se publicó cada modelo en Thingiverse ──
+# Los números de Thingiverse van creciendo con el tiempo: con estas fechas reales (sacadas de la API el 07/12/2026)
+# se calcula la del resto. Los que se bajan ahora ya traen su fecha exacta («fecha» en info.json).
+_FECHAS_ID = [(255, '2008-12-19'), (22018, '2012-04-25'), (71235, '2013-04-07'), (192211, '2013-11-28'), (325294, '2014-05-12'),
+              (497948, '2014-10-12'), (669272, '2015-02-06'), (901259, '2015-06-27'), (1084182, '2015-10-21'), (1360345, '2016-02-22'),
+              (1597716, '2016-05-30'), (1779274, '2016-09-22'), (2020668, '2017-01-07'), (2299812, '2017-05-06'), (2507060, '2017-08-29'),
+              (2787075, '2018-02-09'), (2933691, '2018-05-27'), (3113398, '2018-09-21'), (3432384, '2019-03-02'), (3931969, '2019-10-22'),
+              (4601489, '2020-09-20'), (4786176, '2021-03-07'), (5264499, '2022-02-26'), (6055169, '2023-05-31'), (6857162, '2024-12-04'),
+              (7411115, '2026-09-17'), (7447465, '2026-12-07')]
+def fecha_por_numero(n):
+    import datetime as dt
+    d = lambda f: dt.date.fromisoformat(f).toordinal()
+    for (a, fa), (b, fb) in zip(_FECHAS_ID, _FECHAS_ID[1:]):
+        if n <= b:
+            k = max(0, min(1, (n - a) / (b - a)))
+            return dt.date.fromordinal(round(d(fa) + k * (d(fb) - d(fa)))).isoformat()
+    return _FECHAS_ID[-1][1]
+
+# ── Secciones para encontrar lo mejor (Emmanuel, 07/12: «tendencias, novedades, recientes») ──
+#   tendencia: lo que está gustando AHORA: publicado en los últimos 2 años y con muchos «me gusta» por mes
+#   novedad:   publicado desde 2024
+#   reciente:  los 60 últimos que han entrado en la biblioteca
+#   top:       los 100 con más «me gusta» de siempre (los clásicos)
+def secciones(modelos):
+    import datetime as dt
+    hoy = dt.date.today()
+    hace2 = hoy.replace(year=hoy.year - 2).isoformat()
+    for m in modelos:
+        m['secciones'] = []
+        pub = m.get('publicado')
+        if pub:
+            meses = max(2, (hoy - dt.date.fromisoformat(pub)).days / 30.4)
+            m['ritmo'] = round((m.get('megusta') or 0) / meses, 1)   # «me gusta» al mes
+            if pub >= '2024-01-01': m['secciones'].append('novedad')
+    recientes = [m for m in modelos if m.get('ritmo') is not None and m['publicado'] >= hace2]
+    for m in sorted(recientes, key=lambda m: -m['ritmo'])[:60]:
+        if m['ritmo'] >= 20: m['secciones'].append('tendencia')
+    for m in sorted([m for m in modelos if m.get('llegada')], key=lambda m: -m['llegada'])[:60]: m['secciones'].append('reciente')
+    for m in sorted([m for m in modelos if m.get('megusta')], key=lambda m: -m['megusta'])[:100]: m['secciones'].append('top')
+
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
 
@@ -588,7 +628,8 @@ def hacer():
                                 '%s «me gusta» en Thingiverse' % info.get('megusta', 0), 'Un color (PLA)'))
             salida[-1]['descripcion'] = info.get('descripcion', '')[:1200]
             salida[-1]['megusta'] = info.get('megusta', 0)
-            salida[-1]['llegada'] = int(os.path.getmtime(inf))
+            salida[-1]['llegada'] = int(min(os.path.getctime(c), os.path.getmtime(inf)))   # cuándo se bajó (la carpeta se crea al bajarlo)
+            salida[-1]['publicado'] = info.get('fecha') or fecha_por_numero(int(info['id']))
             salida[-1]['fotos'] = [os.path.relpath(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
             total = info.get('archivos') or 0
             if total > len(arch):  # el descargador solo baja los 12 primeros
@@ -641,6 +682,7 @@ def hacer():
         if t: x['tema'] = t
     json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
     json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    secciones(salida)
     json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
               open(os.path.join(BIB, 'catalogo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return salida

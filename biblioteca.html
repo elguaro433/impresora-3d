@@ -97,10 +97,11 @@
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
-    <select id="orden" title="Ordenar" onchange="pintar()"><option value="">Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="nuevo">🆕 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
+    <select id="orden" title="Ordenar" onchange="pintar()"><option value="">Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Qué significa cada cosa">❓ Ayuda</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
+  <div class="chips" id="secciones"></div>
   <div class="chips" id="temas"></div>
   <div class="chips" id="filtros"></div>
 </header>
@@ -131,7 +132,7 @@
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
 const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Personajes', 'Otros'];
-let MODELOS = [], tema = 'Todos', filtro = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
+let MODELOS = [], tema = 'Todos', filtro = '', seccion = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
 try { MARCAS = JSON.parse(localStorage.getItem('bib3d_marcas') || '{}'); } catch (e) {}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -163,6 +164,9 @@ async function cargarNube() {
 }
 function pintarTemas() {
   if (MODO !== 'mis') return;
+  // Secciones (07/12): para encontrar lo bueno y lo nuevo, además del tema
+  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos']];
+  $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
   const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
@@ -172,6 +176,7 @@ function visibles() {
   const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
+    if (seccion && !(m.secciones || []).includes(seccion)) return false;
     const mk = MARCAS[m.id] || {};
     if (filtro === 'fav' && !mk.fav) return false;
     if ((filtro === 'quiero' || filtro === 'impreso') && NUBE[m.id] !== filtro) return false;
@@ -187,11 +192,14 @@ function visibles() {
 }
 function pintar() {
   if (MODO !== 'mis') return;
-  const v = visibles(), o = $('#orden').value, NIV = { 'Fácil': 0, 'Media': 1, 'Difícil': 2 };
+  const v = visibles(), o = $('#orden').value || { tendencia: 'ritmo', novedad: 'publicado', reciente: 'nuevo', top: 'megusta' }[seccion] || '', NIV = { 'Fácil': 0, 'Media': 1, 'Difícil': 2 };
   if (o === 'rapido') v.sort((a, b) => (tiempo(a) || 1e9) - (tiempo(b) || 1e9));
   else if (o === 'barato') v.sort((a, b) => (gramosV(a) || 1e9) - (gramosV(b) || 1e9));
   else if (o === 'facil') v.sort((a, b) => NIV[a.dificultad?.nivel] - NIV[b.dificultad?.nivel] || (tiempo(a) || 0) - (tiempo(b) || 0));
   else if (o === 'nuevo') v.sort((a, b) => (b.llegada || 0) - (a.llegada || 0));
+  else if (o === 'ritmo') v.sort((a, b) => (b.ritmo || 0) - (a.ritmo || 0));
+  else if (o === 'publicado') v.sort((a, b) => (b.publicado || '').localeCompare(a.publicado || ''));
+  else if (o === 'megusta') v.sort((a, b) => (b.megusta || 0) - (a.megusta || 0));
   else if (o === 'nombre') v.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
   $('#cuenta').textContent = MODELOS.length + ' modelos';
   $('#info').textContent = v.length === MODELOS.length ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${MODELOS.length}`;
@@ -201,7 +209,7 @@ function pintar() {
     return `<div class="tarjeta" onclick="abrirFicha('${m.id}')">
       <div class="marcas">${mk.fav ? '<span class="marca">❤️</span>' : ''}${n === 'quiero' ? '<span class="marca">💡</span>' : ''}${n === 'impreso' ? '<span class="marca">✅</span>' : ''}</div>
       <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
-      <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}</p>
+      <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
       ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
   }).join('') : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>';
@@ -436,7 +444,7 @@ function modo(m) {
   $('#b-act').hidden = m !== 'mis';
   $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca en inglés y pulsa Intro: hook, planter, phone stand, dragon…';
   if (m === 'mis') { pintarTemas(); pintar(); }
-  else { $('#temas').innerHTML = ''; $('#filtros').innerHTML = ''; pintarTV(); }
+  else { $('#temas').innerHTML = ''; $('#filtros').innerHTML = ''; $('#secciones').innerHTML = ''; pintarTV(); }
 }
 async function buscarTV(mas) {
   const q = $('#buscar').value.trim(); if (!q) return;
