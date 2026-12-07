@@ -252703,7 +252703,7 @@
   },
   {
    "id": "tv-6487094",
-   "nombre": "\"The Goliath\" - 10inch Tubular 3d-printable Long-Range frame",
+   "nombre": "Chasis de dron «Goliath» de 10 pulgadas (largo alcance)",
    "original": "\"The Goliath\" - 10inch Tubular 3d-printable Long-Range frame",
    "tema": "Bici, deporte y aventura",
    "fuente": "Thingiverse",
@@ -253573,8 +253573,8 @@
     "biblioteca/thingiverse/6487094 The Goliath - 10inch Tubular 3d-printable Long-Range frame/fotos/08.jpg",
     "biblioteca/thingiverse/6487094 The Goliath - 10inch Tubular 3d-printable Long-Range frame/fotos/09.jpg"
    ],
-   "sinTraducir": true,
-   "resumen": "",
+   "sinTraducir": false,
+   "resumen": "Chasis tubular impreso para un dron FPV grande de 10 pulgadas, de largo alcance, con soportes para cámara, GPS, antenas y batería. Necesita motores y electrónica aparte.",
    "secciones": [
     "novedad",
     "reciente"
@@ -336146,7 +336146,7 @@
   },
   {
    "id": "tv-7401650",
-   "nombre": "Janthina FPV Lightweight Drone 3.5 Inch Frame",
+   "nombre": "Chasis de dron FPV ligero Janthina (3,5 pulgadas)",
    "original": "Janthina FPV Lightweight Drone 3.5 Inch Frame",
    "tema": "Bici, deporte y aventura",
    "fuente": "Thingiverse",
@@ -336244,8 +336244,8 @@
     "biblioteca/thingiverse/7401650 Janthina FPV Lightweight Drone 3.5 Inch Frame/fotos/04.jpg",
     "biblioteca/thingiverse/7401650 Janthina FPV Lightweight Drone 3.5 Inch Frame/fotos/05.jpg"
    ],
-   "sinTraducir": true,
-   "resumen": "",
+   "sinTraducir": false,
+   "resumen": "Chasis ligero para un dron FPV pequeño de 3,5 pulgadas. Necesita motores y electrónica aparte.",
    "secciones": [
     "novedad",
     "reciente"

@@ -93,6 +93,8 @@
   .archivos small { color: var(--muted); }
   #ficha .datos { min-width: 0; }
   #aviso { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #24344a; padding: 10px 18px; border-radius: 10px; display: none; z-index: 20; }
+  .extra-cab { margin: 26px 0 12px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .wa { color: #25d366; }
   .vacio { text-align: center; color: var(--muted); padding: 60px 0; }
   .nota { color: var(--muted); font-size: 13px; }
   @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { position: relative; height: 320px; } }
@@ -121,6 +123,7 @@
 <main>
   <p class="info" id="info"></p>
   <div class="rejilla" id="rejilla"></div>
+  <div id="extraTV"></div>
   <div style="text-align:center;margin-top:18px"><button class="sec" id="masTV" hidden onclick="buscarTV(true)">Ver más resultados</button></div>
 </main>
 <div id="fondo" onclick="if(event.target===this)cerrar()"><div id="ficha"></div></div>
@@ -205,7 +208,7 @@ function pintarTemas() {
   $('#quitar').hidden = !(tema !== 'Todos' || coleccion || filtro || seccion || $('#buscar').value);
 }
 function visibles() {
-  const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
+  const q = palabrasQ();
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
     if (coleccion && !(m.colecciones || []).includes(coleccion)) return false;
@@ -224,9 +227,82 @@ function visibles() {
     if (filtro === 'facil' && m.dificultad?.nivel !== 'Fácil') return false;
     if (['PLA', 'PETG', 'TPU'].includes(filtro) && m.filamento !== filtro) return false;
     if (['anycubic', 'tv', 'pr', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
-    const txt = sinTildes([m.nombre, m.original, m.tema, m.autor, m.nota, m.filamento].join(' '));
-    return q.every(w => txt.includes(w));
+    if (!q.length) return true;
+    m._p = puntos(m, q); return m._p > 0;
   });
+}
+// ── Buscador listo (08/12): español ↔ inglés, plurales, faltas de ortografía, resúmenes y piezas ──
+let DIC = {};
+fetch('biblioteca/diccionario.json').then(r => r.json()).then(d => { DIC = d; if (MODO === 'mis' && $('#buscar').value) pintar(); }).catch(() => {});
+const VACIAS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'unos', 'para', 'con', 'y', 'en', 'por', 'a', 'que', 'mi', 'me', 'algo', 'quiero']);
+function palabrasQ() { return sinTildes($('#buscar').value).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); }
+function singular(w) {
+  if (w.length > 4 && /[^aeiou]es$/.test(w)) return w.slice(0, -2);
+  if (w.length > 3 && w.endsWith('s')) return w.slice(0, -1);
+  return w;
+}
+function variantes(w) {
+  const s = singular(w), v = new Set([w, s]);
+  for (const k of [w, s]) (DIC[k] || []).forEach(e => { if (!e.includes('_')) v.add(sinTildes(e)); });
+  return [...v];
+}
+const limpio = s => ' ' + sinTildes(s).replace(/[^a-z0-9ñ]+/g, ' ') + ' ';
+function indice(m) {
+  if (m._ix) return m._ix;
+  const nom = limpio(m.nombre), ori = limpio(m.original),
+        res = limpio([m.resumen, m.tema, m.autor, m.nota, m.filamento, (m.archivos || []).map(a => (a.es || '') + ' ' + a.nombre).join(' ')].join(' '));
+  const pal = [...new Set((nom + ori + res).split(' ').filter(x => x.length >= 4))];
+  return m._ix = { nom, ori, res, pal };
+}
+function casi(a, b) {  // ¿se diferencian en una letra como mucho? (dinosario → dinosaurio)
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0, j = 0, d = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { i++; j++; continue; }
+    if (++d > 1) return false;
+    if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+  }
+  return d + (a.length - i) + (b.length - j) <= 1;
+}
+function puntos(m, q) {  // 0 = no sale; más puntos = más arriba
+  const ix = indice(m); let t = 0;
+  for (const w of q) {
+    let p = 0;
+    for (const v of variantes(w)) {
+      const k = ' ' + v;   // por el principio de la palabra: «pot» no encuentra «spotlight»
+      if (ix.nom.includes(k)) p = Math.max(p, v === w ? 5 : 4);
+      else if (ix.ori.includes(k)) p = Math.max(p, 3);
+      else if (ix.res.includes(k)) p = Math.max(p, 1);
+    }
+    if (!p && w.length >= 4 && ix.pal.some(x => casi(w, x) || casi(singular(w), x))) p = 0.5;
+    if (!p) return 0;
+    t += p;
+  }
+  return t + (m.megusta ? Math.min(1, Math.log10(m.megusta + 1) / 5) : 0);
+}
+function enIngles(q) {  // «maceta gato» → «planter cat» (para Thingiverse)
+  return q.map(w => (DIC[w] || DIC[singular(w)] || [w])[0]).join(' ');
+}
+// Si en tu biblioteca hay poco, se busca solo en Thingiverse y se enseña debajo
+let tExtra = null, ultimaExtra = '';
+function sugerirTV(q, nLocal) {
+  const caja = $('#extraTV'); clearTimeout(tExtra);
+  if (!EN_PC || !q.length) { caja.innerHTML = ''; ultimaExtra = ''; return; }
+  const en = enIngles(q);
+  const boton = `<button class="sec" onclick="$('#buscar').value='${esc(en).replace(/'/g, '')}';modo('tv');buscarTV(false)">🌐 Ver todo en Thingiverse: «${esc(en)}»</button>`;
+  if (nLocal >= 8) { caja.innerHTML = `<div class="extra-cab">¿Buscas algo más? ${boton}</div>`; ultimaExtra = ''; return; }
+  if (en === ultimaExtra && caja.dataset.listo) return;
+  caja.innerHTML = `<div class="extra-cab">🔎 Buscando «${esc(en)}» en Thingiverse…</div>`; caja.dataset.listo = '';
+  tExtra = setTimeout(async () => {
+    try {
+      const r = await api(`tv/buscar?q=${encodeURIComponent(en)}&p=1`);
+      if (!r.ok) throw new Error(r.error);
+      ultimaExtra = en; caja.dataset.listo = '1';
+      TV = { q: en, p: 1, hits: r.hits.filter(h => !h.ya).slice(0, 12) };
+      caja.innerHTML = `<div class="extra-cab">🌐 En Thingiverse hay esto con «${esc(en)}» (aún no lo tienes). ${boton}</div>
+        <div class="rejilla">${TV.hits.map(tarjetaTV).join('') || '<div class="vacio">Tampoco hay nada. Prueba con otra palabra.</div>'}</div>`;
+    } catch (e) { caja.innerHTML = `<div class="extra-cab">⚠️ No se pudo buscar en Thingiverse. ${boton}</div>`; }
+  }, 700);
 }
 function pintar() {
   if (MODO !== 'mis') return;
@@ -239,9 +315,14 @@ function pintar() {
   else if (o === 'publicado') v.sort((a, b) => (b.publicado || '').localeCompare(a.publicado || ''));
   else if (o === 'megusta') v.sort((a, b) => (b.megusta || 0) - (a.megusta || 0));
   else if (o === 'nombre') v.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  const q = palabrasQ();
+  if (q.length && !o) v.sort((a, b) => b._p - a._p);   // al buscar: lo que más se parece, primero
+  sugerirTV(q, v.length);
   const nVis = MODELOS.filter(m => !m.antiguo).length;
   $('#cuenta').textContent = nVis + ' modelos';
-  $('#info').textContent = v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
+  const tb = q.flatMap(w => variantes(w).filter(x => x !== w && x !== singular(w))).slice(0, 6);
+  $('#info').textContent = q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
+    : v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
   $('#masTV').hidden = true;
   $('#rejilla').innerHTML = v.length ? v.map(m => {
     const mk = MARCAS[m.id] || {}, n = NUBE[m.id];
@@ -251,7 +332,7 @@ function pintar() {
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
       ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
-  }).join('') : (tema !== 'Todos' || coleccion || filtro || seccion ? '<div class="vacio">Ningún modelo cumple todos estos filtros a la vez.<br><br><span class="chip quitar" onclick="quitarFiltros()">✖ Quitar filtros</span></div>' : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>');
+  }).join('') : (tema !== 'Todos' || coleccion || filtro || seccion ? '<div class="vacio">Ningún modelo cumple todos estos filtros a la vez.<br><br><span class="chip quitar" onclick="quitarFiltros()">✖ Quitar filtros</span></div>' : '<div class="vacio">En tu biblioteca no hay nada con eso.' + (EN_PC ? ' Mira debajo lo que hay en Thingiverse.' : '') + '</div>');
 }
 // ── Qué piezas se imprimen (el usuario puede marcar y desmarcar; se guarda en este PC) ──
 let SEL = {};
@@ -317,6 +398,14 @@ function nivelHTML(d) {
   const c = { 'Fácil': ['🟢', 'bien'], 'Media': ['🟡', 'ojo'], 'Difícil': ['🔴', 'mal'] }[d.nivel];
   return `<span class="badge ${c[1]}">${c[0]} ${d.nivel}</span>`;
 }
+// Compartir por WhatsApp (08/12): nombre, para qué es, tiempo y el enlace a la página del modelo
+function compartirWA(id) {
+  const m = MODELOS.find(x => x.id === id); if (!m || !m.enlace) return;
+  const res = (m.resumen || '').split(/(?<=\.)\s/)[0];
+  const t = tiempo(m);
+  const txt = `🖨️ Mira este modelo 3D: *${m.nombre}*` + (res ? `\n${res}` : '') + (t ? `\n⏱️ Unas ${horas(t)} de impresión` : '') + `\n${m.enlace}`;
+  window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+}
 function abrirFicha(id) {
   const m = MODELOS.find(x => x.id === id); if (!m) return;
   const mk = MARCAS[id] || {}, n = NUBE[id];
@@ -333,6 +422,7 @@ function abrirFicha(id) {
         ${EN_PC ? `<button class="sec" onclick="estado('${m.id}','${n === 'quiero' ? 'nada' : 'quiero'}')">${n === 'quiero' ? '↩️ Ya no lo quiero' : '💡 Quiero imprimirlo'}</button>
         <button class="sec" onclick="estado('${m.id}','${n === 'impreso' ? 'quiero' : 'impreso'}')">${n === 'impreso' ? '↩️ No impreso' : '✅ Ya lo imprimí'}</button>` : ''}
         <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Ya no me gusta' : '❤️ Me gusta'}</button>
+        ${m.enlace ? `<button class="sec wa" onclick="compartirWA('${m.id}')" title="Mandar este modelo por WhatsApp">🟢 WhatsApp</button>` : ''}
       </div>
       <div id="lista-piezas"></div>
       ${texto ? `<div class="autor"><b>📝 Lo que explica el autor${m.resumen ? '' : ' (en inglés, aún sin resumir)'}</b>
@@ -481,12 +571,13 @@ async function actualizar() {
 function modo(m) {
   MODO = m; $('#p-mis').classList.toggle('on', m === 'mis'); $('#p-tv').classList.toggle('on', m === 'tv');
   $('#b-act').hidden = m !== 'mis';
-  $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca en inglés y pulsa Intro: hook, planter, phone stand, dragon…';
+  $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca (en español o inglés) y pulsa Intro: gancho, maceta, dragón…';
   if (m === 'mis') { pintarTemas(); pintar(); }
-  else { $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
+  else { $('#extraTV').innerHTML = ''; ultimaExtra = ''; $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
 }
 async function buscarTV(mas) {
-  const q = $('#buscar').value.trim(); if (!q) return;
+  if (!$('#buscar').value.trim()) return;
+  const q = mas ? TV.q : enIngles(palabrasQ()) || $('#buscar').value.trim();   // en español también vale: se traduce
   if (!mas) TV = { q, p: 1, hits: [] }; else TV.p++;
   $('#info').textContent = '🔎 Buscando en Thingiverse…';
   try {
@@ -495,23 +586,24 @@ async function buscarTV(mas) {
     TV.hits = TV.hits.concat(r.hits); pintarTV(r.hits.length >= 25);
   } catch (e) { $('#info').textContent = '⚠️ No se pudo buscar: ' + e.message; }
 }
-function pintarTV(hayMas) {
-  if (!TV.q) { $('#info').textContent = 'Escribe qué buscas (mejor en inglés) y pulsa Intro. Con «➕ Traer» el modelo baja a tu biblioteca con su foto.'; $('#rejilla').innerHTML = ''; $('#masTV').hidden = true; return; }
-  $('#info').textContent = `${TV.hits.length} resultados para «${TV.q}»`;
-  $('#masTV').hidden = !hayMas;
-  $('#rejilla').innerHTML = TV.hits.map((h, i) => `<div class="tarjeta" style="cursor:default">
+const tarjetaTV = (h, i) => `<div class="tarjeta" style="cursor:default">
       <div class="foto" style="background-image:url('${esc(h.foto)}')"></div>
       <div class="txt"><h3>${esc(h.nombre)}</h3><p>${esc(h.autor)} · ❤️ ${h.megusta}</p>
       <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
         ${h.ya ? '<span class="badge bien">Ya está en tu biblioteca</span>' : `<select id="tt${i}" style="padding:6px 8px;font-size:13px;flex:1">${TEMAS_TV.map(t => `<option>${t}</option>`).join('')}</select><button onclick="traerTV(${i})" id="tb${i}">➕ Traer</button>`}
-        <a class="btn sec" href="${esc(h.enlace)}" target="_blank" rel="noopener" title="Ver en Thingiverse">🔗</a></div></div></div>`).join('') || '<div class="vacio">Nada. Prueba con otra palabra (en inglés suele haber mucho más).</div>';
+        <a class="btn sec" href="${esc(h.enlace)}" target="_blank" rel="noopener" title="Ver en Thingiverse">🔗</a></div></div></div>`;
+function pintarTV(hayMas) {
+  if (!TV.q) { $('#info').textContent = 'Escribe qué buscas (en español o inglés) y pulsa Intro. Con «➕ Traer» el modelo baja a tu biblioteca con su foto.'; $('#rejilla').innerHTML = ''; $('#masTV').hidden = true; return; }
+  $('#info').textContent = `${TV.hits.length} resultados para «${TV.q}»`;
+  $('#masTV').hidden = !hayMas;
+  $('#rejilla').innerHTML = TV.hits.map(tarjetaTV).join('') || '<div class="vacio">Nada. Prueba con otra palabra (en inglés suele haber mucho más).</div>';
 }
 async function traerTV(i) {
   const h = TV.hits[i], b = $('#tb' + i); b.disabled = true; b.textContent = '⏳ Bajando…';
   try {
     const r = await api(`tv/traer?tv=${h.id}&tema=${encodeURIComponent($('#tt' + i).value)}`);
     if (!r.ok) { aviso('⚠️ ' + r.error); b.disabled = false; b.textContent = '➕ Traer'; return; }
-    h.ya = true; await cargar(); pintarTV(!$('#masTV').hidden); aviso('✓ «' + h.nombre + '» ya está en tu biblioteca');
+    h.ya = true; await cargar(); if (MODO === 'tv') pintarTV(!$('#masTV').hidden); else { b.outerHTML = '<span class="badge bien">✓ Ya está en tu biblioteca</span>'; } aviso('✓ «' + h.nombre + '» ya está en tu biblioteca');
   } catch (e) { aviso('⚠️ No se pudo bajar'); b.disabled = false; b.textContent = '➕ Traer'; }
 }
 
