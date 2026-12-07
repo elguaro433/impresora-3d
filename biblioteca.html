@@ -130,7 +130,7 @@
   </dl></div></div>
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
-const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Otros'];
+const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Personajes', 'Otros'];
 let MODELOS = [], tema = 'Todos', filtro = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
 try { MARCAS = JSON.parse(localStorage.getItem('bib3d_marcas') || '{}'); } catch (e) {}
 const $ = s => document.querySelector(s);

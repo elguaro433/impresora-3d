@@ -35,6 +35,9 @@ TEMAS = {
     'Mascotas': ['pet', 'cat toy', 'dog toy', 'pet feeder', 'leash'],
     'Herramientas': ['tool', 'clamp', 'funnel', 'measuring', 'wrench'],
     'Para la impresora 3D': ['spool holder', 'filament', 'calibration', '3d printer upgrade', 'nozzle'],
+    # Muñequitos de personajes (07/12: Emmanuel los echó de menos: Pokémon, Dragon Ball…)
+    'Personajes': ['pokemon', 'pikachu', 'dragon ball', 'goku', 'super mario', 'sonic', 'kirby', 'one piece',
+                   'naruto', 'star wars figure', 'marvel figure', 'disney', 'minecraft', 'zelda', 'funko', 'chibi'],
 }
 
 # ── A qué tema va cada modelo: por su categoría de Thingiverse, sus etiquetas y su nombre ──
@@ -74,6 +77,10 @@ PALABRAS = [  # (tema, expresión, dónde mira: 'n' solo el nombre, 'ne' nombre 
     ('Joyas y moda', r'\bring\b|bracelet|earring|pendant|necklace|jewel|hair clip', 'n'),
     ('Regalos y llaveros', r'keychain|key chain|key ring|gift card|bookmark|name ?plate|business card|\bcoin\b', 'n'),
     ('Cosplay y máscaras', r'\bmask\b|helmet|cosplay|\bsword|armou?r|costume|iron ?man', 'n'),
+    ('Personajes', r'pok[eé]mon|pikachu|bulbasaur|charmander|squirtle|eevee|snorlax|jigglypuff|dragon ?ball|\bdbz\b|goku|vegeta|'
+                   r'\bmario\b|luigi|yoshi|bowser|\btoad\b|sonic|kirby|one ?piece|luffy|naruto|minecraft|creeper|zelda|\blink\b|'
+                   r'groot|yoda|grogu|stitch|minion|totoro|funko|chibi|spider-?man|batman|deadpool|hulk|darth|stormtrooper|bender|'
+                   r'among us|pac-?man|hello kitty|disney|marvel|anime', 'ne'),
     ('Animales', r'\b(cats?|kitten|dogs?|puppy|dragons?|dinosaurs?|dino|t-?rex|raptor|velociraptor|turtles?|fox|bears?|octopus|lizard|sharks?|birds?|fish|elephant|owl|pangolins?|frog|snake|whale|dolphin|horse|unicorn|rabbit|bunny|lion|tiger|panda|penguin|axolotl|crab|butterfly|deer|wolf|squid|seal|cow|pig|chicken|duck|monkey|spider|hippo|giraffe|koala|sloth|hedgehog|animals?)\b', 'ne'),
 ]
 def tema_de(nombre, categorias, etiquetas, por_defecto='Otros'):
@@ -195,11 +202,12 @@ def en_bloque(por_tema):
         _ronda(tope)
     print('FIN', flush=True)
 
-def _ronda(por_tema):
+def _ronda(por_tema, solo=None):
     os.makedirs(DEST, exist_ok=True)
     q = os.path.join(DEST, 'quitados.txt')
     vistos = set(bajados()) | (set(open(q).read().split()) if os.path.exists(q) else set())
     for tema, palabras in TEMAS.items():
+        if solo and tema != solo: continue
         candidatos = {}
         for p in palabras:
             try: r = api('search/%s?type=things&per_page=30&sort=relevant' % urllib.parse.quote(p))
@@ -227,4 +235,7 @@ def _ronda(por_tema):
                 print('  FALLO', tid, h.get('name'), e, flush=True)
 
 if __name__ == '__main__':
-    en_bloque(int(sys.argv[1]) if len(sys.argv) > 1 else 20)
+    if len(sys.argv) > 2 and sys.argv[1] == 'tema':   # python thingiverse.py tema "Personajes" 50
+        _ronda(int(sys.argv[3]) if len(sys.argv) > 3 else 25, sys.argv[2]); print('FIN', flush=True)
+    else:
+        en_bloque(int(sys.argv[1]) if len(sys.argv) > 1 else 20)
