@@ -192,7 +192,7 @@ def traer(tid, tema, megusta=None, cats=None, tags=None):
         try: open(os.path.join(carpeta, 'foto.jpg'), 'wb').write(api(img, crudo=True))
         except Exception: pass
     json.dump({'id': tid, 'nombre': t['name'], 'autor': (t.get('creator') or {}).get('name', ''),
-               'licencia': t.get('license', ''), 'enlace': t.get('public_url', ''), 'tema': tema,
+               'licencia': t.get('license', ''), 'enlace': t.get('public_url', ''), 'tema': tema, 'fecha': (t.get('added') or '')[:10],
                'megusta': megusta if megusta is not None else (t.get('like_count') or 0), 'archivos': len(fs),
                'categorias': cats or [], 'etiquetas': tags or [],
                'descripcion': _descripcion(t), **_fotos(tid, carpeta)},
@@ -206,7 +206,9 @@ def en_bloque(por_tema):
         _ronda(tope)
     print('FIN', flush=True)
 
-def _ronda(por_tema, solo=None):
+def _ronda(por_tema, solo=None, desde=None):
+    # desde='2024-01-01' → «novedades»: solo modelos publicados desde esa fecha, los más populares,
+    # y cuenta por tema solo los nuevos (Emmanuel, 07/12: la biblioteca era casi toda de 2014-2019)
     os.makedirs(DEST, exist_ok=True)
     q = os.path.join(DEST, 'quitados.txt')
     vistos = set(bajados()) | (set(open(q).read().split()) if os.path.exists(q) else set())
@@ -214,12 +216,17 @@ def _ronda(por_tema, solo=None):
         if solo and tema != solo: continue
         candidatos = {}
         for p in palabras:
-            try: r = api('search/%s?type=things&per_page=30&sort=relevant' % urllib.parse.quote(p))
+            try: r = api('search/%s?type=things&per_page=30&sort=%s' % (urllib.parse.quote(p),
+                         'popular&posted_after=' + desde if desde else 'relevant'))
             except Exception as e: print('  búsqueda falló:', p, e, flush=True); continue
             for h in r.get('hits', []):
                 if h.get('is_nsfw') or h.get('is_private') or not h.get('is_published', True) or h.get('is_purchased'): continue
+                if desde and (h.get('is_ai') or (h.get('like_count') or 0) < 30): continue   # novedades: nada hecho por IA ni sin éxito
                 candidatos[str(h['id'])] = h
-        hechos = sum(1 for c in bajados().values() if json.load(open(os.path.join(c, 'info.json'), encoding='utf-8')).get('tema') == tema)
+        hechos = 0
+        for c in bajados().values():
+            i = json.load(open(os.path.join(c, 'info.json'), encoding='utf-8'))
+            if i.get('tema') == tema and (not desde or (i.get('fecha') or '') >= desde): hechos += 1
         print('== %s: %d candidatos, ya hay %d' % (tema, len(candidatos), hechos), flush=True)
         for h in sorted(candidatos.values(), key=lambda h: -(h.get('like_count') or 0)):
             if hechos >= por_tema: break
@@ -238,7 +245,15 @@ def _ronda(por_tema, solo=None):
             except Exception as e:
                 print('  FALLO', tid, h.get('name'), e, flush=True)
 
+def novedades(por_tema, desde='2024-01-01'):
+    for tope in [x for x in (10,) if x < por_tema] + [por_tema]:
+        print('#### Novedades desde %s: hasta %d por tema' % (desde, tope), flush=True)
+        _ronda(tope, desde=desde)
+    print('FIN', flush=True)
+
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'novedades':   # python thingiverse.py novedades 25
+        novedades(int(sys.argv[2]) if len(sys.argv) > 2 else 25); sys.exit()
     if len(sys.argv) > 2 and sys.argv[1] == 'tema':   # python thingiverse.py tema "Personajes" 50
         _ronda(int(sys.argv[3]) if len(sys.argv) > 3 else 25, sys.argv[2]); print('FIN', flush=True)
     else:

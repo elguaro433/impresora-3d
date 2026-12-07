@@ -2,12 +2,16 @@
 # si la descarga se para antes de acabar, la vuelve a arrancar. Se cierra solo cuando
 # descarga.log dice FIN. No cambia ninguna configuración de Windows: al cerrarse, todo vuelve a lo normal.
 #   pythonw vigilar.py
-import ctypes, os, subprocess, time, datetime
+#   pythonw vigilar.py novedades   → vigila «Descargar novedades.vbs» y novedades.log
+import ctypes, os, subprocess, sys, time, datetime
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'descarga.log')
 MIO = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'vigilante.log')
 VBS = os.path.join(AQUI, 'Descargar modelos.vbs')
+if len(sys.argv) > 1 and sys.argv[1] == 'novedades':
+    LOG = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'novedades.log')
+    VBS = os.path.join(AQUI, 'Descargar novedades.vbs')
 
 ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
 
