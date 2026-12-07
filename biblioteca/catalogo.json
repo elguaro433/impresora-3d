@@ -24186,6 +24186,107 @@
    "resumen": "Pulsera de estilo gótico; mejor en filamento flexible."
   },
   {
+   "id": "tv-1681983",
+   "nombre": "Gengar low poly (Pokémon)",
+   "original": "Gengar Low-poly Pokemon",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "3D-mon",
+   "licencia": "Creative Commons - Attribution - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:1681983",
+   "carpeta": "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon",
+   "foto": "biblioteca/miniaturas/tv-1681983.jpg?v=1796623657",
+   "fotoGrande": "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Gengar_V2_3Demon.stl",
+     "ruta": "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/Gengar_V2_3Demon.stl",
+     "mb": 0.02,
+     "mm": [
+      40.6,
+      45.1,
+      45.1
+     ],
+     "g": 8,
+     "min": 19,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    40.6,
+    45.1,
+    45.1
+   ],
+   "cabe": true,
+   "nota": "10472 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 8,
+   "euros": 0.16,
+   "minutos": 25,
+   "minutosPieza": 25,
+   "verTodo": true,
+   "gramosVista": 8,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 16
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 25
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 42
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Gengar Low-poly Pokemon\nCheck out also our low-poly Pikachu model too!\nAll Low poly Pokémon are now available on Thangs! 🎉\nWe have also made a version into which you can insert an LED candle to make a jack o'lantern out of it: Gengar Halloween Decoration\n✨Join our community on Instagram @polymon_3dprint — we’d love to see your creations!\nThis model is fan art, crafted with love.\nWe are not affiliated with The Pokémon Company.\nWe also design lots of other creative models as 3Demon — check them out!",
+   "megusta": 10472,
+   "llegada": 1796623402,
+   "fotos": [
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/00.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/01.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/02.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/03.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/04.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/05.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/06.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/07.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/08.jpg",
+    "biblioteca/thingiverse/1681983 Gengar Low-poly Pokemon/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Gengar con pocos polígonos; hay una versión hueca para meter una vela LED."
+  },
+  {
    "id": "tv-1684895",
    "nombre": "Llavero Pokéball",
    "original": "Keychain Pokeball",
@@ -25628,6 +25729,103 @@
    "resumen": "Monstruito decorativo sobre un tesoro."
   },
   {
+   "id": "tv-1736928",
+   "nombre": "Calavera de Cubone (Pokémon)",
+   "original": "Cubone Pokemon Skull",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "archav2",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:1736928",
+   "carpeta": "biblioteca/thingiverse/1736928 Cubone Pokemon Skull",
+   "foto": "biblioteca/miniaturas/tv-1736928.jpg?v=1796624538",
+   "fotoGrande": "biblioteca/thingiverse/1736928 Cubone Pokemon Skull/fotos/01.jpg",
+   "archivos": [
+    {
+     "nombre": "Cubone_Skull_XY_Printable.stl",
+     "ruta": "biblioteca/thingiverse/1736928 Cubone Pokemon Skull/Cubone_Skull_XY_Printable.stl",
+     "mb": 8.33,
+     "mm": [
+      262.0,
+      274.1,
+      220.2
+     ],
+     "g": 456,
+     "min": 718,
+     "muestra": false,
+     "cabe": true,
+     "sop": 248.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    262.0,
+    274.1,
+    220.2
+   ],
+   "cabe": true,
+   "nota": "7301 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 8.3,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 456,
+   "euros": 9.12,
+   "minutos": 724,
+   "minutosPieza": 724,
+   "verTodo": true,
+   "gramosVista": 456,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 471
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 724
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1231
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "All I did was some post processing.\nThanks to Bluebie the creator.",
+   "megusta": 7301,
+   "llegada": 1796624065,
+   "fotos": [
+    "biblioteca/thingiverse/1736928 Cubone Pokemon Skull/fotos/01.jpg",
+    "biblioteca/thingiverse/1736928 Cubone Pokemon Skull/fotos/00.jpg",
+    "biblioteca/thingiverse/1736928 Cubone Pokemon Skull/fotos/02.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "La calavera que lleva Cubone, lista para imprimir."
+  },
+  {
    "id": "tv-17455",
    "nombre": "Kazoo",
    "original": "Kazoo",
@@ -25923,6 +26121,141 @@
    ],
    "sinTraducir": false,
    "resumen": "Monstruito decorativo."
+  },
+  {
+   "id": "tv-1747492",
+   "nombre": "Escurridor de estropajo",
+   "original": "Kitchen Spongeholder ",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "techam",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1747492",
+   "carpeta": "biblioteca/thingiverse/1747492 Kitchen Spongeholder",
+   "foto": "biblioteca/miniaturas/tv-1747492.jpg?v=1796623657",
+   "fotoGrande": "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "schwammhalter_v2.stp",
+     "ruta": "biblioteca/thingiverse/1747492 Kitchen Spongeholder/schwammhalter_v2.stp",
+     "mb": 0.23,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "cabe": null,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "spongeholder_v1.stl",
+     "ruta": "biblioteca/thingiverse/1747492 Kitchen Spongeholder/spongeholder_v1.stl",
+     "mb": 0.91,
+     "mm": [
+      85.0,
+      32.9,
+      100.0
+     ],
+     "g": 47,
+     "min": 87,
+     "muestra": false,
+     "cabe": true,
+     "sop": 14.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "spongeholder_v2.stl",
+     "ruta": "biblioteca/thingiverse/1747492 Kitchen Spongeholder/spongeholder_v2.stl",
+     "mb": 1.22,
+     "mm": [
+      85.0,
+      32.9,
+      100.0
+     ],
+     "g": 48,
+     "min": 88,
+     "muestra": false,
+     "cabe": true,
+     "sop": 17.4,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    85.0,
+    32.9,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "5911 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.4,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 48,
+   "euros": 0.96,
+   "minutos": 94,
+   "minutosPieza": 94,
+   "verTodo": true,
+   "gramosVista": 48,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 61
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 94
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 160
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Want to live healty?\nStart with the details!\nYour little yellow kitchensponge propably contains more Bacteria than your hole Bathroom, but you're cleaning your dinnerplates with it!\nWith this little device, your sponge can dry much more easy, and this causes the Bacteria to die.\nNice sideeffect, your kitchen stays clean and dry, the water flows directly into the sink.\nThe pictures are of spongeholder_v1\nI improved the design by adding some rips, so that the sponge also dries from the bottomside.\nThese rips are included into the file spongeholder_v2",
+   "megusta": 5911,
+   "llegada": 1796623343,
+   "fotos": [
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/00.jpg",
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/01.jpg",
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/02.jpg",
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/03.jpg",
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/04.jpg",
+    "biblioteca/thingiverse/1747492 Kitchen Spongeholder/fotos/05.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Soporte que deja secar el estropajo de la cocina para que no críe bacterias."
   },
   {
    "id": "tv-1750692",
@@ -31341,6 +31674,149 @@
    "resumen": "Anillo doble para dos dedos como el de Doctor Strange. Ojo: hay que escalarlo ×25,4 (viene en pulgadas)."
   },
   {
+   "id": "tv-1896166",
+   "nombre": "Dispensador de ingredientes para la cocina",
+   "original": "Dispenser for ingredients - Kitchen",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "ewap",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:1896166",
+   "carpeta": "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen",
+   "foto": "biblioteca/miniaturas/tv-1896166.jpg?v=1796624538",
+   "fotoGrande": "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Dispenser_Backzutaten.stl",
+     "ruta": "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/Dispenser_Backzutaten.stl",
+     "mb": 0.04,
+     "mm": [
+      35.0,
+      70.0,
+      72.0
+     ],
+     "g": 30,
+     "min": 57,
+     "muestra": false,
+     "cabe": true,
+     "sop": 20.5,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Dispenser_Backzutaten_Schaubenbefestigung.stl",
+     "ruta": "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/Dispenser_Backzutaten_Schaubenbefestigung.stl",
+     "mb": 0.06,
+     "mm": [
+      35.0,
+      70.0,
+      72.0
+     ],
+     "g": 30,
+     "min": 57,
+     "muestra": false,
+     "cabe": true,
+     "sop": 20.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Suppenbeutel.stl",
+     "ruta": "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/Suppenbeutel.stl",
+     "mb": 0.08,
+     "mm": [
+      43.0,
+      100.0,
+      124.0
+     ],
+     "g": 66,
+     "min": 119,
+     "muestra": false,
+     "cabe": true,
+     "sop": 38.2,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    43.0,
+    100.0,
+    124.0
+   ],
+   "cabe": true,
+   "nota": "3613 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 126,
+   "euros": 2.52,
+   "minutos": 239,
+   "minutosPieza": 125,
+   "verTodo": true,
+   "gramosVista": 126,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 155
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 239
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 406
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "This Dispenser for ingredients I designed to have an overview of the different cooking and baking ingredients.\nThe dispenser is designed to be mounted on the inside of the kitchen cabinet door. This enables to use the hole shelf for other stuff and have the ingredient always accessible.\nWatch the design process on Youtube:\nhttps://youtu.be/t7TLQuzH0EY\nOrder a dispenser printed from me:\nhttp://ewap.ch/produkt/dispenser-fuer-zutaten/\nIf you print one out, please publish a photo with the \"I-made-one\" function.\nAlso, check out my other door-inside-designs\nhttps://www.thingiverse.com/ewap/collections/door-inside-mounted",
+   "megusta": 3613,
+   "llegada": 1796624120,
+   "fotos": [
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/00.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/01.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/02.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/03.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/04.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/05.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/06.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/07.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/08.jpg",
+    "biblioteca/thingiverse/1896166 Dispenser for ingredients - Kitchen/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Dispensadores que se montan por dentro de la puerta del armario para ver y servir harina, azúcar o arroz."
+  },
+  {
    "id": "tv-18982",
    "nombre": "Mesitas en miniatura estilo Reina Ana",
    "original": "Miniature Queen Anne Coffee Tables",
@@ -34171,6 +34647,251 @@
    "resumen": "Bola hueca y ligera con ranuras para que el gato la empuje."
   },
   {
+   "id": "tv-1997048",
+   "nombre": "Cajas apilables",
+   "original": "Stackable Storage Box",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Verris",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:1997048",
+   "carpeta": "biblioteca/thingiverse/1997048 Stackable Storage Box",
+   "foto": "biblioteca/miniaturas/tv-1997048.jpg?v=1796624538",
+   "fotoGrande": "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "center_stackable_storage_box_base.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/center_stackable_storage_box_base.stl",
+     "mb": 0.01,
+     "mm": [
+      117.0,
+      150.0,
+      4.0
+     ],
+     "g": 19,
+     "min": 29,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base de caja (del centro)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "left_stackable_storage_box_base.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/left_stackable_storage_box_base.stl",
+     "mb": 0.01,
+     "mm": [
+      102.0,
+      150.0,
+      4.0
+     ],
+     "g": 19,
+     "min": 29,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base de caja (izquierda)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "right_stackable_storage_box_base.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/right_stackable_storage_box_base.stl",
+     "mb": 0.01,
+     "mm": [
+      117.0,
+      150.0,
+      4.0
+     ],
+     "g": 18,
+     "min": 28,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base de caja (derecha)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "stackable_storage_box.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/stackable_storage_box.stl",
+     "mb": 0.01,
+     "mm": [
+      102.0,
+      174.0,
+      69.0
+     ],
+     "g": 107,
+     "min": 171,
+     "muestra": false,
+     "cabe": true,
+     "sop": 16.5,
+     "es": "Caja",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "stackable_storage_box_divider.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/stackable_storage_box_divider.stl",
+     "mb": 0.0,
+     "mm": [
+      60.0,
+      169.5,
+      2.0
+     ],
+     "g": 22,
+     "min": 33,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Separador de caja",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "tall_stackable_storage_box.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/tall_stackable_storage_box.stl",
+     "mb": 0.02,
+     "mm": [
+      102.0,
+      174.0,
+      89.0
+     ],
+     "g": 126,
+     "min": 203,
+     "muestra": false,
+     "cabe": true,
+     "sop": 20.3,
+     "es": "Caja (alta)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "thin_box_v1.4.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/thin_box_v1.4.stl",
+     "mb": 0.02,
+     "mm": [
+      102.0,
+      174.0,
+      69.0
+     ],
+     "g": 93,
+     "min": 150,
+     "muestra": false,
+     "cabe": true,
+     "sop": 49.8,
+     "es": "Caja v1.4 (fina)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "thin_tall_box_v1.3.stl",
+     "ruta": "biblioteca/thingiverse/1997048 Stackable Storage Box/thin_tall_box_v1.3.stl",
+     "mb": 0.02,
+     "mm": [
+      102.0,
+      174.0,
+      89.0
+     ],
+     "g": 107,
+     "min": 175,
+     "muestra": false,
+     "cabe": true,
+     "sop": 49.8,
+     "es": "Caja v1.3 (fina, alta)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    117.0,
+    174.0,
+    89.0
+   ],
+   "cabe": true,
+   "nota": "5504 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 311,
+   "euros": 6.22,
+   "minutos": 503,
+   "minutosPieza": 209,
+   "verTodo": true,
+   "gramosVista": 311,
+   "piezasImprimir": 6,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "6 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 327
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 503
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 855
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Update May 18th: Printed a regular size thin box and noticed a gap on the top left rail that holds a stacked box. Causes the rail to not print. I've added v1.4 for that box to fix the issue.\n-\nUpdate May 5: Fixed another issue with the back ramp inside on the thin boxes.\n-\nUpdate May 1: Fixed another spacing issue in the two thin walled versions. They work much faster. The tall version took me 4.5 hours to print down from 8.5 I believe. There was a slight bow to the side walls on my tall one, but there are no problems stacking them or stacking on them.\n-\nUpdate 2 Apr 30: Added a v1.1 of the thin walled versions. Previous version had a .6mm gap between the bottom of the interior ramps along the corners and the floor.\n-\nUpdate Apr 30: I've added a tall version of the box which is the exact same except 20mm taller. This makes it easier to get things out of the box when another is stacked on top.\nI've also added two versions of each with 1.4mm walls rather than 2mm walls. I haven't finished printing one of these yet, I am currently doing so. For my .4mm nozzle this takes the number of passes per layer from 5 down to 3. This should greatly reduce the print time. The dimensions are the s",
+   "megusta": 5504,
+   "llegada": 1796624019,
+   "fotos": [
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/00.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/01.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/02.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/03.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/04.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/05.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/06.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/07.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/08.jpg",
+    "biblioteca/thingiverse/1997048 Stackable Storage Box/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Cajas que se apilan unas encima de otras con raíles."
+  },
+  {
    "id": "tv-201097",
    "nombre": "Caja regalo laberinto",
    "original": "Labyrinth Gift Box",
@@ -34288,7 +35009,7 @@
    "id": "tv-2014307",
    "nombre": "Bebé Groot",
    "original": "Baby Groot",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "Byambaa",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -37164,7 +37885,7 @@
    "id": "tv-21192",
    "nombre": "Bender para montar",
    "original": "Bender poseable model kit",
-   "tema": "Maquetas y miniaturas",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "cerberus333",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -37925,6 +38646,1294 @@
    ],
    "sinTraducir": false,
    "resumen": "Jarrón de 10 cm que sirve de portalápices; se imprime en modo jarrón."
+  },
+  {
+   "id": "tv-2170442",
+   "nombre": "Cajitas con forma de letras",
+   "original": "Letter Boxes (plus Numbers and Shapes)",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "muzz64",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:2170442",
+   "carpeta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)",
+   "foto": "biblioteca/miniaturas/tv-2170442.jpg?v=1796623344",
+   "fotoGrande": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "0_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/0_base.stl",
+     "mb": 0.91,
+     "mm": [
+      92.2,
+      101.9,
+      27.5
+     ],
+     "g": 42,
+     "min": 67,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base 0",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "0_lid.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/0_lid.stl",
+     "mb": 0.22,
+     "mm": [
+      92.2,
+      101.9,
+      6.7
+     ],
+     "g": 20,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa 0",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "1_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/1_base.stl",
+     "mb": 0.0,
+     "mm": [
+      44.1,
+      99.0,
+      27.5
+     ],
+     "g": 24,
+     "min": 40,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "1_lid.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/1_lid.stl",
+     "mb": 0.0,
+     "mm": [
+      44.1,
+      99.0,
+      6.7
+     ],
+     "g": 10,
+     "min": 16,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/2_base.stl",
+     "mb": 0.44,
+     "mm": [
+      82.4,
+      100.5,
+      27.5
+     ],
+     "g": 40,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base 2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "3_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/3_base.stl",
+     "mb": 0.92,
+     "mm": [
+      86.3,
+      102.1,
+      27.5
+     ],
+     "g": 43,
+     "min": 69,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base 3",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "A_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/A_base.stl",
+     "mb": 0.01,
+     "mm": [
+      108.8,
+      99.1,
+      27.5
+     ],
+     "g": 40,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "A_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/A_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      108.8,
+      99.1,
+      6.8
+     ],
+     "g": 19,
+     "min": 30,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapón",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Ampersand_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Ampersand_base.stl",
+     "mb": 0.23,
+     "mm": [
+      103.0,
+      101.1,
+      27.5
+     ],
+     "g": 48,
+     "min": 76,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Ampersand_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Ampersand_cap.stl",
+     "mb": 0.29,
+     "mm": [
+      103.0,
+      101.1,
+      6.7
+     ],
+     "g": 23,
+     "min": 35,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "B_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/B_base.stl",
+     "mb": 0.12,
+     "mm": [
+      90.6,
+      98.5,
+      27.5
+     ],
+     "g": 48,
+     "min": 76,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "B_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/B_cap.stl",
+     "mb": 0.18,
+     "mm": [
+      90.6,
+      98.5,
+      6.8
+     ],
+     "g": 23,
+     "min": 35,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "C_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/C_base.stl",
+     "mb": 0.2,
+     "mm": [
+      95.8,
+      101.4,
+      27.5
+     ],
+     "g": 39,
+     "min": 63,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "C_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/C_cap.stl",
+     "mb": 0.26,
+     "mm": [
+      95.8,
+      101.4,
+      6.8
+     ],
+     "g": 18,
+     "min": 28,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "D_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/D_base.stl",
+     "mb": 0.14,
+     "mm": [
+      94.1,
+      98.5,
+      27.5
+     ],
+     "g": 45,
+     "min": 72,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "D_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/D_cap.stl",
+     "mb": 0.18,
+     "mm": [
+      94.1,
+      98.5,
+      6.8
+     ],
+     "g": 22,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "E_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/E_base.stl",
+     "mb": 0.01,
+     "mm": [
+      79.7,
+      98.5,
+      27.5
+     ],
+     "g": 48,
+     "min": 76,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "E_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/E_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      79.7,
+      98.5,
+      6.8
+     ],
+     "g": 22,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "F_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/F_base.stl",
+     "mb": 0.01,
+     "mm": [
+      76.7,
+      98.5,
+      27.5
+     ],
+     "g": 38,
+     "min": 61,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "F_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/F_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      76.7,
+      98.5,
+      6.8
+     ],
+     "g": 17,
+     "min": 27,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "G_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/G_base.stl",
+     "mb": 0.18,
+     "mm": [
+      100.5,
+      101.4,
+      27.5
+     ],
+     "g": 50,
+     "min": 79,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "G_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/G_cap.stl",
+     "mb": 0.29,
+     "mm": [
+      100.5,
+      101.4,
+      6.8
+     ],
+     "g": 23,
+     "min": 35,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "H_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/H_base.stl",
+     "mb": 0.01,
+     "mm": [
+      93.1,
+      98.5,
+      27.5
+     ],
+     "g": 46,
+     "min": 73,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "H_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/H_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      93.1,
+      98.5,
+      6.8
+     ],
+     "g": 21,
+     "min": 32,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "I_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/I_base.stl",
+     "mb": 0.0,
+     "mm": [
+      30.4,
+      98.5,
+      27.5
+     ],
+     "g": 22,
+     "min": 37,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "I_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/I_cap.stl",
+     "mb": 0.0,
+     "mm": [
+      30.4,
+      98.5,
+      6.8
+     ],
+     "g": 9,
+     "min": 15,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "J_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/J_base.stl",
+     "mb": 0.06,
+     "mm": [
+      55.2,
+      98.9,
+      27.5
+     ],
+     "g": 25,
+     "min": 42,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "J_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/J_cap.stl",
+     "mb": 0.08,
+     "mm": [
+      55.2,
+      98.9,
+      6.8
+     ],
+     "g": 11,
+     "min": 18,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "K_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/K_base.stl",
+     "mb": 0.01,
+     "mm": [
+      95.0,
+      98.5,
+      27.5
+     ],
+     "g": 44,
+     "min": 70,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "K_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/K_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      95.0,
+      98.5,
+      6.8
+     ],
+     "g": 20,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "L_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/L_base.stl",
+     "mb": 0.0,
+     "mm": [
+      74.9,
+      98.5,
+      27.5
+     ],
+     "g": 30,
+     "min": 49,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "L_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/L_cap.stl",
+     "mb": 0.0,
+     "mm": [
+      74.9,
+      98.5,
+      6.8
+     ],
+     "g": 13,
+     "min": 21,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "M_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/M_base.stl",
+     "mb": 0.01,
+     "mm": [
+      115.4,
+      98.5,
+      27.5
+     ],
+     "g": 61,
+     "min": 96,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "M_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/M_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      115.4,
+      98.5,
+      6.8
+     ],
+     "g": 29,
+     "min": 44,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "N_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/N_base.stl",
+     "mb": 0.0,
+     "mm": [
+      94.4,
+      98.5,
+      27.5
+     ],
+     "g": 49,
+     "min": 78,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "N_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/N_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      94.4,
+      98.5,
+      6.8
+     ],
+     "g": 23,
+     "min": 35,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "O_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/O_base.stl",
+     "mb": 0.27,
+     "mm": [
+      106.6,
+      101.5,
+      27.5
+     ],
+     "g": 45,
+     "min": 72,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "O_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/O_cap.stl",
+     "mb": 0.35,
+     "mm": [
+      106.6,
+      101.5,
+      6.8
+     ],
+     "g": 22,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "P_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/P_base.stl",
+     "mb": 0.1,
+     "mm": [
+      92.1,
+      98.5,
+      27.5
+     ],
+     "g": 41,
+     "min": 66,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "P_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/P_cap.stl",
+     "mb": 0.12,
+     "mm": [
+      92.1,
+      98.5,
+      6.8
+     ],
+     "g": 19,
+     "min": 30,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Q_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Q_base.stl",
+     "mb": 0.31,
+     "mm": [
+      106.6,
+      126.4,
+      27.5
+     ],
+     "g": 53,
+     "min": 84,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Q_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Q_cap.stl",
+     "mb": 0.3,
+     "mm": [
+      106.6,
+      126.4,
+      6.8
+     ],
+     "g": 25,
+     "min": 38,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "R_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/R_base.stl",
+     "mb": 0.11,
+     "mm": [
+      91.8,
+      98.5,
+      27.5
+     ],
+     "g": 47,
+     "min": 75,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "R_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/R_cap.stl",
+     "mb": 0.14,
+     "mm": [
+      91.8,
+      98.5,
+      6.8
+     ],
+     "g": 22,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "S_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/S_base.stl",
+     "mb": 0.29,
+     "mm": [
+      96.9,
+      101.4,
+      27.5
+     ],
+     "g": 47,
+     "min": 75,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "S_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/S_cap.stl",
+     "mb": 0.36,
+     "mm": [
+      96.9,
+      101.4,
+      6.8
+     ],
+     "g": 21,
+     "min": 32,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "T_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/T_base.stl",
+     "mb": 0.0,
+     "mm": [
+      93.2,
+      98.5,
+      27.5
+     ],
+     "g": 33,
+     "min": 54,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "T_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/T_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      93.2,
+      98.5,
+      6.8
+     ],
+     "g": 15,
+     "min": 24,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "U_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/U_base.stl",
+     "mb": 0.1,
+     "mm": [
+      94.9,
+      100.4,
+      27.5
+     ],
+     "g": 44,
+     "min": 70,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "U_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/U_cap.stl",
+     "mb": 0.16,
+     "mm": [
+      94.9,
+      100.4,
+      6.8
+     ],
+     "g": 20,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "V_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/V_base.stl",
+     "mb": 0.0,
+     "mm": [
+      107.5,
+      99.1,
+      27.5
+     ],
+     "g": 38,
+     "min": 61,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "V_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/V_cap.stl",
+     "mb": 0.0,
+     "mm": [
+      107.5,
+      99.1,
+      6.8
+     ],
+     "g": 17,
+     "min": 27,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "W_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/W_base.stl",
+     "mb": 0.01,
+     "mm": [
+      140.5,
+      99.1,
+      27.5
+     ],
+     "g": 59,
+     "min": 93,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "W_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/W_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      140.5,
+      99.1,
+      6.8
+     ],
+     "g": 28,
+     "min": 43,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "X_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/X_base.stl",
+     "mb": 0.01,
+     "mm": [
+      107.0,
+      98.5,
+      27.5
+     ],
+     "g": 43,
+     "min": 69,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "X_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/X_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      107.0,
+      98.5,
+      6.8
+     ],
+     "g": 19,
+     "min": 30,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Y_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Y_base.stl",
+     "mb": 0.0,
+     "mm": [
+      108.2,
+      98.5,
+      27.5
+     ],
+     "g": 34,
+     "min": 55,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Y_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Y_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      108.2,
+      98.5,
+      6.8
+     ],
+     "g": 15,
+     "min": 24,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Z_base.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Z_base.stl",
+     "mb": 0.0,
+     "mm": [
+      87.2,
+      98.5,
+      27.5
+     ],
+     "g": 43,
+     "min": 69,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Z_cap.stl",
+     "ruta": "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/Z_cap.stl",
+     "mb": 0.01,
+     "mm": [
+      87.2,
+      98.5,
+      6.8
+     ],
+     "g": 20,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    140.5,
+    126.4,
+    27.5
+   ],
+   "cabe": true,
+   "nota": "7019 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 7.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 1875,
+   "euros": 37.5,
+   "minutos": 3016,
+   "minutosPieza": 102,
+   "verTodo": true,
+   "gramosVista": 1875,
+   "piezasImprimir": 60,
+   "tiradas": 7,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "60 piezas que montar",
+     "más de un día"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Este modelo tiene 78 archivos y aquí solo hay 60: el tiempo y los gramos son solo de estos. El resto está en Thingiverse (botón «🔗 Página original», al final de la ficha).",
+     "Impresión de más de un día: mejor con el perfil «Rápido» o por trozos."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 1960
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 3016
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 5127
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "'Letter Boxes' are a unique, fun and decorative storage solution for small things. Use to store away all sorts of things including jewellery, parts, nuts / bolts / screws, cables, earphones, memory cards and much more... \nThe range includes every letter of the alphabet with a base and a cap / lid for each. At standard scale Letter Boxes have an internal height of approx. 25mm. The lids have an internally overlapping wall 5mm deep (i.e. protrudes 5mm into the base) to form the joint. With an accurate / precise slicing app and machine the printed parts should fit together snugly but not be overly tight. \nAt standard scale Letter Boxes are just under 100mm tall (letter height top to bottom). The width depends on the letter concerned. Scaling up uniformly should not be any problem, although it will make the cap / lid a looser fit the bigger you go, but scaling down is not recommended as it will reduce the clearance between the cap and base so they may be hard to push together or may not fit at all. \nLetter Boxes can be used lying flat or, as long as the contents are not overly heavy or pressing against the cap / lid, can also be used standing up as a display piece that also provides a ",
+   "megusta": 7019,
+   "llegada": 1796623256,
+   "fotos": [
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/00.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/01.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/02.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/05.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/06.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/07.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/08.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/09.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/03.jpg",
+    "biblioteca/thingiverse/2170442 Letter Boxes (plus Numbers and Shapes)/fotos/04.jpg"
+   ],
+   "faltan": 18,
+   "sinTraducir": false,
+   "resumen": "Cajitas con forma de letras, números y figuras para guardar cosas pequeñas."
   },
   {
    "id": "tv-2173745",
@@ -41583,7 +43592,7 @@
    "id": "tv-2313388",
    "nombre": "Stitch con ukelele",
    "original": "Lilo & Stitch with Ukulele",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "samroe3d",
    "licencia": "Creative Commons - Attribution",
@@ -47191,10 +49200,174 @@
    "resumen": "Vaso que sirve de portalápices o de maceta."
   },
   {
+   "id": "tv-2476792",
+   "nombre": "Minisaurios que muerden",
+   "original": "Minisaurs ",
+   "tema": "Animales",
+   "fuente": "Thingiverse",
+   "autor": "muzz64",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:2476792",
+   "carpeta": "biblioteca/thingiverse/2476792 Minisaurs",
+   "foto": "biblioteca/miniaturas/tv-2476792.jpg?v=1796624538",
+   "fotoGrande": "biblioteca/thingiverse/2476792 Minisaurs/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "minisaur_-_smooth.stl",
+     "ruta": "biblioteca/thingiverse/2476792 Minisaurs/minisaur_-_smooth.stl",
+     "mb": 1.29,
+     "mm": [
+      75.0,
+      32.4,
+      11.6
+     ],
+     "g": 8,
+     "min": 14,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.5,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "minisaur_-_smooth_FOB.stl",
+     "ruta": "biblioteca/thingiverse/2476792 Minisaurs/minisaur_-_smooth_FOB.stl",
+     "mb": 1.35,
+     "mm": [
+      75.0,
+      32.4,
+      11.6
+     ],
+     "g": 8,
+     "min": 14,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "minisaur_-_spikey.stl",
+     "ruta": "biblioteca/thingiverse/2476792 Minisaurs/minisaur_-_spikey.stl",
+     "mb": 1.48,
+     "mm": [
+      75.0,
+      33.4,
+      11.6
+     ],
+     "g": 9,
+     "min": 15,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.8,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "minisaur_-_spikey_FOB.stl",
+     "ruta": "biblioteca/thingiverse/2476792 Minisaurs/minisaur_-_spikey_FOB.stl",
+     "mb": 1.54,
+     "mm": [
+      75.0,
+      33.4,
+      11.6
+     ],
+     "g": 9,
+     "min": 15,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    75.0,
+    33.4,
+    11.6
+   ],
+   "cabe": true,
+   "nota": "8246 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 5.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 34,
+   "euros": 0.68,
+   "minutos": 64,
+   "minutosPieza": 21,
+   "verTodo": true,
+   "gramosVista": 34,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "puede necesitar soportes",
+     "4 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 42
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 64
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 109
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Minisaurs are great fun and have a powerful bite with jaws that snap shut!\nWell printed Minisaurs have jaws that will snap closed when you hold the tail and flick the legs and are great little helpers around home and / or in the workshop or office as a peg / clip / clamp. They have a huge bite relative to their size!\nAt standard scale Minisaurs will print at 75mm long... so are really small. This makes them just the right size to use as a fun key fob that can even be clipped onto things to hold your keys up. Well set up / precise machines will print Minisaurs well at this size and hey should be free to bite and snap their jaws straight off the build plate. If not, uniformly scale the Minisaur's file up a small amount (which will increase clearances) and the jaws will be free to move. If in doubt scale up uniformly by 5 - 10%... it will still be a small print. \nScale them up!\nThe posted file is the smallest size recommended for printing.... and they scale up great. 125...150...200% all work really well and the bigger you print them the stronger the bite and louder they snap their jaws. Make sure you always scale uniformly. \nMinisaurs are a fully enclosed print that has an internal s",
+   "megusta": 8246,
+   "llegada": 1796624032,
+   "fotos": [
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/00.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/01.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/02.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/03.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/04.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/05.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/06.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/07.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/08.jpg",
+    "biblioteca/thingiverse/2476792 Minisaurs/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Dinosaurios pequeños con la mandíbula que se cierra de golpe; sirven de pinza."
+  },
+  {
    "id": "tv-2480288",
    "nombre": "Cajita coleccionista de Pokémon Tretta",
    "original": "Pokemon Tretta - Mini collection box ",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "cycstudio",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -56984,6 +59157,107 @@
    "resumen": "Comedero para gatos que suelta pienso con un tornillo sinfín y un motor."
   },
   {
+   "id": "tv-2787075",
+   "nombre": "Organizador de zapatos 19 × 11 cm",
+   "original": "Shoes Organizer 19x11cm",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "JulioGG",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:2787075",
+   "carpeta": "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm",
+   "foto": "biblioteca/miniaturas/tv-2787075.jpg?v=1796624538",
+   "fotoGrande": "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "ShoeOrganizer_Remixed_-_19x11cm_.stl",
+     "ruta": "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/ShoeOrganizer_Remixed_-_19x11cm_.stl",
+     "mb": 0.13,
+     "mm": [
+      110.0,
+      190.0,
+      150.4
+     ],
+     "g": 106,
+     "min": 183,
+     "muestra": false,
+     "cabe": true,
+     "sop": 202.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    110.0,
+    190.0,
+    150.4
+   ],
+   "cabe": true,
+   "nota": "4000 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 106,
+   "euros": 2.12,
+   "minutos": 189,
+   "minutosPieza": 189,
+   "verTodo": true,
+   "gramosVista": 106,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 123
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 189
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 321
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Why I've remixed :\nI have remixed the most downloaded one (19x11cm) to save plastic, and time :\n20.792 % plastic saved.\n11.779 % time saved.\nEnjoy.\nYou can also look at the original thing\nWhat you need :\nA bed with a length of at least 200mm\nHow to print :\nPrint in this position with NO SUPPORTS :\nDon't forget to put some photos of your print. :)",
+   "megusta": 4000,
+   "llegada": 1796624085,
+   "fotos": [
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/00.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/01.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/02.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/03.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/04.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/05.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/07.jpg",
+    "biblioteca/thingiverse/2787075 Shoes Organizer 19x11cm/fotos/06.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Soporte para guardar zapatos uno encima de otro y ahorrar sitio; versión que gasta menos plástico."
+  },
+  {
    "id": "tv-2792618",
    "nombre": "Cerramiento para impresora 3D",
    "original": "Universal 3D Printer Smart Enclosure",
@@ -61998,6 +64272,534 @@
    "resumen": "Pulsera de pentágonos irregulares sacados de una figura geométrica."
   },
   {
+   "id": "tv-2892387",
+   "nombre": "Organizador de cables USB",
+   "original": " USB Cable Organizer",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Kanata",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2892387",
+   "carpeta": "biblioteca/thingiverse/2892387  USB Cable Organizer",
+   "foto": "biblioteca/miniaturas/tv-2892387.jpg?v=1796623344",
+   "fotoGrande": "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "147_mm_Standard_Cable_Holder_Body_v1.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/147_mm_Standard_Cable_Holder_Body_v1.stl",
+     "mb": 2.72,
+     "mm": [
+      177.5,
+      105.0,
+      32.0
+     ],
+     "g": 63,
+     "min": 99,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.5,
+     "es": "Cuerpo de soporte de cable 147 mm Standard v1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "17_mm_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/17_mm_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 3.85,
+     "mm": [
+      47.5,
+      105.0,
+      32.0
+     ],
+     "g": 33,
+     "min": 55,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.8,
+     "es": "Cuerpo de soporte de cable 17 mm Standard v2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "22_mm_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/22_mm_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 3.56,
+     "mm": [
+      52.5,
+      105.0,
+      32.0
+     ],
+     "g": 35,
+     "min": 58,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.8,
+     "es": "Cuerpo de soporte de cable 22 mm Standard v2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "26_mm_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/26_mm_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 3.87,
+     "mm": [
+      56.5,
+      105.0,
+      32.0
+     ],
+     "g": 35,
+     "min": 58,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.4,
+     "es": "Cuerpo de soporte de cable 26 mm Standard v2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "30_mm_Sandard_Cable_Holder.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/30_mm_Sandard_Cable_Holder.stl",
+     "mb": 3.48,
+     "mm": [
+      60.5,
+      105.0,
+      32.0
+     ],
+     "g": 37,
+     "min": 61,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.9,
+     "es": "Soporte de cable 30 mm Sandard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "36_mm_Standard_cable_holder.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/36_mm_Standard_cable_holder.stl",
+     "mb": 3.74,
+     "mm": [
+      66.5,
+      105.0,
+      32.0
+     ],
+     "g": 38,
+     "min": 62,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.0,
+     "es": "Soporte de cable 36 mm Standard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "40_mm_Standard_Cable_Holder.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/40_mm_Standard_Cable_Holder.stl",
+     "mb": 1.67,
+     "mm": [
+      70.5,
+      41.4,
+      32.0
+     ],
+     "g": 17,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.5,
+     "es": "Soporte de cable 40 mm Standard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "52_mm_Standard_Cable_Holder.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/52_mm_Standard_Cable_Holder.stl",
+     "mb": 3.23,
+     "mm": [
+      82.5,
+      105.0,
+      32.0
+     ],
+     "g": 42,
+     "min": 68,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.9,
+     "es": "Soporte de cable 52 mm Standard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "97_mm_Standard_Cable_Holder_Body_v3.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/97_mm_Standard_Cable_Holder_Body_v3.stl",
+     "mb": 2.87,
+     "mm": [
+      127.5,
+      105.0,
+      32.0
+     ],
+     "g": 52,
+     "min": 83,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.5,
+     "es": "Cuerpo de soporte de cable 97 mm Standard v3",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cable_Holder_Standard_Insert.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Cable_Holder_Standard_Insert.stl",
+     "mb": 0.27,
+     "mm": [
+      7.0,
+      95.7,
+      17.9
+     ],
+     "g": 3,
+     "min": 7,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.7,
+     "es": "Inserto de soporte de cable Standard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cable_holder_Standard_Inert__Main_Body.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Cable_holder_Standard_Inert__Main_Body.stl",
+     "mb": 3.71,
+     "mm": [
+      70.0,
+      105.0,
+      32.0
+     ],
+     "g": 39,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 6.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Clamp_Screw_v12.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Clamp_Screw_v12.stl",
+     "mb": 7.28,
+     "mm": [
+      18.0,
+      16.9,
+      24.0
+     ],
+     "g": 2,
+     "min": 7,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.8,
+     "es": "Tornillo de mordaza v12",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Curved_Cable_Holder_Main_Body.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Curved_Cable_Holder_Main_Body.stl",
+     "mb": 4.02,
+     "mm": [
+      70.5,
+      105.0,
+      32.0
+     ],
+     "g": 39,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 4.5,
+     "es": "Cuerpo de soporte de cable Curved Main",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Curved_Cable_holder_Insert.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Curved_Cable_holder_Insert.stl",
+     "mb": 0.3,
+     "mm": [
+      7.0,
+      95.7,
+      17.9
+     ],
+     "g": 3,
+     "min": 7,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.6,
+     "es": "Inserto de soporte de cable Curved",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Curved_Standard_Main_Body.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Curved_Standard_Main_Body.stl",
+     "mb": 3.78,
+     "mm": [
+      70.5,
+      105.0,
+      32.0
+     ],
+     "g": 39,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Longer_Clamp_Screw_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Longer_Clamp_Screw_v2.stl",
+     "mb": 7.11,
+     "mm": [
+      18.0,
+      16.9,
+      38.0
+     ],
+     "g": 3,
+     "min": 11,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.4,
+     "es": "Tornillo de mordaza Longer v2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Longer_version_Screwed_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Longer_version_Screwed_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 1.34,
+     "mm": [
+      46.0,
+      195.0,
+      31.0
+     ],
+     "g": 30,
+     "min": 50,
+     "muestra": false,
+     "cabe": true,
+     "sop": 4.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "No_Bottom_Vesion_Standard_Cable_Holder_Body_v3.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/No_Bottom_Vesion_Standard_Cable_Holder_Body_v3.stl",
+     "mb": 2.35,
+     "mm": [
+      46.0,
+      105.0,
+      32.0
+     ],
+     "g": 26,
+     "min": 44,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Cuerpo de soporte de cable Vesion Standard v3 (sin, de abajo)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Screwed_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Screwed_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 1.27,
+     "mm": [
+      46.0,
+      105.0,
+      31.0
+     ],
+     "g": 17,
+     "min": 31,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.6,
+     "es": "Cuerpo de soporte de cable Screwed Standard v2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Standsard_Cable_Holder.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Standsard_Cable_Holder.stl",
+     "mb": 3.78,
+     "mm": [
+      69.5,
+      105.0,
+      32.0
+     ],
+     "g": 39,
+     "min": 64,
+     "muestra": false,
+     "cabe": true,
+     "sop": 3.0,
+     "es": "Soporte de cable Standsard",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wider__slots_5_mm_22_mm_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Wider__slots_5_mm_22_mm_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 3.53,
+     "mm": [
+      52.5,
+      105.0,
+      32.0
+     ],
+     "g": 34,
+     "min": 56,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.8,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wider__slots_5_mm_36_mm_Standard_Cable_Holder_Body_v2.stl",
+     "ruta": "biblioteca/thingiverse/2892387  USB Cable Organizer/Wider__slots_5_mm_36_mm_Standard_Cable_Holder_Body_v2.stl",
+     "mb": 3.42,
+     "mm": [
+      66.5,
+      105.0,
+      32.0
+     ],
+     "g": 38,
+     "min": 62,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    177.5,
+    195.0,
+    38.0
+   ],
+   "cabe": true,
+   "nota": "6153 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 71.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 664,
+   "euros": 13.28,
+   "minutos": 1118,
+   "minutosPieza": 105,
+   "verTodo": true,
+   "gramosVista": 664,
+   "piezasImprimir": 22,
+   "tiradas": 2,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "puede necesitar soportes",
+     "22 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Este modelo tiene 23 archivos y aquí solo hay 22: el tiempo y los gramos son solo de estos. El resto está en Thingiverse (botón «🔗 Página original», al final de la ficha)."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 727
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 1118
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1901
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "USB Cable Organizer\nI designed this USB cable organizer so that I would be able to move it if I necessary.\nI have included 4 different versions, a straight and a curved version with a snap-in insert and also a straight and a curved version without an insert\nThis was the first time I tried to design an snap together Thing, and it turned out fairly well.\nPlease let me know if you have any problems.\nI designed this for a standard (1 1/2\") (38 mm) thick table. If your table is a different thickness, message me with the size, and I will try to help you out.\nAlso if you have a different wire diameter I will modify it if possible.\nEDIT\nI have included a longer clamp screw to accommodate for a thinner table.\nEDIT January 17 2019\nI added a 26 mm standard version that will fit a 1 inch table.\nEDIT February 08 2019\nAdded a 30 mm version at the request of a member.\nEDIT February 10 2019\nAdded a 52 mm version at the request of a member.\nEDIT May 13, 2019 2019\nAdded a no bottom version at the request of a member.\nYou can use two-way adhesive tape to secure it.\nEDIT July 09 2019\nAdded a 22 mm version at the request of a member.\nEDIT August 22 2019\nAdded a 22 mm version with wider slots at the req",
+   "megusta": 6153,
+   "llegada": 1796623316,
+   "fotos": [
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/00.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/01.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/02.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/03.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/04.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/06.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/07.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/08.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/09.jpg",
+    "biblioteca/thingiverse/2892387  USB Cable Organizer/fotos/05.jpg"
+   ],
+   "faltan": 1,
+   "sinTraducir": false,
+   "resumen": "Soporte para ordenar cables USB, recto o curvo."
+  },
+  {
    "id": "tv-2894097",
    "nombre": "Guía de filamento para Ender 3",
    "original": "Ender 3 filament guide",
@@ -62112,6 +64914,232 @@
    ],
    "sinTraducir": false,
    "resumen": "Guía de filamento que se encaja en la Ender 3."
+  },
+  {
+   "id": "tv-2898716",
+   "nombre": "Escuadras para separadores de cajón",
+   "original": "Kitchen Drawer Organizer Brackets/Braces",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "jeremykmac",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:2898716",
+   "carpeta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces",
+   "foto": "biblioteca/miniaturas/tv-2898716.jpg?v=1796623658",
+   "fotoGrande": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/02.jpg",
+   "archivos": [
+    {
+     "nombre": "+brace.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/+brace.stl",
+     "mb": 0.06,
+     "mm": [
+      27.4,
+      50.5,
+      50.5
+     ],
+     "g": 12,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 21.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "A_elbow.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/A_elbow.stl",
+     "mb": 0.04,
+     "mm": [
+      27.4,
+      30.8,
+      30.8
+     ],
+     "g": 6,
+     "min": 18,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.5,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "B_elbow.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/B_elbow.stl",
+     "mb": 0.04,
+     "mm": [
+      27.4,
+      33.1,
+      30.8
+     ],
+     "g": 7,
+     "min": 20,
+     "muestra": false,
+     "cabe": true,
+     "sop": 6.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "side_mount.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/side_mount.stl",
+     "mb": 0.07,
+     "mm": [
+      27.4,
+      22.0,
+      50.5
+     ],
+     "g": 6,
+     "min": 23,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.4,
+     "es": "Soporte (lateral)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "straight_50mm.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/straight_50mm.stl",
+     "mb": 0.04,
+     "mm": [
+      25.0,
+      11.0,
+      50.0
+     ],
+     "g": 6,
+     "min": 22,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "straight_75mm.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/straight_75mm.stl",
+     "mb": 0.04,
+     "mm": [
+      25.0,
+      11.0,
+      75.0
+     ],
+     "g": 9,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "v3tbrace.stl",
+     "ruta": "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/v3tbrace.stl",
+     "mb": 0.05,
+     "mm": [
+      27.4,
+      30.8,
+      50.5
+     ],
+     "g": 9,
+     "min": 28,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.5,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    27.4,
+    50.5,
+    75.0
+   ],
+   "cabe": true,
+   "nota": "5778 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.",
+   "filamentoModelo": "PETG 1,75 mm (Anycubic PETG)",
+   "gramos": 49,
+   "euros": 1.08,
+   "minutos": 163,
+   "minutosPieza": 40,
+   "verTodo": true,
+   "gramosVista": 49,
+   "piezasImprimir": 6,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "6 piezas que montar",
+     "PETG"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [
+     "PETG: placa limpia (sin grasa) y perfil de PETG de Slicer Next; va algo más lento que el PLA."
+    ],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 106
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 163
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 277
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "My wife wanted to be able to customize our drawers in the kitchen. She found some ideas on Pinterest, but I decided to make a system for all of our drawers.\nWe purchased some poplar planks (1/4\" x 2 1/2\" x 48\") and cut them to the various lengths for the drawers.\nThe braces/brackets fit well, but you may consider reducing the print size by 2-3% depending on how tight you want them. I printed all mine at 99%.\nI'd love to see what you make with these. Please be sure to post your makes. Cheers!\nUPDATE 01/09/24\nI've added a 50mm and a 75mm straight connector.\nUPDATE 11/10/18\nI finally got around to creating a side mount that will all you to secure the boards in place where they come in contact with the edges of the drawer. Hopefully this will keep everything from sliding around.",
+   "megusta": 5778,
+   "llegada": 1796623368,
+   "fotos": [
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/02.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/03.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/00.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/01.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/04.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/05.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/06.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/07.jpg",
+    "biblioteca/thingiverse/2898716 Kitchen Drawer Organizer BracketsBraces/fotos/08.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Piezas para hacer separadores de cajón con listones de madera."
   },
   {
    "id": "tv-2903925",
@@ -71349,7 +74377,7 @@
    "id": "tv-323038",
    "nombre": "Charmander low poly",
    "original": "Low-Poly Charmander",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "flowalistik",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -73107,7 +76135,7 @@
    "id": "tv-327753",
    "nombre": "Bulbasaur low poly",
    "original": "Low-Poly Bulbasaur",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "flowalistik",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -78054,7 +81082,7 @@
    "id": "tv-341719",
    "nombre": "Totodile low poly",
    "original": "Low-Poly Totodile",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "flowalistik",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -86751,7 +89779,7 @@
    "id": "tv-376601",
    "nombre": "Pikachu low poly",
    "original": "Low-Poly Pikachu",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "flowalistik",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -86843,7 +89871,7 @@
    "id": "tv-3776361",
    "nombre": "Facehugger flexible (Alien)",
    "original": "Flexi-Facehugger",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "LayerLux3D",
    "licencia": "Creative Commons - Attribution - Non-Commercial",
@@ -88957,6 +91985,251 @@
    "resumen": "Casco de soldado imperial a tamaño real para ponérselo. Piezas grandes."
   },
   {
+   "id": "tv-3928643",
+   "nombre": "Pikachu musculoso",
+   "original": "Ultra swole Pikachu",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "cyenyee",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:3928643",
+   "carpeta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu",
+   "foto": "biblioteca/miniaturas/tv-3928643.jpg?v=1796623659",
+   "fotoGrande": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "pikachu_FULL.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_FULL.stl",
+     "mb": 19.32,
+     "mm": [
+      87.9,
+      107.1,
+      128.6
+     ],
+     "g": 70,
+     "min": 126,
+     "muestra": false,
+     "cabe": true,
+     "sop": 16.1,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachu_resin1.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_resin1.stl",
+     "mb": 0.19,
+     "mm": [
+      106.0,
+      96.9,
+      8.5
+     ],
+     "g": 22,
+     "min": 34,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachu_resin2.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_resin2.stl",
+     "mb": 19.27,
+     "mm": [
+      122.3,
+      65.9,
+      128.6
+     ],
+     "g": 49,
+     "min": 95,
+     "muestra": false,
+     "cabe": true,
+     "sop": 15.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachu_set1.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_set1.stl",
+     "mb": 10.04,
+     "mm": [
+      92.9,
+      47.0,
+      69.3
+     ],
+     "g": 33,
+     "min": 61,
+     "muestra": false,
+     "cabe": true,
+     "sop": 7.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachu_set2.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_set2.stl",
+     "mb": 13.68,
+     "mm": [
+      98.4,
+      74.8,
+      59.1
+     ],
+     "g": 26,
+     "min": 49,
+     "muestra": false,
+     "cabe": true,
+     "sop": 6.7,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachu_set3.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachu_set3.stl",
+     "mb": 0.26,
+     "mm": [
+      87.9,
+      87.9,
+      8.5
+     ],
+     "g": 35,
+     "min": 54,
+     "muestra": false,
+     "cabe": true,
+     "sop": 80.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachukeyless_set1.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachukeyless_set1.stl",
+     "mb": 23.56,
+     "mm": [
+      101.7,
+      113.5,
+      69.4
+     ],
+     "g": 54,
+     "min": 92,
+     "muestra": false,
+     "cabe": true,
+     "sop": 5.8,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pikachukeyless_set2.stl",
+     "ruta": "biblioteca/thingiverse/3928643 Ultra swole Pikachu/pikachukeyless_set2.stl",
+     "mb": 0.1,
+     "mm": [
+      87.9,
+      87.9,
+      8.5
+     ],
+     "g": 21,
+     "min": 33,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    122.3,
+    113.5,
+    128.6
+   ],
+   "cabe": true,
+   "nota": "13263 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 86.4,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 310,
+   "euros": 6.2,
+   "minutos": 550,
+   "minutosPieza": 132,
+   "verTodo": true,
+   "gramosVista": 310,
+   "piezasImprimir": 8,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "8 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 358
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 550
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 935
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Ultra swole Pikachu!\nI created this for fun. Sculpted in Zbrush, part separated and repaired with Maya and Meshmixer. \nFOR FDM PRINTER:\nDownload pikachu_set1, pikachu_set2 and pikachu_set3.\nFOR RESIN PRINTER:\nDownload pikachu_FULL or pikachu_resin1 and pikachu_resin2 \nNEW\nFor those who wish to print in parts but without the keys\nDownload pikachukeyless_set1, pikachukeyless_set2\nHappy printing!",
+   "megusta": 13263,
+   "llegada": 1796623352,
+   "fotos": [
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/00.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/01.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/02.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/03.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/04.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/05.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/06.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/07.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/08.jpg",
+    "biblioteca/thingiverse/3928643 Ultra swole Pikachu/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Un Pikachu cachas en tres piezas para impresora de filamento."
+  },
+  {
    "id": "tv-39468",
    "nombre": "Puzle entrelazado 2",
    "original": "Printable Interlocking Puzzle #2",
@@ -89182,7 +92455,7 @@
    "id": "tv-395231",
    "nombre": "Dragón del Fin (Minecraft)",
    "original": "Ender Dragon",
-   "tema": "Animales",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "Intentional3D",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -89600,6 +92873,123 @@
    ],
    "sinTraducir": false,
    "resumen": "Pendientes con forma de ala."
+  },
+  {
+   "id": "tv-3962846",
+   "nombre": "Dragonite (Pokémon)",
+   "original": "Dragonite(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:3962846",
+   "carpeta": "biblioteca/thingiverse/3962846 Dragonite(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-3962846.jpg?v=1796623660",
+   "fotoGrande": "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Dragonite.stl",
+     "ruta": "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/Dragonite.stl",
+     "mb": 37.94,
+     "mm": [
+      72.8,
+      79.6,
+      100.0
+     ],
+     "g": 38,
+     "min": 73,
+     "muestra": false,
+     "cabe": true,
+     "sop": 15.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Dragonite_Blocks.stl",
+     "ruta": "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/Dragonite_Blocks.stl",
+     "mb": 63.71,
+     "mm": [
+      72.5,
+      79.8,
+      100.0
+     ],
+     "g": 45,
+     "min": 84,
+     "muestra": false,
+     "cabe": true,
+     "sop": 37.7,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    72.8,
+    79.8,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "12519 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 101.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 83,
+   "euros": 1.66,
+   "minutos": 163,
+   "minutosPieza": 90,
+   "verTodo": true,
+   "gramosVista": 83,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 106
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 163
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 277
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "啟暴龍(精靈寶可夢)\nDragonite(Pokémon)\nIf you like my work, share and give me a like.\nFollow me here:",
+   "megusta": 12519,
+   "llegada": 1796623367,
+   "fotos": [
+    "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/fotos/01.jpg",
+    "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/fotos/02.jpg",
+    "biblioteca/thingiverse/3962846 Dragonite(Pokemon)/fotos/03.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Dragonite."
   },
   {
    "id": "tv-3970291",
@@ -90249,7 +93639,7 @@
    "id": "tv-4038181",
    "nombre": "Baby Yoda",
    "original": "Baby Yoda - Free Sample",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "MarVin_Miniatures",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -92434,7 +95824,7 @@
    "id": "tv-411193",
    "nombre": "Pokéball (se abre con botón)",
    "original": "Pokeball (with button-release lid)",
-   "tema": "Juguetes y figuras",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "Intentional3D",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -95458,6 +98848,130 @@
    "resumen": "Torre de dados plegable que se sube y se gira para bloquearla."
   },
   {
+   "id": "tv-4543763",
+   "nombre": "Busto de Darth Vader",
+   "original": "Darth Vader bust (fan art)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Eastman3D",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4543763",
+   "carpeta": "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)",
+   "foto": "biblioteca/miniaturas/tv-4543763.jpg?v=1796624539",
+   "fotoGrande": "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "darth-vader-bust-base-by-eastman.stl",
+     "ruta": "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/darth-vader-bust-base-by-eastman.stl",
+     "mb": 7.52,
+     "mm": [
+      98.6,
+      109.8,
+      105.5
+     ],
+     "g": 66,
+     "min": 116,
+     "muestra": false,
+     "cabe": true,
+     "sop": 5.6,
+     "es": "Base by eastman",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "darth-vader-bust-body-by-eastman.stl",
+     "ruta": "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/darth-vader-bust-body-by-eastman.stl",
+     "mb": 7.5,
+     "mm": [
+      159.7,
+      144.4,
+      170.5
+     ],
+     "g": 234,
+     "min": 378,
+     "muestra": false,
+     "cabe": true,
+     "sop": 92.1,
+     "es": "Cuerpo by eastman",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    159.7,
+    144.4,
+    170.5
+   ],
+   "cabe": true,
+   "nota": "6854 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 15.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 300,
+   "euros": 6.0,
+   "minutos": 500,
+   "minutosPieza": 384,
+   "verTodo": true,
+   "gramosVista": 300,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 325
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 500
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 850
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "✔ For more sculpts like this, and if you are able to support my artwork, take a look at my Patreon :)\n(For anyone wondering, for the past few years my models have been exclusive to MyMiniFactory, but not anymore, this is why I am only now posting them here. There have been unauthorized reposts of my models here by others, but this is the official Thingiverse account for my models :) )\nDun Dun Dun dun DUN Dun dun DUN Dun...\nNow, everyone, stop requesting Darth Vader! He's here! Print him! Be happy!\nMy first memory of Vader is the scene in Empire where he chops off Luke's hand. I was probably way too young to watch it because it made such a lasting impression on me. While these days I'm more of a Trekker than a Star Wars fan I still enjoy the movies greatly (with a couple of exceptions), and sculpting Vader was ultimately inevitable.\nI see you have re-designed him a bit...\nI wanted to leave my own mark on this Vader, so I redesigned his body a bit, which I hope you don't mind. I believe the spirit of Vader is still there. I left the helmet as canon as I could!\nThis is fan art, provided for free, and I fully acknowledge the Darth Vader likeness is the property of Lucasfilm/Disney.",
+   "megusta": 6854,
+   "llegada": 1796624112,
+   "fotos": [
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/00.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/01.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/02.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/03.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/04.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/05.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/06.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/07.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/08.jpg",
+    "biblioteca/thingiverse/4543763 Darth Vader bust (fan art)/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Busto detallado de Darth Vader (hecho por un fan)."
+  },
+  {
    "id": "tv-456900",
    "nombre": "Portapilas con muelle flexible",
    "original": "Flexing battery holders with integrated spring",
@@ -96782,6 +100296,101 @@
    "resumen": "Tarjeta con las piezas del deslizador de Luke Skywalker para montar."
   },
   {
+   "id": "tv-4600030",
+   "nombre": "Charmander (Pokémon)",
+   "original": "Charmander(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:4600030",
+   "carpeta": "biblioteca/thingiverse/4600030 Charmander(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-4600030.jpg?v=1796623346",
+   "fotoGrande": "biblioteca/thingiverse/4600030 Charmander(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Charmander.stl",
+     "ruta": "biblioteca/thingiverse/4600030 Charmander(Pokemon)/Charmander.stl",
+     "mb": 36.78,
+     "mm": [
+      99.8,
+      80.1,
+      100.0
+     ],
+     "g": 45,
+     "min": 84,
+     "muestra": false,
+     "cabe": true,
+     "sop": 15.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    99.8,
+    80.1,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "13561 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 36.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 45,
+   "euros": 0.9,
+   "minutos": 90,
+   "minutosPieza": 90,
+   "verTodo": true,
+   "gramosVista": 45,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 58
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 90
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 153
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "小火龍(精靈寶可夢)\nCharmander(Pokémon)\nIf you like my work, share and give me a like.\nI am available for private commissions.\nFollow me here:",
+   "megusta": 13561,
+   "llegada": 1796623326,
+   "fotos": [
+    "biblioteca/thingiverse/4600030 Charmander(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/4600030 Charmander(Pokemon)/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Charmander."
+  },
+  {
    "id": "tv-4601489",
    "nombre": "Enterprise NCC-1701-D en tarjeta",
    "original": "NCC-1701-D Enterprise Kit Card",
@@ -97257,6 +100866,197 @@
    ],
    "sinTraducir": false,
    "resumen": "Baby Yoda disfrazado para Halloween."
+  },
+  {
+   "id": "tv-4615608",
+   "nombre": "Squirtle (Pokémon)",
+   "original": "Squirtle(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4615608",
+   "carpeta": "biblioteca/thingiverse/4615608 Squirtle(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-4615608.jpg?v=1796623661",
+   "fotoGrande": "biblioteca/thingiverse/4615608 Squirtle(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Squirtle.stl",
+     "ruta": "biblioteca/thingiverse/4615608 Squirtle(Pokemon)/Squirtle.stl",
+     "mb": 40.65,
+     "mm": [
+      105.3,
+      90.5,
+      100.0
+     ],
+     "g": 63,
+     "min": 111,
+     "muestra": false,
+     "cabe": true,
+     "sop": 24.7,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    105.3,
+    90.5,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "10777 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 40.6,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 63,
+   "euros": 1.26,
+   "minutos": 117,
+   "minutosPieza": 117,
+   "verTodo": true,
+   "gramosVista": 63,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 76
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 117
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 199
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "車厘龜(精靈寶可夢)\nSquirtle(Pokemon)\nIf you like my work, share and give me a like.\nFollow me here:",
+   "megusta": 10777,
+   "llegada": 1796623386,
+   "fotos": [
+    "biblioteca/thingiverse/4615608 Squirtle(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/4615608 Squirtle(Pokemon)/fotos/01.jpg",
+    "biblioteca/thingiverse/4615608 Squirtle(Pokemon)/fotos/02.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Squirtle."
+  },
+  {
+   "id": "tv-4625886",
+   "nombre": "Bulbasaur (Pokémon)",
+   "original": "Bulbasaur(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4625886",
+   "carpeta": "biblioteca/thingiverse/4625886 Bulbasaur(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-4625886.jpg?v=1796623662",
+   "fotoGrande": "biblioteca/thingiverse/4625886 Bulbasaur(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Bulbasaur.stl",
+     "ruta": "biblioteca/thingiverse/4625886 Bulbasaur(Pokemon)/Bulbasaur.stl",
+     "mb": 43.7,
+     "mm": [
+      76.8,
+      123.0,
+      100.0
+     ],
+     "g": 115,
+     "min": 188,
+     "muestra": false,
+     "cabe": true,
+     "sop": 60.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    76.8,
+    123.0,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "11014 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 43.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 115,
+   "euros": 2.3,
+   "minutos": 194,
+   "minutosPieza": 194,
+   "verTodo": true,
+   "gramosVista": 115,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 126
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 194
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 330
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "奇異種子(精靈寶可夢)\nBulbasaur(Pokemon)\nIf you like my work, share and give me a like.\nFollow me here:",
+   "megusta": 11014,
+   "llegada": 1796623376,
+   "fotos": [
+    "biblioteca/thingiverse/4625886 Bulbasaur(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/4625886 Bulbasaur(Pokemon)/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Bulbasaur."
   },
   {
    "id": "tv-4626050",
@@ -98717,6 +102517,101 @@
    ],
    "sinTraducir": false,
    "resumen": "Zombi que se transforma en ataúd; piezas pequeñas y precisas."
+  },
+  {
+   "id": "tv-4641311",
+   "nombre": "Psyduck (Pokémon)",
+   "original": "Psyduck(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4641311",
+   "carpeta": "biblioteca/thingiverse/4641311 Psyduck(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-4641311.jpg?v=1796624539",
+   "fotoGrande": "biblioteca/thingiverse/4641311 Psyduck(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Psyduck.stl",
+     "ruta": "biblioteca/thingiverse/4641311 Psyduck(Pokemon)/Psyduck.stl",
+     "mb": 51.19,
+     "mm": [
+      87.9,
+      107.2,
+      100.0
+     ],
+     "g": 75,
+     "min": 129,
+     "muestra": false,
+     "cabe": true,
+     "sop": 23.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    87.9,
+    107.2,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "6056 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 51.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 75,
+   "euros": 1.5,
+   "minutos": 135,
+   "minutosPieza": 135,
+   "verTodo": true,
+   "gramosVista": 75,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 88
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 135
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 230
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "傻鴨(精靈寶可夢)\nPsyduck(Pokemon)\nIf you like my work, share and give me a like.\nFollow me here:",
+   "megusta": 6056,
+   "llegada": 1796624128,
+   "fotos": [
+    "biblioteca/thingiverse/4641311 Psyduck(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/4641311 Psyduck(Pokemon)/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Psyduck."
   },
   {
    "id": "tv-4656621",
@@ -100555,6 +104450,101 @@
    "resumen": "Tarjeta con las piezas de un belén para desprender y montar."
   },
   {
+   "id": "tv-4671256",
+   "nombre": "Vulpix (Pokémon)",
+   "original": "Vulpix(Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Patrickart",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:4671256",
+   "carpeta": "biblioteca/thingiverse/4671256 Vulpix(Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-4671256.jpg?v=1796624540",
+   "fotoGrande": "biblioteca/thingiverse/4671256 Vulpix(Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Vulpix_50MB.stl",
+     "ruta": "biblioteca/thingiverse/4671256 Vulpix(Pokemon)/Vulpix_50MB.stl",
+     "mb": 51.99,
+     "mm": [
+      103.6,
+      107.9,
+      100.0
+     ],
+     "g": 56,
+     "min": 100,
+     "muestra": false,
+     "cabe": true,
+     "sop": 23.6,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    103.6,
+    107.9,
+    100.0
+   ],
+   "cabe": true,
+   "nota": "9244 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 52.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 56,
+   "euros": 1.12,
+   "minutos": 106,
+   "minutosPieza": 106,
+   "verTodo": true,
+   "gramosVista": 56,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 69
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 106
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 180
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "六尾(精靈寶可夢)\nVulpix(Pokémon)\nIf you like my work, share and give me a like.\nI am available for private commissions.\nFollow me here:",
+   "megusta": 9244,
+   "llegada": 1796624010,
+   "fotos": [
+    "biblioteca/thingiverse/4671256 Vulpix(Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/4671256 Vulpix(Pokemon)/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Figura de Vulpix."
+  },
+  {
    "id": "tv-4675334",
    "nombre": "Gancho de pared plegable",
    "original": "Foldable Wall Hook (Print in Place)",
@@ -100564,8 +104554,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:4675334",
    "carpeta": "biblioteca/thingiverse/4675334 Foldable Wall Hook (Print in Place)",
-   "foto": "biblioteca/miniaturas/tv-4675334.jpg?v=1796622620",
-   "fotoGrande": "biblioteca/thingiverse/4675334 Foldable Wall Hook (Print in Place)/fotos/02.jpg",
+   "foto": "biblioteca/miniaturas/tv-4675334.jpg?v=1796624562",
+   "fotoGrande": "biblioteca/thingiverse/4675334 Foldable Wall Hook (Print in Place)/fotos/05.jpg",
    "archivos": [
     {
      "nombre": "Hook.stl",
@@ -100701,7 +104691,7 @@
    },
    "descripcion": "Redesigned version avaible: https://www.thingiverse.com/thing:6415069 (03.01.2024)\nA simple, foldable wallmount hook (NO raft, NO support)\nInner clearence 0.3mm\nRounded at the bottom to prevent first layer vom melting together\nI suggest the orientation shown at the fifth picture for printing\nPrint Settings for a stable hook:\n5 Walls\n5 Top\n5 Bottom\nmin. 50 % infill \n22.12.2020\nAdded a short version and versions without holes if you want to glue it somewhere",
    "megusta": 8187,
-   "llegada": 1796622561,
+   "llegada": 1796624561,
    "fotos": [
     "biblioteca/thingiverse/4675334 Foldable Wall Hook (Print in Place)/fotos/02.jpg",
     "biblioteca/thingiverse/4675334 Foldable Wall Hook (Print in Place)/fotos/03.jpg",
@@ -104144,7 +108134,7 @@
    "id": "tv-478806",
    "nombre": "Busto de Groot",
    "original": "Groot Bust Sculpture",
-   "tema": "Decoración",
+   "tema": "Personajes",
    "fuente": "Thingiverse",
    "autor": "Doodle_Monkey",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -104685,6 +108675,123 @@
    ],
    "sinTraducir": false,
    "resumen": "Guitarra eléctrica modular impresa en 3D."
+  },
+  {
+   "id": "tv-4790759",
+   "nombre": "Soporte de tapas de cocina",
+   "original": "Lid Holder Kitchen",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Hennesssy",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:4790759",
+   "carpeta": "biblioteca/thingiverse/4790759 Lid Holder Kitchen",
+   "foto": "biblioteca/miniaturas/tv-4790759.jpg?v=1796624540",
+   "fotoGrande": "biblioteca/thingiverse/4790759 Lid Holder Kitchen/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Lid_Holder.stl",
+     "ruta": "biblioteca/thingiverse/4790759 Lid Holder Kitchen/Lid_Holder.stl",
+     "mb": 0.11,
+     "mm": [
+      38.0,
+      30.0,
+      118.0
+     ],
+     "g": 15,
+     "min": 42,
+     "muestra": false,
+     "cabe": true,
+     "sop": 12.2,
+     "es": "Soporte de tapa",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Lid_Holder_with_screws.stl",
+     "ruta": "biblioteca/thingiverse/4790759 Lid Holder Kitchen/Lid_Holder_with_screws.stl",
+     "mb": 0.17,
+     "mm": [
+      38.0,
+      30.0,
+      118.0
+     ],
+     "g": 15,
+     "min": 42,
+     "muestra": false,
+     "cabe": true,
+     "sop": 12.4,
+     "es": "Tornillos de soporte de tapa (con)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    38.0,
+    30.0,
+    118.0
+   ],
+   "cabe": true,
+   "nota": "4002 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.3,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 30,
+   "euros": 0.6,
+   "minutos": 90,
+   "minutosPieza": 48,
+   "verTodo": true,
+   "gramosVista": 30,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 58
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 90
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 153
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Lid holder for the kitchen.\nFirst version is mounted with screws, second could be mounted with glue or sticky tape.\nUsed screws are 4mm and its a countersunk screw.\nPrinter: Anycubic i3 Mega S.\nSupport Material can be used but it is not necessary.",
+   "megusta": 4002,
+   "llegada": 1796624069,
+   "fotos": [
+    "biblioteca/thingiverse/4790759 Lid Holder Kitchen/fotos/00.jpg",
+    "biblioteca/thingiverse/4790759 Lid Holder Kitchen/fotos/01.jpg",
+    "biblioteca/thingiverse/4790759 Lid Holder Kitchen/fotos/02.jpg",
+    "biblioteca/thingiverse/4790759 Lid Holder Kitchen/fotos/03.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Soporte para guardar las tapas de las ollas; con tornillos o adhesivo."
   },
   {
    "id": "tv-4794494",
@@ -105709,6 +109816,122 @@
    ],
    "sinTraducir": false,
    "resumen": "Jarrón decorativo."
+  },
+  {
+   "id": "tv-4816225",
+   "nombre": "Soporte de estropajo para el fregadero",
+   "original": "Sponge Holder for Kitchen Sink",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "stevehlau",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:4816225",
+   "carpeta": "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink",
+   "foto": "biblioteca/miniaturas/tv-4816225.jpg?v=1796624541",
+   "fotoGrande": "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "SpongeHolderDouble.stl",
+     "ruta": "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/SpongeHolderDouble.stl",
+     "mb": 0.39,
+     "mm": [
+      104.0,
+      70.0,
+      40.0
+     ],
+     "g": 36,
+     "min": 60,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.3,
+     "es": "Soporte (doble)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "SpongeHolderSingle.stl",
+     "ruta": "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/SpongeHolderSingle.stl",
+     "mb": 0.23,
+     "mm": [
+      76.0,
+      70.0,
+      40.0
+     ],
+     "g": 27,
+     "min": 47,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.3,
+     "es": "Soporte (suelta)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    104.0,
+    70.0,
+    40.0
+   ],
+   "cabe": true,
+   "nota": "3621 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.6,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 63,
+   "euros": 1.26,
+   "minutos": 113,
+   "minutosPieza": 66,
+   "verTodo": true,
+   "gramosVista": 63,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 73
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 113
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 192
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Simple sponge holder for kitchen sink. Very easy to print and keep your sink organize.\nPlease feel free to download the version that you need. Happy printing and enjoy my design of the kitchen accessory.",
+   "megusta": 3621,
+   "llegada": 1796624101,
+   "fotos": [
+    "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/00.jpg",
+    "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/01.jpg",
+    "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/02.jpg",
+    "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/03.jpg",
+    "biblioteca/thingiverse/4816225 Sponge Holder for Kitchen Sink/fotos/04.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Soporte sencillo para el estropajo en el fregadero."
   },
   {
    "id": "tv-4821342",
@@ -112371,6 +116594,170 @@
    "resumen": "Lámpara con forma del bloque de mineral de diamante de Minecraft."
   },
   {
+   "id": "tv-5252380",
+   "nombre": "Organizador que se engancha a la mesa",
+   "original": "Tabletop organizer",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "mishkin2",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:5252380",
+   "carpeta": "biblioteca/thingiverse/5252380 Tabletop organizer",
+   "foto": "biblioteca/miniaturas/tv-5252380.jpg?v=1796623346",
+   "fotoGrande": "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Insert_divider.stl",
+     "ruta": "biblioteca/thingiverse/5252380 Tabletop organizer/Insert_divider.stl",
+     "mb": 0.01,
+     "mm": [
+      79.1,
+      55.2,
+      82.5
+     ],
+     "g": 20,
+     "min": 44,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Separador de inserto",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "heel.stl",
+     "ruta": "biblioteca/thingiverse/5252380 Tabletop organizer/heel.stl",
+     "mb": 0.6,
+     "mm": [
+      37.0,
+      37.0,
+      10.0
+     ],
+     "g": 4,
+     "min": 8,
+     "muestra": false,
+     "cabe": true,
+     "sop": 2.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "organizer.stl",
+     "ruta": "biblioteca/thingiverse/5252380 Tabletop organizer/organizer.stl",
+     "mb": 0.87,
+     "mm": [
+      147.1,
+      107.2,
+      88.3
+     ],
+     "g": 106,
+     "min": 173,
+     "muestra": false,
+     "cabe": true,
+     "sop": 43.9,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "screw01.stl",
+     "ruta": "biblioteca/thingiverse/5252380 Tabletop organizer/screw01.stl",
+     "mb": 1.7,
+     "mm": [
+      34.4,
+      34.4,
+      112.5
+     ],
+     "g": 19,
+     "min": 47,
+     "muestra": false,
+     "cabe": true,
+     "sop": 23.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    147.1,
+    107.2,
+    112.5
+   ],
+   "cabe": true,
+   "nota": "6780 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 149,
+   "euros": 2.98,
+   "minutos": 278,
+   "minutosPieza": 179,
+   "verTodo": true,
+   "gramosVista": 149,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "4 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 181
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 278
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 473
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "To download all files in one zip-archive click here\nUniversal Tabletop Organizer\nSecure and quick attachment. Forget about constantly tipping over stationery glasses on your desk. This glass will never fall over. It attaches securely to your desk. The flat edge of the change compartment will make it easy to get a paper clip or fifty cents from the bottom of this section.\nErgonomic and economical. Won't take up much desk space since the bulk of it will be outside the plane of the desk. Will fit on any surface up to 44mm wide.\nHook on the bottom. A large hook on the bottom of the compartment for pencils. You can hang your headphones or a bag of food. Come to the office you don't know where to put your purse? Think no more! This hook will hold any load.\nVersatility. It has a wide range of uses - on the office desk for pencils and paper clips, in the kitchen for supplies, in the bathroom for toothbrushes and pastes, in the garage for tools and bolts. This is a versatile organizer. It can be printed without supports.",
+   "megusta": 6780,
+   "llegada": 1796623275,
+   "fotos": [
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/00.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/01.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/02.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/03.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/04.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/05.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/06.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/07.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/08.jpg",
+    "biblioteca/thingiverse/5252380 Tabletop organizer/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Vaso organizador que se sujeta al borde de la mesa y no se vuelca."
+  },
+  {
    "id": "tv-5276287",
    "nombre": "Velociraptor guitarrista",
    "original": "Velociraptor with guitar",
@@ -112564,6 +116951,125 @@
    ],
    "sinTraducir": false,
    "resumen": "Dragón esqueleto articulado impreso de una pieza, sin soportes; con o sin alas."
+  },
+  {
+   "id": "tv-5361458",
+   "nombre": "Soporte de tapas de táper",
+   "original": "Tupperware Lid Holders (Kitchen Organiser)",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "HaughtyGrayAlien",
+   "licencia": "GNU - GPL",
+   "enlace": "https://www.thingiverse.com/thing:5361458",
+   "carpeta": "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)",
+   "foto": "biblioteca/miniaturas/tv-5361458.jpg?v=1796624541",
+   "fotoGrande": "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/02.jpg",
+   "archivos": [
+    {
+     "nombre": "Lid_Holder.stl",
+     "ruta": "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/Lid_Holder.stl",
+     "mb": 0.18,
+     "mm": [
+      118.6,
+      105.3,
+      99.2
+     ],
+     "g": 113,
+     "min": 185,
+     "muestra": false,
+     "cabe": true,
+     "sop": 7.8,
+     "es": "Soporte de tapa",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Lid_Holder_big.stl",
+     "ruta": "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/Lid_Holder_big.stl",
+     "mb": 2.47,
+     "mm": [
+      142.4,
+      126.3,
+      119.1
+     ],
+     "g": 219,
+     "min": 347,
+     "muestra": false,
+     "cabe": true,
+     "sop": 11.0,
+     "es": "Soporte de tapa (grande)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    142.4,
+    126.3,
+    119.1
+   ],
+   "cabe": true,
+   "nota": "4673 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 2.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 219,
+   "euros": 4.38,
+   "minutos": 353,
+   "minutosPieza": 353,
+   "verTodo": true,
+   "gramosVista": 219,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 229
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 353
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 600
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Holder for Tupperware lids (for kitchen organisation).\nBig and small versions.\nShould fit most kinds of lids, but obviously YMMV.\nIf you want to do me a favor, please download the file from Makerworld or Prinables. Every download helps to help feed my filament habit :-)\nhttps://makerworld.com/en/models/70721#profileId-105763\nhttps://www.printables.com/model/175582-tupperware-lid-holders-kitchen-organiser",
+   "megusta": 4673,
+   "llegada": 1796624032,
+   "fotos": [
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/02.jpg",
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/03.jpg",
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/04.jpg",
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/05.jpg",
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/00.jpg",
+    "biblioteca/thingiverse/5361458 Tupperware Lid Holders (Kitchen Organiser)/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Soporte para guardar ordenadas las tapas de los tápers; grande y pequeño."
   },
   {
    "id": "tv-53680",
@@ -115060,6 +119566,199 @@
    ],
    "sinTraducir": false,
    "resumen": "Organizador de escritorio con forma de amplificador de guitarra, sin pegar."
+  },
+  {
+   "id": "tv-5683322",
+   "nombre": "Bloque de césped de Minecraft (caja)",
+   "original": "Minecraft Grass Block Container",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "BCaron",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:5683322",
+   "carpeta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container",
+   "foto": "biblioteca/miniaturas/tv-5683322.jpg?v=1796624541",
+   "fotoGrande": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "GrassBlockBoxBase.STEP",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxBase.STEP",
+     "mb": 41.73,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "cabe": null,
+     "sop": 0,
+     "es": "Base de caja",
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "GrassBlockBoxBase.STL",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxBase.STL",
+     "mb": 1.46,
+     "mm": [
+      70.0,
+      70.0,
+      61.0
+     ],
+     "g": 51,
+     "min": 86,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.0,
+     "es": "Base de caja",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "GrassBlockBoxLid.STEP",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxLid.STEP",
+     "mb": 22.82,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "cabe": null,
+     "sop": 0,
+     "es": "Tapa de caja",
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "GrassBlockBoxLid.STL",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxLid.STL",
+     "mb": 0.85,
+     "mm": [
+      71.0,
+      71.0,
+      19.5
+     ],
+     "g": 21,
+     "min": 35,
+     "muestra": false,
+     "cabe": true,
+     "sop": 45.7,
+     "es": "Tapa de caja",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "GrassBlockBoxLid_split1.STL",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxLid_split1.STL",
+     "mb": 0.37,
+     "mm": [
+      71.0,
+      71.0,
+      12.2
+     ],
+     "g": 7,
+     "min": 12,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa de caja split1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "GrassBlockBoxLid_split2.STL",
+     "ruta": "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/GrassBlockBoxLid_split2.STL",
+     "mb": 0.6,
+     "mm": [
+      70.0,
+      70.0,
+      7.3
+     ],
+     "g": 16,
+     "min": 25,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa de caja split2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    71.0,
+    71.0,
+    61.0
+   ],
+   "cabe": true,
+   "nota": "7653 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 67.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 95,
+   "euros": 1.9,
+   "minutos": 164,
+   "minutosPieza": 92,
+   "verTodo": true,
+   "gramosVista": 95,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "4 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 107
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 164
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 279
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "This is a figure of a Minecraft grass block that is a small storage container with removable lid. The cube has a pixelated texture relief that is true to the game. The lid fits on like a puzzle piece, but is symmetric and fits in any orientation. The overall size is about 69 mm³. Interior dimensions are 58 x 58 x 60 mm.\nSTEP files of the models for anyone attempting to remix.",
+   "megusta": 7653,
+   "llegada": 1796624056,
+   "fotos": [
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/00.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/01.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/02.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/03.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/04.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/05.jpg",
+    "biblioteca/thingiverse/5683322 Minecraft Grass Block Container/fotos/06.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Cajita con forma del bloque de césped de Minecraft, con tapa."
   },
   {
    "id": "tv-570288",
@@ -117942,6 +122641,310 @@
    "resumen": "Dinosaurio que guarda tus anillos y pendientes."
   },
   {
+   "id": "tv-6055169",
+   "nombre": "Funda del dock de Switch de Zelda",
+   "original": "SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM",
+   "tema": "Móvil y gadgets",
+   "fuente": "Thingiverse",
+   "autor": "breseart",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:6055169",
+   "carpeta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM",
+   "foto": "biblioteca/miniaturas/tv-6055169.jpg?v=1796624541",
+   "fotoGrande": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "ZELDA_COVER_Background_1.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Background_1.stl",
+     "mb": 0.0,
+     "mm": [
+      177.5,
+      106.0,
+      2.5
+     ],
+     "g": 46,
+     "min": 69,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa Background 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_COVER_Background_2_OLED.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Background_2_OLED.stl",
+     "mb": 0.01,
+     "mm": [
+      177.5,
+      110.0,
+      2.5
+     ],
+     "g": 47,
+     "min": 71,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa Background 2 OLED",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_COVER_Details_1.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Details_1.stl",
+     "mb": 5.31,
+     "mm": [
+      164.9,
+      106.0,
+      3.0
+     ],
+     "g": 17,
+     "min": 26,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa Details 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_COVER_Details_2_OLED.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Details_2_OLED.stl",
+     "mb": 5.29,
+     "mm": [
+      164.9,
+      110.0,
+      3.0
+     ],
+     "g": 18,
+     "min": 27,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa Details 2 OLED",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_COVER_Tech_Pattern.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Tech_Pattern.stl",
+     "mb": 7.06,
+     "mm": [
+      177.5,
+      106.0,
+      4.5
+     ],
+     "g": 66,
+     "min": 99,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_COVER_Tech_Pattern_OLED.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_COVER_Tech_Pattern_OLED.stl",
+     "mb": 7.06,
+     "mm": [
+      177.5,
+      110.0,
+      4.5
+     ],
+     "g": 69,
+     "min": 104,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_DOCK_BASE.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_DOCK_BASE.stl",
+     "mb": 0.03,
+     "mm": [
+      212.1,
+      95.1,
+      45.7
+     ],
+     "g": 60,
+     "min": 97,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Base",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_DOCK_BASE_-_OLED_or_the_slightly_bigger_version_for_less_tight_fit.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_DOCK_BASE_-_OLED_or_the_slightly_bigger_version_for_less_tight_fit.stl",
+     "mb": 0.03,
+     "mm": [
+      212.1,
+      97.8,
+      45.7
+     ],
+     "g": 61,
+     "min": 99,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_DOCK_BASE_-_Without_back_wall_also_slightly_bigger.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_DOCK_BASE_-_Without_back_wall_also_slightly_bigger.stl",
+     "mb": 0.03,
+     "mm": [
+      212.1,
+      97.8,
+      45.7
+     ],
+     "g": 58,
+     "min": 94,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Pared de espalda de base also slightly bigger (sin)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_DOCK_COVER.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_DOCK_COVER.stl",
+     "mb": 7.36,
+     "mm": [
+      177.5,
+      106.0,
+      4.5
+     ],
+     "g": 67,
+     "min": 101,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "ZELDA_DOCK_FACE_-_OLED_Round_Edges_Version.stl",
+     "ruta": "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/ZELDA_DOCK_FACE_-_OLED_Round_Edges_Version.stl",
+     "mb": 6.28,
+     "mm": [
+      177.8,
+      110.0,
+      4.6
+     ],
+     "g": 70,
+     "min": 105,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.1,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    212.1,
+    110.0,
+    45.7
+   ],
+   "cabe": true,
+   "nota": "6867 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 38.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 579,
+   "euros": 11.58,
+   "minutos": 910,
+   "minutosPieza": 111,
+   "verTodo": true,
+   "gramosVista": 579,
+   "piezasImprimir": 11,
+   "tiradas": 3,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "11 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 592
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 910
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1547
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "UPDATE 3:\nAs people were having trouble with the different patterns you can get slicing changing layer height, I made the cover with the same pattern I've got with the pictures I've posted here.\nUPDATE 2:\nAdded background and details separately for both cover versions.\nUPDATE:\nAdded versions to fit the OLED design better.\nPrinted and painted over. Unfortunately, I do not have the filaments in the colors I wanted to test. Would love to see some Makes of the community here! :D\nThe front plate is removable so you can print in other colors and change as you wish.\nIf you print at 0.16 layer height, you'll get the same pattern as in the pictures. Above 0.16, the pattern changes, and at 0.3, it smooths out.\nAny feedback, let me know. Good printing!",
+   "megusta": 6867,
+   "llegada": 1796624094,
+   "fotos": [
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/00.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/01.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/02.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/03.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/04.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/05.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/06.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/07.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/08.jpg",
+    "biblioteca/thingiverse/6055169 SWITCH DOCK COVER - ZELDA TEARS OF THE KINGDOM/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Carcasa para el dock de la Nintendo Switch con dibujo de Zelda: Tears of the Kingdom."
+  },
+  {
    "id": "tv-607518",
    "nombre": "Pulpo soporte (versión 3)",
    "original": "Octopus Stand Version Three",
@@ -120460,6 +125463,250 @@
    "resumen": "Silbato de emergencia potentísimo para excursiones."
   },
   {
+   "id": "tv-6452327",
+   "nombre": "Organizador de cosas pequeñas (25 mm)",
+   "original": "Organizer for small things (25mm Height)",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Ruvimkub",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6452327",
+   "carpeta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)",
+   "foto": "biblioteca/miniaturas/tv-6452327.jpg?v=1796623663",
+   "fotoGrande": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "2.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/2.stl",
+     "mb": 1.64,
+     "mm": [
+      216.5,
+      130.9,
+      30.5
+     ],
+     "g": 105,
+     "min": 162,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "3.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/3.stl",
+     "mb": 1.71,
+     "mm": [
+      216.5,
+      130.8,
+      30.5
+     ],
+     "g": 107,
+     "min": 165,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "4.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/4.stl",
+     "mb": 1.3,
+     "mm": [
+      216.5,
+      130.8,
+      30.5
+     ],
+     "g": 120,
+     "min": 184,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "5.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/5.stl",
+     "mb": 1.7,
+     "mm": [
+      216.5,
+      130.8,
+      30.5
+     ],
+     "g": 107,
+     "min": 165,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "6.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/6.stl",
+     "mb": 1.83,
+     "mm": [
+      216.5,
+      130.8,
+      30.5
+     ],
+     "g": 119,
+     "min": 183,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "7.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/7.stl",
+     "mb": 1.63,
+     "mm": [
+      216.5,
+      130.9,
+      30.5
+     ],
+     "g": 102,
+     "min": 157,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Body84.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/Body84.stl",
+     "mb": 2.1,
+     "mm": [
+      216.5,
+      130.8,
+      30.5
+     ],
+     "g": 108,
+     "min": 166,
+     "muestra": false,
+     "cabe": true,
+     "sop": 10.3,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cover_1.stl",
+     "ruta": "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/Cover_1.stl",
+     "mb": 0.07,
+     "mm": [
+      219.5,
+      133.8,
+      6.5
+     ],
+     "g": 60,
+     "min": 91,
+     "muestra": false,
+     "cabe": true,
+     "sop": 278.3,
+     "es": "Tapa 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    219.5,
+    133.8,
+    30.5
+   ],
+   "cabe": true,
+   "nota": "5711 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 12.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 273,
+   "euros": 5.46,
+   "minutos": 431,
+   "minutosPieza": 172,
+   "verTodo": true,
+   "gramosVista": 273,
+   "piezasImprimir": 3,
+   "tiradas": 2,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 280
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 431
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 733
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "If you want to be the first to know about new projects, or if you have a Bambulab printer and want to print my projects at the click of a button. Then I suggest you to subscribe to my page on makerworld. There the projects will appear first and a few months later they will appear here. Thank you for your understanding!",
+   "megusta": 5711,
+   "llegada": 1796623392,
+   "fotos": [
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/00.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/01.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/02.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/03.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/04.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/05.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/06.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/07.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/08.jpg",
+    "biblioteca/thingiverse/6452327 Organizer for small things (25mm Height)/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Bandejas con huecos para guardar cosas pequeñas."
+  },
+  {
    "id": "tv-647425",
    "nombre": "Caja apilable",
    "original": "Stackable Box V4",
@@ -122105,6 +127352,226 @@
    ],
    "sinTraducir": false,
    "resumen": "Trompeta de 17 piezas inspirada en una Bach Stradivarius."
+  },
+  {
+   "id": "tv-6664758",
+   "nombre": "Caja escalonada",
+   "original": "Tiered Storage Box",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Perinski",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6664758",
+   "carpeta": "biblioteca/thingiverse/6664758 Tiered Storage Box",
+   "foto": "biblioteca/miniaturas/tv-6664758.jpg?v=1796624541",
+   "fotoGrande": "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Tiered_Storage_Box_180x120_Latch.STEP",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_180x120_Latch.STEP",
+     "mb": 0.23,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "cabe": null,
+     "sop": 0,
+     "es": "Caja 180x120 Latch",
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_180x120_Latch.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_180x120_Latch.stl",
+     "mb": 5.5,
+     "mm": [
+      6.4,
+      17.6,
+      44.4
+     ],
+     "g": 3,
+     "min": 12,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Caja 180x120 Latch",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_180x120x22_16_Cell.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_180x120x22_16_Cell.stl",
+     "mb": 32.02,
+     "mm": [
+      197.0,
+      128.4,
+      24.0
+     ],
+     "g": 123,
+     "min": 188,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.8,
+     "es": "Caja 180x120x22 16 Cell",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_180x120x30_16_Cell.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_180x120x30_16_Cell.stl",
+     "mb": 32.02,
+     "mm": [
+      197.0,
+      128.4,
+      32.0
+     ],
+     "g": 149,
+     "min": 228,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.8,
+     "es": "Caja 180x120x30 16 Cell",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_180x120x40_16_Cell.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_180x120x40_16_Cell.stl",
+     "mb": 32.02,
+     "mm": [
+      197.0,
+      128.4,
+      42.0
+     ],
+     "g": 182,
+     "min": 279,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.8,
+     "es": "Caja 180x120x40 16 Cell",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_Lid-Tray_180x120_16_Cell.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_Lid-Tray_180x120_16_Cell.stl",
+     "mb": 28.14,
+     "mm": [
+      197.0,
+      124.0,
+      12.0
+     ],
+     "g": 84,
+     "min": 127,
+     "muestra": false,
+     "cabe": true,
+     "sop": 1.5,
+     "es": "Bandeja de tapa de caja 180x120 16 Cell",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Tiered_Storage_Box_Lid_180x120.stl",
+     "ruta": "biblioteca/thingiverse/6664758 Tiered Storage Box/Tiered_Storage_Box_Lid_180x120.stl",
+     "mb": 2.3,
+     "mm": [
+      188.2,
+      128.2,
+      4.6
+     ],
+     "g": 51,
+     "min": 77,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa de caja 180x120",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    197.0,
+    128.4,
+    44.4
+   ],
+   "cabe": true,
+   "nota": "3579 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 132.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 592,
+   "euros": 11.84,
+   "minutos": 929,
+   "minutosPieza": 285,
+   "verTodo": true,
+   "gramosVista": 592,
+   "piezasImprimir": 6,
+   "tiradas": 3,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "6 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 604
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 929
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1579
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Tiered Storage Box\n\"A world without a box is chaos!\"(Rudolf Schmantz *) \nI have long contemplated designing this 3D model of a box intended for conveniently storing various small items like screws, electronic components, jewelry, and other similar materials. Only now have I gotten around to it, as the recent influx of tiny screws had nowhere else to be stored. The model features a multi-tier structure, distinguished by its multifunctionality and adaptability. I created over fifty variants of compartments and section heights, including solid sections without compartments. Each section serves as a lid for the section below. The top compartment has a simple lid designed for sorting and quickly picking out parts or whatever you store there...\nThe main advantage of this model is its modular structure, which allows for a multitude of section combination options, enabling the most efficient use of space inside the box according to individual needs. This storage system not only simplifies the organization of small components but also ensures easy access to them, making it an ideal solution for workshops, labs, or home use.\nEach section's side surfaces feature a subtle indentation for label",
+   "megusta": 3579,
+   "llegada": 1796624145,
+   "fotos": [
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/00.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/01.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/02.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/03.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/04.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/05.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/06.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/07.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/08.jpg",
+    "biblioteca/thingiverse/6664758 Tiered Storage Box/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Caja con bandejas que se abren en escalera para tornillos y piezas pequeñas."
   },
   {
    "id": "tv-6665518",
@@ -127150,6 +132617,250 @@
    "resumen": "Tarjeta de visita que se monta en una bici de carretera. Pegar cada paso con pegamento rápido."
   },
   {
+   "id": "tv-7162949",
+   "nombre": "Cajonera mini con cajones plegables",
+   "original": "Folding Drawers Mini-Cabinet",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "Reavenk",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:7162949",
+   "carpeta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet",
+   "foto": "biblioteca/miniaturas/tv-7162949.jpg?v=1796624543",
+   "fotoGrande": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Cabinet_1x1.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/Cabinet_1x1.stl",
+     "mb": 0.04,
+     "mm": [
+      15.8,
+      26.8,
+      74.0
+     ],
+     "g": 8,
+     "min": 24,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cabinet_5x1.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/Cabinet_5x1.stl",
+     "mb": 0.09,
+     "mm": [
+      15.8,
+      130.0,
+      74.0
+     ],
+     "g": 34,
+     "min": 63,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cabinet_5x10.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/Cabinet_5x10.stl",
+     "mb": 0.67,
+     "mm": [
+      149.0,
+      130.0,
+      74.0
+     ],
+     "g": 229,
+     "min": 354,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cabinet_5x2.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/Cabinet_5x2.stl",
+     "mb": 0.16,
+     "mm": [
+      30.6,
+      130.0,
+      74.0
+     ],
+     "g": 55,
+     "min": 94,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cabinet_5x5.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/Cabinet_5x5.stl",
+     "mb": 0.35,
+     "mm": [
+      75.0,
+      130.0,
+      74.0
+     ],
+     "g": 120,
+     "min": 192,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniTray_LongPull.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/MiniTray_LongPull.stl",
+     "mb": 0.09,
+     "mm": [
+      80.2,
+      96.9,
+      7.1
+     ],
+     "g": 4,
+     "min": 7,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniTray_NonFolded.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/MiniTray_NonFolded.stl",
+     "mb": 0.04,
+     "mm": [
+      24.2,
+      78.9,
+      13.5
+     ],
+     "g": 4,
+     "min": 8,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.8,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniTray_NonFolded_NoFrontStop.stl",
+     "ruta": "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/MiniTray_NonFolded_NoFrontStop.stl",
+     "mb": 0.04,
+     "mm": [
+      24.2,
+      78.9,
+      13.5
+     ],
+     "g": 4,
+     "min": 8,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0.9,
+     "es": "Tope de bandeja Non Folded (sin, de delante)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    149.0,
+    130.0,
+    74.0
+   ],
+   "cabe": true,
+   "nota": "4287 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 458,
+   "euros": 9.16,
+   "minutos": 756,
+   "minutosPieza": 360,
+   "verTodo": true,
+   "gramosVista": 458,
+   "piezasImprimir": 8,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "8 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 491
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 756
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1285
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "I've been experimenting with designing and printing thin, foldable sheets and thought of creating a small drawer organizer with the idea.\nDemo and assembly at https://youtu.be/KBI11ScuB-M\nThe folded drawers end up with these \"wing\" like features that brush up against the cabinet, creating a slightly extra resistance when pulling the drawers out. While it's not much, it's enough so that the drawers will resist slipping out on their own. \nThere are also notches in the cabinet that interfere with the edges of the middle layer of the wall folds:\nWhen pushing the drawer all the way in, the last bit of push will often give a satisfying snap action and click sound.\nWhen pulling the drawer slowly outward, interference will try to stop the drawer right before it's fully removed.\nThere's also something interesting going on with the handle, involving folding, where the handle can be cantilevered a long distance because its print direction is upward; thus, it doesn't have the same overhang concerns as a non-folded, modeled-in drawer handle.\nBecause this design features numerous small drawers and a folding assembly (approximately 1-2 minutes per drawer), it can require a substantial amount of a",
+   "megusta": 4287,
+   "llegada": 1796624058,
+   "fotos": [
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/00.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/01.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/02.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/03.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/04.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/05.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/06.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/07.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/08.jpg",
+    "biblioteca/thingiverse/7162949 Folding Drawers Mini-Cabinet/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Mueble pequeño de cajones que se imprimen planos y se pliegan."
+  },
+  {
    "id": "tv-7197669",
    "nombre": "Nissan 240Z en tarjeta",
    "original": "Nissan 240Z Kitcard",
@@ -130290,6 +136001,121 @@
    ],
    "sinTraducir": false,
    "resumen": "La Espada Maestra de Zelda en piezas que encajan."
+  },
+  {
+   "id": "tv-796504",
+   "nombre": "Organizador de tornillos M3",
+   "original": "M3 Screw Organizer",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "walter",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:796504",
+   "carpeta": "biblioteca/thingiverse/796504 M3 Screw Organizer",
+   "foto": "biblioteca/miniaturas/tv-796504.jpg?v=1796623347",
+   "fotoGrande": "biblioteca/thingiverse/796504 M3 Screw Organizer/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "M3_Tray_v1-0.STL",
+     "ruta": "biblioteca/thingiverse/796504 M3 Screw Organizer/M3_Tray_v1-0.STL",
+     "mb": 17.84,
+     "mm": [
+      125.0,
+      125.0,
+      16.0
+     ],
+     "g": 53,
+     "min": 82,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Bandeja v1 0",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "M3_Tray_v1-0_LID.STL",
+     "ruta": "biblioteca/thingiverse/796504 M3 Screw Organizer/M3_Tray_v1-0_LID.STL",
+     "mb": 0.15,
+     "mm": [
+      128.6,
+      128.6,
+      8.4
+     ],
+     "g": 16,
+     "min": 25,
+     "muestra": false,
+     "cabe": true,
+     "sop": 0,
+     "es": "Tapa de bandeja v1 0",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    128.6,
+    128.6,
+    16.0
+   ],
+   "cabe": true,
+   "nota": "5915 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 18.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 69,
+   "euros": 1.38,
+   "minutos": 113,
+   "minutosPieza": 88,
+   "verTodo": true,
+   "gramosVista": 69,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 73
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 113
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 192
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Tray with compartments sized for storing M3 or similar screws, designed to be printed with a 0.4mm extrusion width (dividers are 0.8mm thick). Dimensions are 125mm x 125mm x 16mm without lid. You can of course scale it to any size you want, but you may want to scale the extrusion width to match. \nAnother option for storing smaller quantities of screws is a customized version of the compartment case. \nIf you're in the US and need metric or stainless steel hardware, Trimcraft Aviation RC has the best prices I've seen and they have a good selection is sizes useful for 3D printers. Shipping is only $3. BoltDepot is a good option for sizes not available at Trimcraft. You can order in any quantity, but they're usually more expensive. \nPrinter: RigidBot\nFilaments: (full list can be found on thrinter.com)\n-- 3D Supply Source Transparent Orange PLA",
+   "megusta": 5915,
+   "llegada": 1796623329,
+   "fotos": [
+    "biblioteca/thingiverse/796504 M3 Screw Organizer/fotos/00.jpg",
+    "biblioteca/thingiverse/796504 M3 Screw Organizer/fotos/01.jpg",
+    "biblioteca/thingiverse/796504 M3 Screw Organizer/fotos/02.jpg",
+    "biblioteca/thingiverse/796504 M3 Screw Organizer/fotos/03.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "Bandeja de 125 × 125 mm con huecos para tornillos M3."
   },
   {
    "id": "tv-845449",
