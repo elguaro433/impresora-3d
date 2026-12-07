@@ -565,6 +565,14 @@ def secciones(modelos):
         if m['ritmo'] >= 20: m['secciones'].append('tendencia')
     for m in sorted([m for m in modelos if m.get('llegada')], key=lambda m: -m['llegada'])[:60]: m['secciones'].append('reciente')
     for m in sorted([m for m in modelos if m.get('megusta')], key=lambda m: -m['megusta'])[:100]: m['secciones'].append('top')
+    # «Antiguos» (Emmanuel, 07/12: «limpiar lo viejo»): no se borran, se esconden y hay un botón para verlos.
+    # Publicados antes de 2017 con menos de 3000 «me gusta», o hasta 2019 si la portada es solo un render.
+    # Nunca los útiles (repuestos, herramientas, electrónica, impresora, coche) ni los 100 clásicos.
+    UTILES = {'Repuestos de coche', 'Para la impresora 3D', 'Herramientas', 'Electrónica', 'Coche y taller'}
+    for m in modelos:
+        pub = m.get('publicado') or ''
+        m['antiguo'] = bool(pub and m['tema'] not in UTILES and 'top' not in m['secciones'] and
+                            ((pub < '2017-01-01' and (m.get('megusta') or 0) < 3000) or (pub < '2020-01-01' and m.get('portadaRender'))))
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
@@ -631,6 +639,8 @@ def hacer():
             salida[-1]['megusta'] = info.get('megusta', 0)
             salida[-1]['llegada'] = int(min(os.path.getctime(c), os.path.getmtime(inf)))   # cuándo se bajó (la carpeta se crea al bajarlo)
             salida[-1]['publicado'] = info.get('fecha') or (fecha_por_numero(int(info['id'])) if pref == 'tv-' else None)
+            _det = {x.get('f'): x for x in info.get('detalle', [])}
+            salida[-1]['portadaRender'] = bool(_det.get(info.get('portada_fija') or info.get('portada'), {}).get('render'))
             salida[-1]['fotos'] = [os.path.relpath(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
             total = info.get('archivos') or 0
             if total > len(arch):  # el descargador solo baja los 12 primeros

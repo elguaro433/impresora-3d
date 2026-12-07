@@ -165,10 +165,10 @@ async function cargarNube() {
 function pintarTemas() {
   if (MODO !== 'mis') return;
   // Secciones (07/12): para encontrar lo bueno y lo nuevo, además del tema
-  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos']];
-  $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
+  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
+  $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => k === 'antiguo' ? m.antiguo : (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
-  $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
+  $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${MODELOS.filter(m => (t === 'Todos' || m.tema === t) && (seccion === 'antiguo') === !!m.antiguo).length}</small></span>`).join('');
   const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']];
   $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
 }
@@ -176,7 +176,10 @@ function visibles() {
   const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
-    if (seccion && !(m.secciones || []).includes(seccion)) return false;
+    if (seccion === 'antiguo') { if (!m.antiguo) return false; }
+    else if (seccion && !(m.secciones || []).includes(seccion)) return false;
+    // Los antiguos (07/12) solo salen en «📦 Antiguos», o si los marcaste tú (❤️, 💡, ✅)
+    else if (m.antiguo && !(MARCAS[m.id] || {}).fav && !NUBE[m.id]) return false;
     const mk = MARCAS[m.id] || {};
     if (filtro === 'fav' && !mk.fav) return false;
     if ((filtro === 'quiero' || filtro === 'impreso') && NUBE[m.id] !== filtro) return false;
@@ -201,8 +204,9 @@ function pintar() {
   else if (o === 'publicado') v.sort((a, b) => (b.publicado || '').localeCompare(a.publicado || ''));
   else if (o === 'megusta') v.sort((a, b) => (b.megusta || 0) - (a.megusta || 0));
   else if (o === 'nombre') v.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
-  $('#cuenta').textContent = MODELOS.length + ' modelos';
-  $('#info').textContent = v.length === MODELOS.length ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${MODELOS.length}`;
+  const nVis = MODELOS.filter(m => !m.antiguo).length;
+  $('#cuenta').textContent = nVis + ' modelos';
+  $('#info').textContent = v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
   $('#masTV').hidden = true;
   $('#rejilla').innerHTML = v.length ? v.map(m => {
     const mk = MARCAS[m.id] || {}, n = NUBE[m.id];
