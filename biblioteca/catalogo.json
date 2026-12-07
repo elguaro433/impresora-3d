@@ -29042,9 +29042,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Mango para usar varias llaves Allen con más fuerza.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 36.9
   },
   {
@@ -44887,9 +44885,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Base que convierte la Dremel en una pequeña fresadora.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 26.3
   },
   {
@@ -46649,9 +46645,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Dragoncito con un corazón recortado.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 1.8
   },
   {
@@ -61937,9 +61931,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Soporte para tener ordenadas las puntas y discos de la Dremel.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 47.6
   },
   {
@@ -69731,9 +69723,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Herramienta sencilla para copiar y medir ángulos.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 45.0
   },
   {
@@ -91086,9 +91076,7 @@
    ],
    "sinTraducir": false,
    "resumen": "El gato tiene que pescar las chuches del centro.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 2.7
   },
   {
@@ -113238,9 +113226,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Portacuchillas de una pieza con regla de 6 cm.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 43.4
   },
   {
@@ -114225,9 +114211,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Herramienta para marcar líneas paralelas en la madera.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 70.0
   },
   {
@@ -128637,9 +128621,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Dispensador de pienso con tornillo y Arduino.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 3.1
   },
   {
@@ -131728,9 +131710,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Mordaza fuerte y ajustable.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 35.1
   },
   {
@@ -158521,9 +158501,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Sargento totalmente impreso, sin soportes ni pegamento.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 50.5
   },
   {
@@ -160051,9 +160029,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Soporte de pared para un juego de 8 o 12 llaves.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 92.7
   },
   {
@@ -182989,9 +182965,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Llave de carraca pequeña de 3/8 pulgadas.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 31.9
   },
   {
@@ -191231,9 +191205,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Bola con rosca que suelta comida al rodar.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 4.4
   },
   {
@@ -191649,9 +191621,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Escuadra para ángulos de 60° a 135°.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 108.8
   },
   {
@@ -217323,9 +217293,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Tornillo de banco de mesa con mordazas de TPU; 12 cm de apertura.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 83.6
   },
   {
@@ -225746,9 +225714,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Estuche redondeado para la cinta métrica de tela.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 87.3
   },
   {
@@ -232794,9 +232760,7 @@
    ],
    "sinTraducir": false,
    "resumen": "La primera herramienta enviada por correo a la Estación Espacial.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 25.6
   },
   {
@@ -238140,6 +238104,487 @@
    "ritmo": 78.3
   },
   {
+   "id": "tv-6393037",
+   "nombre": "Organizador de cables bajo la mesa",
+   "original": "Under Desk Cable Management",
+   "tema": "Oficina y escritorio",
+   "fuente": "Thingiverse",
+   "autor": "dsw73",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6393037",
+   "carpeta": "biblioteca/thingiverse/6393037 Under Desk Cable Management",
+   "foto": "biblioteca/miniaturas/tv-6393037.jpg?v=1796666189",
+   "fotoGrande": "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "1_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/1_cable_holder_v5.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      35.0,
+      7.0
+     ],
+     "g": 3,
+     "min": 8,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": "Soporte de cable 1 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/2_cable_holder_v5.stl",
+     "mb": 0.09,
+     "mm": [
+      20.0,
+      51.5,
+      7.0
+     ],
+     "g": 4,
+     "min": 11,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.7,
+     "esc": 1.0,
+     "es": "Soporte de cable 2 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "3_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/3_cable_holder_v5.stl",
+     "mb": 0.13,
+     "mm": [
+      20.0,
+      68.0,
+      7.0
+     ],
+     "g": 6,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.1,
+     "esc": 1.0,
+     "es": "Soporte de cable 3 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "4_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/4_cable_holder_v5.stl",
+     "mb": 0.16,
+     "mm": [
+      20.0,
+      84.5,
+      7.0
+     ],
+     "g": 7,
+     "min": 17,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.4,
+     "esc": 1.0,
+     "es": "Soporte de cable 4 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "5_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/5_cable_holder_v5.stl",
+     "mb": 0.22,
+     "mm": [
+      20.0,
+      101.0,
+      7.0
+     ],
+     "g": 8,
+     "min": 20,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.8,
+     "esc": 1.0,
+     "es": "Soporte de cable 5 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "6_cable_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/6_cable_holder_v5.stl",
+     "mb": 0.25,
+     "mm": [
+      20.0,
+      117.5,
+      7.0
+     ],
+     "g": 10,
+     "min": 24,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.2,
+     "esc": 1.0,
+     "es": "Soporte de cable 6 v5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Power_strip_holder_v5.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/Power_strip_holder_v5.stl",
+     "mb": 0.02,
+     "mm": [
+      25.0,
+      83.5,
+      47.5
+     ],
+     "g": 16,
+     "min": 48,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 3.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "SSD_Drive_Spacer.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/SSD_Drive_Spacer.stl",
+     "mb": 0.03,
+     "mm": [
+      20.0,
+      96.8,
+      3.0
+     ],
+     "g": 5,
+     "min": 12,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "SSD_Drive_holder.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/SSD_Drive_holder.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      96.7,
+      10.1
+     ],
+     "g": 7,
+     "min": 18,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 14.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Samsung_Portable_SSD_T7_Holder.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/Samsung_Portable_SSD_T7_Holder.stl",
+     "mb": 0.06,
+     "mm": [
+      20.0,
+      84.0,
+      11.0
+     ],
+     "g": 6,
+     "min": 16,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.5,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Switch_Holder.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/Switch_Holder.stl",
+     "mb": 0.05,
+     "mm": [
+      36.6,
+      105.0,
+      34.0
+     ],
+     "g": 26,
+     "min": 67,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 10.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "cable_mess_holder.stl",
+     "ruta": "biblioteca/thingiverse/6393037 Under Desk Cable Management/cable_mess_holder.stl",
+     "mb": 0.05,
+     "mm": [
+      43.5,
+      20.0,
+      35.0
+     ],
+     "g": 7,
+     "min": 24,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 4.7,
+     "esc": 1.0,
+     "es": "Soporte de cable mess",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    43.5,
+    117.5,
+    47.5
+   ],
+   "cabe": true,
+   "nota": "7493 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 105,
+   "euros": 2.1,
+   "minutos": 286,
+   "minutosPieza": 73,
+   "verTodo": true,
+   "gramosVista": 105,
+   "piezasImprimir": 12,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "12 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 186
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 286
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 486
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Parts for cable management under a desk. They are screwed to the desk and use tie wraps to fasten the cables.\nAdded 4,5 and 6 Cable holders.\nAdded Samsung Portable T7 SSD Drvive Holder\nAdded regular SSD Drive Holder",
+   "megusta": 7493,
+   "llegada": 1796666119,
+   "publicado": "2023-12-23",
+   "fotos": [
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/00.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/01.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/02.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/03.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/04.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/05.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/06.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/07.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/08.jpg",
+    "biblioteca/thingiverse/6393037 Under Desk Cable Management/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "reciente"
+   ],
+   "ritmo": 210.9
+  },
+  {
+   "id": "tv-6413507",
+   "nombre": "Psyduck (Pokémon)",
+   "original": "Psyduck (Pokemon)",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Infalivia",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:6413507",
+   "carpeta": "biblioteca/thingiverse/6413507 Psyduck (Pokemon)",
+   "foto": "biblioteca/miniaturas/tv-6413507.jpg?v=1796666190",
+   "fotoGrande": "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Psyduck_.stl",
+     "ruta": "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/Psyduck_.stl",
+     "mb": 61.1,
+     "mm": [
+      55.8,
+      71.3,
+      76.5
+     ],
+     "g": 32,
+     "min": 91,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.5,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Psyduck_suport.stl",
+     "ruta": "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/Psyduck_suport.stl",
+     "mb": 62.43,
+     "mm": [
+      70.1,
+      81.2,
+      85.3
+     ],
+     "g": 45,
+     "min": 122,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 16.3,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    70.1,
+    81.2,
+    85.3
+   ],
+   "cabe": true,
+   "nota": "1023 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 123.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 77,
+   "euros": 1.54,
+   "minutos": 219,
+   "minutosPieza": 128,
+   "verTodo": true,
+   "gramosVista": 77,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Los archivos vienen en pulgadas: escálalo al 2540 % en el laminador (aquí ya se ve el tamaño real)."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 142
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 219
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 372
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Psyduck for 3d printing.\nCheck my instagram: @infalivia\nhttps://www.instagram.com/infalivia/",
+   "megusta": 1023,
+   "llegada": 1796665571,
+   "publicado": "2024-01-02",
+   "fotos": [
+    "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/fotos/00.jpg",
+    "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/fotos/01.jpg",
+    "biblioteca/thingiverse/6413507 Psyduck (Pokemon)/fotos/02.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 29.1
+  },
+  {
    "id": "tv-6423138",
    "nombre": "Under Desk Drawer",
    "original": "Under Desk Drawer",
@@ -240825,6 +241270,206 @@
    "ritmo": 386.6
   },
   {
+   "id": "tv-6516633",
+   "nombre": "Jabonera que escurre sola",
+   "original": "Soap Holder - Self Draining",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "MuskokaResearch",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:6516633",
+   "carpeta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining",
+   "foto": "biblioteca/miniaturas/tv-6516633.jpg?v=1796666191",
+   "fotoGrande": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Foot_TPU_Front.stl",
+     "ruta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/Foot_TPU_Front.stl",
+     "mb": 1.1,
+     "mm": [
+      8.893,
+      2.0,
+      8.892
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.04299,
+     "esc": 1.0,
+     "es": "Pie TPU (de delante)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Foot_TPU_Rear.stl",
+     "ruta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/Foot_TPU_Rear.stl",
+     "mb": 2.84,
+     "mm": [
+      9.428,
+      3.0,
+      9.428
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1327,
+     "esc": 1.0,
+     "es": "Pie TPU (de detrás)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Soap_Tray.stl",
+     "ruta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/Soap_Tray.stl",
+     "mb": 33.93,
+     "mm": [
+      125.0,
+      3.0,
+      65.0
+     ],
+     "g": 8,
+     "min": 34,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.3,
+     "esc": 1.0,
+     "es": "Bandeja",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Soap_Tray_2.stl",
+     "ruta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/Soap_Tray_2.stl",
+     "mb": 4.29,
+     "mm": [
+      125.0,
+      3.0,
+      65.0
+     ],
+     "g": 7,
+     "min": 32,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 7.0,
+     "esc": 1.0,
+     "es": "Bandeja 2",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Soap_Tray_Base.stl",
+     "ruta": "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/Soap_Tray_Base.stl",
+     "mb": 12.87,
+     "mm": [
+      130.0,
+      20.0,
+      77.5
+     ],
+     "g": 36,
+     "min": 100,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 12.8,
+     "esc": 1.0,
+     "es": "Base de bandeja",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    130.0,
+    20.0,
+    77.5
+   ],
+   "cabe": true,
+   "nota": "3148 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 55.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 46,
+   "euros": 0.92,
+   "minutos": 149,
+   "minutosPieza": 106,
+   "verTodo": true,
+   "gramosVista": 46,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "4 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 97
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 149
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 253
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Self-draining soap holder for bathroom or kitchen.",
+   "megusta": 3148,
+   "llegada": 1796666169,
+   "publicado": "2024-03-04",
+   "fotos": [
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/00.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/01.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/02.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/03.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/04.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/05.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/06.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/07.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/08.jpg",
+    "biblioteca/thingiverse/6516633 Soap Holder - Self Draining/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 94.9
+  },
+  {
    "id": "tv-6516788",
    "nombre": "Lámpara de techo de bosque",
    "original": "Forest ceiling lamp",
@@ -241191,6 +241836,228 @@
    "resumen": "Soporte de pared para mandos de PS2, PS3 y PS4.",
    "secciones": [],
    "ritmo": 8.5
+  },
+  {
+   "id": "tv-6550035",
+   "nombre": "Forklift Kit Card with Pallet",
+   "original": "Forklift Kit Card with Pallet",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "CheezyLabs",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:6550035",
+   "carpeta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet",
+   "foto": "biblioteca/miniaturas/tv-6550035.jpg?v=1796666192",
+   "fotoGrande": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Forklift_Kit.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/Forklift_Kit.stl",
+     "mb": 46.91,
+     "mm": [
+      157.2,
+      115.7,
+      22.8
+     ],
+     "g": 45,
+     "min": 107,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 19.8,
+     "esc": 1.0,
+     "es": "Kit",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Forklift_Kit_Frameless.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/Forklift_Kit_Frameless.stl",
+     "mb": 45.83,
+     "mm": [
+      96.6,
+      68.5,
+      15.2
+     ],
+     "g": 12,
+     "min": 31,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.7,
+     "esc": 1.0,
+     "es": "Kit Frameless",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "black.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/black.stl",
+     "mb": 16.65,
+     "mm": [
+      117.9,
+      115.7,
+      12.1
+     ],
+     "g": 11,
+     "min": 28,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "grey.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/grey.stl",
+     "mb": 23.34,
+     "mm": [
+      149.2,
+      108.0,
+      22.6
+     ],
+     "g": 14,
+     "min": 37,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 10.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "tan.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/tan.stl",
+     "mb": 0.26,
+     "mm": [
+      62.6,
+      38.0,
+      6.0
+     ],
+     "g": 5,
+     "min": 13,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.9,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "yellow.stl",
+     "ruta": "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/yellow.stl",
+     "mb": 6.67,
+     "mm": [
+      68.5,
+      52.3,
+      22.8
+     ],
+     "g": 10,
+     "min": 28,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    157.2,
+    115.7,
+    22.8
+   ],
+   "cabe": true,
+   "nota": "9177 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 139.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 97,
+   "euros": 1.94,
+   "minutos": 250,
+   "minutosPieza": 113,
+   "verTodo": true,
+   "gramosVista": 97,
+   "piezasImprimir": 6,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "6 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 162
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 250
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 425
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Currently trying to grow my Youtube.\nSubscribing would mean a lot!\nhttps://www.youtube.com/@cheezylabs\nFor commercial licensing, check out my Patreon.\nhttps://www.patreon.com/Cheezylabs\nI created this little kit card that assembles into a little forklift - complete with a mini palette!\nThe forks can slide up and down as well as tilt. Wheels should move freely.\nPrinted on a Prusa mk3 with the Palette Pro 3.\nNo supports needed (they are built into the model)\nFinished model is pretty small - about 50mm in height.\nI've included files in multiple parts for each color as well as a single color version.\nFor those of you without multicolor printers, I included one file with all the parts (without the frame) so you would need to break them apart yourself for each color you want.\nPlease note fitment may be different for different printers. Everything should snap in place, aside from the cabin which may need to be glued since the pillars are thin. \nSome tests show the steering wheel and seat may be loose depending on your first layer Z height because of elephants feet. Adjusting that may help with proper fitment.\nI'm always open to any suggestions for changes/improvements. If you have any, pl",
+   "megusta": 9177,
+   "llegada": 1796666101,
+   "publicado": "2024-03-26",
+   "fotos": [
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/00.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/01.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/02.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/03.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/04.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/05.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/06.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/07.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/08.jpg",
+    "biblioteca/thingiverse/6550035 Forklift Kit Card with Pallet/fotos/09.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 282.9
   },
   {
    "id": "tv-6564166",
@@ -242770,6 +243637,132 @@
     "novedad"
    ],
    "ritmo": 107.1
+  },
+  {
+   "id": "tv-6613158",
+   "nombre": "Spiral cone fidget toy (new!)",
+   "original": "Spiral cone fidget toy (new!)",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "Mixaprinter",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6613158",
+   "carpeta": "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)",
+   "foto": "biblioteca/miniaturas/tv-6613158.jpg?v=1796666241",
+   "fotoGrande": "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Inner.stl",
+     "ruta": "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/Inner.stl",
+     "mb": 7.12,
+     "mm": [
+      65.0,
+      65.0,
+      110.0
+     ],
+     "g": 50,
+     "min": 140,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Outer.stl",
+     "ruta": "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/Outer.stl",
+     "mb": 8.67,
+     "mm": [
+      80.3,
+      80.3,
+      82.8
+     ],
+     "g": 54,
+     "min": 142,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    80.3,
+    80.3,
+    110.0
+   ],
+   "cabe": true,
+   "nota": "4342 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 15.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 104,
+   "euros": 2.08,
+   "minutos": 288,
+   "minutosPieza": 148,
+   "verTodo": true,
+   "gramosVista": 104,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 187
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 288
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 490
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Improved version, very smooth movement.\nSuper relaxing effect, fight your anxiety!\nIn order to successfully print this model you will need absolutely any 3D printer; no supports or raft are needed.\nJust set the standard parameters, nozzle 0.4, layer thickness 0.2 and go!",
+   "megusta": 4342,
+   "llegada": 1796666214,
+   "publicado": "2024-05-08",
+   "fotos": [
+    "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/00.jpg",
+    "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/03.jpg",
+    "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/04.jpg",
+    "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/01.jpg",
+    "biblioteca/thingiverse/6613158 Spiral cone fidget toy (new!)/fotos/02.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 140.0
   },
   {
    "id": "tv-661993",
@@ -244437,6 +245430,160 @@
     "reciente"
    ],
    "ritmo": 129.4
+  },
+  {
+   "id": "tv-6635103",
+   "nombre": "Psyduck a varios colores",
+   "original": "Psyduck Multicolor",
+   "tema": "Personajes",
+   "fuente": "Thingiverse",
+   "autor": "Entroisdimensions_figurine",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:6635103",
+   "carpeta": "biblioteca/thingiverse/6635103 Psyduck Multicolor",
+   "foto": "biblioteca/miniaturas/tv-6635103.jpg?v=1796666241",
+   "fotoGrande": "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/01.jpg",
+   "archivos": [
+    {
+     "nombre": "Psyduck.stl",
+     "ruta": "biblioteca/thingiverse/6635103 Psyduck Multicolor/Psyduck.stl",
+     "mb": 26.16,
+     "mm": [
+      74.7,
+      74.7,
+      100.0
+     ],
+     "g": 59,
+     "min": 157,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 30.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "psyduck_Multicolor_AMS_Bambu_Lab_X1C.3mf",
+     "ruta": "biblioteca/thingiverse/6635103 Psyduck Multicolor/psyduck_Multicolor_AMS_Bambu_Lab_X1C.3mf",
+     "mb": 9.74,
+     "mm": [
+      85.5,
+      120.4,
+      117.0
+     ],
+     "g": 102,
+     "min": 258,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 57.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "psyduck_Multicolor_XL_prusa.3mf",
+     "ruta": "biblioteca/thingiverse/6635103 Psyduck Multicolor/psyduck_Multicolor_XL_prusa.3mf",
+     "mb": 9.75,
+     "mm": [
+      74.7,
+      74.7,
+      100.0
+     ],
+     "g": 59,
+     "min": 157,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 30.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    85.5,
+    120.4,
+    117.0
+   ],
+   "cabe": true,
+   "nota": "657 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 45.6,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 220,
+   "euros": 4.4,
+   "minutos": 578,
+   "minutosPieza": 264,
+   "verTodo": true,
+   "gramosVista": 220,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "4 colores",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 4,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 376
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 578
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 983
+     }
+    ],
+    "ace": true,
+    "colores": 4
+   },
+   "descripcion": "Psyduck is now available, and you have the choice between different file formats:\nSTL\n3mf for Multicolor Bambu Lab printer\n3mf for Multicolor Prusa printer\nVideo of printing the model: Instagram, TikTok, YouTube\nFor printing, I used PolyTerra PLA filament from Polymaker:\n4 colors version:\nPolyTerra PLA Savannah Yellow \nPolyTerra PLA Army Beige\nPolyTerra PLA Charcoal Black\nPolyTerra PLA Cotton White \nTo discover which new models will be released next, follow @polymaker_figurines:\nInstagram, TikTok, YouTube\nJoin the Figurines Community on Discord\nHappy Printing!",
+   "megusta": 657,
+   "llegada": 1796666213,
+   "publicado": "2024-05-24",
+   "fotos": [
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/01.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/02.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/03.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/04.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/05.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/06.jpg",
+    "biblioteca/thingiverse/6635103 Psyduck Multicolor/fotos/00.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 21.5
   },
   {
    "id": "tv-6664758",
@@ -248529,8 +249676,999 @@
    "ritmo": 146.9
   },
   {
+   "id": "tv-6748277",
+   "nombre": "Dummy 13 by: Soozafone",
+   "original": "Dummy 13 by: Soozafone",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "thindersteel2098",
+   "licencia": "Creative Commons - Attribution",
+   "enlace": "https://www.thingiverse.com/thing:6748277",
+   "carpeta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone",
+   "foto": "biblioteca/miniaturas/tv-6748277.jpg?v=1796666195",
+   "fotoGrande": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "adapter_stand.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/adapter_stand.stl",
+     "mb": 1.47,
+     "mm": [
+      8.0,
+      12.1,
+      6.499
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.02275,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "all_armor_parts.3mf",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/all_armor_parts.3mf",
+     "mb": 0.75,
+     "mm": [
+      20.0,
+      26.0,
+      24.0
+     ],
+     "g": 12,
+     "min": 33,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.9,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "all_frame_parts.3mf",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/all_frame_parts.3mf",
+     "mb": 3.56,
+     "mm": [
+      22.0,
+      33.5,
+      8.3
+     ],
+     "g": 4,
+     "min": 11,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 10.0,
+     "esc": 1.0,
+     "es": "Piezas de marco all",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_abdomen.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_abdomen.stl",
+     "mb": 0.16,
+     "mm": [
+      16.0,
+      11.3,
+      15.5
+     ],
+     "g": 1,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_crotch.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_crotch.stl",
+     "mb": 0.1,
+     "mm": [
+      13.0,
+      14.0,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_foot_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_foot_2x.stl",
+     "mb": 0.29,
+     "mm": [
+      16.2,
+      8.0,
+      8.0
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_forearm_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_forearm_2x.stl",
+     "mb": 0.09,
+     "mm": [
+      8.0,
+      21.0,
+      9.0
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_head.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_head.stl",
+     "mb": 0.11,
+     "mm": [
+      17.5,
+      14.0,
+      11.5
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_hip_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_hip_2x.stl",
+     "mb": 0.16,
+     "mm": [
+      8.0,
+      12.0,
+      10.8
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.03398,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_inner_chest.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_inner_chest.stl",
+     "mb": 0.05,
+     "mm": [
+      19.0,
+      8.0,
+      10.0
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": "Pecho armor (de dentro)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_knee_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_knee_2x.stl",
+     "mb": 0.02,
+     "mm": [
+      5.0,
+      10.0,
+      3.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.07621,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_neck.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_neck.stl",
+     "mb": 0.32,
+     "mm": [
+      7.0,
+      7.0,
+      5.141
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.004092,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_outer_chest.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_outer_chest.stl",
+     "mb": 0.89,
+     "mm": [
+      18.0,
+      15.0,
+      20.0
+     ],
+     "g": 2,
+     "min": 9,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": "Pecho armor (de fuera)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_shin_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_shin_2x.stl",
+     "mb": 0.13,
+     "mm": [
+      9.0,
+      26.0,
+      9.4
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.8,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_shoulder_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_shoulder_2x.stl",
+     "mb": 0.1,
+     "mm": [
+      8.0,
+      9.0,
+      8.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.03062,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_thigh_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_thigh_2x.stl",
+     "mb": 0.1,
+     "mm": [
+      12.0,
+      9.0,
+      24.0
+     ],
+     "g": 1,
+     "min": 8,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_toe_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_toe_2x.stl",
+     "mb": 0.34,
+     "mm": [
+      8.0,
+      7.0,
+      3.5
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_upper_arm_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_upper_arm_2x.stl",
+     "mb": 0.03,
+     "mm": [
+      8.0,
+      11.0,
+      7.0
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.066,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "armor_waist.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/armor_waist.stl",
+     "mb": 0.2,
+     "mm": [
+      20.0,
+      16.0,
+      15.2
+     ],
+     "g": 1,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_abdomen.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_abdomen.stl",
+     "mb": 0.76,
+     "mm": [
+      9.0,
+      18.2,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_ankle_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_ankle_2x.stl",
+     "mb": 0.45,
+     "mm": [
+      9.0,
+      9.96,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_chest.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_chest.stl",
+     "mb": 1.44,
+     "mm": [
+      18.0,
+      24.4,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 1.0,
+     "es": "Pecho de marco",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_clavicle_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_clavicle_2x.stl",
+     "mb": 1.36,
+     "mm": [
+      8.998,
+      12.22,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.00344,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_forearm_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_forearm_2x.stl",
+     "mb": 0.71,
+     "mm": [
+      6.0,
+      20.5,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_head.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_head.stl",
+     "mb": 0.43,
+     "mm": [
+      9.0,
+      11.22,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Cabeza de marco",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_hip_and_shoulder_4x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_hip_and_shoulder_4x.stl",
+     "mb": 0.37,
+     "mm": [
+      9.0,
+      12.12,
+      5.499
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.05423,
+     "esc": 1.0,
+     "es": "Hombro de marco hip",
+     "veces": 4,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_hips.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_hips.stl",
+     "mb": 1.49,
+     "mm": [
+      22.0,
+      6.0,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_knee_and_elbow_4x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_knee_and_elbow_4x.stl",
+     "mb": 0.18,
+     "mm": [
+      15.0,
+      9.6,
+      2.8
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 4,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_neck.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_neck.stl",
+     "mb": 1.53,
+     "mm": [
+      6.0,
+      16.0,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Cuello de marco",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_shin_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_shin_2x.stl",
+     "mb": 0.48,
+     "mm": [
+      6.0,
+      33.5,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_thigh_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_thigh_2x.stl",
+     "mb": 0.16,
+     "mm": [
+      8.0,
+      24.5,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_upper_arm_2x.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_upper_arm_2x.stl",
+     "mb": 0.18,
+     "mm": [
+      8.0,
+      16.5,
+      5.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": "Brazo de marco (de arriba)",
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "frame_waist.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/frame_waist.stl",
+     "mb": 0.91,
+     "mm": [
+      9.0,
+      16.2,
+      5.5
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_fist_left.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_fist_left.stl",
+     "mb": 0.56,
+     "mm": [
+      10.37,
+      11.38,
+      7.899
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.01266,
+     "esc": 1.0,
+     "es": "Mano fist (izquierda)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_fist_right.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_fist_right.stl",
+     "mb": 0.56,
+     "mm": [
+      10.37,
+      11.38,
+      7.899
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.01266,
+     "esc": 1.0,
+     "es": "Mano fist (derecha)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_grip_left.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_grip_left.stl",
+     "mb": 0.6,
+     "mm": [
+      10.27,
+      13.0,
+      8.013
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.227,
+     "esc": 1.0,
+     "es": "Mano grip (izquierda)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_grip_right.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_grip_right.stl",
+     "mb": 0.6,
+     "mm": [
+      10.27,
+      13.0,
+      8.013
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.227,
+     "esc": 1.0,
+     "es": "Mano grip (derecha)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_open_left.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_open_left.stl",
+     "mb": 0.4,
+     "mm": [
+      14.4,
+      17.5,
+      8.3
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 1.0,
+     "es": "Mano open (izquierda)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "hand_open_right.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/hand_open_right.stl",
+     "mb": 0.4,
+     "mm": [
+      14.4,
+      17.5,
+      8.3
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 1.0,
+     "es": "Mano open (derecha)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "runner_armor.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/runner_armor.stl",
+     "mb": 2.51,
+     "mm": [
+      115.0,
+      84.0,
+      24.0
+     ],
+     "g": 19,
+     "min": 49,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 4.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "runner_frame.stl",
+     "ruta": "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/runner_frame.stl",
+     "mb": 9.25,
+     "mm": [
+      125.0,
+      97.4,
+      8.3
+     ],
+     "g": 17,
+     "min": 40,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    125.0,
+    97.4,
+    24.0
+   ],
+   "cabe": true,
+   "nota": "9359 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 34.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 111,
+   "euros": 2.22,
+   "minutos": 377,
+   "minutosPieza": 55,
+   "verTodo": true,
+   "gramosVista": 111,
+   "piezasImprimir": 62,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "62 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 245
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 377
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 641
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "This is a dummy-13 figure by Zoozafone (not my original creation) but i noticed that it wasnt on this website and i know a lot of people use it so i decided to post it here.\nP.S. (This is infact the updated 1.0 model and not the beta files sorry for that)\nThe originals:\nhttps://www.printables.com/model/593185-dummy-13-printable-jointed-figure-beta-files\nhttps://www.printables.com/model/981111-dummy-13-version-10\nDummy 13 Version 1.0 © 2024 by Gabriel Rosiak is licensed under CC BY 4.0",
+   "megusta": 9359,
+   "llegada": 1796665442,
+   "publicado": "2024-09-03",
+   "fotos": [
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/00.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/01.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/02.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/03.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/04.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/05.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/06.jpg",
+    "biblioteca/thingiverse/6748277 Dummy 13 by Soozafone/fotos/07.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 344.9
+  },
+  {
    "id": "tv-6761838",
-   "nombre": "Beer Crate Battery Storage",
+   "nombre": "Caja de pilas «caja de cervezas»",
    "original": "Beer Crate Battery Storage",
    "tema": "Casa y cocina",
    "fuente": "Thingiverse",
@@ -249229,7 +251367,7 @@
     "biblioteca/thingiverse/6761838 Beer Crate Battery Storage/fotos/08.jpg",
     "biblioteca/thingiverse/6761838 Beer Crate Battery Storage/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -249531,6 +251669,136 @@
    "ritmo": 146.0
   },
   {
+   "id": "tv-6792530",
+   "nombre": "Estuche de viaje para cepillo y pasta",
+   "original": "Travel toothbrush case",
+   "tema": "Casa y cocina",
+   "fuente": "Thingiverse",
+   "autor": "raupulus",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6792530",
+   "carpeta": "biblioteca/thingiverse/6792530 Travel toothbrush case",
+   "foto": "biblioteca/miniaturas/tv-6792530.jpg?v=1796666197",
+   "fotoGrande": "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/01.jpg",
+   "archivos": [
+    {
+     "nombre": "Travel_toothbrush_case.3mf",
+     "ruta": "biblioteca/thingiverse/6792530 Travel toothbrush case/Travel_toothbrush_case.3mf",
+     "mb": 0.32,
+     "mm": [
+      61.2,
+      39.9,
+      12.0
+     ],
+     "g": 9,
+     "min": 23,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.2,
+     "esc": 1.0,
+     "es": "Caja",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Travel_toothbrush_case.stl",
+     "ruta": "biblioteca/thingiverse/6792530 Travel toothbrush case/Travel_toothbrush_case.stl",
+     "mb": 0.84,
+     "mm": [
+      61.2,
+      39.9,
+      12.0
+     ],
+     "g": 9,
+     "min": 23,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.2,
+     "esc": 1.0,
+     "es": "Caja",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    61.2,
+    39.9,
+    12.0
+   ],
+   "cabe": true,
+   "nota": "154 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 9,
+   "euros": 0.18,
+   "minutos": 29,
+   "minutosPieza": 29,
+   "verTodo": true,
+   "gramosVista": 9,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": [
+     "4 colores"
+    ]
+   },
+   "nColores": 4,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 19
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 29
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 49
+     }
+    ],
+    "ace": true,
+    "colores": 4
+   },
+   "descripcion": "Case to isolate toothbrushes when traveling allowing ventilation to prevent water from stagnating",
+   "megusta": 154,
+   "llegada": 1796666079,
+   "publicado": "2024-10-09",
+   "fotos": [
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/01.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/02.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/03.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/04.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/05.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/06.jpg",
+    "biblioteca/thingiverse/6792530 Travel toothbrush case/fotos/00.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 5.9
+  },
+  {
    "id": "tv-6802568",
    "nombre": "Embellecedor del maletero del Peugeot 206",
    "original": "Peugeot 206 Trunk Cover",
@@ -249765,6 +252033,133 @@
    "ritmo": 39.3
   },
   {
+   "id": "tv-6813141",
+   "nombre": "Base para iPhone en modo StandBy",
+   "original": " iPhone Standby Mode Dock (designed with OVERWERK)",
+   "tema": "Móvil y gadgets",
+   "fuente": "Thingiverse",
+   "autor": "Fngn",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:6813141",
+   "carpeta": "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)",
+   "foto": "biblioteca/miniaturas/tv-6813141.jpg?v=1796666213",
+   "fotoGrande": "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "iPhone_dock_-_clicker.stl",
+     "ruta": "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/iPhone_dock_-_clicker.stl",
+     "mb": 0.32,
+     "mm": [
+      108.0,
+      28.0,
+      37.4
+     ],
+     "g": 11,
+     "min": 34,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.0,
+     "esc": 1.0,
+     "es": "Móvil clicker",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "iPhone_dock_-_main_body.stl",
+     "ruta": "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/iPhone_dock_-_main_body.stl",
+     "mb": 1.14,
+     "mm": [
+      154.0,
+      84.4,
+      148.8
+     ],
+     "g": 304,
+     "min": 718,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 33.1,
+     "esc": 1.0,
+     "es": "Cuerpo de móvil main",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    154.0,
+    84.4,
+    148.8
+   ],
+   "cabe": true,
+   "nota": "1440 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 315,
+   "euros": 6.3,
+   "minutos": 758,
+   "minutosPieza": 724,
+   "verTodo": true,
+   "gramosVista": 315,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 493
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 758
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1289
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "This is a redistributed model originally created by Scott Yu-Jan and licensed under the CC BY-NC 4.0 license.",
+   "megusta": 1440,
+   "llegada": 1796666192,
+   "publicado": "2024-10-29",
+   "fotos": [
+    "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/fotos/00.jpg",
+    "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/fotos/01.jpg",
+    "biblioteca/thingiverse/6813141  iPhone Standby Mode Dock (designed with OVERWERK)/fotos/02.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 56.9
+  },
+  {
    "id": "tv-681877",
    "nombre": "Púa de guitarra con apoyo",
    "original": "Guitar Pick",
@@ -249863,6 +252258,109 @@
    "resumen": "Púa de guitarra con un hueco para apoyar el dedo.",
    "secciones": [],
    "ritmo": 13.4
+  },
+  {
+   "id": "tv-6824451",
+   "nombre": "Casita de jengibre en tarjeta",
+   "original": "Gingerbread House Kit Card - Finnish version",
+   "tema": "Navidad y fiestas",
+   "fuente": "Thingiverse",
+   "autor": "Kangatar",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6824451",
+   "carpeta": "biblioteca/thingiverse/6824451 Gingerbread House Kit Card - Finnish version",
+   "foto": "biblioteca/miniaturas/tv-6824451.jpg?v=1796666213",
+   "fotoGrande": "biblioteca/thingiverse/6824451 Gingerbread House Kit Card - Finnish version/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "gingerbread_kit_A_FIN.stl",
+     "ruta": "biblioteca/thingiverse/6824451 Gingerbread House Kit Card - Finnish version/gingerbread_kit_A_FIN.stl",
+     "mb": 5.07,
+     "mm": [
+      110.2,
+      78.8,
+      2.6
+     ],
+     "g": 11,
+     "min": 25,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.1,
+     "esc": 1.0,
+     "es": "Gingerbread House Kit Card - Finnish version",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    110.2,
+    78.8,
+    2.6
+   ],
+   "cabe": true,
+   "nota": "1967 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 5.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 11,
+   "euros": 0.22,
+   "minutos": 31,
+   "minutosPieza": 31,
+   "verTodo": true,
+   "gramosVista": 11,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 20
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 31
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 53
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Sama kuin alkuperäinen, mutta sivistyksen kielellä. Perkele!",
+   "megusta": 1967,
+   "llegada": 1796666203,
+   "publicado": "2024-11-08",
+   "fotos": [
+    "biblioteca/thingiverse/6824451 Gingerbread House Kit Card - Finnish version/fotos/00.jpg",
+    "biblioteca/thingiverse/6824451 Gingerbread House Kit Card - Finnish version/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 78.8
   },
   {
    "id": "tv-683053",
@@ -250252,6 +252750,115 @@
     "novedad"
    ],
    "ritmo": 202.7
+  },
+  {
+   "id": "tv-6852753",
+   "nombre": "E200 | Toy Sniper rifle (Working!)",
+   "original": "E200 | Toy Sniper rifle (Working!)",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "Ekcnheb",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:6852753",
+   "carpeta": "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)",
+   "foto": "biblioteca/miniaturas/tv-6852753.jpg?v=1796666197",
+   "fotoGrande": "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "8X50MM.stl",
+     "ruta": "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/8X50MM.stl",
+     "mb": 0.19,
+     "mm": [
+      8.0,
+      50.0,
+      8.0
+     ],
+     "g": 2,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.0,
+     "esc": 1.0,
+     "es": "E200 | Toy Sniper rifle (Working!)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    8.0,
+    50.0,
+    8.0
+   ],
+   "cabe": true,
+   "nota": "6022 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 2,
+   "euros": 0.04,
+   "minutos": 12,
+   "minutosPieza": 12,
+   "verTodo": true,
+   "gramosVista": 2,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 8
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 12
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 20
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Youtube video - watch it!\nhttps://www.youtube.com/watch?v=1dv7Zit4cRk&ab\nSTEP file available via my website:\nhttps://www.ekcnheb.com\nE200 is a toy that mechanically is a slingshot and is NOT A FIREARM and you can use for target practice around the house\nE200 - Ekcnheb\nThe “E200” was invented as a toy based on the systems/mechanisms that are used inside functional Lego gun models, the advantage of 3d printing is these mechanisms can get much smaller, and much better. with 3d printing, you are not limited by pieces that Lego creates but only by your imagination. both the working Lego models, and now, 3d printed models have the same common goal, which is to launch a piece of plastic down a barrel in the coolest or most realistic way. \nThe name “E200” comes as a play on words, from the CheyTac company's M200 intervention as it was the model I based the appearance on. The “E” in “E200” is Ekcnheb of course.\nI'm hoping that more Inventors will see this new branch of technology and use its advantages to create brilliant and intricate mechanisms and share them with everyone!",
+   "megusta": 6022,
+   "llegada": 1796666155,
+   "publicado": "2024-12-01",
+   "fotos": [
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/00.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/02.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/03.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/04.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/05.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/06.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/07.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/08.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/09.jpg",
+    "biblioteca/thingiverse/6852753 E200  Toy Sniper rifle (Working!)/fotos/01.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 248.7
   },
   {
    "id": "tv-685617",
@@ -251718,6 +254325,116 @@
    "ritmo": 8.2
   },
   {
+   "id": "tv-6947687",
+   "nombre": "E18 | Toy pistol (Working!)",
+   "original": "E18 | Toy pistol (Working!)",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "Ekcnheb",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:6947687",
+   "carpeta": "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)",
+   "foto": "biblioteca/miniaturas/tv-6947687.jpg?v=1796666197",
+   "fotoGrande": "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "9X30MM.stl",
+     "ruta": "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/9X30MM.stl",
+     "mb": 0.44,
+     "mm": [
+      9.0,
+      30.0,
+      9.0
+     ],
+     "g": 1,
+     "min": 4,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.9,
+     "esc": 1.0,
+     "es": "E18 | Toy pistol (Working!)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    9.0,
+    30.0,
+    9.0
+   ],
+   "cabe": true,
+   "nota": "8682 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 0.4,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 1,
+   "euros": 0.02,
+   "minutos": 10,
+   "minutosPieza": 10,
+   "verTodo": true,
+   "gramosVista": 1,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": []
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 6
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 10
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 17
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "YouTube video - watch it!\nhttps://www.youtube.com/watch?v=d-56inS1_gg&ab_channel=Ekcnheb\nSTEP file available via my website:\nhttps://www.ekcnheb.com\nBig thanks to Mutee for making the attachment pack!\nhttps://www.thingiverse.com/mutee/designs\nE18 is a toy that mechanically is a slingshot and is NOT A FIREARM\nE18 - Ekcnheb\nThe “E18” came about as a challenge to fit my slingshot mechanism into a small package / pistol format. I also have had a few comments from users wanting to print my other models however they didn't have enough filament or the models were to big for their liking, so here we are with the E18 pistol!\nThe name “E18” is just Sig M18 but I slapped a \"E\" for Ekcnheb on the front.",
+   "megusta": 8682,
+   "llegada": 1796666126,
+   "publicado": "2025-02-13",
+   "fotos": [
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/00.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/01.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/02.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/03.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/04.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/05.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/06.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/07.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/08.jpg",
+    "biblioteca/thingiverse/6947687 E18  Toy pistol (Working!)/fotos/09.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "tendencia",
+    "reciente"
+   ],
+   "ritmo": 398.7
+  },
+  {
    "id": "tv-6949020",
    "nombre": "Embudo moderno",
    "original": "Modern Funnel",
@@ -251819,8 +254536,7 @@
    "resumen": "Embudo con canal de aire; 11 cm de base.",
    "secciones": [
     "novedad",
-    "tendencia",
-    "reciente"
+    "tendencia"
    ],
    "ritmo": 167.3
   },
@@ -251945,6 +254661,156 @@
    "resumen": "Copia del ajedrez Bauhaus de Josef Hartwig.",
    "secciones": [],
    "ritmo": 14.0
+  },
+  {
+   "id": "tv-7003906",
+   "nombre": "Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required",
+   "original": "Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "neilhaileydesign",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:7003906",
+   "carpeta": "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required",
+   "foto": "biblioteca/miniaturas/tv-7003906.jpg?v=1796666213",
+   "fotoGrande": "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "pawn_spiral_passthrough_fidget.3mf",
+     "ruta": "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/pawn_spiral_passthrough_fidget.3mf",
+     "mb": 2.81,
+     "mm": [
+      40.8,
+      40.8,
+      84.4
+     ],
+     "g": 40,
+     "min": 111,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.2,
+     "esc": 1.0,
+     "es": "Espiral de peón",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pawn_spiral_passthrough_fidget_inside.stl",
+     "ruta": "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/pawn_spiral_passthrough_fidget_inside.stl",
+     "mb": 5.09,
+     "mm": [
+      35.4,
+      35.4,
+      84.4
+     ],
+     "g": 18,
+     "min": 61,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Espiral de peón (de dentro)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "pawn_spiral_passthrough_fidget_outside.stl",
+     "ruta": "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/pawn_spiral_passthrough_fidget_outside.stl",
+     "mb": 5.21,
+     "mm": [
+      40.8,
+      40.8,
+      82.8
+     ],
+     "g": 22,
+     "min": 70,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Espiral de peón (de fuera)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    40.8,
+    40.8,
+    84.4
+   ],
+   "cabe": true,
+   "nota": "4945 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 13.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 80,
+   "euros": 1.6,
+   "minutos": 248,
+   "minutosPieza": 117,
+   "verTodo": true,
+   "gramosVista": 80,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes",
+     "4 colores"
+    ]
+   },
+   "nColores": 4,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 161
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 248
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 422
+     }
+    ],
+    "ace": true,
+    "colores": 4
+   },
+   "descripcion": "Another super satisfying spiral passthrough fidget toy - this is The Pawn Spiral Passthrough Fidget Toy, a super easy-to-print spiral passthrough fidget toy!\nA Quick Note:\nThese fidgets take hours to design. Please consider subscribing to my Patreon to support my work and get access to my full library of designs, with over 20 of my most popular fidgets (including my Easter Spiral Passthrough Fidget collection), home decor items, and useful things to 3D print. \nA commercial license to sell prints is included when you support me on Patreon as well :). Thanks so much to everyone who has supported and helped make it possible for me to keep making free designs for you here!\nPrinting It\nNo supports are required!\nTag me on Social Media!\nIf you print my model and share it on social media, tag me! I'd love to see it!\nYou can find me at the following:\nYoutube\nInstagram\nTik Tok",
+   "megusta": 4945,
+   "llegada": 1796666186,
+   "publicado": "2025-04-08",
+   "fotos": [
+    "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/fotos/00.jpg",
+    "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/fotos/01.jpg",
+    "biblioteca/thingiverse/7003906 Pawn Spiral Passthrough Fidget Toy - Easy to Print, No Supports Required/fotos/02.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "tendencia",
+    "reciente"
+   ],
+   "ritmo": 247.2
   },
   {
    "id": "tv-7012291",
@@ -253225,6 +256091,160 @@
     "tendencia"
    ],
    "ritmo": 38.8
+  },
+  {
+   "id": "tv-7119410",
+   "nombre": "Fidget cuántico calavera y cara",
+   "original": "quantum skull / quantum face",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "PPFdesign",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:7119410",
+   "carpeta": "biblioteca/thingiverse/7119410 quantum skull  quantum face",
+   "foto": "biblioteca/miniaturas/tv-7119410.jpg?v=1796666197",
+   "fotoGrande": "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/01.jpg",
+   "archivos": [
+    {
+     "nombre": "quantum_face1.stl",
+     "ruta": "biblioteca/thingiverse/7119410 quantum skull  quantum face/quantum_face1.stl",
+     "mb": 0.91,
+     "mm": [
+      54.0,
+      85.9,
+      20.0
+     ],
+     "g": 18,
+     "min": 45,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "quantum_face2.stl",
+     "ruta": "biblioteca/thingiverse/7119410 quantum skull  quantum face/quantum_face2.stl",
+     "mb": 0.87,
+     "mm": [
+      49.3,
+      86.0,
+      20.0
+     ],
+     "g": 18,
+     "min": 45,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "quantum_face_stand.stl",
+     "ruta": "biblioteca/thingiverse/7119410 quantum skull  quantum face/quantum_face_stand.stl",
+     "mb": 0.13,
+     "mm": [
+      57.0,
+      57.0,
+      70.0
+     ],
+     "g": 9,
+     "min": 38,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.8,
+     "esc": 1.0,
+     "es": "Soporte",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    57.0,
+    86.0,
+    70.0
+   ],
+   "cabe": true,
+   "nota": "95 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 1.9,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 45,
+   "euros": 0.9,
+   "minutos": 134,
+   "minutosPieza": 51,
+   "verTodo": true,
+   "gramosVista": 45,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": [
+     "puede necesitar soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 87
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 134
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 228
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "quantum skull fidget",
+   "megusta": 95,
+   "llegada": 1796666150,
+   "publicado": "2025-08-16",
+   "fotos": [
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/01.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/02.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/03.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/00.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/04.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/05.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/06.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/07.jpg",
+    "biblioteca/thingiverse/7119410 quantum skull  quantum face/fotos/08.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 6.0
   },
   {
    "id": "tv-71235",
@@ -256562,6 +259582,231 @@
     "tendencia"
    ],
    "ritmo": 646.0
+  },
+  {
+   "id": "tv-7207304",
+   "nombre": "Calendario de Adviento de jengibre",
+   "original": "Gingerbread Printmas Advent Calendar",
+   "tema": "Navidad y fiestas",
+   "fuente": "Thingiverse",
+   "autor": "3D-mon",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:7207304",
+   "carpeta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar",
+   "foto": "biblioteca/miniaturas/tv-7207304.jpg?v=1796666197",
+   "fotoGrande": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "3MF_Brown_Windows_3Demon.3mf",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/3MF_Brown_Windows_3Demon.3mf",
+     "mb": 12.52,
+     "mm": [
+      235.6,
+      204.0,
+      40.0
+     ],
+     "g": 376,
+     "min": 852,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 318.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "3MF_Multicolor_Advent_Calendar_Windows_3Demon.3mf",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/3MF_Multicolor_Advent_Calendar_Windows_3Demon.3mf",
+     "mb": 13.37,
+     "mm": [
+      235.6,
+      158.0,
+      40.0
+     ],
+     "g": 654,
+     "min": 1475,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1028.5,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Brown_Windows_3Demon.stl",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/Brown_Windows_3Demon.stl",
+     "mb": 22.37,
+     "mm": [
+      162.0,
+      120.0,
+      9.1
+     ],
+     "g": 52,
+     "min": 119,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 10.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Calendar_Box_3Demon_V2.stl",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/Calendar_Box_3Demon_V2.stl",
+     "mb": 2.22,
+     "mm": [
+      235.6,
+      158.0,
+      40.0
+     ],
+     "g": 220,
+     "min": 503,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 13.5,
+     "esc": 1.0,
+     "es": "Caja 3Demon V2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Green_Windows_3Demon.stl",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/Green_Windows_3Demon.stl",
+     "mb": 11.69,
+     "mm": [
+      120.0,
+      78.0,
+      9.1
+     ],
+     "g": 28,
+     "min": 65,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Red_Windows_3Demon.stl",
+     "ruta": "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/Red_Windows_3Demon.stl",
+     "mb": 14.23,
+     "mm": [
+      120.0,
+      120.0,
+      9.1
+     ],
+     "g": 33,
+     "min": 76,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 6.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    235.6,
+    204.0,
+    40.0
+   ],
+   "cabe": true,
+   "nota": "203 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 76.4,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 1363,
+   "euros": 27.26,
+   "minutos": 3108,
+   "minutosPieza": 1481,
+   "verTodo": true,
+   "gramosVista": 1363,
+   "piezasImprimir": 6,
+   "tiradas": 3,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "6 piezas que montar",
+     "más de un día"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Impresión de más de un día: mejor con el perfil «Rápido» o por trozos."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 2020
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 3108
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 5284
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A fully 3D printable Christmas Advent calendar with 24 hinged windows inspired by gingerbread cookies, ready to deliver 24 tiny moments of joy.\nSome have red or green icing using simple layer height color changes, or you can print everything in a classic brown gingerbread look.\nInside, the compartments are maximized with only two perimeters between them, while the front frame stays wide and sturdy.\nFeatures\n• No supports\n• Single extruder multicolor with layer changes\n• MMU ready\n• Optimized interior volume\n• Hinged windows kept shut by small knobs\n• Windows arranged to look balanced throughout December, but you can place them in any order\n• Print fits on a standard 220 x 250 mm bed\n• Size: 236 x 158 x 40 mm\nPrinting Settings\n• No supports\n• Windows - 0.15 mm layer height\n• Box - 0.20 mm layer height\n• Optional icing with layer changes\n• Material: PLA recommended\nAssembly\nPlace all windows onto the calendar\nStraighten a piece of filament a bit for easier insertion\nInsert the filament through the hinge holes in one full column of windows\nTrim off the excess filament\nRepeat for the remaining columns\nTip: You can use a filament straightener like the one by FuseFox Design:\nhttps://www.",
+   "megusta": 203,
+   "llegada": 1796666095,
+   "publicado": "2025-11-21",
+   "fotos": [
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/00.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/01.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/02.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/03.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/04.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/05.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/06.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/07.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/08.jpg",
+    "biblioteca/thingiverse/7207304 Gingerbread Printmas Advent Calendar/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 16.2
   },
   {
    "id": "tv-7207486",
@@ -260303,9 +263548,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Turbina que gira a 60.000 rpm con un aspirador.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 33.0
   },
   {
@@ -272562,6 +275805,2582 @@
     "top"
    ],
    "ritmo": 231.0
+  },
+  {
+   "id": "pr-1145642",
+   "nombre": "Modern Tea Organizer, Tea Dispenser",
+   "original": "Modern Tea Organizer, Tea Dispenser",
+   "tema": "Casa y cocina",
+   "fuente": "Printables",
+   "autor": "Deltaprints",
+   "licencia": "Creative Commons — Attribution  — Noncommercial  —  NoDerivatives",
+   "enlace": "https://www.printables.com/model/1145642-modern-tea-organizer-tea-dispenser",
+   "carpeta": "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser",
+   "foto": "biblioteca/miniaturas/pr-1145642.jpg?v=1796666205",
+   "fotoGrande": "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "TEA001-Box.stl",
+     "ruta": "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/TEA001-Box.stl",
+     "mb": 0.1,
+     "mm": [
+      210.0,
+      85.0,
+      170.0
+     ],
+     "g": 357,
+     "min": 842,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "TEA001-Lid.stl",
+     "ruta": "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/TEA001-Lid.stl",
+     "mb": 0.0,
+     "mm": [
+      210.0,
+      80.0,
+      3.0
+     ],
+     "g": 43,
+     "min": 97,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    210.0,
+    85.0,
+    170.0
+   ],
+   "cabe": true,
+   "nota": "7161 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 0.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 400,
+   "euros": 8.0,
+   "minutos": 945,
+   "minutosPieza": 848,
+   "verTodo": true,
+   "gramosVista": 400,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": [
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 614
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 945
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1606
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "This modernly designed tea organizer and tea dispenser keeps your favorite types of tea organized and safe.\nThis modernly designed tea organizer and tea dispenser keeps your favorite types of tea organized and safe.\nThe standard dimensions are 210mm x 85mm x 170mm. \nThe tea dispenser is designed for all common tea packs. \nAbout the print settings:\nLayer Height - 0.2\nWalls - 2\nInfill - 15%\nSupports - Tree (auto) and \"Only on print plate\"\n🚀 Support My Work & Supercharge Your Business & 3D Projects!\n🧡 Join my Patreon and unlock 400+ premium 3D models – with new designs every week!\n🔧 Includes STL + Fusion 360 files for full customization\n📸 Pro image packs to showcase your prints\n💬 Access to member-only chats for feedback & ideas\n🛠 Direct technical support when you need help\n🎉 Perfect for sellers, hobbyists & 3D enthusiasts!\n👉 Join now: patreon.com/deltaprints/membership\n🧵 I use this high-quality filament for all my prints – check it out here: [Link]",
+   "megusta": 7161,
+   "llegada": 1796666078,
+   "publicado": "2025-06-18",
+   "fotos": [
+    "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/fotos/00.jpg",
+    "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/fotos/01.jpg",
+    "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/fotos/02.jpg",
+    "biblioteca/printables/1145642 Modern Tea Organizer, Tea Dispenser/fotos/03.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "tendencia",
+    "reciente"
+   ],
+   "ritmo": 405.4
+  },
+  {
+   "id": "pr-376225",
+   "nombre": "Catch-All Trays / Desk organizer",
+   "original": "Catch-All Trays / Desk organizer",
+   "tema": "Casa y cocina",
+   "fuente": "Printables",
+   "autor": "HribaDesign",
+   "licencia": "Creative Commons — Attribution  — Noncommercial",
+   "enlace": "https://www.printables.com/model/376225-catch-all-trays-desk-organizer",
+   "carpeta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer",
+   "foto": "biblioteca/miniaturas/pr-376225.jpg?v=1796666205",
+   "fotoGrande": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "2_Connector_fit.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Connector_fit.stl",
+     "mb": 0.21,
+     "mm": [
+      16.9,
+      5.3,
+      40.8
+     ],
+     "g": 3,
+     "min": 17,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Connector_fit_extra.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Connector_fit_extra.stl",
+     "mb": 0.3,
+     "mm": [
+      17.1,
+      5.5,
+      40.8
+     ],
+     "g": 3,
+     "min": 17,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "repuesto",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Connector_loose.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Connector_loose.stl",
+     "mb": 0.22,
+     "mm": [
+      16.5,
+      5.0,
+      40.8
+     ],
+     "g": 2,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x100.stl",
+     "mb": 0.28,
+     "mm": [
+      101.0,
+      101.0,
+      47.5
+     ],
+     "g": 70,
+     "min": 169,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x100_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x100_hex.stl",
+     "mb": 0.31,
+     "mm": [
+      101.0,
+      101.0,
+      47.5
+     ],
+     "g": 71,
+     "min": 171,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x100_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x100_wavy.stl",
+     "mb": 0.82,
+     "mm": [
+      101.0,
+      101.0,
+      47.5
+     ],
+     "g": 73,
+     "min": 175,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x50.stl",
+     "mb": 0.27,
+     "mm": [
+      101.0,
+      50.0,
+      47.5
+     ],
+     "g": 45,
+     "min": 113,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x50_hex.stl",
+     "mb": 0.28,
+     "mm": [
+      101.0,
+      50.0,
+      47.5
+     ],
+     "g": 46,
+     "min": 115,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers100x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers100x50_wavy.stl",
+     "mb": 0.52,
+     "mm": [
+      101.0,
+      50.0,
+      47.5
+     ],
+     "g": 46,
+     "min": 115,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x100.stl",
+     "mb": 0.28,
+     "mm": [
+      152.0,
+      101.0,
+      47.5
+     ],
+     "g": 95,
+     "min": 225,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x100_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x100_hex.stl",
+     "mb": 0.33,
+     "mm": [
+      152.0,
+      101.0,
+      47.5
+     ],
+     "g": 97,
+     "min": 229,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x100_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x100_wavy.stl",
+     "mb": 0.84,
+     "mm": [
+      152.0,
+      101.0,
+      47.5
+     ],
+     "g": 100,
+     "min": 236,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x150.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x150.stl",
+     "mb": 0.28,
+     "mm": [
+      152.0,
+      152.0,
+      47.5
+     ],
+     "g": 126,
+     "min": 294,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x150_compartments.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x150_compartments.stl",
+     "mb": 0.81,
+     "mm": [
+      152.0,
+      152.0,
+      47.5
+     ],
+     "g": 160,
+     "min": 370,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x150_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x150_hex.stl",
+     "mb": 0.35,
+     "mm": [
+      152.0,
+      152.0,
+      47.5
+     ],
+     "g": 130,
+     "min": 303,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x150_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x150_wavy.stl",
+     "mb": 1.11,
+     "mm": [
+      152.0,
+      152.0,
+      47.5
+     ],
+     "g": 135,
+     "min": 314,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x50.stl",
+     "mb": 0.27,
+     "mm": [
+      152.0,
+      50.0,
+      47.5
+     ],
+     "g": 63,
+     "min": 153,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x50_hex.stl",
+     "mb": 0.3,
+     "mm": [
+      152.0,
+      50.0,
+      47.5
+     ],
+     "g": 64,
+     "min": 155,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers150x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers150x50_wavy.stl",
+     "mb": 0.53,
+     "mm": [
+      152.0,
+      50.0,
+      47.5
+     ],
+     "g": 65,
+     "min": 157,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers200x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers200x100.stl",
+     "mb": 0.28,
+     "mm": [
+      203.0,
+      101.0,
+      47.5
+     ],
+     "g": 119,
+     "min": 278,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers200x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers200x50.stl",
+     "mb": 0.27,
+     "mm": [
+      203.0,
+      50.0,
+      47.5
+     ],
+     "g": 81,
+     "min": 193,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers200x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers200x50_hex.stl",
+     "mb": 0.32,
+     "mm": [
+      203.0,
+      50.0,
+      47.5
+     ],
+     "g": 83,
+     "min": 198,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers200x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers200x50_wavy.stl",
+     "mb": 0.52,
+     "mm": [
+      203.0,
+      50.0,
+      47.5
+     ],
+     "g": 84,
+     "min": 200,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers50x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers50x50.stl",
+     "mb": 0.26,
+     "mm": [
+      50.0,
+      50.0,
+      47.5
+     ],
+     "g": 27,
+     "min": 72,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers50x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers50x50_hex.stl",
+     "mb": 0.25,
+     "mm": [
+      50.0,
+      50.0,
+      47.5
+     ],
+     "g": 27,
+     "min": 72,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Containers50x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Containers50x50_wavy.stl",
+     "mb": 0.5,
+     "mm": [
+      50.0,
+      50.0,
+      47.5
+     ],
+     "g": 27,
+     "min": 72,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Plug_fit.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Plug_fit.stl",
+     "mb": 0.11,
+     "mm": [
+      16.9,
+      2.2,
+      40.8
+     ],
+     "g": 2,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Plug_fit_extra.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Plug_fit_extra.stl",
+     "mb": 0.15,
+     "mm": [
+      17.1,
+      2.4,
+      40.8
+     ],
+     "g": 2,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "repuesto",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "2_Plug_loose.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/2_Plug_loose.stl",
+     "mb": 0.11,
+     "mm": [
+      16.5,
+      2.1,
+      40.8
+     ],
+     "g": 2,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Connector_fit.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Connector_fit.stl",
+     "mb": 0.22,
+     "mm": [
+      16.9,
+      5.3,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Connector_fit_extra.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Connector_fit_extra.stl",
+     "mb": 0.35,
+     "mm": [
+      17.1,
+      5.5,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "repuesto",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Connector_loose.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Connector_loose.stl",
+     "mb": 0.21,
+     "mm": [
+      16.5,
+      5.0,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container100x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container100x100.stl",
+     "mb": 0.29,
+     "mm": [
+      101.0,
+      101.0,
+      27.0
+     ],
+     "g": 49,
+     "min": 117,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container100x100_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container100x100_wavy.stl",
+     "mb": 0.87,
+     "mm": [
+      101.0,
+      101.0,
+      27.0
+     ],
+     "g": 53,
+     "min": 125,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container100x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container100x50.stl",
+     "mb": 0.28,
+     "mm": [
+      101.0,
+      50.0,
+      27.0
+     ],
+     "g": 30,
+     "min": 74,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container100x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container100x50_wavy.stl",
+     "mb": 0.55,
+     "mm": [
+      101.0,
+      50.0,
+      27.0
+     ],
+     "g": 31,
+     "min": 76,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x100.stl",
+     "mb": 0.29,
+     "mm": [
+      152.0,
+      101.0,
+      27.0
+     ],
+     "g": 69,
+     "min": 161,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x100_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x100_wavy.stl",
+     "mb": 0.88,
+     "mm": [
+      152.0,
+      101.0,
+      27.0
+     ],
+     "g": 74,
+     "min": 173,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x150.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x150.stl",
+     "mb": 0.3,
+     "mm": [
+      152.0,
+      152.0,
+      27.0
+     ],
+     "g": 95,
+     "min": 220,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x150_compartments.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x150_compartments.stl",
+     "mb": 0.84,
+     "mm": [
+      152.0,
+      152.0,
+      27.0
+     ],
+     "g": 106,
+     "min": 244,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x150_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x150_wavy.stl",
+     "mb": 1.2,
+     "mm": [
+      152.0,
+      152.0,
+      27.0
+     ],
+     "g": 103,
+     "min": 237,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x50.stl",
+     "mb": 0.29,
+     "mm": [
+      152.0,
+      50.0,
+      27.0
+     ],
+     "g": 43,
+     "min": 103,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container150x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container150x50_wavy.stl",
+     "mb": 0.55,
+     "mm": [
+      152.0,
+      50.0,
+      27.0
+     ],
+     "g": 45,
+     "min": 108,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container50x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container50x50.stl",
+     "mb": 0.28,
+     "mm": [
+      50.0,
+      50.0,
+      27.0
+     ],
+     "g": 17,
+     "min": 45,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Container50x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Container50x50_wavy.stl",
+     "mb": 0.54,
+     "mm": [
+      50.0,
+      50.0,
+      27.0
+     ],
+     "g": 18,
+     "min": 47,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers100x100_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers100x100_hex.stl",
+     "mb": 0.32,
+     "mm": [
+      101.0,
+      101.0,
+      27.0
+     ],
+     "g": 51,
+     "min": 121,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers100x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers100x50_hex.stl",
+     "mb": 0.3,
+     "mm": [
+      101.0,
+      50.0,
+      27.0
+     ],
+     "g": 31,
+     "min": 76,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers150x100_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers150x100_hex.stl",
+     "mb": 0.35,
+     "mm": [
+      152.0,
+      101.0,
+      27.0
+     ],
+     "g": 71,
+     "min": 166,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers150x150_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers150x150_hex.stl",
+     "mb": 0.38,
+     "mm": [
+      152.0,
+      152.0,
+      27.0
+     ],
+     "g": 99,
+     "min": 229,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers150x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers150x50_hex.stl",
+     "mb": 0.31,
+     "mm": [
+      152.0,
+      50.0,
+      27.0
+     ],
+     "g": 44,
+     "min": 105,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x100.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x100.stl",
+     "mb": 0.28,
+     "mm": [
+      203.0,
+      101.0,
+      27.0
+     ],
+     "g": 88,
+     "min": 204,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x100_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x100_hex.stl",
+     "mb": 0.36,
+     "mm": [
+      203.0,
+      101.0,
+      27.0
+     ],
+     "g": 91,
+     "min": 211,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x100_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x100_wavy.stl",
+     "mb": 0.82,
+     "mm": [
+      203.0,
+      101.0,
+      27.0
+     ],
+     "g": 95,
+     "min": 220,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x50.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x50.stl",
+     "mb": 0.28,
+     "mm": [
+      203.0,
+      50.0,
+      27.0
+     ],
+     "g": 55,
+     "min": 130,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x50_hex.stl",
+     "mb": 0.32,
+     "mm": [
+      203.0,
+      50.0,
+      27.0
+     ],
+     "g": 57,
+     "min": 134,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers200x50_wavy.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers200x50_wavy.stl",
+     "mb": 0.52,
+     "mm": [
+      203.0,
+      50.0,
+      27.0
+     ],
+     "g": 58,
+     "min": 137,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Containers50x50_hex.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Containers50x50_hex.stl",
+     "mb": 0.28,
+     "mm": [
+      50.0,
+      50.0,
+      27.0
+     ],
+     "g": 18,
+     "min": 47,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Plug_fit.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Plug_fit.stl",
+     "mb": 0.11,
+     "mm": [
+      16.9,
+      2.2,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Plug_fit_extra.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Plug_fit_extra.stl",
+     "mb": 0.18,
+     "mm": [
+      17.1,
+      2.4,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "repuesto",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Plug_loose.stl",
+     "ruta": "biblioteca/printables/376225 Catch-All Trays  Desk organizer/Plug_loose.stl",
+     "mb": 0.11,
+     "mm": [
+      16.5,
+      2.1,
+      20.3
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    203.0,
+    152.0,
+    47.5
+   ],
+   "cabe": true,
+   "nota": "16930 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 23.9,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 3338,
+   "euros": 66.76,
+   "minutos": 8021,
+   "minutosPieza": 376,
+   "verTodo": true,
+   "gramosVista": 3338,
+   "piezasImprimir": 56,
+   "tiradas": 7,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "56 piezas que montar",
+     "más de un día"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Este modelo tiene 146 archivos y aquí solo hay 60: el tiempo y los gramos son solo de estos. El resto está en Printables (botón «🔗 Página original», al final de la ficha).",
+     "Impresión de más de un día: mejor con el perfil «Rápido» o por trozos."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 5214
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 8021
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 13636
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A modular system containers of many sizes, designs and two heights.\nThe containers are in sizes 5x5 / 5x10 / 5x15 / 5x20 / 5x25 / 10x10 / 10x15 / 10x20 / 10x25 / 15x15 / 15x20 / 15x25 / 20x20 / 20x25 / 25x25 / 30x5 / 30x10 / 30x15 / 30x20 / 30x25 / 30x30 cm.\nAll are available with a smooth, designed hexagon, wavy bottom, the 15x15 container is also available with smaller integrated compartments and all in two heights.\nThere are two heights of connectors and plugs in the files. In the case of a combination of containers of two heights, a small connector and a small plug are used. The heights are made so that it fits exactly.\nCheck out my remixes of this model that further expand the variability and functionality of these basic models:\nAdded 3 and 4 heights - Catch-All Trays / Desk organizer - height variants remix\nThe same trays but with the possibility of stacking on top of each other - Catch-All Trays / Desk organizer - stackable remix\nLid for all sizes - Catch-All Trays / Desk organizer - lid variants remix\nUpdates 25.jan.2023: added hex variations.\nUpdates 31.jan.2023: size 200 added.\nUpdates 05.feb.2023: size 250 added.\nUpdates 11.feb.2023: added second height.\nUpdates 20.feb.2",
+   "megusta": 16930,
+   "llegada": 1796665918,
+   "publicado": "2024-12-19",
+   "fotos": [
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/00.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/01.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/02.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/03.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/04.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/05.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/06.jpg",
+    "biblioteca/printables/376225 Catch-All Trays  Desk organizer/fotos/07.jpg"
+   ],
+   "faltan": 86,
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "tendencia",
+    "reciente"
+   ],
+   "ritmo": 716.8
+  },
+  {
+   "id": "pr-688293",
+   "nombre": "Wall hook",
+   "original": "Wall hook",
+   "tema": "Casa y cocina",
+   "fuente": "Printables",
+   "autor": "Buzzz",
+   "licencia": "Creative Commons — Attribution  — Noncommercial",
+   "enlace": "https://www.printables.com/model/688293-wall-hook",
+   "carpeta": "biblioteca/printables/688293 Wall hook",
+   "foto": "biblioteca/miniaturas/pr-688293.jpg?v=1796666206",
+   "fotoGrande": "biblioteca/printables/688293 Wall hook/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Dual Curved Hook Small v3.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Dual Curved Hook Small v3.stl",
+     "mb": 0.56,
+     "mm": [
+      34.0,
+      79.5,
+      20.0
+     ],
+     "g": 9,
+     "min": 25,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho Dual Curved v3 (pequeña)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Dual Curved Hook v4.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Dual Curved Hook v4.stl",
+     "mb": 0.65,
+     "mm": [
+      54.0,
+      154.6,
+      25.0
+     ],
+     "g": 23,
+     "min": 58,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Dual Hook Large Strong v4.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Dual Hook Large Strong v4.stl",
+     "mb": 0.35,
+     "mm": [
+      50.1,
+      154.0,
+      25.0
+     ],
+     "g": 29,
+     "min": 71,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": "Gancho Dual Strong v4 (grande)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Dual Small hook strong v6.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Dual Small hook strong v6.stl",
+     "mb": 0.65,
+     "mm": [
+      30.7,
+      92.4,
+      20.0
+     ],
+     "g": 12,
+     "min": 32,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho Dual strong v6 (pequeña)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Single Curved Hook Small v3.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Single Curved Hook Small v3.stl",
+     "mb": 0.53,
+     "mm": [
+      34.0,
+      57.4,
+      20.0
+     ],
+     "g": 7,
+     "min": 21,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho Curved v3 (suelta, pequeña)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Single Curved Hook Small.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Single Curved Hook Small.stl",
+     "mb": 0.53,
+     "mm": [
+      34.0,
+      57.4,
+      25.0
+     ],
+     "g": 8,
+     "min": 24,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho Curved (suelta, pequeña)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Single Small hook Strong.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Single Small hook Strong.stl",
+     "mb": 0.58,
+     "mm": [
+      30.0,
+      75.9,
+      20.0
+     ],
+     "g": 10,
+     "min": 27,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho Strong (suelta, pequeña)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Single Small hook.stl",
+     "ruta": "biblioteca/printables/688293 Wall hook/Single Small hook.stl",
+     "mb": 0.4,
+     "mm": [
+      30.0,
+      52.9,
+      20.0
+     ],
+     "g": 7,
+     "min": 21,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Gancho (suelta, pequeña)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall Hooks All.3mf",
+     "ruta": "biblioteca/printables/688293 Wall hook/Wall Hooks All.3mf",
+     "mb": 0.94,
+     "mm": [
+      54.0,
+      154.6,
+      25.0
+     ],
+     "g": 106,
+     "min": 244,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 48.1,
+     "esc": 1.0,
+     "es": "Ganchos de pared All",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    54.0,
+    154.6,
+    25.0
+   ],
+   "cabe": true,
+   "nota": "4981 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 5.2,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 183,
+   "euros": 3.66,
+   "minutos": 451,
+   "minutosPieza": 250,
+   "verTodo": true,
+   "gramosVista": 183,
+   "piezasImprimir": 6,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "6 piezas que montar",
+     "5 colores (más que el ACE)",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 5,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Usa 5 colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 293
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 451
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 767
+     }
+    ],
+    "ace": true,
+    "colores": 5
+   },
+   "descripcion": "8 different wall hooks in different size and sturdiness.",
+   "megusta": 4981,
+   "llegada": 1796666166,
+   "publicado": "2024-01-08",
+   "fotos": [
+    "biblioteca/printables/688293 Wall hook/fotos/00.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/01.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/02.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/03.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/04.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/05.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/06.jpg",
+    "biblioteca/printables/688293 Wall hook/fotos/07.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 142.3
+  },
+  {
+   "id": "pr-719729",
+   "nombre": "Gridfinity Complete Kitchen Collection (w/ Modular Expansion Pieces)",
+   "original": "Gridfinity Complete Kitchen Collection (w/ Modular Expansion Pieces)",
+   "tema": "Casa y cocina",
+   "fuente": "Printables",
+   "autor": "The Next Layer",
+   "licencia": "Creative Commons — Attribution  — Share Alike",
+   "enlace": "https://www.printables.com/model/719729-gridfinity-complete-kitchen-collection-w-modular-e",
+   "carpeta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)",
+   "foto": "biblioteca/miniaturas/pr-719729.jpg?v=1796666206",
+   "fotoGrande": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "1x2 Endcap.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/1x2 Endcap.stl",
+     "mb": 0.13,
+     "mm": [
+      41.5,
+      83.8,
+      69.5
+     ],
+     "g": 39,
+     "min": 105,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.8,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "1x3 Endcap.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/1x3 Endcap.stl",
+     "mb": 0.18,
+     "mm": [
+      41.5,
+      125.8,
+      69.5
+     ],
+     "g": 57,
+     "min": 145,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 4.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "3x2 Endcap.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/3x2 Endcap.stl",
+     "mb": 0.33,
+     "mm": [
+      83.5,
+      126.0,
+      69.5
+     ],
+     "g": 74,
+     "min": 183,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.5,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Cheese Forks.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Cheese Forks.stl",
+     "mb": 0.26,
+     "mm": [
+      41.5,
+      167.5,
+      69.5
+     ],
+     "g": 65,
+     "min": 163,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Chopsticks.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Chopsticks.stl",
+     "mb": 0.35,
+     "mm": [
+      41.5,
+      251.5,
+      69.5
+     ],
+     "g": 101,
+     "min": 244,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Coffee Stirrers.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Coffee Stirrers.stl",
+     "mb": 0.21,
+     "mm": [
+      41.5,
+      125.5,
+      69.5
+     ],
+     "g": 47,
+     "min": 123,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 4.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "EndCap 1x1.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/EndCap 1x1.stl",
+     "mb": 0.12,
+     "mm": [
+      41.5,
+      41.8,
+      69.5
+     ],
+     "g": 21,
+     "min": 64,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Generic Modular - 1x1 Blank (1).stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Generic Modular - 1x1 Blank (1).stl",
+     "mb": 0.05,
+     "mm": [
+      41.8,
+      42.0,
+      6.5
+     ],
+     "g": 6,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Generic Modular - 2x1 Blank.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Generic Modular - 2x1 Blank.stl",
+     "mb": 0.1,
+     "mm": [
+      83.5,
+      42.0,
+      6.5
+     ],
+     "g": 12,
+     "min": 29,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.9,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Generic Modular - 2x2 Blank.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Generic Modular - 2x2 Blank.stl",
+     "mb": 0.2,
+     "mm": [
+      83.5,
+      84.0,
+      6.5
+     ],
+     "g": 24,
+     "min": 55,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Generic Modular - 2x3 Blank.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Generic Modular - 2x3 Blank.stl",
+     "mb": 0.3,
+     "mm": [
+      83.5,
+      126.0,
+      6.5
+     ],
+     "g": 36,
+     "min": 82,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Generic Modular - Edge_75 (2 Wide).stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Generic Modular - Edge_75 (2 Wide).stl",
+     "mb": 0.23,
+     "mm": [
+      83.5,
+      83.8,
+      69.5
+     ],
+     "g": 56,
+     "min": 143,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Kids Knives.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Kids Knives.stl",
+     "mb": 0.32,
+     "mm": [
+      41.5,
+      209.5,
+      69.5
+     ],
+     "g": 83,
+     "min": 203,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 7.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Knives.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Knives.stl",
+     "mb": 0.71,
+     "mm": [
+      83.5,
+      251.5,
+      69.5
+     ],
+     "g": 175,
+     "min": 409,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 17.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Spoons & Forks.stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Spoons & Forks.stl",
+     "mb": 0.59,
+     "mm": [
+      83.5,
+      209.5,
+      69.5
+     ],
+     "g": 145,
+     "min": 342,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 14.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Teaspoons (2 Types).stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Teaspoons (2 Types).stl",
+     "mb": 0.5,
+     "mm": [
+      83.5,
+      167.8,
+      69.5
+     ],
+     "g": 116,
+     "min": 277,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Teaspoons_Offset (2 Types).stl",
+     "ruta": "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/Teaspoons_Offset (2 Types).stl",
+     "mb": 0.51,
+     "mm": [
+      83.5,
+      167.8,
+      69.5
+     ],
+     "g": 116,
+     "min": 277,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.6,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    83.5,
+    251.5,
+    69.5
+   ],
+   "cabe": true,
+   "nota": "5751 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 5.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 1173,
+   "euros": 23.46,
+   "minutos": 2871,
+   "minutosPieza": 415,
+   "verTodo": true,
+   "gramosVista": 1173,
+   "piezasImprimir": 17,
+   "tiradas": 2,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "17 piezas que montar",
+     "más de un día"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Impresión de más de un día: mejor con el perfil «Rápido» o por trozos."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 1866
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 2871
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 4881
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A complete set of Kitchenware bins for Gridfinity of all sizes + expandable and modular pieces. Enjoy!\nGridfinity addicts, rejoice! Now you can bring your favorite organization system to the messiest place in your home: the Kitchen!\nIn the collection, you will find various different models for various different sized utensils. The models are available in “singles” and “doubles,” the latter of which are organized in tandem, to save space (2 slots wide, instead of 3). You should be able to find a set that works for you for your forks and knives, and/or, if you have multiple sets like we do, all the better. \nThere are even models for long straws, chopsticks, teaspoons, children's forks and knives, and more. \nAdditionally, this project is designed in OnShape, so if you'd like, you can take my design and upgrade/change/modify it to your liking - just please share your upgrades. Here's the design: https://cad.onshape.com/documents/30ba209a928dbd8d02e9787a/w/d0c7189406b061539e8a613b/e/33c32709124c9fd03d7175fc \nNotes:\nDon't let the names throw you: even if it's called “cheese forks,” it might fit something else! One man's chopstick is another man's straw…. so measure your utensils before d",
+   "megusta": 5751,
+   "llegada": 1796666089,
+   "publicado": "2024-03-06",
+   "fotos": [
+    "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/fotos/00.jpg",
+    "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/fotos/01.jpg",
+    "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/fotos/02.jpg",
+    "biblioteca/printables/719729 Gridfinity Complete Kitchen Collection (w Modular Expansion Pieces)/fotos/03.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 173.8
+  },
+  {
+   "id": "pr-970400",
+   "nombre": "Stackable Shelf Organizer",
+   "original": "Stackable Shelf Organizer",
+   "tema": "Casa y cocina",
+   "fuente": "Printables",
+   "autor": "LinkDesigns",
+   "licencia": "Creative Commons — Attribution  — Noncommercial  —  Share Alike",
+   "enlace": "https://www.printables.com/model/970400-stackable-shelf-organizer",
+   "carpeta": "biblioteca/printables/970400 Stackable Shelf Organizer",
+   "foto": "biblioteca/miniaturas/pr-970400.jpg?v=1796666206",
+   "fotoGrande": "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Basket Tray.3mf",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Basket Tray.3mf",
+     "mb": 0.52,
+     "mm": [
+      195.9,
+      59.8,
+      181.1
+     ],
+     "g": 94,
+     "min": 256,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 88.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Basket Tray.stl",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Basket Tray.stl",
+     "mb": 1.24,
+     "mm": [
+      195.9,
+      181.1,
+      59.8
+     ],
+     "g": 94,
+     "min": 226,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.8,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Shelf V1.1.3mf",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Shelf V1.1.3mf",
+     "mb": 0.48,
+     "mm": [
+      202.0,
+      125.0,
+      160.0
+     ],
+     "g": 107,
+     "min": 280,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.2,
+     "esc": 1.0,
+     "es": "Estante V1.1",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Shelf V1.1.stl",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Shelf V1.1.stl",
+     "mb": 1.18,
+     "mm": [
+      202.0,
+      125.0,
+      160.0
+     ],
+     "g": 107,
+     "min": 280,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.2,
+     "esc": 1.0,
+     "es": "Estante V1.1",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Stackable Shelf (Stronger).stl",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Stackable Shelf (Stronger).stl",
+     "mb": 0.43,
+     "mm": [
+      207.0,
+      125.0,
+      160.0
+     ],
+     "g": 119,
+     "min": 307,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.3,
+     "esc": 1.0,
+     "es": "Estante (Stronger)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Standard Tray V1.1.3mf",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Standard Tray V1.1.3mf",
+     "mb": 0.27,
+     "mm": [
+      195.9,
+      10.0,
+      153.4
+     ],
+     "g": 41,
+     "min": 130,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.7,
+     "esc": 1.0,
+     "es": "Bandeja Standard V1.1",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Standard Tray V1.1.stl",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Standard Tray V1.1.stl",
+     "mb": 0.76,
+     "mm": [
+      195.9,
+      153.4,
+      10.0
+     ],
+     "g": 41,
+     "min": 94,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.2,
+     "esc": 1.0,
+     "es": "Bandeja Standard V1.1",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Top Tray V1.1.3mf",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Top Tray V1.1.3mf",
+     "mb": 0.29,
+     "mm": [
+      202.0,
+      9.1,
+      158.4
+     ],
+     "g": 45,
+     "min": 140,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.0,
+     "esc": 1.0,
+     "es": "Bandeja V1.1 (de arriba)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Top Tray V1.1.stl",
+     "ruta": "biblioteca/printables/970400 Stackable Shelf Organizer/Top Tray V1.1.stl",
+     "mb": 0.73,
+     "mm": [
+      202.0,
+      158.4,
+      9.1
+     ],
+     "g": 45,
+     "min": 103,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.9,
+     "esc": 1.0,
+     "es": "Bandeja V1.1 (de arriba)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    207.0,
+    125.0,
+    181.1
+   ],
+   "cabe": true,
+   "nota": "5286 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 5.9,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 406,
+   "euros": 8.12,
+   "minutos": 1125,
+   "minutosPieza": 313,
+   "verTodo": true,
+   "gramosVista": 406,
+   "piezasImprimir": 5,
+   "tiradas": 2,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "5 piezas que montar",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 731
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 1125
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 1912
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A simple, easy, and customizable solution for organizing your desk or workshop\nThis is a stackable shelf system designed to be easily printable, robust, and filament efficient. Stack your shelves vertically or horizontally and free up space on your desk! The design prints without support and is easily assembled with no glue or screws. There are two trays available: A standard tray for the “floor” of each shelf, and a top tray that blends nicely onto the uppermost shelf for a better look. I am looking forward to modifying and adding on to this design to make it as useful as possible, so if you have any feedback let me know!\nPrint Settings: \nAll files should be printed in the provided orientation without support\n.24mm layer height\n4 walls\n20% cubic infill\nBrim may be needed\nDrawer System Available!\nIf you're looking for more storage options for your shelf organizer, check out this fully compatible drawer design: https://www.printables.com/model/988687-stackable-shelf-organizer-drawer-system \nChangelog:\n*This project was first uploaded to MakerWorld if you're wondering why the dates seem strange :)\nUpdate V1.1 - 4/19/24\nWall mounting holes added to shelf for more placement options\nTra",
+   "megusta": 5286,
+   "llegada": 1796666137,
+   "publicado": "2024-08-28",
+   "fotos": [
+    "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/00.jpg",
+    "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/01.jpg",
+    "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/02.jpg",
+    "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/03.jpg",
+    "biblioteca/printables/970400 Stackable Shelf Organizer/fotos/04.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 193.4
   },
   {
    "id": "pr-994795",
