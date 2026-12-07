@@ -200,7 +200,7 @@ function pintarTemas() {
   $('#temas').classList.toggle('on', tema !== 'Todos');
   const F = [['', '👁️ Mostrar: todo'], ['Mis marcas', [['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan']]],
     ['Cómo es', [['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles']]],
-    ['Plástico', [['PLA', '🧵 PLA'], ['PETG', '🧵 PETG'], ['TPU', '🧵 TPU']]],
+    ['Plástico', [['PLA', '🧵 PLA'], ['PETG', '🧵 PETG'], ['TPU', '🧵 TPU (blando, como goma)'], ['ASA', '🧵 ASA (sol y calor)'], ['especial', '✨ PLA especial (brilla, madera, seda)']]],
     ['De dónde', [['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']]]];
   const op = (k, t) => `<option value="${k}" ${k === filtro ? 'selected' : ''}>${t}${k ? ' (' + contar({ filtro: k }) + ')' : ''}</option>`;
   $('#filtros').innerHTML = F.map(([a, b]) => Array.isArray(b) ? `<optgroup label="${a}">${b.map(([k, t]) => op(k, t)).join('')}</optgroup>` : op(a, b)).join('');
@@ -225,7 +225,8 @@ function visibles() {
     if (filtro === 'avisos' && !(m.kobra && m.kobra.avisos.length)) return false;
     if (filtro === 'rapido' && !(tiempo(m) && tiempo(m) <= 60)) return false;
     if (filtro === 'facil' && m.dificultad?.nivel !== 'Fácil') return false;
-    if (['PLA', 'PETG', 'TPU'].includes(filtro) && m.filamento !== filtro) return false;
+    if (['PLA', 'PETG', 'TPU', 'ASA'].includes(filtro) && m.filamento !== filtro) return false;
+    if (filtro === 'especial' && !/oscuridad|madera|seda/i.test(m.filamentoTxt || '')) return false;
     if (['anycubic', 'tv', 'pr', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
     if (!q.length) return true;
     m._p = puntos(m, q); return m._p > 0;

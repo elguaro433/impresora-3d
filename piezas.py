@@ -249,6 +249,22 @@ def analizar(arch, titulo=''):
         for a in g:
             a['rol'] = 'principal' if a is principal else 'version'
             a['imprimir'] = a is principal
+    # Tallas de calzado (EU_39 … EU_44, G1_35 … G1_46): se imprime una sola talla (la 42 de entrada)
+    tallas = {}
+    for a in reales:
+        if a['opcion'] == 'B' or a['rol'] not in ('pieza', 'principal'): continue
+        m = re.fullmatch(r'(.*?[a-z].*?)\s*(\d+)', ' '.join(palabras(a['nombre'])).lower())
+        if m: tallas.setdefault(m.group(1), []).append((int(m.group(2)), a))
+    for g in tallas.values():
+        # Solo si TODOS los números son tallas (33–48): «parte 1 … parte 60» no son tallas
+        if len(g) < 4 or not all(33 <= n <= 48 for n, _ in g): continue
+        hay_versiones = True
+        principal = min(g, key=lambda t: abs(t[0] - 42))[1]
+        for _, a in g:
+            a['rol'] = 'principal' if a is principal else 'version'
+            a['imprimir'] = a is principal
+        for a in reales:   # «G1_BambuStudio_Project»: el proyecto con todas las tallas, no otra pieza
+            if re.search(r'project|proyecto', a['nombre'], re.I): a['rol'] = 'version'; a['imprimir'] = False
     # «Final_City», «Chess_Set»: todo el modelo en un solo archivo que no cabe; se imprimen las piezas sueltas
     def cabe(a):
         mm = sorted(a.get('mm') or [0])

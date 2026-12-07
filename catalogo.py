@@ -581,7 +581,9 @@ def secciones(modelos):
     UTILES = {'Repuestos de coche', 'Para la impresora 3D', 'Herramientas', 'Electrónica', 'Coche y taller'}
     for m in modelos:
         pub = m.get('publicado') or ''
-        m['antiguo'] = bool(pub and m['tema'] not in UTILES and 'top' not in m['secciones'] and
+        # Los de filamento especial (TPU, ASA, brilla, madera, seda) se pidieron a propósito (08/12): siempre a la vista
+        especial = m.get('filamento') in ('TPU', 'ASA') or re.search(r'oscuridad|madera|seda', m.get('filamentoTxt') or '')
+        m['antiguo'] = bool(pub and not especial and m['tema'] not in UTILES and 'top' not in m['secciones'] and
                             ((pub < '2017-01-01' and (m.get('megusta') or 0) < 3000) or (pub < '2020-01-01' and m.get('portadaRender'))))
 
 # ── Colecciones (Emmanuel, 07/12): grupos listos para elegir sin buscar ──
