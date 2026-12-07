@@ -311,10 +311,10 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
     es_jarron = bool(re.search(r'\bvases?\b|jarr[oó]n', original + ' ' + nombre, re.I))
     meds = {a: dict(medir_con_cache(a) or {}) for a in archivos}
-    # Si TODAS las piezas miden menos de 5 mm, el modelo viene en pulgadas (o en metros si < 1 mm).
-    # (Entre 5 y 15 mm puede ser de verdad pequeño: una pinza, un tapón de válvula… no se toca.)
+    # Si TODAS las piezas miden menos de 8 mm, el modelo viene en pulgadas (o en metros si < 1 mm).
+    # (Entre 8 y 15 mm puede ser de verdad pequeño: una pinza, un tapón de válvula… no se toca.)
     medidos = [m for m in meds.values() if m.get('mm')]
-    if medidos and all(max(m['mm']) < 5 for m in medidos):
+    if medidos and all(max(m["mm"]) < 8 for m in medidos):
         f = 1000.0 if max(max(m['mm']) for m in medidos) < 1 else 25.4   # < 1 mm: venía en metros
         for m in medidos:
             m['mm'] = [round(v * f, 1) for v in m['mm']]
@@ -328,6 +328,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         if f == 1000: txt = 'en metros: escálalo al 100000 %'
         elif f != 25.4: txt = 'en otra unidad: escálalo ' + txt
         aviso_unidad = 'Los archivos vienen %s en el laminador (aquí ya se ve el tamaño real).' % txt
+    todo_muestra = all(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')) for a in archivos)
     for a in archivos:
         med = meds[a]
         m = med.get('mm')
@@ -338,6 +339,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         if g and es_jarron and med.get('cm2') and med['cm3'] / med['cm2'] > 0.5:
             g = max(1, round(med['cm2'] * 0.045 * 1.24))
         muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
+        if muestra and todo_muestra: muestra = False   # un único «Shark_Assembly.stl»: es lo que se imprime
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
                      'g': None if muestra else g, 'min': None if muestra else minutos(g, m, fil), 'muestra': muestra,
                      'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0})

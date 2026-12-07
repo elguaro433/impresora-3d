@@ -55,7 +55,8 @@ CAT_TEMA = {
     'Regalos y llaveros': ['keychains', 'coins & badges'],
     'Joyas y moda': ['jewelry', 'rings', 'bracelets', 'earrings', 'accessories', 'glasses', 'fashion', 'wearables'],
     'Oficina y escritorio': ['office organization', 'office'],
-    'Móvil y gadgets': ['mobile phone', 'tablet', 'camera', 'computer', 'audio', 'video games', 'gadgets'],
+    'Móvil y gadgets': ['mobile phone', 'tablet', 'camera', 'computer', 'audio', 'gadgets'],
+    'Personajes': ['video games'],   # en Thingiverse «Video Games» son sobre todo muñecos de Kirby, Pokémon, Mario…
     'Electrónica': ['electronics'], 'Música': ['music'],
     'Herramientas': ['hand tools', 'machine tools', 'tool holders & boxes', 'tools', 'parts', 'diy'],
     'Para la impresora 3D': ['3d printer accessories', '3d printer extruders', '3d printer parts', '3d printers', '3d printing tests'],
@@ -87,6 +88,9 @@ def tema_de(nombre, categorias, etiquetas, por_defecto='Otros'):
     cats = [c.lower() for c in categorias]
     por_cat = next((t for t, l in CAT_TEMA.items() if any(c in l for c in cats)), None)
     solo_nombre = nombre.lower(); con_etiquetas = ' '.join([nombre] + list(etiquetas)).lower()
+    if por_cat == 'Personajes' and re.search(r'controller|joy-?con|gamepad|console|xbox|playstation|\bps[2345]\b|switch|steam deck|'
+                                              r'cartridge|\bstand\b|holder|mount|\bdock\b|\bgrip|\bcase\b|wall', solo_nombre):
+        por_cat = 'Móvil y gadgets'   # accesorios de consola, no muñecos
     reglas = PALABRAS[:3] if por_cat in PRACTICOS else PALABRAS
     for t, r, donde in reglas:
         if donde == 'ne' and t == 'Animales' and por_cat in ('Juegos de mesa', 'Maquetas y miniaturas'): donde = 'n'
