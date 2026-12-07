@@ -593,6 +593,10 @@ def hacer():
     vivas = {os.path.basename(x['foto'].split('?')[0]) for x in salida if x['foto']}
     for f in os.listdir(MINI):
         if f not in vivas: os.remove(os.path.join(MINI, f))
+    # Modelos ocultos a mano (biblioteca/ocultos.json): el autor quitó los archivos y solo dejó un cubo de prueba, etc.
+    ro = os.path.join(BIB, 'ocultos.json')
+    ocultos = set(json.load(open(ro, encoding='utf-8'))) if os.path.exists(ro) else set()
+    salida = [x for x in salida if clave_nombre(x['id']) not in ocultos]
     # Tema corregido a mano (biblioteca/temas_es.json): manda sobre el que se puso al descargar
     rt = os.path.join(BIB, 'temas_es.json')
     temas_fijos = json.load(open(rt, encoding='utf-8')) if os.path.exists(rt) else {}
