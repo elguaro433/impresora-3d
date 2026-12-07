@@ -178,6 +178,10 @@ def analizar(arch, titulo=''):
         a['rol'] = 'montado' if a.get('muestra') else 'repuesto' if REPUESTO.search(a['nombre'].replace('_', ' ')) else 'pieza'
         a['imprimir'] = not a.get('muestra') and a['rol'] != 'repuesto'
         a['opcion'] = ''
+    # «Nozzle Replacement Tool»: si todo parece repuesto, es que el modelo es eso; se imprime
+    if all(a['rol'] in ('repuesto', 'montado') for a in arch):
+        for a in arch:
+            if a['rol'] == 'repuesto': a['rol'] = 'pieza'; a['imprimir'] = True
     if any(not CAD.search(a['nombre']) for a in arch):
         for a in arch:
             if CAD.search(a['nombre']): a['rol'] = 'cad'; a['imprimir'] = False
