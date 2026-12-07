@@ -320,6 +320,7 @@ function pintar() {
   sugerirTV(q, v.length);
   const nVis = MODELOS.filter(m => !m.antiguo).length;
   $('#cuenta').textContent = nVis + ' modelos';
+  $('#cuenta').title = `${MODELOS.length} en total; ${MODELOS.length - nVis} antiguos solo salen en «📦 Antiguos»`;
   const tb = q.flatMap(w => variantes(w).filter(x => x !== w && x !== singular(w))).slice(0, 6);
   $('#info').textContent = q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
     : v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
@@ -620,8 +621,12 @@ async function latido() {
 async function descarga(seguir) {
   try {
     const r = await api('descarga' + (seguir ? '?seguir=1' : '')); const b = $('#b-desc'); b.hidden = false;
-    b.textContent = r.fin ? `✅ Descarga terminada (${r.modelos})` : r.activa ? `⬇️ Bajando: ${r.tema} · ${r.modelos} modelos` : `▶️ Seguir descargando (${r.modelos})`;
-    b.title = r.ultimo || '';
+    // 08/12: el número de la descarga eran solo los de Thingiverse y confundía; ahora se cuenta todo
+    const n = k => MODELOS.filter(m => m.id.startsWith(k)).length, ant = MODELOS.filter(m => m.antiguo).length;
+    b.textContent = r.fin ? `✅ Descargas al día` : r.activa ? `⬇️ Bajando: ${r.tema}` : `▶️ Seguir descargando`;
+    b.title = `Tienes ${MODELOS.length} modelos: ${n('tv')} de Thingiverse, ${n('pr')} de Printables y ${n('anycubic')} de Anycubic.`
+      + (ant ? ` ${ant} son antiguos y solo salen en «📦 Antiguos».` : '') + (r.ultimo ? `
+Último: ${r.ultimo}` : '');
     if (seguir && !r.fin) aviso(r.activa ? '⬇️ La descarga está en marcha. Pulsa 🔄 Actualizar para ver los nuevos.' : '▶️ Descarga reanudada');
   } catch (e) {}
 }
@@ -630,7 +635,7 @@ $('#buscar').addEventListener('input', () => { if (MODO === 'mis') { pintarTemas
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 if (!EN_PC) $('#p-tv').hidden = true;
 if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
-cargar().then(cargarNube);
+cargar().then(() => { cargarNube(); if (EN_PC) descarga(false); });
 </script>
 <script type="module">
 // Visor 3D: gira con el ratón, rueda para acercar.
