@@ -246591,7 +246591,7 @@
   },
   {
    "id": "tv-6438369",
-   "nombre": "Isengard Dice Tower (Orthanc)",
+   "nombre": "Torre de dados Isengard (Orthanc)",
    "original": "Isengard Dice Tower (Orthanc)",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -246917,7 +246917,7 @@
     "biblioteca/thingiverse/6438369 Isengard Dice Tower (Orthanc)/fotos/08.jpg",
     "biblioteca/thingiverse/6438369 Isengard Dice Tower (Orthanc)/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -247087,7 +247087,7 @@
   },
   {
    "id": "tv-6441961",
-   "nombre": "Sol decorativo",
+   "nombre": "Cuadro de paisaje con sol",
    "original": "Sun Day",
    "tema": "Decoración",
    "fuente": "Thingiverse",
@@ -248991,7 +248991,7 @@
    "id": "tv-6465269",
    "nombre": "Lapicero torreta de misiles (Gridfinity)",
    "original": "Missile Turret Pen Holder (UPDATED) - Gridfinity Compatible",
-   "tema": "Casa y cocina",
+   "tema": "Oficina y escritorio",
    "fuente": "Thingiverse",
    "autor": "BiggBadaBoom",
    "licencia": "Creative Commons - Attribution - Non-Commercial",
@@ -249878,9 +249878,9 @@
   },
   {
    "id": "tv-6468658",
-   "nombre": "Fantasy City Walls",
+   "nombre": "Murallas de ciudad de fantasía",
    "original": "Fantasy City Walls",
-   "tema": "Maquetas y miniaturas",
+   "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
    "autor": "cikkirock",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -250178,7 +250178,7 @@
     "biblioteca/thingiverse/6468658 Fantasy City Walls/fotos/04.jpg",
     "biblioteca/thingiverse/6468658 Fantasy City Walls/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -250186,7 +250186,9 @@
    ],
    "ritmo": 36.5,
    "antiguo": false,
-   "colecciones": []
+   "colecciones": [
+    "juegos"
+   ]
   },
   {
    "id": "tv-6470482",
@@ -251772,7 +251774,7 @@
    "id": "tv-6479830",
    "nombre": "Diana para Nerf",
    "original": "Nerf Target",
-   "tema": "Regalos y llaveros",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "JacksonMakes",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -251943,7 +251945,7 @@
    "ritmo": 25.7,
    "antiguo": false,
    "colecciones": [
-    "regalo"
+    "ninos"
    ]
   },
   {
@@ -252840,7 +252842,7 @@
   },
   {
    "id": "tv-6505530",
-   "nombre": "Dice Tower, No Supports, Remix Remix",
+   "nombre": "Torre de dados sin soportes",
    "original": "Dice Tower, No Supports, Remix Remix",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -252936,11 +252938,10 @@
     "biblioteca/thingiverse/6505530 Dice Tower, No Supports, Remix Remix/fotos/02.jpg",
     "biblioteca/thingiverse/6505530 Dice Tower, No Supports, Remix Remix/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 19.7,
    "antiguo": false,
@@ -255770,10 +255771,158 @@
    "colecciones": []
   },
   {
+   "id": "tv-6526193",
+   "nombre": "Cohete SpaceX Falcon 9 en tarjeta",
+   "original": "spacex Falcon 9 kit card",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Melon-3D",
+   "licencia": "Creative Commons - Attribution - Non-Commercial",
+   "enlace": "https://www.thingiverse.com/thing:6526193",
+   "carpeta": "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card",
+   "foto": "biblioteca/miniaturas/tv-6526193.jpg?v=1796683059",
+   "fotoGrande": "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "full_card_v2.3MF",
+     "ruta": "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/full_card_v2.3MF",
+     "mb": 0.89,
+     "mm": [
+      200.0,
+      13.7,
+      200.0
+     ],
+     "g": 92,
+     "min": 256,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 84.5,
+     "esc": 1.0,
+     "es": "Tarjeta v2 (entera)",
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "full_card_v2.STEP",
+     "ruta": "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/full_card_v2.STEP",
+     "mb": 8.08,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "laminado": false,
+     "cabe": null,
+     "sop": 0,
+     "esc": 1,
+     "es": "Tarjeta v2 (entera)",
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "full_card_v2.STL",
+     "ruta": "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/full_card_v2.STL",
+     "mb": 3.65,
+     "mm": [
+      200.0,
+      13.7,
+      200.0
+     ],
+     "g": 92,
+     "min": 256,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 84.5,
+     "esc": 1.0,
+     "es": "Tarjeta v2 (entera)",
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    200.0,
+    13.7,
+    200.0
+   ],
+   "cabe": true,
+   "nota": "999 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 12.6,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 92,
+   "euros": 1.84,
+   "minutos": 262,
+   "minutosPieza": 262,
+   "verTodo": true,
+   "gramosVista": 92,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 170
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 262
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 445
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Introducing a card Falcon 9 rocket kit inspired by SpaceX, designed for 3D printing.\nCompatible with most printers,\nRequires a minimum build plate size of 200x200 mm.\nAssembly instructions: Print the parts and glue them together. Some parts require support but are easily removable.\nStep file included for customization.\nLatest Updates:\nEngines are now a separate part for easier printing.\nNew addition: Payload – currently featuring a simplified stack of Starlink satellites.\nEnjoy the printing and assembly process.\nShare any feedback for improvements.\nUse the step file for personal modifications.\nHappy printing and assembling!",
+   "megusta": 999,
+   "llegada": 1796682981,
+   "publicado": "2024-03-10",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/fotos/00.jpg",
+    "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/fotos/03.jpg",
+    "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/fotos/01.jpg",
+    "biblioteca/thingiverse/6526193 spacex Falcon 9 kit card/fotos/02.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 30.3,
+   "antiguo": false,
+   "colecciones": []
+  },
+  {
    "id": "tv-6526248",
    "nombre": "Nave Super Destructor de Helldivers 2",
    "original": "Helldivers 2 Super Destroyer - The real inGame model, actual Printable ",
-   "tema": "Regalos y llaveros",
+   "tema": "Maquetas y miniaturas",
    "fuente": "Thingiverse",
    "autor": "Bad_Lieutenant_666",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -256106,9 +256255,7 @@
    ],
    "ritmo": 47.1,
    "antiguo": false,
-   "colecciones": [
-    "regalo"
-   ]
+   "colecciones": []
   },
   {
    "id": "tv-6532247",
@@ -257029,7 +257176,7 @@
    "id": "tv-6538873",
    "nombre": "Bandejas de tornillos apilables",
    "original": "Lock Together Screw Trays Modular Tray Stackable",
-   "tema": "Coche y taller",
+   "tema": "Herramientas",
    "fuente": "Thingiverse",
    "autor": "sweatyfox",
    "licencia": "Creative Commons - Attribution",
@@ -257160,9 +257307,7 @@
    ],
    "ritmo": 56.8,
    "antiguo": false,
-   "colecciones": [
-    "coche"
-   ]
+   "colecciones": []
   },
   {
    "id": "tv-6542458",
@@ -259489,7 +259634,7 @@
    "id": "tv-6570376",
    "nombre": "Excavadora teledirigida",
    "original": "3D Printed RC Excavator",
-   "tema": "Coche y taller",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "ProfBoots",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -259690,7 +259835,7 @@
    "ritmo": 33.4,
    "antiguo": false,
    "colecciones": [
-    "coche"
+    "ninos"
    ]
   },
   {
@@ -260216,7 +260361,7 @@
    "id": "tv-6581546",
    "nombre": "Cubo infinito",
    "original": "Infinity cube",
-   "tema": "Niños y aprender",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "Welcome_to_3D",
    "licencia": "Creative Commons - Public Domain Dedication",
@@ -260506,7 +260651,7 @@
   },
   {
    "id": "tv-6586819",
-   "nombre": "Monopoly - Modular",
+   "nombre": "Monopoly modular",
    "original": "Monopoly - Modular",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -260856,11 +261001,10 @@
     "biblioteca/thingiverse/6586819 Monopoly - Modular/fotos/08.jpg",
     "biblioteca/thingiverse/6586819 Monopoly - Modular/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 24.1,
    "antiguo": false,
@@ -261006,7 +261150,7 @@
   },
   {
    "id": "tv-6593034",
-   "nombre": "Botella compacta",
+   "nombre": "Botes compactos con rosca",
    "original": "MCS Compact Bottle",
    "tema": "Bici, deporte y aventura",
    "fuente": "Thingiverse",
@@ -262382,7 +262526,7 @@
   },
   {
    "id": "tv-6603098",
-   "nombre": "Dice tower shaped dice tower",
+   "nombre": "Torre de dados con forma de dados",
    "original": "Dice tower shaped dice tower",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -262595,7 +262739,7 @@
     "biblioteca/thingiverse/6603098 Dice tower shaped dice tower/fotos/06.jpg",
     "biblioteca/thingiverse/6603098 Dice tower shaped dice tower/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -265687,10 +265831,190 @@
    ]
   },
   {
+   "id": "tv-6632266",
+   "nombre": "MP Shipping Container (1:87)",
+   "original": "MP Shipping Container (1:87)",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Alex_Mercier",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6632266",
+   "carpeta": "biblioteca/thingiverse/6632266 MP Shipping Container (187)",
+   "foto": "biblioteca/miniaturas/tv-6632266.jpg?v=1796683127",
+   "fotoGrande": "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Handles.obj",
+     "ruta": "biblioteca/thingiverse/6632266 MP Shipping Container (187)/Handles.obj",
+     "mb": 4.69,
+     "mm": [
+      2.887,
+      1.604,
+      0.1219
+     ],
+     "g": 1,
+     "min": 2,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "montado",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Handles.stl",
+     "ruta": "biblioteca/thingiverse/6632266 MP Shipping Container (187)/Handles.stl",
+     "mb": 2.12,
+     "mm": [
+      28.9,
+      16.0,
+      1.2
+     ],
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Shipping_Container.obj",
+     "ruta": "biblioteca/thingiverse/6632266 MP Shipping Container (187)/Shipping_Container.obj",
+     "mb": 8.36,
+     "mm": [
+      7.102,
+      2.825,
+      3.007
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.01221,
+     "esc": 1.0,
+     "es": "Caja",
+     "veces": 1,
+     "rol": "montado",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Shipping_Container.stl",
+     "ruta": "biblioteca/thingiverse/6632266 MP Shipping Container (187)/Shipping_Container.stl",
+     "mb": 3.74,
+     "mm": [
+      71.0,
+      28.2,
+      30.1
+     ],
+     "g": 22,
+     "min": 57,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.2,
+     "esc": 1.0,
+     "es": "Caja",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    71.0,
+    28.2,
+    30.1
+   ],
+   "cabe": true,
+   "nota": "630 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 18.9,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 22,
+   "euros": 0.44,
+   "minutos": 63,
+   "minutosPieza": 63,
+   "verTodo": true,
+   "gramosVista": 22,
+   "piezasImprimir": 2,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "necesita soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 41
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 63
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 107
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Behold ! My newest project the MP Bundle short for Military Prop Bundle\nthe MP bundle is my ambitious and long time child fantasy of military props for dioramas\ni will be doing mostly for 1:87 scale but if necessary all files for the F3D fusion 360 are included if you want a different scale simply use the online scale conversion tool and go to Fusion 360 select the entire prop and hit scale and type in the scale factor and viola !\nthe MP 20ft Shipping Container is my first addition to the bundle it comes with separate snap on handles and insane attention to detail and dimensions \nthe overall dimensions are as follows\nreal 20ft dimensions are 6.06m (20') x 2.44m (8') x (8.6') 2.59 m\nconverted to 69.65mm x 28.04mm x 29.77mm add or remove a few mm from each side roughly to accommodate for detail and detail depth \nfrom previous feedback since i do not own a 3D printer (yes i am that poor) most people said they cant print with hollow platforms or not straight surfaces and yes this shipping container does contain a somewhat detailed base or platform or surface or whatever so print with supports not that i know how to but you get what you get ! :D\nthanks for being so supportive and active",
+   "megusta": 630,
+   "llegada": 1796683089,
+   "publicado": "2024-05-22",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/00.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/01.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/02.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/03.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/04.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/05.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/06.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/07.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/08.jpg",
+    "biblioteca/thingiverse/6632266 MP Shipping Container (187)/fotos/09.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 20.6,
+   "antiguo": false,
+   "colecciones": []
+  },
+  {
    "id": "tv-6633810",
    "nombre": "Organizador de escritorio modular CubeForm",
    "original": "CubeForm - Modular Desk Organization System",
-   "tema": "Casa y cocina",
+   "tema": "Oficina y escritorio",
    "fuente": "Thingiverse",
    "autor": "DownloadedGoods",
    "licencia": "Creative Commons - Attribution - Non-Commercial - Share Alike",
@@ -267973,7 +268297,7 @@
   },
   {
    "id": "tv-6666915",
-   "nombre": "Animales articulados",
+   "nombre": "Pulpo articulado",
    "original": "Articulated animals",
    "tema": "Animales",
    "fuente": "Thingiverse",
@@ -271295,6 +271619,873 @@
     "ninos",
     "montado"
    ]
+  },
+  {
+   "id": "tv-6699267",
+   "nombre": "Printable Terrains - Sewers MEGA Pack",
+   "original": "Printable Terrains - Sewers MEGA Pack",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "RPGfigures_com",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6699267",
+   "carpeta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack",
+   "foto": "biblioteca/miniaturas/tv-6699267.jpg?v=1796683128",
+   "fotoGrande": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Base_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_1.stl",
+     "mb": 5.1,
+     "mm": [
+      100.3,
+      100.3,
+      11.4
+     ],
+     "g": 33,
+     "min": 77,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_2.stl",
+     "mb": 3.11,
+     "mm": [
+      100.3,
+      100.3,
+      11.3
+     ],
+     "g": 32,
+     "min": 75,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_3.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_3.stl",
+     "mb": 5.59,
+     "mm": [
+      100.3,
+      100.3,
+      12.5
+     ],
+     "g": 35,
+     "min": 82,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 3",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_4.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_4.stl",
+     "mb": 2.33,
+     "mm": [
+      100.3,
+      100.3,
+      12.1
+     ],
+     "g": 67,
+     "min": 153,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 4",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_5.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_5.stl",
+     "mb": 1.08,
+     "mm": [
+      100.3,
+      100.3,
+      9.9
+     ],
+     "g": 27,
+     "min": 63,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_6.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_6.stl",
+     "mb": 6.28,
+     "mm": [
+      100.3,
+      100.3,
+      15.0
+     ],
+     "g": 44,
+     "min": 102,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 25.4,
+     "es": "Base 6",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_7.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_7.stl",
+     "mb": 11.59,
+     "mm": [
+      100.3,
+      100.3,
+      32.2
+     ],
+     "g": 155,
+     "min": 355,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 25.4,
+     "es": "Base 7",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_8.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_8.stl",
+     "mb": 12.55,
+     "mm": [
+      100.3,
+      100.3,
+      32.0
+     ],
+     "g": 82,
+     "min": 192,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 25.4,
+     "es": "Base 8",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Base_9.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Base_9.stl",
+     "mb": 9.63,
+     "mm": [
+      100.3,
+      100.3,
+      32.7
+     ],
+     "g": 129,
+     "min": 297,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.1,
+     "esc": 25.4,
+     "es": "Base 9",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Corner_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Corner_1.stl",
+     "mb": 0.26,
+     "mm": [
+      31.8,
+      30.9,
+      84.7
+     ],
+     "g": 19,
+     "min": 64,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 22.6,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Entrance_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Entrance_1.stl",
+     "mb": 3.94,
+     "mm": [
+      34.5,
+      97.6,
+      84.7
+     ],
+     "g": 87,
+     "min": 216,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 82.6,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Entrance_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Entrance_2.stl",
+     "mb": 3.43,
+     "mm": [
+      23.1,
+      97.6,
+      84.7
+     ],
+     "g": 63,
+     "min": 162,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 81.0,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Entrance_3.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Entrance_3.stl",
+     "mb": 3.33,
+     "mm": [
+      17.2,
+      97.6,
+      84.7
+     ],
+     "g": 42,
+     "min": 115,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 55.7,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Entrance_4.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Entrance_4.stl",
+     "mb": 3.3,
+     "mm": [
+      17.2,
+      97.6,
+      84.7
+     ],
+     "g": 43,
+     "min": 118,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 61.0,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Half_Wall_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Half_Wall_1.stl",
+     "mb": 2.56,
+     "mm": [
+      17.2,
+      97.6,
+      42.4
+     ],
+     "g": 35,
+     "min": 89,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 42.9,
+     "esc": 25.4,
+     "es": "Pared 1 (mitad)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Half_Wall_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Half_Wall_2.stl",
+     "mb": 1.19,
+     "mm": [
+      17.2,
+      85.4,
+      42.4
+     ],
+     "g": 19,
+     "min": 53,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 20.3,
+     "esc": 25.4,
+     "es": "Pared 2 (mitad)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Hole_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Hole_1.stl",
+     "mb": 3.38,
+     "mm": [
+      33.0,
+      97.6,
+      84.7
+     ],
+     "g": 56,
+     "min": 147,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 65.0,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Hole_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Hole_2.stl",
+     "mb": 3.96,
+     "mm": [
+      17.2,
+      97.6,
+      84.7
+     ],
+     "g": 55,
+     "min": 144,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 77.3,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Ladder_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Ladder_1.stl",
+     "mb": 8.55,
+     "mm": [
+      38.5,
+      97.6,
+      84.7
+     ],
+     "g": 107,
+     "min": 261,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 134.5,
+     "esc": 25.4,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Pipe_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Pipe_1.stl",
+     "mb": 0.6,
+     "mm": [
+      25.5,
+      61.8,
+      62.4
+     ],
+     "g": 13,
+     "min": 45,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 8.0,
+     "esc": 25.4,
+     "es": "Tubo 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Pipe_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Pipe_2.stl",
+     "mb": 0.43,
+     "mm": [
+      25.5,
+      25.5,
+      47.6
+     ],
+     "g": 7,
+     "min": 28,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 6.0,
+     "esc": 25.4,
+     "es": "Tubo 2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Pipe_3.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Pipe_3.stl",
+     "mb": 0.71,
+     "mm": [
+      66.2,
+      25.5,
+      44.4
+     ],
+     "g": 14,
+     "min": 42,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 15.2,
+     "esc": 25.4,
+     "es": "Tubo 3",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Stairs_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Stairs_1.stl",
+     "mb": 0.88,
+     "mm": [
+      41.9,
+      44.0,
+      23.3
+     ],
+     "g": 18,
+     "min": 46,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 14.7,
+     "esc": 25.4,
+     "es": "Escalera 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_1.stl",
+     "mb": 9.1,
+     "mm": [
+      98.2,
+      97.9,
+      84.7
+     ],
+     "g": 151,
+     "min": 359,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 191.3,
+     "esc": 25.4,
+     "es": "Pared 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_10.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_10.stl",
+     "mb": 7.44,
+     "mm": [
+      97.9,
+      97.6,
+      84.7
+     ],
+     "g": 107,
+     "min": 261,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 150.8,
+     "esc": 25.4,
+     "es": "Pared 10",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_2.stl",
+     "mb": 7.24,
+     "mm": [
+      86.0,
+      97.9,
+      84.7
+     ],
+     "g": 125,
+     "min": 301,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 155.5,
+     "esc": 25.4,
+     "es": "Pared 2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_3.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_3.stl",
+     "mb": 6.62,
+     "mm": [
+      98.2,
+      97.9,
+      84.7
+     ],
+     "g": 117,
+     "min": 283,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 141.8,
+     "esc": 25.4,
+     "es": "Pared 3",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_4.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_4.stl",
+     "mb": 4.55,
+     "mm": [
+      33.0,
+      97.6,
+      84.7
+     ],
+     "g": 76,
+     "min": 191,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 95.6,
+     "esc": 25.4,
+     "es": "Pared 4",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_5.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_5.stl",
+     "mb": 2.29,
+     "mm": [
+      33.0,
+      61.0,
+      84.7
+     ],
+     "g": 41,
+     "min": 113,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 48.3,
+     "esc": 25.4,
+     "es": "Pared 5",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_6.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_6.stl",
+     "mb": 2.49,
+     "mm": [
+      31.2,
+      73.2,
+      84.7
+     ],
+     "g": 41,
+     "min": 113,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 49.7,
+     "esc": 25.4,
+     "es": "Pared 6",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_7.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_7.stl",
+     "mb": 2.5,
+     "mm": [
+      17.2,
+      85.4,
+      84.7
+     ],
+     "g": 36,
+     "min": 102,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 46.9,
+     "esc": 25.4,
+     "es": "Pared 7",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_8.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_8.stl",
+     "mb": 9.63,
+     "mm": [
+      97.9,
+      97.6,
+      84.7
+     ],
+     "g": 136,
+     "min": 326,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 199.2,
+     "esc": 25.4,
+     "es": "Pared 8",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Wall_9.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Wall_9.stl",
+     "mb": 4.81,
+     "mm": [
+      17.2,
+      97.6,
+      84.7
+     ],
+     "g": 68,
+     "min": 174,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 99.6,
+     "esc": 25.4,
+     "es": "Pared 9",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Window_1.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Window_1.stl",
+     "mb": 5.15,
+     "mm": [
+      34.0,
+      97.6,
+      84.7
+     ],
+     "g": 85,
+     "min": 212,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 107.0,
+     "esc": 25.4,
+     "es": "Ventana 1",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Window_2.stl",
+     "ruta": "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/Window_2.stl",
+     "mb": 5.4,
+     "mm": [
+      20.2,
+      97.6,
+      84.7
+     ],
+     "g": 74,
+     "min": 187,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 105.5,
+     "esc": 25.4,
+     "es": "Ventana 2",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    100.3,
+    100.3,
+    84.7
+   ],
+   "cabe": true,
+   "nota": "681 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 161.0,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 2239,
+   "euros": 44.78,
+   "minutos": 5560,
+   "minutosPieza": 365,
+   "verTodo": true,
+   "gramosVista": 2239,
+   "piezasImprimir": 35,
+   "tiradas": 2,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "35 piezas que montar",
+     "más de un día"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Los archivos vienen en pulgadas: escálalo al 2540 % en el laminador (aquí ya se ve el tamaño real).",
+     "Impresión de más de un día: mejor con el perfil «Rápido» o por trozos."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 3614
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 5560
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 9452
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Dreaming of your own space fleet?\nNow you have a unique opportunity to enhance your collection! For a limited time, we are offering a 20% discount on all spaceship models on our MyMiniFactory store. Discover the fascinating world of space and build your dream fleet. The promotion lasts until the 17.08.2024, so don't miss this opportunity! 🚀\nCODE: GALACTIC20\nhttps://www.myminifactory.com/users/RPGfigures/collection/galactic-wars\nFREE RPG SEWERS MEGA Pack | DOWNLOAD NOW FOR FREE!\nModel package includes:\n9 Floors\n22 Walls\n4 Accessories\nIncludes Original STL files (not presupported).\nCheck our Social Media & Stores:\n🔸 https://www.instagram.com/rpgfigures\n🔸 https://www.youtube.com/@RPGfigures\n🔸 myminifactory.com/users/RPGfigures\n🔸 rpgfigures.com",
+   "megusta": 681,
+   "llegada": 1796683034,
+   "publicado": "2024-07-17",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/00.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/01.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/02.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/03.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/04.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/05.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/06.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/07.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/08.jpg",
+    "biblioteca/thingiverse/6699267 Printable Terrains - Sewers MEGA Pack/fotos/09.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 23.7,
+   "antiguo": false,
+   "colecciones": []
   },
   {
    "id": "tv-6699961",
@@ -280869,7 +282060,7 @@
   },
   {
    "id": "tv-6761107",
-   "nombre": "DND Dice Box And Tower V6",
+   "nombre": "Caja y torre de dados para rol V6",
    "original": "DND Dice Box And Tower V6",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -281104,7 +282295,7 @@
     "biblioteca/thingiverse/6761107 DND Dice Box And Tower V6/fotos/07.jpg",
     "biblioteca/thingiverse/6761107 DND Dice Box And Tower V6/fotos/08.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -282691,7 +283882,7 @@
   },
   {
    "id": "tv-6772882",
-   "nombre": "Zone Mortalis Like modular terrain pack for 28mm wargames",
+   "nombre": "Escenografía modular para wargames de 28 mm",
    "original": "Zone Mortalis Like modular terrain pack for 28mm wargames",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -284096,7 +285287,7 @@
     "biblioteca/thingiverse/6772882 Zone Mortalis Like modular terrain pack for 28mm wargames/fotos/09.jpg"
    ],
    "faltan": 37,
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -287039,7 +288230,7 @@
    "id": "tv-6796455",
    "nombre": "Caja de herramientas de bandejas",
    "original": "Cantilever Tote Box",
-   "tema": "Casa y cocina",
+   "tema": "Herramientas",
    "fuente": "Thingiverse",
    "autor": "Reavenk",
    "licencia": "Creative Commons - Attribution",
@@ -287412,9 +288603,7 @@
    ],
    "ritmo": 109.9,
    "antiguo": false,
-   "colecciones": [
-    "casa"
-   ]
+   "colecciones": []
   },
   {
    "id": "tv-6796883",
@@ -291398,7 +292587,7 @@
   },
   {
    "id": "tv-6820029",
-   "nombre": "UNO (Standard) Card Box",
+   "nombre": "Caja para cartas UNO",
    "original": "UNO (Standard) Card Box",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -291522,11 +292711,10 @@
     "biblioteca/thingiverse/6820029 UNO (Standard) Card Box/fotos/08.jpg",
     "biblioteca/thingiverse/6820029 UNO (Standard) Card Box/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 23.9,
    "antiguo": false,
@@ -291536,7 +292724,7 @@
   },
   {
    "id": "tv-6823264",
-   "nombre": "Warcraft night elf board game buildings",
+   "nombre": "Edificios de Warcraft para juego de mesa (elfos)",
    "original": "Warcraft night elf board game buildings",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -292014,11 +293202,10 @@
     "biblioteca/thingiverse/6823264 Warcraft night elf board game buildings/fotos/08.jpg",
     "biblioteca/thingiverse/6823264 Warcraft night elf board game buildings/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 28.3,
    "antiguo": false,
@@ -292028,7 +293215,7 @@
   },
   {
    "id": "tv-6823276",
-   "nombre": "Warcraft human board game buildings",
+   "nombre": "Edificios de Warcraft para juego de mesa (humanos)",
    "original": "Warcraft human board game buildings",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -292505,7 +293692,7 @@
     "biblioteca/thingiverse/6823276 Warcraft human board game buildings/fotos/08.jpg",
     "biblioteca/thingiverse/6823276 Warcraft human board game buildings/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -292518,7 +293705,7 @@
   },
   {
    "id": "tv-6823286",
-   "nombre": "Warcraft orc board game buildings",
+   "nombre": "Edificios de Warcraft para juego de mesa (orcos)",
    "original": "Warcraft orc board game buildings",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -293062,11 +294249,10 @@
     "biblioteca/thingiverse/6823286 Warcraft orc board game buildings/fotos/08.jpg",
     "biblioteca/thingiverse/6823286 Warcraft orc board game buildings/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 26.5,
    "antiguo": false,
@@ -293184,7 +294370,7 @@
   },
   {
    "id": "tv-6826193",
-   "nombre": "Zaggrivation (Strategy Board Game)",
+   "nombre": "Cuatro en raya en zigzag (Thingiverse)",
    "original": "Zaggrivation (Strategy Board Game)",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -293649,7 +294835,7 @@
     "biblioteca/thingiverse/6826193 Zaggrivation (Strategy Board Game)/fotos/02.jpg",
     "biblioteca/thingiverse/6826193 Zaggrivation (Strategy Board Game)/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -295062,7 +296248,7 @@
    "id": "tv-6844746",
    "nombre": "Casita de jengibre en tarjeta (reforzada)",
    "original": "Gingerbread House Kit Card - fixed stronger model",
-   "tema": "Maquetas y miniaturas",
+   "tema": "Navidad y fiestas",
    "fuente": "Thingiverse",
    "autor": "Thing123456789",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -295161,6 +296347,7 @@
    "ritmo": 56.2,
    "antiguo": false,
    "colecciones": [
+    "fiestas",
     "rapido"
    ]
   },
@@ -296323,6 +297510,193 @@
    "ritmo": 6.7,
    "antiguo": true,
    "colecciones": []
+  },
+  {
+   "id": "tv-6856756",
+   "nombre": "Casa medieval Dickens (escala 28 mm)",
+   "original": "Medieval House / Fantasy Home \"Dickens Den\" - 28mm Scale",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "VogMan",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:6856756",
+   "carpeta": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale",
+   "foto": "biblioteca/miniaturas/tv-6856756.jpg?v=1796683061",
+   "fotoGrande": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "FDM-medi-house-bottom-support-free.stl",
+     "ruta": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/FDM-medi-house-bottom-support-free.stl",
+     "mb": 25.0,
+     "mm": [
+      93.8,
+      112.4,
+      54.6
+     ],
+     "g": 80,
+     "min": 193,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 11.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "FDM-medi-house-top-support-free.stl",
+     "ruta": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/FDM-medi-house-top-support-free.stl",
+     "mb": 38.53,
+     "mm": [
+      99.0,
+      124.1,
+      85.9
+     ],
+     "g": 88,
+     "min": 219,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 4.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "RESIN-medi-house-bottom-supported.stl",
+     "ruta": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/RESIN-medi-house-bottom-supported.stl",
+     "mb": 71.39,
+     "mm": [
+      121.1,
+      101.1,
+      67.2
+     ],
+     "g": 250,
+     "min": 577,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 100.5,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Vogman-medi-house-support-free.3mf",
+     "ruta": "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/Vogman-medi-house-support-free.3mf",
+     "mb": 21.82,
+     "mm": [
+      99.0,
+      124.1,
+      85.9
+     ],
+     "g": 168,
+     "min": 398,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 100.0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    121.1,
+    124.1,
+    85.9
+   ],
+   "cabe": true,
+   "nota": "783 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 156.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 586,
+   "euros": 11.72,
+   "minutos": 1393,
+   "minutosPieza": 583,
+   "verTodo": true,
+   "gramosVista": 586,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "4 piezas que montar",
+     "6 colores (más que el ACE)",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 6,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Usa 6 colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 905
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 1393
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 2368
+     }
+    ],
+    "ace": true,
+    "colores": 6
+   },
+   "descripcion": "This is a small Fantasy Medieval House, a basic dwelling designed for 28mm diorama, it's perfect for staging minis or as a standalone piece. There's ample detail to allow for scaling up or down.\n👉 Please support my free content by becoming a Patron https://patreon.com/vegoilguy 👈\nYou will need a Midrange Resin printer or an FDM to print this model.\nPREMIER VERSION\nLook out for the premier version at my Ko-Fi Shop. That offers a greater choice of buildings, including alternative rooves, rundown and ruined version. There's also supported resin files.\nRESIN PRINTING\nFirstly, if you prefer to add your own supports, use the FDM version films. They're identical and unsupported.\nI have pre-supported a resin version. I would advise clipping the visible supports around the edges as these\nare the thickest.\nFDM\nNo supports are needed for filament printing. Just place the files flat on the plate and they'll print happily.\nREQUESTS\nGot any requests for models you'd like to see made? I can't make any promises, but I'm happy to hear from folks. Just Follow me and drop me a line.\nLEGALITIES & USE\n©Copyright VogMan December 2024. Please respect my copyright / authorship. These files are strictly fo",
+   "megusta": 783,
+   "llegada": 1796683004,
+   "publicado": "2024-12-04",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/00.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/01.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/02.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/03.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/04.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/05.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/07.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/09.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/06.jpg",
+    "biblioteca/thingiverse/6856756 Medieval House  Fantasy Home Dickens Den - 28mm Scale/fotos/08.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 32.5,
+   "antiguo": false,
+   "colecciones": [
+    "colores"
+   ]
   },
   {
    "id": "tv-6857162",
@@ -297619,7 +298993,7 @@
   },
   {
    "id": "tv-6860730",
-   "nombre": "Dragons Dice Tower",
+   "nombre": "Torre de dados de dragones",
    "original": "Dragons Dice Tower",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -297717,7 +299091,7 @@
     "biblioteca/thingiverse/6860730 Dragons Dice Tower/fotos/01.jpg",
     "biblioteca/thingiverse/6860730 Dragons Dice Tower/fotos/02.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -299207,7 +300581,7 @@
    "id": "tv-6886575",
    "nombre": "Puerta de castillo medieval (escala 28 mm)",
    "original": "Medieval Castle GATEHOUSE 28mm Scale (Support Free) FDM & Resin",
-   "tema": "Maquetas y miniaturas",
+   "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
    "autor": "VogMan",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -299337,7 +300711,9 @@
    ],
    "ritmo": 54.3,
    "antiguo": false,
-   "colecciones": []
+   "colecciones": [
+    "juegos"
+   ]
   },
   {
    "id": "tv-6888563",
@@ -299454,7 +300830,7 @@
    "id": "tv-6888727",
    "nombre": "Cubo flexible 5x5",
    "original": "The FLEX CUBE 5 x 5",
-   "tema": "Niños y aprender",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "ReProps",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -300037,7 +301413,7 @@
    "id": "tv-6894971",
    "nombre": "Cubo fidget definitivo (sale montado)",
    "original": "Print In Place Ultimate Fidget Cube",
-   "tema": "Niños y aprender",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "mygadgetlife",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -304026,7 +305402,7 @@
   },
   {
    "id": "tv-6946559",
-   "nombre": "Cilium Cipher Decoder Wheel",
+   "nombre": "Rueda descifradora de códigos",
    "original": "Cilium Cipher Decoder Wheel",
    "tema": "Niños y aprender",
    "fuente": "Thingiverse",
@@ -304750,7 +306126,7 @@
     "biblioteca/thingiverse/6946559 Cilium Cipher Decoder Wheel/fotos/08.jpg",
     "biblioteca/thingiverse/6946559 Cilium Cipher Decoder Wheel/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -305093,7 +306469,7 @@
    "id": "tv-6963000",
    "nombre": "Réplica de granada RGD-5",
    "original": "RGD 5 hand grenade  replica ",
-   "tema": "Niños y aprender",
+   "tema": "Cosplay y máscaras",
    "fuente": "Thingiverse",
    "autor": "PrintIntegrity",
    "licencia": "Creative Commons - Attribution - Non-Commercial",
@@ -305487,9 +306863,7 @@
    ],
    "ritmo": 33.6,
    "antiguo": false,
-   "colecciones": [
-    "ninos"
-   ]
+   "colecciones": []
   },
   {
    "id": "tv-6963171",
@@ -305997,7 +307371,7 @@
    "id": "tv-6972257",
    "nombre": "Camión teledirigido",
    "original": "DIY RC Semi Truck",
-   "tema": "Coche y taller",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "ProfBoots",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -306420,7 +307794,7 @@
    "ritmo": 46.7,
    "antiguo": false,
    "colecciones": [
-    "coche"
+    "ninos"
    ]
   },
   {
@@ -306978,6 +308352,211 @@
    "ritmo": 89.8,
    "antiguo": false,
    "colecciones": []
+  },
+  {
+   "id": "tv-6979010",
+   "nombre": "Minimoto en tarjeta para montar",
+   "original": "Minibike Kit Card",
+   "tema": "Maquetas y miniaturas",
+   "fuente": "Thingiverse",
+   "autor": "Pekonimato",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6979010",
+   "carpeta": "biblioteca/thingiverse/6979010 Minibike Kit Card",
+   "foto": "biblioteca/miniaturas/tv-6979010.jpg?v=1796683068",
+   "fotoGrande": "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Black.stl",
+     "ruta": "biblioteca/thingiverse/6979010 Minibike Kit Card/Black.stl",
+     "mb": 10.29,
+     "mm": [
+      33.0,
+      85.6,
+      8.9
+     ],
+     "g": 5,
+     "min": 13,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.7,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Connector_gray.stl",
+     "ruta": "biblioteca/thingiverse/6979010 Minibike Kit Card/Connector_gray.stl",
+     "mb": 0.23,
+     "mm": [
+      6.0,
+      14.0,
+      3.0
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.307,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Gray.stl",
+     "ruta": "biblioteca/thingiverse/6979010 Minibike Kit Card/Gray.stl",
+     "mb": 0.66,
+     "mm": [
+      21.0,
+      35.9,
+      9.7
+     ],
+     "g": 2,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Red.stl",
+     "ruta": "biblioteca/thingiverse/6979010 Minibike Kit Card/Red.stl",
+     "mb": 4.8,
+     "mm": [
+      21.0,
+      49.8,
+      5.4
+     ],
+     "g": 2,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.4,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Single_Color.stl",
+     "ruta": "biblioteca/thingiverse/6979010 Minibike Kit Card/Single_Color.stl",
+     "mb": 15.74,
+     "mm": [
+      54.0,
+      68.6,
+      9.7
+     ],
+     "g": 8,
+     "min": 20,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 3.2,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    54.0,
+    85.6,
+    9.7
+   ],
+   "cabe": true,
+   "nota": "1215 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 31.7,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 18,
+   "euros": 0.36,
+   "minutos": 55,
+   "minutosPieza": 26,
+   "verTodo": true,
+   "gramosVista": 18,
+   "piezasImprimir": 5,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "puede necesitar soportes",
+     "5 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 36
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 55
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 94
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "1:20 scale model of the Honda Monkey Z50J minibike. Designed in a compact, credit card-sized kit, support-free and separate files for multi color printing. Includes a printable instruction card for easy assembly. feedback highly appreciated.\nUpdate 1: Tweaked tolerances for better high-resolution printing and added a separate file for a single-color kit card.",
+   "megusta": 1215,
+   "llegada": 1796682928,
+   "publicado": "2025-03-14",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/00.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/01.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/02.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/03.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/04.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/05.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/06.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/07.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/08.jpg",
+    "biblioteca/thingiverse/6979010 Minibike Kit Card/fotos/09.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 58.4,
+   "antiguo": false,
+   "colecciones": [
+    "rapido"
+   ]
   },
   {
    "id": "tv-6979994",
@@ -308531,9 +310110,9 @@
   },
   {
    "id": "tv-6991303",
-   "nombre": "Cuentas del dinosaurio de Chrome",
+   "nombre": "Cuentas del dinosaurio de Chrome para cordones",
    "original": "Chrome dino t-rex Beads",
-   "tema": "Animales",
+   "tema": "Joyas y moda",
    "fuente": "Thingiverse",
    "autor": "SpiralForge",
    "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
@@ -308631,6 +310210,7 @@
    "ritmo": 64.0,
    "antiguo": false,
    "colecciones": [
+    "regalo",
     "rapido"
    ]
   },
@@ -309741,7 +311321,7 @@
   },
   {
    "id": "tv-7022828",
-   "nombre": "Star Wars pawns set for boardgames",
+   "nombre": "Peones de Star Wars para juegos de mesa",
    "original": "Star Wars pawns set for boardgames",
    "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
@@ -309887,7 +311467,7 @@
     "biblioteca/thingiverse/7022828 Star Wars pawns set for boardgames/fotos/08.jpg",
     "biblioteca/thingiverse/7022828 Star Wars pawns set for boardgames/fotos/09.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -310864,7 +312444,7 @@
    "id": "tv-7040192",
    "nombre": "Juguete relajante en tarjeta",
    "original": "Relaxing Toy – Kit Card",
-   "tema": "Niños y aprender",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "jakublattenberg",
    "licencia": "Creative Commons - Attribution",
@@ -311723,8 +313303,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:7050518",
    "carpeta": "biblioteca/thingiverse/7050518 SPKNFORK flat-pack kit card (Spoon + Fork + Knife + 3 x Toothpicks)",
-   "foto": "biblioteca/miniaturas/tv-7050518.jpg?v=1796670496",
-   "fotoGrande": "biblioteca/thingiverse/7050518 SPKNFORK flat-pack kit card (Spoon + Fork + Knife + 3 x Toothpicks)/fotos/00.jpg",
+   "foto": "biblioteca/miniaturas/tv-7050518.jpg?v=1796683131",
+   "fotoGrande": "biblioteca/thingiverse/7050518 SPKNFORK flat-pack kit card (Spoon + Fork + Knife + 3 x Toothpicks)/fotos/01.jpg",
    "archivos": [
     {
      "nombre": "spknfork_card1.stl",
@@ -312201,8 +313781,8 @@
    "licencia": "Creative Commons - Attribution",
    "enlace": "https://www.thingiverse.com/thing:7051603",
    "carpeta": "biblioteca/thingiverse/7051603 A 4-pack of zipties for your wallet - PLA friendly!",
-   "foto": "biblioteca/miniaturas/tv-7051603.jpg?v=1796670496",
-   "fotoGrande": "biblioteca/thingiverse/7051603 A 4-pack of zipties for your wallet - PLA friendly!/fotos/00.jpg",
+   "foto": "biblioteca/miniaturas/tv-7051603.jpg?v=1796683131",
+   "fotoGrande": "biblioteca/thingiverse/7051603 A 4-pack of zipties for your wallet - PLA friendly!/fotos/01.jpg",
    "archivos": [
     {
      "nombre": "ziptie_card_0.2mm_sprues.stl",
@@ -320712,9 +322292,9 @@
   },
   {
    "id": "tv-7165654",
-   "nombre": "Skeleton Lego - 27\" Tall",
+   "nombre": "Esqueleto tipo Lego gigante (69 cm)",
    "original": "Skeleton Lego - 27\" Tall",
-   "tema": "Juegos de mesa",
+   "tema": "Juguetes y figuras",
    "fuente": "Thingiverse",
    "autor": "Tiles4Realms",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -321077,7 +322657,7 @@
     "biblioteca/thingiverse/7165654 Skeleton Lego - 27 Tall/fotos/02.jpg",
     "biblioteca/thingiverse/7165654 Skeleton Lego - 27 Tall/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -321086,7 +322666,7 @@
    "ritmo": 42.6,
    "antiguo": false,
    "colecciones": [
-    "juegos",
+    "ninos",
     "colores"
    ]
   },
@@ -321227,7 +322807,7 @@
    "id": "tv-7175513",
    "nombre": "Caja para cartas con tapa",
    "original": "Playing Card Holder with flip open cover",
-   "tema": "Oficina y escritorio",
+   "tema": "Juegos de mesa",
    "fuente": "Thingiverse",
    "autor": "Mealtime101",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -321374,7 +322954,7 @@
    "ritmo": 63.9,
    "antiguo": false,
    "colecciones": [
-    "casa"
+    "juegos"
    ]
   },
   {
@@ -329340,9 +330920,9 @@
   },
   {
    "id": "tv-7319453",
-   "nombre": "Screwdriver Bits Chess",
+   "nombre": "Organizador de puntas de destornillador (tablero, Thingiverse)",
    "original": "Screwdriver Bits Chess",
-   "tema": "Juegos de mesa",
+   "tema": "Herramientas",
    "fuente": "Thingiverse",
    "autor": "danielhulbert",
    "licencia": "Creative Commons - Attribution - Share Alike",
@@ -329432,16 +331012,14 @@
     "biblioteca/thingiverse/7319453 Screwdriver Bits Chess/fotos/00.jpg",
     "biblioteca/thingiverse/7319453 Screwdriver Bits Chess/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
    ],
    "ritmo": 91.0,
    "antiguo": false,
-   "colecciones": [
-    "juegos"
-   ]
+   "colecciones": []
   },
   {
    "id": "tv-733823",
@@ -346860,7 +348438,7 @@
   },
   {
    "id": "pr-1008467",
-   "nombre": "Magnet Insertion Tool v2",
+   "nombre": "Herramienta para meter imanes v2",
    "original": "Magnet Insertion Tool v2",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -348261,7 +349839,7 @@
     "biblioteca/printables/1008467 Magnet Insertion Tool v2/fotos/01.jpg"
    ],
    "faltan": 1,
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -350572,7 +352150,7 @@
   },
   {
    "id": "pr-1037211",
-   "nombre": "Cat Toy / Treat Puzzle",
+   "nombre": "Juguete de premios para gatos",
    "original": "Cat Toy / Treat Puzzle",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -350799,7 +352377,7 @@
    "fotos": [
     "biblioteca/printables/1037211 Cat Toy  Treat Puzzle/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -351138,6 +352716,363 @@
     "ninos",
     "montado"
    ]
+  },
+  {
+   "id": "pr-1040265",
+   "nombre": "Sargento giratorio tipo Kant-Twist",
+   "original": "Fully Printed Kant-Twist Style Clamp",
+   "tema": "Herramientas",
+   "fuente": "Printables",
+   "autor": "Brian Mullen",
+   "licencia": "Creative Commons — Attribution  — Share Alike",
+   "enlace": "https://www.printables.com/model/1040265-fully-printed-kant-twist-style-clamp",
+   "carpeta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp",
+   "foto": "biblioteca/miniaturas/pr-1040265.jpg?v=1796683070",
+   "fotoGrande": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Center Clip.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Center Clip.3mf",
+     "mb": 0.04,
+     "mm": [
+      5.0,
+      45.0,
+      11.0
+     ],
+     "g": 2,
+     "min": 9,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": "Pinza (del centro)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Drive Block.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Drive Block.3mf",
+     "mb": 0.08,
+     "mm": [
+      10.0,
+      35.0,
+      20.0
+     ],
+     "g": 2,
+     "min": 12,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Drive Nut.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Drive Nut.3mf",
+     "mb": 0.18,
+     "mm": [
+      10.0,
+      45.0,
+      20.0
+     ],
+     "g": 3,
+     "min": 15,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Drive Screw.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Drive Screw.3mf",
+     "mb": 0.44,
+     "mm": [
+      104.0,
+      14.0,
+      8.0
+     ],
+     "g": 5,
+     "min": 17,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Fully Printed Kant-Twist Style Clamp 14OCT24.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Fully Printed Kant-Twist Style Clamp 14OCT24.3mf",
+     "mb": 2.42,
+     "mm": [
+      133.8,
+      45.0,
+      88.0
+     ],
+     "g": 58,
+     "min": 198,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": "Mordaza 14OCT24",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Long Arm.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Long Arm.3mf",
+     "mb": 0.18,
+     "mm": [
+      117.6,
+      5.0,
+      86.0
+     ],
+     "g": 9,
+     "min": 54,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Long Bushing.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Long Bushing.3mf",
+     "mb": 0.05,
+     "mm": [
+      14.0,
+      11.5,
+      14.0
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Long Clip.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Long Clip.3mf",
+     "mb": 0.04,
+     "mm": [
+      5.0,
+      45.0,
+      11.0
+     ],
+     "g": 2,
+     "min": 9,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Short Arm.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Short Arm.3mf",
+     "mb": 0.06,
+     "mm": [
+      84.0,
+      5.0,
+      58.0
+     ],
+     "g": 7,
+     "min": 39,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": "Brazo (corta)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Short Bushing.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Short Bushing.3mf",
+     "mb": 0.05,
+     "mm": [
+      14.0,
+      6.5,
+      14.0
+     ],
+     "g": 1,
+     "min": 7,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Short Clip.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Short Clip.3mf",
+     "mb": 0.04,
+     "mm": [
+      5.0,
+      35.0,
+      11.0
+     ],
+     "g": 1,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": "Pinza (corta)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Short Jaw.3mf",
+     "ruta": "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/Short Jaw.3mf",
+     "mb": 0.05,
+     "mm": [
+      30.0,
+      16.5,
+      28.0
+     ],
+     "g": 5,
+     "min": 24,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1000.0,
+     "es": "Mordaza (corta)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    133.8,
+    45.0,
+    88.0
+   ],
+   "cabe": true,
+   "nota": "1901 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 3.6,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.",
+   "filamentoModelo": "PETG 1,75 mm (Anycubic PETG)",
+   "gramos": 96,
+   "euros": 2.11,
+   "minutos": 403,
+   "minutosPieza": 204,
+   "verTodo": true,
+   "gramosVista": 96,
+   "piezasImprimir": 12,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "12 piezas que montar",
+     "PETG",
+     "más de 6 horas"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Los archivos vienen en metros: escálalo al 100000 % en el laminador (aquí ya se ve el tamaño real)."
+    ],
+    "consejos": [
+     "PETG: placa limpia (sin grasa) y perfil de PETG de Slicer Next; va algo más lento que el PLA."
+    ],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 262
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 403
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 685
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A fully-3D printed clamp. No hardware required.\nA fully 3D-Printed Kant-Twist style clamp for all your clamping needs! No hardware required.\nAll parts interlock using snap fits. Designed to maximize strength in the printing orientation shown.\nPrints in 25 pieces. Planning to add an assembly guide shortly!",
+   "megusta": 1901,
+   "llegada": 1796682975,
+   "publicado": "2024-10-20",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/00.jpg",
+    "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/01.jpg",
+    "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/02.jpg",
+    "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/03.jpg",
+    "biblioteca/printables/1040265 Fully Printed Kant-Twist Style Clamp/fotos/04.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 74.3,
+   "antiguo": false,
+   "colecciones": []
   },
   {
    "id": "pr-1040568",
@@ -359386,7 +361321,7 @@
   },
   {
    "id": "pr-1094566",
-   "nombre": "Pipe Insulation (Lagging) Cutting Tool – 11 Sizes",
+   "nombre": "Cortador de coquilla aislante (11 tamaños)",
    "original": "Pipe Insulation (Lagging) Cutting Tool – 11 Sizes",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -359777,7 +361712,7 @@
     "biblioteca/printables/1094566 Pipe Insulation (Lagging) Cutting Tool – 11 Sizes/fotos/04.jpg"
    ],
    "faltan": 11,
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -360568,7 +362503,7 @@
   },
   {
    "id": "pr-1107283",
-   "nombre": "death trooper death whistle with stand.",
+   "nombre": "Silbato de la muerte soldado imperial con peana",
    "original": "death trooper death whistle with stand.",
    "tema": "Música",
    "fuente": "Printables",
@@ -360758,7 +362693,7 @@
     "biblioteca/printables/1107283 death trooper death whistle with stand/fotos/06.jpg",
     "biblioteca/printables/1107283 death trooper death whistle with stand/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -363553,7 +365488,7 @@
   },
   {
    "id": "pr-1138111",
-   "nombre": "guitar pick kit card v1",
+   "nombre": "Púas de guitarra en tarjeta",
    "original": "guitar pick kit card v1",
    "tema": "Música",
    "fuente": "Printables",
@@ -363691,7 +365626,7 @@
     "biblioteca/printables/1138111 guitar pick kit card v1/fotos/02.jpg",
     "biblioteca/printables/1138111 guitar pick kit card v1/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -363949,7 +365884,7 @@
   },
   {
    "id": "pr-114308",
-   "nombre": "Sorting Tray with Funnel",
+   "nombre": "Bandeja para clasificar con embudo",
    "original": "Sorting Tray with Funnel",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -364160,7 +366095,7 @@
     "biblioteca/printables/114308 Sorting Tray with Funnel/fotos/03.jpg",
     "biblioteca/printables/114308 Sorting Tray with Funnel/fotos/04.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -365012,7 +366947,7 @@
   },
   {
    "id": "pr-1146978",
-   "nombre": "EMERGENCY WHISTLE V2.0 - WHISTLE - AVALANCHE WHISTLE (Tested)",
+   "nombre": "Silbato de emergencia V2 (108 dB)",
    "original": "EMERGENCY WHISTLE V2.0 - WHISTLE - AVALANCHE WHISTLE (Tested)",
    "tema": "Música",
    "fuente": "Printables",
@@ -365105,7 +367040,7 @@
    "fotos": [
     "biblioteca/printables/1146978 EMERGENCY WHISTLE V2.0 - WHISTLE - AVALANCHE WHISTLE (Tested)/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -365845,7 +367780,7 @@
   },
   {
    "id": "pr-1161071",
-   "nombre": "Nail Holder Tool",
+   "nombre": "Herramienta para sujetar clavos",
    "original": "Nail Holder Tool",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -365940,7 +367875,7 @@
    "fotos": [
     "biblioteca/printables/1161071 Nail Holder Tool/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -367402,7 +369337,7 @@
   },
   {
    "id": "pr-1212485",
-   "nombre": "Modern Curved Pet Food Scoop (no Support)",
+   "nombre": "Cazo curvo para pienso (sin soportes)",
    "original": "Modern Curved Pet Food Scoop (no Support)",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -367499,7 +369434,7 @@
     "biblioteca/printables/1212485 Modern Curved Pet Food Scoop (no Support)/fotos/02.jpg",
     "biblioteca/printables/1212485 Modern Curved Pet Food Scoop (no Support)/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -368645,7 +370580,7 @@
   },
   {
    "id": "pr-1229189",
-   "nombre": "Automatic Pet Feeder",
+   "nombre": "Comedero automático para mascotas (Arduino)",
    "original": "Automatic Pet Feeder",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -369017,7 +370952,7 @@
     "biblioteca/printables/1229189 Automatic Pet Feeder/fotos/06.jpg",
     "biblioteca/printables/1229189 Automatic Pet Feeder/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -373575,7 +375510,7 @@
   },
   {
    "id": "pr-1332531",
-   "nombre": "Flexi Dog Toy",
+   "nombre": "Perro flexible de juguete",
    "original": "Flexi Dog Toy",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -373669,7 +375604,7 @@
     "biblioteca/printables/1332531 Flexi Dog Toy/fotos/00.jpg",
     "biblioteca/printables/1332531 Flexi Dog Toy/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -376878,6 +378813,160 @@
    ]
   },
   {
+   "id": "pr-1353436",
+   "nombre": "Medidor de filamento que queda en la bobina",
+   "original": "Filament Measuring Tool",
+   "tema": "Para la impresora 3D",
+   "fuente": "Printables",
+   "autor": "Roland",
+   "licencia": "Creative Commons — Attribution  — Noncommercial  —  NoDerivatives",
+   "enlace": "https://www.printables.com/model/1353436-filament-measuring-tool",
+   "carpeta": "biblioteca/printables/1353436 Filament Measuring Tool",
+   "foto": "biblioteca/miniaturas/pr-1353436.jpg?v=1796683071",
+   "fotoGrande": "biblioteca/printables/1353436 Filament Measuring Tool/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Spulenmesser.3mf",
+     "ruta": "biblioteca/printables/1353436 Filament Measuring Tool/Spulenmesser.3mf",
+     "mb": 1.01,
+     "mm": [
+      50.0,
+      85.0,
+      2.4
+     ],
+     "g": 11,
+     "min": 33,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Spulenmesser.step",
+     "ruta": "biblioteca/printables/1353436 Filament Measuring Tool/Spulenmesser.step",
+     "mb": 0.89,
+     "mm": null,
+     "g": null,
+     "min": null,
+     "muestra": false,
+     "laminado": false,
+     "cabe": null,
+     "sop": 0,
+     "esc": 1,
+     "es": null,
+     "veces": 1,
+     "rol": "cad",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Spulenmesser.stl",
+     "ruta": "biblioteca/printables/1353436 Filament Measuring Tool/Spulenmesser.stl",
+     "mb": 1.72,
+     "mm": [
+      50.0,
+      85.0,
+      2.4
+     ],
+     "g": 11,
+     "min": 33,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    50.0,
+    85.0,
+    2.4
+   ],
+   "cabe": true,
+   "nota": "2034 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 3.6,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.",
+   "filamentoModelo": "PETG 1,75 mm (Anycubic PETG)",
+   "gramos": 11,
+   "euros": 0.24,
+   "minutos": 39,
+   "minutosPieza": 39,
+   "verTodo": true,
+   "gramosVista": 11,
+   "piezasImprimir": 1,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "5 colores (más que el ACE)",
+     "PETG"
+    ]
+   },
+   "nColores": 5,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Usa 5 colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano."
+    ],
+    "consejos": [
+     "PETG: placa limpia (sin grasa) y perfil de PETG de Slicer Next; va algo más lento que el PLA."
+    ],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 25
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 39
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 66
+     }
+    ],
+    "ace": true,
+    "colores": 5
+   },
+   "descripcion": "Filament Measuring Tool\nYou never quite know how much filament is left on a spool. To quickly and easily estimate this, I created this tool. With it, you can find out in seconds if you have enough filament for your next print.\nComplete new design here available:\nhttps://www.printables.com/model/1378737-filament-measuring-tool-multicolor",
+   "megusta": 2034,
+   "llegada": 1796682956,
+   "publicado": "2025-08-08",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/printables/1353436 Filament Measuring Tool/fotos/00.jpg",
+    "biblioteca/printables/1353436 Filament Measuring Tool/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 127.2,
+   "antiguo": false,
+   "colecciones": [
+    "rapido",
+    "colores"
+   ]
+  },
+  {
    "id": "pr-1357236",
    "nombre": "Muebles en miniatura",
    "original": "Miniature Furniture Set",
@@ -378248,8 +380337,7 @@
    "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 271.0,
    "antiguo": false,
@@ -378564,7 +380652,7 @@
   },
   {
    "id": "pr-1387348",
-   "nombre": "Outdoor Pet Water Bowl",
+   "nombre": "Bebedero de exterior para mascotas",
    "original": "Outdoor Pet Water Bowl",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -378685,7 +380773,7 @@
     "biblioteca/printables/1387348 Outdoor Pet Water Bowl/fotos/02.jpg",
     "biblioteca/printables/1387348 Outdoor Pet Water Bowl/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -380891,7 +382979,7 @@
   },
   {
    "id": "pr-1418917",
-   "nombre": "Drill Angle Tool",
+   "nombre": "Guía de ángulo para taladro",
    "original": "Drill Angle Tool",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -381055,7 +383143,7 @@
     "biblioteca/printables/1418917 Drill Angle Tool/fotos/00.jpg",
     "biblioteca/printables/1418917 Drill Angle Tool/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -386867,7 +388955,7 @@
   },
   {
    "id": "pr-1487420",
-   "nombre": "Portable Pet Poop Disposer With Bag Holder",
+   "nombre": "Dispensador de bolsas para cacas",
    "original": "Portable Pet Poop Disposer With Bag Holder",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -387189,7 +389277,7 @@
     "biblioteca/printables/1487420 Portable Pet Poop Disposer With Bag Holder/fotos/06.jpg",
     "biblioteca/printables/1487420 Portable Pet Poop Disposer With Bag Holder/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -388561,7 +390649,7 @@
   },
   {
    "id": "pr-1517969",
-   "nombre": "Mini C-Clamp - 3 sizes",
+   "nombre": "Mini sargento (3 tamaños)",
    "original": "Mini C-Clamp - 3 sizes",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -388834,7 +390922,7 @@
     "biblioteca/printables/1517969 Mini C-Clamp - 3 sizes/fotos/00.jpg",
     "biblioteca/printables/1517969 Mini C-Clamp - 3 sizes/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -391363,7 +393451,7 @@
   },
   {
    "id": "pr-1562871",
-   "nombre": "Tiny Vise Clamp",
+   "nombre": "Mini tornillo de banco",
    "original": "Tiny Vise Clamp",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -391549,7 +393637,7 @@
     "biblioteca/printables/1562871 Tiny Vise Clamp/fotos/00.jpg",
     "biblioteca/printables/1562871 Tiny Vise Clamp/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -392138,6 +394226,138 @@
    "colecciones": []
   },
   {
+   "id": "pr-1583317",
+   "nombre": "Pinza pequeña para montar",
+   "original": "Small Assembly Clamp",
+   "tema": "Herramientas",
+   "fuente": "Printables",
+   "autor": "VC Design",
+   "licencia": "Standard Digital File License",
+   "enlace": "https://www.printables.com/model/1583317-small-assembly-clamp",
+   "carpeta": "biblioteca/printables/1583317 Small Assembly Clamp",
+   "foto": "biblioteca/miniaturas/pr-1583317.jpg?v=1796683072",
+   "fotoGrande": "biblioteca/printables/1583317 Small Assembly Clamp/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Small_Assembly_Clamp_BASE_VCdesign.stl",
+     "ruta": "biblioteca/printables/1583317 Small Assembly Clamp/Small_Assembly_Clamp_BASE_VCdesign.stl",
+     "mb": 2.99,
+     "mm": [
+      74.4,
+      46.4,
+      10.0
+     ],
+     "g": 8,
+     "min": 27,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Base de mordaza VCdesign (pequeña)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "Small_Assembly_Clamp_INSERT_VCdesign_(2x).stl",
+     "ruta": "biblioteca/printables/1583317 Small Assembly Clamp/Small_Assembly_Clamp_INSERT_VCdesign_(2x).stl",
+     "mb": 0.33,
+     "mm": [
+      7.0,
+      6.976,
+      10.0
+     ],
+     "g": 1,
+     "min": 6,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Inserto de mordaza VCdesign (2x) (pequeña)",
+     "veces": 2,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    74.4,
+    46.4,
+    10.0
+   ],
+   "cabe": true,
+   "nota": "1962 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 3.3,
+   "filamento": "PETG",
+   "filamentoTxt": "PETG: más fuerte que el PLA para piezas que aguantan peso. Para probar, vale PLA.",
+   "filamentoModelo": "PETG 1,75 mm (Anycubic PETG)",
+   "gramos": 10,
+   "euros": 0.22,
+   "minutos": 45,
+   "minutosPieza": 33,
+   "verTodo": true,
+   "gramosVista": 10,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": false,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": [
+     "PETG"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [
+     "PETG: placa limpia (sin grasa) y perfil de PETG de Slicer Next; va algo más lento que el PLA."
+    ],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 29
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 45
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 76
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "A compact, scalable clamp designed to hold parts together during assembly tasks such as gluing or positioning :)\nThe clamp uses a spring-based mechanism to apply a constant and even clamping force, making it ideal for delicate assemblies where consistent pressure is more important than high force. Thanks to its simple geometry, the design can easily be scaled in the slicer to create larger or smaller versions depending on your needs.\nTo protect sensitive surfaces, the clamp features replaceable tip inserts that can be printed in TPU. These soft inserts prevent marks, scratches, or damage to your parts while clamping.\nFeatures:\nSpring-loaded mechanism for constant pressure (PETG advised)\nScalable design (resize directly in the slicer)\nTPU tip inserts to protect parts\nIdeal for gluing, light assembly, and positioning\nSupport-free printing (except spring if needed, depending on material)\nPerfect for workshops, model making, prototyping, and general assembly tasks where precision and care matter :)",
+   "megusta": 1962,
+   "llegada": 1796682967,
+   "publicado": "2026-02-07",
+   "portadaRender": false,
+   "fotos": [
+    "biblioteca/printables/1583317 Small Assembly Clamp/fotos/00.jpg",
+    "biblioteca/printables/1583317 Small Assembly Clamp/fotos/01.jpg"
+   ],
+   "sinTraducir": false,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 196.8,
+   "antiguo": false,
+   "colecciones": [
+    "rapido"
+   ]
+  },
+  {
    "id": "pr-159912",
    "nombre": "Huevo de dragón (versión 2025)",
    "original": "The Original Dragon Egg - New & Improved for 2025",
@@ -392591,7 +394811,7 @@
   },
   {
    "id": "pr-1605352",
-   "nombre": "Silicone Caulking Tool",
+   "nombre": "Espátula para silicona",
    "original": "Silicone Caulking Tool",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -392821,7 +395041,7 @@
     "biblioteca/printables/1605352 Silicone Caulking Tool/fotos/00.jpg",
     "biblioteca/printables/1605352 Silicone Caulking Tool/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -396313,7 +398533,7 @@
   },
   {
    "id": "pr-1649606",
-   "nombre": "Corner Clamp 90°",
+   "nombre": "Escuadra de apriete 90°",
    "original": "Corner Clamp 90°",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -396499,7 +398719,7 @@
     "biblioteca/printables/1649606 Corner Clamp 90°/fotos/00.jpg",
     "biblioteca/printables/1649606 Corner Clamp 90°/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -396909,7 +399129,7 @@
   },
   {
    "id": "pr-1675898",
-   "nombre": "Turbinen Pfeife / Turbine whistle",
+   "nombre": "Silbato turbina",
    "original": "Turbinen Pfeife / Turbine whistle",
    "tema": "Música",
    "fuente": "Printables",
@@ -397093,7 +399313,7 @@
     "biblioteca/printables/1675898 Turbinen Pfeife  Turbine whistle/fotos/01.jpg",
     "biblioteca/printables/1675898 Turbinen Pfeife  Turbine whistle/fotos/02.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -401631,7 +403851,7 @@
   },
   {
    "id": "pr-1825079",
-   "nombre": "keychain  whistle guaranteed +122 dB V3 DANGER!!!",
+   "nombre": "Silbato llavero muy fuerte (122 dB)",
    "original": "keychain  whistle guaranteed +122 dB V3 DANGER!!!",
    "tema": "Música",
    "fuente": "Printables",
@@ -401749,7 +403969,7 @@
     "biblioteca/printables/1825079 keychain  whistle guaranteed +122 dB V3 DANGER!!!/fotos/04.jpg",
     "biblioteca/printables/1825079 keychain  whistle guaranteed +122 dB V3 DANGER!!!/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -415029,7 +417249,7 @@
   },
   {
    "id": "pr-278599",
-   "nombre": "Oni Skull Guitar Pick Holder",
+   "nombre": "Calavera Oni portapúas",
    "original": "Oni Skull Guitar Pick Holder",
    "tema": "Música",
    "fuente": "Printables",
@@ -415124,7 +417344,7 @@
     "biblioteca/printables/278599 Oni Skull Guitar Pick Holder/fotos/01.jpg",
     "biblioteca/printables/278599 Oni Skull Guitar Pick Holder/fotos/02.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -425995,7 +428215,7 @@
   },
   {
    "id": "pr-416221",
-   "nombre": "cat toy",
+   "nombre": "Pulpo juguete para gatos",
    "original": "cat toy",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -426088,7 +428308,7 @@
    "fotos": [
     "biblioteca/printables/416221 cat toy/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -426900,7 +429120,7 @@
   },
   {
    "id": "pr-424050",
-   "nombre": "Spiral base for Cat Toy - Treat Dispenser Puzzle",
+   "nombre": "Base espiral para juguete de premios de gato",
    "original": "Spiral base for Cat Toy - Treat Dispenser Puzzle",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -426992,7 +429212,7 @@
     "biblioteca/printables/424050 Spiral base for Cat Toy - Treat Dispenser Puzzle/fotos/00.jpg",
     "biblioteca/printables/424050 Spiral base for Cat Toy - Treat Dispenser Puzzle/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -428190,7 +430410,7 @@
   },
   {
    "id": "pr-446509",
-   "nombre": "Whistle Howler",
+   "nombre": "Silbato aullador",
    "original": "Whistle Howler",
    "tema": "Música",
    "fuente": "Printables",
@@ -428444,7 +430664,7 @@
     "biblioteca/printables/446509 Whistle Howler/fotos/05.jpg",
     "biblioteca/printables/446509 Whistle Howler/fotos/06.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -429643,7 +431863,7 @@
   },
   {
    "id": "pr-456661",
-   "nombre": "ChooChoo - A Lightweight/Support Free 4 Tone Train Whistle v3.1",
+   "nombre": "Silbato de tren ChooChoo",
    "original": "ChooChoo - A Lightweight/Support Free 4 Tone Train Whistle v3.1",
    "tema": "Música",
    "fuente": "Printables",
@@ -430334,7 +432554,7 @@
     "biblioteca/printables/456661 ChooChoo - A LightweightSupport Free 4 Tone Train Whistle v3.1/fotos/04.jpg",
     "biblioteca/printables/456661 ChooChoo - A LightweightSupport Free 4 Tone Train Whistle v3.1/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -435689,8 +437909,7 @@
    "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 16.7,
    "antiguo": false,
@@ -443937,8 +446156,7 @@
    "sinTraducir": false,
    "resumen": "",
    "secciones": [
-    "novedad",
-    "reciente"
+    "novedad"
    ],
    "ritmo": 21.0,
    "antiguo": false,
@@ -453500,7 +455718,7 @@
   },
   {
    "id": "pr-682709",
-   "nombre": "Backpacking Whistle - Extremely Loud",
+   "nombre": "Silbato de mochila muy fuerte",
    "original": "Backpacking Whistle - Extremely Loud",
    "tema": "Música",
    "fuente": "Printables",
@@ -453595,7 +455813,7 @@
     "biblioteca/printables/682709 Backpacking Whistle - Extremely Loud/fotos/01.jpg",
     "biblioteca/printables/682709 Backpacking Whistle - Extremely Loud/fotos/02.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -458158,9 +460376,9 @@
   },
   {
    "id": "pr-702322",
-   "nombre": "PET Bottle Cutter",
+   "nombre": "Cortador de botellas de plástico",
    "original": "PET Bottle Cutter",
-   "tema": "Mascotas",
+   "tema": "Herramientas",
    "fuente": "Printables",
    "autor": "prouting",
    "licencia": "Creative Commons — Attribution",
@@ -458321,7 +460539,7 @@
     "biblioteca/printables/702322 PET Bottle Cutter/fotos/02.jpg",
     "biblioteca/printables/702322 PET Bottle Cutter/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -458329,9 +460547,7 @@
    ],
    "ritmo": 7.5,
    "antiguo": false,
-   "colecciones": [
-    "casa"
-   ]
+   "colecciones": []
   },
   {
    "id": "pr-705837",
@@ -462813,7 +465029,7 @@
   },
   {
    "id": "pr-727684",
-   "nombre": "Battery holder for AA+AAA, honeycomb storage wall (HSW)",
+   "nombre": "Pilero AA y AAA para pared de panal",
    "original": "Battery holder for AA+AAA, honeycomb storage wall (HSW)",
    "tema": "Casa y cocina",
    "fuente": "Printables",
@@ -463064,7 +465280,7 @@
     "biblioteca/printables/727684 Battery holder for AA+AAA, honeycomb storage wall (HSW)/fotos/02.jpg",
     "biblioteca/printables/727684 Battery holder for AA+AAA, honeycomb storage wall (HSW)/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -468930,7 +471146,7 @@
   },
   {
    "id": "pr-761881",
-   "nombre": "Desk clamp with hook | Topology optimized",
+   "nombre": "Sargento de mesa con gancho",
    "original": "Desk clamp with hook | Topology optimized",
    "tema": "Herramientas",
    "fuente": "Printables",
@@ -469048,7 +471264,7 @@
    "fotos": [
     "biblioteca/printables/761881 Desk clamp with hook  Topology optimized/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -469165,7 +471381,7 @@
   },
   {
    "id": "pr-76318",
-   "nombre": "IKEA Lack Enclosure (3 Variants, modular)",
+   "nombre": "Cerramiento con mesas Ikea Lack (3 modelos)",
    "original": "IKEA Lack Enclosure (3 Variants, modular)",
    "tema": "Para la impresora 3D",
    "fuente": "Printables",
@@ -470569,7 +472785,7 @@
     "biblioteca/printables/76318 IKEA Lack Enclosure (3 Variants, modular)/fotos/07.jpg"
    ],
    "faltan": 11,
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -471446,7 +473662,7 @@
   },
   {
    "id": "pr-763855",
-   "nombre": "CR2032 Coin Cell Battery Holder",
+   "nombre": "Portapilas de botón CR2032",
    "original": "CR2032 Coin Cell Battery Holder",
    "tema": "Electrónica",
    "fuente": "Printables",
@@ -471690,7 +473906,7 @@
     "biblioteca/printables/763855 CR2032 Coin Cell Battery Holder/fotos/06.jpg",
     "biblioteca/printables/763855 CR2032 Coin Cell Battery Holder/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -473783,7 +475999,7 @@
   },
   {
    "id": "pr-776727",
-   "nombre": "PICK-CARD - Snap Out Guitar Picks - Card Kit",
+   "nombre": "Tarjeta de púas de guitarra para recortar",
    "original": "PICK-CARD - Snap Out Guitar Picks - Card Kit",
    "tema": "Música",
    "fuente": "Printables",
@@ -473970,7 +476186,7 @@
     "biblioteca/printables/776727 PICK-CARD - Snap Out Guitar Picks - Card Kit/fotos/05.jpg",
     "biblioteca/printables/776727 PICK-CARD - Snap Out Guitar Picks - Card Kit/fotos/06.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -475816,7 +478032,7 @@
   },
   {
    "id": "pr-800029",
-   "nombre": "Cable Organizer / Cable Clip",
+   "nombre": "Clip para recoger cables",
    "original": "Cable Organizer / Cable Clip",
    "tema": "Móvil y gadgets",
    "fuente": "Printables",
@@ -475914,7 +478130,7 @@
     "biblioteca/printables/800029 Cable Organizer  Cable Clip/fotos/04.jpg",
     "biblioteca/printables/800029 Cable Organizer  Cable Clip/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -476053,7 +478269,7 @@
   },
   {
    "id": "pr-806357",
-   "nombre": "Heavy Duty Guitar Wall Mount (2 SIZES & WALL OFFSETS)",
+   "nombre": "Soporte de pared fuerte para guitarra",
    "original": "Heavy Duty Guitar Wall Mount (2 SIZES & WALL OFFSETS)",
    "tema": "Música",
    "fuente": "Printables",
@@ -476309,7 +478525,7 @@
     "biblioteca/printables/806357 Heavy Duty Guitar Wall Mount (2 SIZES & WALL OFFSETS)/fotos/06.jpg",
     "biblioteca/printables/806357 Heavy Duty Guitar Wall Mount (2 SIZES & WALL OFFSETS)/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -476321,7 +478537,7 @@
   },
   {
    "id": "pr-807060",
-   "nombre": "Pet treat puzzle (dog or cat)",
+   "nombre": "Puzle de premios para perro o gato",
    "original": "Pet treat puzzle (dog or cat)",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -476554,7 +478770,7 @@
     "biblioteca/printables/807060 Pet treat puzzle (dog or cat)/fotos/00.jpg",
     "biblioteca/printables/807060 Pet treat puzzle (dog or cat)/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -476570,7 +478786,7 @@
   },
   {
    "id": "pr-811953",
-   "nombre": "Modular Cable Organizer",
+   "nombre": "Organizador de cables modular",
    "original": "Modular Cable Organizer",
    "tema": "Móvil y gadgets",
    "fuente": "Printables",
@@ -476730,7 +478946,7 @@
    "fotos": [
     "biblioteca/printables/811953 Modular Cable Organizer/fotos/00.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -487848,7 +490064,7 @@
   },
   {
    "id": "pr-863273",
-   "nombre": "Easy customizable / parametric electronics project box case enclosure housing by pbtec",
+   "nombre": "Caja para proyectos de electrónica a medida",
    "original": "Easy customizable / parametric electronics project box case enclosure housing by pbtec",
    "tema": "Electrónica",
    "fuente": "Printables",
@@ -487946,7 +490162,7 @@
     "biblioteca/printables/863273 Easy customizable  parametric electronics project box case enclosure hous/fotos/06.jpg",
     "biblioteca/printables/863273 Easy customizable  parametric electronics project box case enclosure hous/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -488547,7 +490763,7 @@
   },
   {
    "id": "pr-867839",
-   "nombre": "Magsafe charger stand for iPhone and Apple Watch",
+   "nombre": "Soporte de carga MagSafe para iPhone y Apple Watch",
    "original": "Magsafe charger stand for iPhone and Apple Watch",
    "tema": "Móvil y gadgets",
    "fuente": "Printables",
@@ -488959,7 +491175,7 @@
     "biblioteca/printables/867839 Magsafe charger stand for iPhone and Apple Watch/fotos/06.jpg",
     "biblioteca/printables/867839 Magsafe charger stand for iPhone and Apple Watch/fotos/07.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -492286,9 +494502,9 @@
   },
   {
    "id": "pr-898044",
-   "nombre": "Dummy 13 guitar",
+   "nombre": "Guitarra para el Dummy 13",
    "original": "Dummy 13 guitar",
-   "tema": "Música",
+   "tema": "Juguetes y figuras",
    "fuente": "Printables",
    "autor": "Stefano Di Pillo",
    "licencia": "Creative Commons — Attribution  — Noncommercial  —  Share Alike",
@@ -492406,7 +494622,7 @@
     "biblioteca/printables/898044 Dummy 13 guitar/fotos/03.jpg",
     "biblioteca/printables/898044 Dummy 13 guitar/fotos/04.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -492415,6 +494631,7 @@
    "ritmo": 15.3,
    "antiguo": false,
    "colecciones": [
+    "ninos",
     "rapido",
     "colores"
    ]
@@ -494642,7 +496859,7 @@
   },
   {
    "id": "pr-91975",
-   "nombre": "Dog Tail/Butt Leash Holder",
+   "nombre": "Colgador de correas culo de perro",
    "original": "Dog Tail/Butt Leash Holder",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -494762,7 +496979,7 @@
     "biblioteca/printables/91975 Dog TailButt Leash Holder/fotos/04.jpg",
     "biblioteca/printables/91975 Dog TailButt Leash Holder/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -494971,7 +497188,7 @@
   },
   {
    "id": "pr-921852",
-   "nombre": "Jouet pour chat (piste pour bille) / Cat toy (marble track)",
+   "nombre": "Circuito de bolas para gatos (sin pegamento)",
    "original": "Jouet pour chat (piste pour bille) / Cat toy (marble track)",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -495208,7 +497425,7 @@
     "biblioteca/printables/921852 Jouet pour chat (piste pour bille)  Cat toy (marble track)/fotos/03.jpg",
     "biblioteca/printables/921852 Jouet pour chat (piste pour bille)  Cat toy (marble track)/fotos/04.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -497994,9 +500211,9 @@
   },
   {
    "id": "pr-934967",
-   "nombre": "PET Bottle Holder for Cooling in Water or Attaching to Backpack",
+   "nombre": "Soporte para enfriar botellas en el agua",
    "original": "PET Bottle Holder for Cooling in Water or Attaching to Backpack",
-   "tema": "Mascotas",
+   "tema": "Bici, deporte y aventura",
    "fuente": "Printables",
    "autor": "A.K. Engineering",
    "licencia": "Creative Commons — Attribution  — Noncommercial  —  Share Alike",
@@ -498090,7 +500307,7 @@
     "biblioteca/printables/934967 PET Bottle Holder for Cooling in Water or Attaching to Backpack/fotos/02.jpg",
     "biblioteca/printables/934967 PET Bottle Holder for Cooling in Water or Attaching to Backpack/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -498099,7 +500316,6 @@
    "ritmo": 7.9,
    "antiguo": false,
    "colecciones": [
-    "casa",
     "rapido"
    ]
   },
@@ -498993,7 +501209,7 @@
   },
   {
    "id": "pr-958558",
-   "nombre": "Raised pet bowl holder - single 100/120/150 mm",
+   "nombre": "Soporte de comedero elevado (uno)",
    "original": "Raised pet bowl holder - single 100/120/150 mm",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -499267,7 +501483,7 @@
     "biblioteca/printables/958558 Raised pet bowl holder - single 100120150 mm/fotos/00.jpg",
     "biblioteca/printables/958558 Raised pet bowl holder - single 100120150 mm/fotos/01.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -500244,7 +502460,7 @@
    "id": "pr-971320",
    "nombre": "Brazo robot de 6 ejes educativo",
    "original": "6DoF robot arm | modular | cheap | educational",
-   "tema": "Niños y aprender",
+   "tema": "Electrónica",
    "fuente": "Printables",
    "autor": "sydaio",
    "licencia": "Creative Commons — Public Domain",
@@ -500709,9 +502925,7 @@
    ],
    "ritmo": 209.7,
    "antiguo": false,
-   "colecciones": [
-    "ninos"
-   ]
+   "colecciones": []
   },
   {
    "id": "pr-972886",
@@ -501254,7 +503468,7 @@
   },
   {
    "id": "pr-980544",
-   "nombre": "Twist & Treat Ball (Cat Toy)",
+   "nombre": "Bola de premios para gatos",
    "original": "Twist & Treat Ball (Cat Toy)",
    "tema": "Mascotas",
    "fuente": "Printables",
@@ -501374,7 +503588,7 @@
     "biblioteca/printables/980544 Twist & Treat Ball (Cat Toy)/fotos/04.jpg",
     "biblioteca/printables/980544 Twist & Treat Ball (Cat Toy)/fotos/05.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -503120,7 +505334,7 @@
   },
   {
    "id": "pr-982237",
-   "nombre": "Tick Whistle Keychain",
+   "nombre": "Silbato llavero",
    "original": "Tick Whistle Keychain",
    "tema": "Música",
    "fuente": "Printables",
@@ -503234,7 +505448,7 @@
     "biblioteca/printables/982237 Tick Whistle Keychain/fotos/02.jpg",
     "biblioteca/printables/982237 Tick Whistle Keychain/fotos/03.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
@@ -504521,7 +506735,7 @@
   },
   {
    "id": "pr-995049",
-   "nombre": "Cubo de encimera para restos",
+   "nombre": "Recogemigas de encimera",
    "original": "Counter Bin 2.0 - Improved Kitchen Cleaner",
    "tema": "Casa y cocina",
    "fuente": "Printables",
@@ -505015,7 +507229,7 @@
   },
   {
    "id": "pr-997093",
-   "nombre": "Modular desk organizer",
+   "nombre": "Organizador de escritorio modular (mandos y cascos)",
    "original": "Modular desk organizer",
    "tema": "Oficina y escritorio",
    "fuente": "Printables",
@@ -505998,7 +508212,7 @@
     "biblioteca/printables/997093 Modular desk organizer/fotos/05.jpg",
     "biblioteca/printables/997093 Modular desk organizer/fotos/06.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad"
@@ -506011,7 +508225,7 @@
   },
   {
    "id": "pr-999328",
-   "nombre": "18650 Battery holder case",
+   "nombre": "Portapilas 18650",
    "original": "18650 Battery holder case",
    "tema": "Electrónica",
    "fuente": "Printables",
@@ -506175,7 +508389,7 @@
     "biblioteca/printables/999328 18650 Battery holder case/fotos/03.jpg",
     "biblioteca/printables/999328 18650 Battery holder case/fotos/04.jpg"
    ],
-   "sinTraducir": true,
+   "sinTraducir": false,
    "resumen": "",
    "secciones": [
     "novedad",
