@@ -727,8 +727,12 @@ def hacer():
     json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     secciones(salida)
     colecciones(salida)
-    json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
-              open(os.path.join(BIB, 'catalogo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # Se escribe en un archivo aparte y luego se cambia de golpe (07/12): si dos lo hacen a la vez, no se rompe
+    tmp = os.path.join(BIB, 'catalogo.json.%d.tmp' % os.getpid())
+    with open(tmp, 'w', encoding='utf-8') as f_:
+        json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
+                  f_, ensure_ascii=False, indent=1)
+    os.replace(tmp, os.path.join(BIB, 'catalogo.json'))
     return salida
 
 if __name__ == '__main__':
