@@ -314,8 +314,11 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     # Si TODAS las piezas miden menos de 8 mm, el modelo viene en pulgadas (o en metros si < 1 mm).
     # (Entre 8 y 15 mm puede ser de verdad pequeño: una pinza, un tapón de válvula… no se toca.)
     medidos = [m for m in meds.values() if m.get('mm')]
-    if medidos and all(max(m["mm"]) < 8 for m in medidos):
-        f = 1000.0 if max(max(m['mm']) for m in medidos) < 1 else 25.4   # < 1 mm: venía en metros
+    # Escala puesta a mano (biblioteca/escalas_es.json, nº de Thingiverse → factor) cuando la regla no lo adivina
+    re_ = os.path.join(BIB, 'escalas_es.json')
+    f_mano = (json.load(open(re_, encoding='utf-8')) if os.path.exists(re_) else {}).get(id_[3:] if id_.startswith('tv-') else id_)
+    if medidos and (f_mano or all(max(m["mm"]) < 8 for m in medidos)):
+        f = float(f_mano) if f_mano else 1000.0 if max(max(m['mm']) for m in medidos) < 1 else 25.4   # < 1 mm: venía en metros
         for m in medidos:
             m['mm'] = [round(v * f, 1) for v in m['mm']]
             m['cm3'] = round(m.get('cm3', 0) * f ** 3, 1); m['cm2'] = round(m.get('cm2', 0) * f ** 2, 1)
@@ -326,6 +329,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         f = escalas.pop()
         txt = ('al %s %%' % ('%g' % (f * 100)).replace('.', ',')) if f != 25.4 else 'en pulgadas: escálalo al 2540 %'
         if f == 1000: txt = 'en metros: escálalo al 100000 %'
+        elif f == 10: txt = 'en centímetros: escálalo al 1000 %'
         elif f != 25.4: txt = 'en otra unidad: escálalo ' + txt
         aviso_unidad = 'Los archivos vienen %s en el laminador (aquí ya se ve el tamaño real).' % txt
     todo_muestra = all(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')) for a in archivos)
