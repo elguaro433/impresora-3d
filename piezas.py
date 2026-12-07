@@ -117,6 +117,10 @@ def analizar(arch, titulo=''):
     if any(not CAD.search(a['nombre']) for a in arch):
         for a in arch:
             if CAD.search(a['nombre']): a['rol'] = 'cad'; a['imprimir'] = False
+    # Un .OBJ junto a STL/3MF suele ser el modelo montado (de referencia): no se imprime
+    if any(re.search(r'\.(stl|3mf)$', a['nombre'], re.I) for a in arch):
+        for a in arch:
+            if a['nombre'].lower().endswith('.obj') and a['rol'] == 'pieza': a['rol'] = 'montado'; a['imprimir'] = False
     # «Turn_Table_Split_2» = la misma pieza cortada para camas pequeñas: en la S1 Max (350 mm) cabe entera
     def sin_split(n):
         return ' '.join(w for w in base(n).split() if not re.fullmatch(r'split|cut|half|part|\d+', w))

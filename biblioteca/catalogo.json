@@ -2171,8 +2171,8 @@
      "sop": 7.1,
      "es": null,
      "veces": 1,
-     "rol": "principal",
-     "imprimir": true,
+     "rol": "montado",
+     "imprimir": false,
      "opcion": ""
     },
     {
@@ -2191,8 +2191,8 @@
      "sop": 12.0,
      "es": null,
      "veces": 1,
-     "rol": "version",
-     "imprimir": false,
+     "rol": "principal",
+     "imprimir": true,
      "opcion": ""
     },
     {
@@ -2211,7 +2211,7 @@
      "sop": 7.5,
      "es": null,
      "veces": 1,
-     "rol": "version",
+     "rol": "montado",
      "imprimir": false,
      "opcion": ""
     },
@@ -2238,8 +2238,8 @@
    ],
    "mm": [
     49.2,
-    20.0,
-    25.0
+    25.0,
+    20.0
    ],
    "cabe": true,
    "nota": "2709 «me gusta» en Thingiverse",
@@ -2250,8 +2250,8 @@
    "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
    "gramos": 7,
    "euros": 0.14,
-   "minutos": 21,
-   "minutosPieza": 21,
+   "minutos": 20,
+   "minutosPieza": 20,
    "verTodo": true,
    "gramosVista": 7,
    "piezasImprimir": 1,
@@ -2260,9 +2260,9 @@
    "versiones": true,
    "soportes": true,
    "dificultad": {
-    "nivel": "Fácil",
+    "nivel": "Media",
     "porque": [
-     "puede necesitar soportes"
+     "necesita soportes"
     ]
    },
    "nColores": 1,
@@ -2273,15 +2273,15 @@
     "tiempos": [
      {
       "perfil": "Rápido (0,28 mm)",
-      "min": 14
+      "min": 13
      },
      {
       "perfil": "Normal (0,20 mm)",
-      "min": 21
+      "min": 20
      },
      {
       "perfil": "Fino (0,12 mm)",
-      "min": 36
+      "min": 34
      }
     ],
     "ace": false,
@@ -17711,8 +17711,8 @@
      "sop": 36.7,
      "es": null,
      "veces": 1,
-     "rol": "pieza",
-     "imprimir": true,
+     "rol": "montado",
+     "imprimir": false,
      "opcion": ""
     }
    ],
@@ -17728,13 +17728,13 @@
    "filamento": "PLA",
    "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
    "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
-   "gramos": 80,
-   "euros": 1.6,
-   "minutos": 144,
+   "gramos": 40,
+   "euros": 0.8,
+   "minutos": 75,
    "minutosPieza": 75,
    "verTodo": true,
-   "gramosVista": 80,
-   "piezasImprimir": 2,
+   "gramosVista": 40,
+   "piezasImprimir": 1,
    "tiradas": 1,
    "opciones": false,
    "versiones": false,
@@ -17753,15 +17753,15 @@
     "tiempos": [
      {
       "perfil": "Rápido (0,28 mm)",
-      "min": 94
+      "min": 49
      },
      {
       "perfil": "Normal (0,20 mm)",
-      "min": 144
+      "min": 75
      },
      {
       "perfil": "Fino (0,12 mm)",
-      "min": 245
+      "min": 128
      }
     ],
     "ace": false,
@@ -84787,8 +84787,8 @@
      "sop": 5868.9,
      "es": null,
      "veces": 1,
-     "rol": "pieza",
-     "imprimir": true,
+     "rol": "montado",
+     "imprimir": false,
      "opcion": ""
     },
     {
@@ -84953,9 +84953,9 @@
     }
    ],
    "mm": [
-    626.5,
+    524.8,
     254.0,
-    108.0
+    107.9
    ],
    "cabe": false,
    "nota": "1269 «me gusta» en Thingiverse",
@@ -84964,14 +84964,14 @@
    "filamento": "PLA",
    "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
    "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
-   "gramos": 3874,
-   "euros": 77.48,
-   "minutos": 5918,
-   "minutosPieza": 3212,
+   "gramos": 1739,
+   "euros": 34.78,
+   "minutos": 2706,
+   "minutosPieza": 1060,
    "verTodo": true,
-   "gramosVista": 3874,
-   "piezasImprimir": 17,
-   "tiradas": 5,
+   "gramosVista": 1739,
+   "piezasImprimir": 16,
+   "tiradas": 4,
    "opciones": false,
    "versiones": true,
    "soportes": true,
@@ -84979,7 +84979,7 @@
     "nivel": "Difícil",
     "porque": [
      "necesita soportes",
-     "17 piezas que montar",
+     "16 piezas que montar",
      "más de un día",
      "hay que escalarlo"
     ]
@@ -84995,15 +84995,15 @@
     "tiempos": [
      {
       "perfil": "Rápido (0,28 mm)",
-      "min": 3847
+      "min": 1759
      },
      {
       "perfil": "Normal (0,20 mm)",
-      "min": 5918
+      "min": 2706
      },
      {
       "perfil": "Fino (0,12 mm)",
-      "min": 10061
+      "min": 4600
      }
     ],
     "ace": false,
@@ -120559,8 +120559,8 @@
      "sop": 111.5,
      "es": null,
      "veces": 1,
-     "rol": "principal",
-     "imprimir": true,
+     "rol": "montado",
+     "imprimir": false,
      "opcion": ""
     },
     {
@@ -120579,8 +120579,8 @@
      "sop": 111.5,
      "es": null,
      "veces": 1,
-     "rol": "version",
-     "imprimir": false,
+     "rol": "pieza",
+     "imprimir": true,
      "opcion": ""
     }
    ],
@@ -120605,7 +120605,7 @@
    "piezasImprimir": 2,
    "tiradas": 1,
    "opciones": false,
-   "versiones": true,
+   "versiones": false,
    "soportes": true,
    "dificultad": {
     "nivel": "Media",
@@ -135341,8 +135341,8 @@
      "sop": 34.0,
      "es": null,
      "veces": 1,
-     "rol": "pieza",
-     "imprimir": true,
+     "rol": "montado",
+     "imprimir": false,
      "opcion": ""
     },
     {
@@ -135378,13 +135378,13 @@
    "filamento": "PLA",
    "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
    "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
-   "gramos": 86,
-   "euros": 1.72,
-   "minutos": 166,
+   "gramos": 43,
+   "euros": 0.86,
+   "minutos": 86,
    "minutosPieza": 86,
    "verTodo": true,
-   "gramosVista": 86,
-   "piezasImprimir": 2,
+   "gramosVista": 43,
+   "piezasImprimir": 1,
    "tiradas": 1,
    "opciones": false,
    "versiones": false,
@@ -135403,15 +135403,15 @@
     "tiempos": [
      {
       "perfil": "Rápido (0,28 mm)",
-      "min": 108
+      "min": 56
      },
      {
       "perfil": "Normal (0,20 mm)",
-      "min": 166
+      "min": 86
      },
      {
       "perfil": "Fino (0,12 mm)",
-      "min": 282
+      "min": 146
      }
     ],
     "ace": false,
