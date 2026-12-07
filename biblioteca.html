@@ -102,6 +102,7 @@
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
   <div class="chips" id="secciones"></div>
+  <div class="chips" id="colecciones"></div>
   <div class="chips" id="temas"></div>
   <div class="chips" id="filtros"></div>
 </header>
@@ -132,7 +133,7 @@
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
 const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Personajes', 'Otros'];
-let MODELOS = [], tema = 'Todos', filtro = '', seccion = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
+let MODELOS = [], tema = 'Todos', filtro = '', seccion = '', coleccion = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
 try { MARCAS = JSON.parse(localStorage.getItem('bib3d_marcas') || '{}'); } catch (e) {}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -167,6 +168,9 @@ function pintarTemas() {
   // Secciones (07/12): para encontrar lo bueno y lo nuevo, además del tema
   const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => k === 'antiguo' ? m.antiguo : (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
+  // Colecciones (07/12): grupos listos para elegir sin buscar
+  const C = [['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']];
+  $('#colecciones').innerHTML = C.map(([k, t]) => `<span class="chip ${k === coleccion ? 'on' : ''}" onclick="coleccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => !m.antiguo && (m.colecciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${MODELOS.filter(m => (t === 'Todos' || m.tema === t) && (seccion === 'antiguo') === !!m.antiguo).length}</small></span>`).join('');
   const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']];
@@ -176,6 +180,7 @@ function visibles() {
   const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
+    if (coleccion && !(m.colecciones || []).includes(coleccion)) return false;
     if (seccion === 'antiguo') { if (!m.antiguo) return false; }
     else if (seccion && !(m.secciones || []).includes(seccion)) return false;
     // Los antiguos (07/12) solo salen en «📦 Antiguos», o si los marcaste tú (❤️, 💡, ✅)
@@ -448,7 +453,7 @@ function modo(m) {
   $('#b-act').hidden = m !== 'mis';
   $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca en inglés y pulsa Intro: hook, planter, phone stand, dragon…';
   if (m === 'mis') { pintarTemas(); pintar(); }
-  else { $('#temas').innerHTML = ''; $('#filtros').innerHTML = ''; $('#secciones').innerHTML = ''; pintarTV(); }
+  else { $('#temas').innerHTML = ''; $('#filtros').innerHTML = ''; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
 }
 async function buscarTV(mas) {
   const q = $('#buscar').value.trim(); if (!q) return;

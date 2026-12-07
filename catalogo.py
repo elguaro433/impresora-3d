@@ -574,6 +574,26 @@ def secciones(modelos):
         m['antiguo'] = bool(pub and m['tema'] not in UTILES and 'top' not in m['secciones'] and
                             ((pub < '2017-01-01' and (m.get('megusta') or 0) < 3000) or (pub < '2020-01-01' and m.get('portadaRender'))))
 
+# ── Colecciones (Emmanuel, 07/12): grupos listos para elegir sin buscar ──
+# Cada modelo puede estar en varias. Se decide por el tema, el nombre (castellano y original), el tiempo y los colores.
+_COLECCIONES = [
+    ('regalo', lambda m, t: m['tema'] in ('Regalos y llaveros', 'Joyas y moda') or
+        re.search(r'gift|regalo|keychain|llavero|\bvase|jarr[oó]n|\blamp|l[aá]mpara|lithophane|litofan|planter|maceta|bookmark|marcap', t)),
+    ('ninos', lambda m, t: m['tema'] in ('Juguetes y figuras', 'Niños y aprender', 'Personajes') or
+        re.search(r'articulated|articulad|\bflexi\b|fidget|\btoys?\b|juguete|puzzle|puzle|marble|canica', t)),
+    ('casa', lambda m, t: m['tema'] in ('Casa y cocina', 'Oficina y escritorio', 'Jardín y exteriores', 'Mascotas', 'Móvil y gadgets') and
+        not re.search(r'figur|statue|\bbust\b|busto', t)),
+    ('coche', lambda m, t: m['tema'] in ('Repuestos de coche', 'Coche y taller') or re.search(r'\bcar\b|\bcoche\b|\bford\b|automotive', t)),
+    ('fiestas', lambda m, t: m['tema'] == 'Navidad y fiestas' or re.search(r'christmas|navidad|halloween|easter|pascua|advent|adviento', t)),
+    ('montado', lambda m, t: re.search(r'print[- ]?in[- ]?place|no assembly|sin montar|sale montad|se imprime montad|articulated|articulad|\bflexi\b', t)),
+    ('rapido', lambda m, t: m.get('minutos') and m['minutos'] <= 60),
+    ('colores', lambda m, t: (m.get('nColores') or 1) > 1 or re.search(r'multi ?colou?r|varios colores|dos colores|two ?colou?r', t)),
+]
+def colecciones(modelos):
+    for m in modelos:
+        t = ' '.join(str(m.get(k) or '') for k in ('nombre', 'original')).lower()
+        m['colecciones'] = [k for k, regla in _COLECCIONES if regla(m, t)]
+
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
 
@@ -694,6 +714,7 @@ def hacer():
     json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
     json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     secciones(salida)
+    colecciones(salida)
     json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
               open(os.path.join(BIB, 'catalogo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return salida
