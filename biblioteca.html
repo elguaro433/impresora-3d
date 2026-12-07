@@ -27,6 +27,15 @@
   .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
   .chip { background: #1f2a38; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
   .chip.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+  /* Filtros más recogidos (07/12): temas y «mostrar» van en desplegables, chips más pequeños */
+  .chips { gap: 6px; margin-top: 8px; }
+  .chip { padding: 4px 10px; font-size: 12.5px; }
+  .chip small { opacity: .7; }
+  .chip.cero { opacity: .4; }
+  .fila-sel { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+  .fila-sel select { background: #1f2a38; color: var(--txt, #e8eef5); border: 1px solid var(--line); border-radius: 99px; padding: 5px 10px; font: inherit; font-size: 13px; font-weight: 600; max-width: 280px; }
+  .fila-sel select.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+  .quitar { background: #3a2530; color: #ffc9d6; border-color: #5a3040; }
   main { padding: 18px 22px 40px; }
   .info { color: var(--muted); margin: 0 0 14px; }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
@@ -103,8 +112,11 @@
   </div>
   <div class="chips" id="secciones"></div>
   <div class="chips" id="colecciones"></div>
-  <div class="chips" id="temas"></div>
-  <div class="chips" id="filtros"></div>
+  <div class="fila-sel" id="fila-sel">
+    <select id="temas" title="Tema" onchange="tema=this.value;pintarTemas();pintar()"></select>
+    <select id="filtros" title="Mostrar solo" onchange="filtro=this.value;pintarTemas();pintar()"></select>
+    <span class="chip quitar" id="quitar" hidden onclick="quitarFiltros()">✖ Quitar filtros</span>
+  </div>
 </header>
 <main>
   <p class="info" id="info"></p>
@@ -163,18 +175,34 @@ async function cargarNube() {
   if (!EN_PC) return;
   try { const r = await api('nube'); if (r.ok) { NUBE = r.marcas; if (MODO === 'mis') { pintarTemas(); pintar(); } } } catch (e) {}
 }
+function contar(c) {  // cuántos saldrían cambiando un filtro (los demás se quedan como están)
+  const g = [tema, coleccion, seccion, filtro];
+  if ('tema' in c) tema = c.tema; if ('coleccion' in c) coleccion = c.coleccion; if ('seccion' in c) seccion = c.seccion; if ('filtro' in c) filtro = c.filtro;
+  const n = visibles().length; [tema, coleccion, seccion, filtro] = g; return n;
+}
+function quitarFiltros() { tema = 'Todos'; coleccion = ''; filtro = ''; seccion = ''; $('#buscar').value = ''; pintarTemas(); pintar(); }
 function pintarTemas() {
   if (MODO !== 'mis') return;
-  // Secciones (07/12): para encontrar lo bueno y lo nuevo, además del tema
-  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
-  $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => k === 'antiguo' ? m.antiguo : (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
+  $('#fila-sel').hidden = false;
+  const chip = (on, n, click, t) => `<span class="chip ${on ? 'on' : ''} ${!on && n === 0 ? 'cero' : ''}" onclick="${click};pintarTemas();pintar()">${t}${n !== null ? ' <small>' + n + '</small>' : ''}</span>`;
+  // Secciones (07/12): para encontrar lo bueno y lo nuevo. Los números ya cuentan con los demás filtros puestos
+  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Clásicos'], ['antiguo', '📦 Antiguos']];
+  $('#secciones').innerHTML = S.map(([k, t]) => chip(k === seccion, k ? contar({ seccion: k }) : null, `seccion='${k}'`, t)).join('');
   // Colecciones (07/12): grupos listos para elegir sin buscar
-  const C = [['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']];
-  $('#colecciones').innerHTML = C.map(([k, t]) => `<span class="chip ${k === coleccion ? 'on' : ''}" onclick="coleccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => !m.antiguo && (m.colecciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
+  const C = [['', '📚 Todas'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ Menos de 1 h'], ['colores', '🎨 Colores']];
+  $('#colecciones').innerHTML = C.map(([k, t]) => chip(k === coleccion, k ? contar({ coleccion: k }) : null, `coleccion='${k}'`, t)).join('');
+  // Temas en un desplegable (07/12): antes eran 25 botones y ocupaban media pantalla
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
-  $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${MODELOS.filter(m => (t === 'Todos' || m.tema === t) && (seccion === 'antiguo') === !!m.antiguo).length}</small></span>`).join('');
-  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']];
-  $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
+  $('#temas').innerHTML = temas.map(t => `<option value="${esc(t)}" ${t === tema ? 'selected' : ''}>${t === 'Todos' ? '📂 Tema: todos' : '📂 ' + esc(t)} (${contar({ tema: t })})</option>`).join('');
+  $('#temas').classList.toggle('on', tema !== 'Todos');
+  const F = [['', '👁️ Mostrar: todo'], ['Mis marcas', [['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan']]],
+    ['Cómo es', [['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles']]],
+    ['Plástico', [['PLA', '🧵 PLA'], ['PETG', '🧵 PETG'], ['TPU', '🧵 TPU']]],
+    ['De dónde', [['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']]]];
+  const op = (k, t) => `<option value="${k}" ${k === filtro ? 'selected' : ''}>${t}${k ? ' (' + contar({ filtro: k }) + ')' : ''}</option>`;
+  $('#filtros').innerHTML = F.map(([a, b]) => Array.isArray(b) ? `<optgroup label="${a}">${b.map(([k, t]) => op(k, t)).join('')}</optgroup>` : op(a, b)).join('');
+  $('#filtros').classList.toggle('on', !!filtro);
+  $('#quitar').hidden = !(tema !== 'Todos' || coleccion || filtro || seccion || $('#buscar').value);
 }
 function visibles() {
   const q = sinTildes($('#buscar').value).split(/\s+/).filter(Boolean);
@@ -223,7 +251,7 @@ function pintar() {
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
       ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
-  }).join('') : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>';
+  }).join('') : (tema !== 'Todos' || coleccion || filtro || seccion ? '<div class="vacio">Ningún modelo cumple todos estos filtros a la vez.<br><br><span class="chip quitar" onclick="quitarFiltros()">✖ Quitar filtros</span></div>' : '<div class="vacio">No hay modelos con eso. Prueba en «🌐 Buscar en Thingiverse».</div>');
 }
 // ── Qué piezas se imprimen (el usuario puede marcar y desmarcar; se guarda en este PC) ──
 let SEL = {};
@@ -455,7 +483,7 @@ function modo(m) {
   $('#b-act').hidden = m !== 'mis';
   $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca en inglés y pulsa Intro: hook, planter, phone stand, dragon…';
   if (m === 'mis') { pintarTemas(); pintar(); }
-  else { $('#temas').innerHTML = ''; $('#filtros').innerHTML = ''; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
+  else { $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
 }
 async function buscarTV(mas) {
   const q = $('#buscar').value.trim(); if (!q) return;
@@ -506,7 +534,7 @@ async function descarga(seguir) {
   } catch (e) {}
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#ayuda').classList.remove('on'); cerrar(); } });
-$('#buscar').addEventListener('input', () => MODO === 'mis' && pintar());
+$('#buscar').addEventListener('input', () => { if (MODO === 'mis') { pintarTemas(); pintar(); } });
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 if (!EN_PC) $('#p-tv').hidden = true;
 if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
