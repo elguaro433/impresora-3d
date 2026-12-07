@@ -199,6 +199,20 @@ def malla_3mf_colocada(ruta):
     paleta = np.array(colores + [colores[0]] * 16)
     return T, paleta[np.clip(E - 1, 0, len(paleta) - 1)]
 
+def _malla_obj(ruta):
+    """Triángulos de un OBJ (las caras de más de 3 lados se parten en abanico)."""
+    import numpy as np
+    vs, tris = [], []
+    for linea in open(ruta, encoding='latin-1'):
+        if linea.startswith('v '):
+            vs.append([float(x) for x in linea.split()[1:4]])
+        elif linea.startswith('f '):
+            idx = [int(t.split('/')[0]) for t in linea.split()[1:]]
+            idx = [i - 1 if i > 0 else len(vs) + i for i in idx]
+            for k in range(1, len(idx) - 1): tris.append((idx[0], idx[k], idx[k + 1]))
+    if not tris: return None
+    return np.array(vs, dtype=float)[np.array(tris)]
+
 def medir(ruta):
     """{'mm': [x, y, z], 'cm3': volumen} de un STL o 3MF; None si no se puede."""
     try:
@@ -207,12 +221,21 @@ def medir(ruta):
             mallas = [_malla_stl(open(ruta, 'rb').read())]
         elif ruta.lower().endswith('.3mf'):
             mallas = list(_mallas_3mf(ruta))
+        elif ruta.lower().endswith('.obj'):
+            mallas = [_malla_obj(ruta)]
         else:
             return None
         mallas = [m for m in mallas if m is not None and len(m)]
         if not mallas: return None
         todo = np.concatenate(mallas)
         pts = todo.reshape(-1, 3)
+        # Un archivo de 13 metros viene en otra unidad: se pasa a un tamaño razonable.
+        # (Los diminutos, en pulgadas o metros, se deciden en ficha() mirando todo el modelo.)
+        esc, mayor = 1.0, float((pts.max(0) - pts.min(0)).max())
+        if mayor > 2000:
+            while mayor * esc > 500: esc /= 10
+        if esc != 1:
+            mallas = [m * esc for m in mallas]; todo = todo * esc; pts = todo.reshape(-1, 3)
         vol = sum(abs(float(np.einsum('ij,ij->i', m[:, 0], np.cross(m[:, 1], m[:, 2])).sum())) / 6 for m in mallas)
         area = sum(float(np.linalg.norm(np.cross(m[:, 1] - m[:, 0], m[:, 2] - m[:, 0]), axis=1).sum()) / 2 for m in mallas)
         # Voladizos: caras que miran hacia abajo más de 45° y no están apoyadas en la cama → piden soportes
@@ -222,15 +245,19 @@ def medir(ruta):
         nz = np.zeros(len(cr)); nz[ok] = cr[ok, 2] / largo[ok]
         al_aire = (nz < -0.75) & (todo[:, :, 2].min(1) > suelo + 0.4)
         sop = float(largo[al_aire].sum()) / 2 / 100
-        return {'mm': [round(float(x), 1) for x in (pts.max(0) - pts.min(0))], 'cm3': round(vol / 1000, 1),
-                'cm2': round(area / 100, 1), 'sop': round(sop, 1)}
+        r = (lambda x: round(x, 1)) if mayor >= 15 else (lambda x: float('%.4g' % x))  # los diminutos, sin perder cifras (por si hay que agrandarlos)
+        return {'mm': [r(float(x)) for x in (pts.max(0) - pts.min(0))], 'cm3': r(vol / 1000),
+                'cm2': r(area / 100), 'sop': r(sop), 'esc': esc, 'v': 2}
     except Exception:
         return None
 
 _CACHE = {}
 def medir_con_cache(ruta):
     st = os.stat(ruta); k = '%s|%d|%d' % (os.path.relpath(ruta, BIB), st.st_size, int(st.st_mtime))
-    if k not in _CACHE or (_CACHE[k] and 'sop' not in _CACHE[k]): _CACHE[k] = medir(ruta)
+    v = _CACHE.get(k)
+    raro = v and v.get('v') != 2 and v.get('mm') and not (15 <= max(v['mm']) <= 2000)  # medido antes de cambiar la unidad
+    obj_sin_medir = v is None and ruta.lower().endswith('.obj')  # antes no se leían los OBJ
+    if k not in _CACHE or (v and 'sop' not in v) or raro or obj_sin_medir: _CACHE[k] = medir(ruta)
     return _CACHE[k]
 
 # Filamento: qué usar según el tema y el nombre (la misma idea que el asistente de la app)
@@ -282,12 +309,34 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         print('  sin miniatura:', id_, e); mini = None
     arch, mayor = [], None
     fil, fil_txt = filamento(original + ' ' + nombre, tema, colores)
+    es_jarron = bool(re.search(r'\bvases?\b|jarr[oó]n', original + ' ' + nombre, re.I))
+    meds = {a: dict(medir_con_cache(a) or {}) for a in archivos}
+    # Si TODAS las piezas miden menos de 5 mm, el modelo viene en pulgadas (o en metros si < 1 mm).
+    # (Entre 5 y 15 mm puede ser de verdad pequeño: una pinza, un tapón de válvula… no se toca.)
+    medidos = [m for m in meds.values() if m.get('mm')]
+    if medidos and all(max(m['mm']) < 5 for m in medidos):
+        f = 1000.0 if max(max(m['mm']) for m in medidos) < 1 else 25.4   # < 1 mm: venía en metros
+        for m in medidos:
+            m['mm'] = [round(v * f, 1) for v in m['mm']]
+            m['cm3'] = round(m.get('cm3', 0) * f ** 3, 1); m['cm2'] = round(m.get('cm2', 0) * f ** 2, 1)
+            m['sop'] = round(m.get('sop', 0) * f ** 2, 1); m['esc'] = f
+    aviso_unidad = ''
+    escalas = {m.get('esc', 1) for m in medidos if m.get('esc', 1) != 1}
+    if escalas:
+        f = escalas.pop()
+        txt = ('al %s %%' % ('%g' % (f * 100)).replace('.', ',')) if f != 25.4 else 'en pulgadas: escálalo al 2540 %'
+        if f == 1000: txt = 'en metros: escálalo al 100000 %'
+        elif f != 25.4: txt = 'en otra unidad: escálalo ' + txt
+        aviso_unidad = 'Los archivos vienen %s en el laminador (aquí ya se ve el tamaño real).' % txt
     for a in archivos:
-        med = medir_con_cache(a) or {}
+        med = meds[a]
         m = med.get('mm')
         if m:
             mayor = m if not mayor else [max(x, y) for x, y in zip(mayor, m)]
         g = gramos_de(med)
+        # Jarrón macizo: se imprime en modo jarrón (una sola pared de 0,45 mm), no relleno
+        if g and es_jarron and med.get('cm2') and med['cm3'] / med['cm2'] > 0.5:
+            g = max(1, round(med['cm2'] * 0.045 * 1.24))
         muestra = bool(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')))
         arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
                      'g': None if muestra else g, 'min': None if muestra else minutos(g, m, fil), 'muestra': muestra,
@@ -295,6 +344,8 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     # Para qué es cada archivo (principal, x2, otra versión, repuesto, montado) y cuáles se imprimen
     info_piezas = piezas.analizar(arch, original)
     usar = [x for x in arch if x['imprimir']]
+    medidas = [x['mm'] for x in (usar or arch) if x['mm']]
+    if medidas: mayor = [max(v) for v in zip(*medidas)]
     # Cabe si cada pieza cabe en la máquina (se puede girar: se comparan las medidas ordenadas)
     cabe = all(x['cabe'] is not False for x in usar) if usar else None
     ncol = max([colores_3mf(a) for a in archivos if a.lower().endswith('.3mf')] or [1])
@@ -304,6 +355,8 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     mayor_min = (max(x['min'] or 0 for x in usar) + PREPARAR_MIN) if total_min else None
     soportes = max([x['sop'] for x in usar] or [0])
     dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
+    kb = kobra(arch, cabe, fil, ncol, total_min)
+    if aviso_unidad: kb['avisos'].insert(0, aviso_unidad)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': (rel(mini) + '?v=%d' % int(os.path.getmtime(mini))) if mini else '',  # ?v=: si cambia la foto, el navegador no enseña la vieja
             'fotoGrande': rel(foto) if foto and os.path.exists(foto) else '',
@@ -314,7 +367,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
             'piezasImprimir': sum(x['veces'] for x in usar), 'tiradas': camas,
             'opciones': info_piezas['opciones'], 'versiones': info_piezas['versiones'],
             'soportes': soportes > 2, 'dificultad': dif,
-            'nColores': ncol, 'kobra': kobra(arch, cabe, fil, ncol, total_min)}
+            'nColores': ncol, 'kobra': kb}
 
 # ── Cuántas tiradas (camas llenas) hacen falta para imprimir todas las piezas ──
 def colocar_en_camas(huellas, cama=MAQUINA[0], hueco=6):
@@ -530,6 +583,12 @@ def hacer():
     vivas = {os.path.basename(x['foto'].split('?')[0]) for x in salida if x['foto']}
     for f in os.listdir(MINI):
         if f not in vivas: os.remove(os.path.join(MINI, f))
+    # Tema corregido a mano (biblioteca/temas_es.json): manda sobre el que se puso al descargar
+    rt = os.path.join(BIB, 'temas_es.json')
+    temas_fijos = json.load(open(rt, encoding='utf-8')) if os.path.exists(rt) else {}
+    for x in salida:
+        t = temas_fijos.get(clave_nombre(x['id']))
+        if t: x['tema'] = t
     json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
     json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},

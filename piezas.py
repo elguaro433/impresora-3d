@@ -44,6 +44,7 @@ POSICION = {
 VERSION = re.compile(r'^(v\d+(\.\d+)?|(version|ver|alt|alternative|alternate|option|variant|sample|example|style|type|design|model)\d*|remix|fixed|updated|new|old|'
                      r'small|medium|large|big|mini|tall|short|wide|easy|hard|thin|thick|\d+(\.\d+)?mm|\d+%|nosupports?|netfabbed|fixed|repaired|brim|'
                      r'supported|support|supports|no|with|without|loose|tight|tolerance|test|solid|manual|decimated\w*|hollow|lowpoly|highpoly|hires|lowres)$', re.I)
+TODOJUNTO = re.compile(r'\b(set|full|all|complete|final|assembled|assembly|whole|plate|city)\b', re.I)
 MOLDE = re.compile(r'\b(mold|mould|molde)s?\b', re.I)
 MULTIPARTE = re.compile(r'multi ?part|multipart', re.I)
 SPLIT = re.compile(r'\b(split|cut)\b', re.I)
@@ -123,6 +124,22 @@ def analizar(arch, titulo=''):
     for a in arch:
         if a['rol'] == 'pieza' and SPLIT.search(' '.join(palabras(a['nombre']))) and sin_split(a['nombre']) in enteras:
             a['rol'] = 'version'; a['imprimir'] = False; a['partida'] = True
+    # «Earth_Stone_Top» + «Earth_Stone_Btm» = la piedra entera partida en dos; si la entera cabe, las mitades sobran
+    MITAD = r'top|btm|bottom|grp'
+    def sin_mitad(n):
+        return ' '.join(w for w in sin_split(n).split() if not re.fullmatch(MITAD, w))
+    enteras_caben = {sin_split(a['nombre']): a for a in arch if a['rol'] == 'pieza' and a.get('mm') and max(a['mm']) <= 350
+                     and not re.search(r'\b(%s)\b' % MITAD, base(a['nombre']))}
+    mitades = {}
+    for a in arch:
+        if a['rol'] == 'pieza' and a.get('mm') and re.search(r'\b(%s)\b' % MITAD, base(a['nombre'])) and sin_mitad(a['nombre']) in enteras_caben:
+            mitades.setdefault(sin_mitad(a['nombre']), []).append(a)
+    for k, g in mitades.items():
+        arriba = [a for a in g if re.search(r'\btop\b', base(a['nombre']))]
+        abajo = [a for a in g if re.search(r'\b(btm|bottom)\b', base(a['nombre']))]
+        alto = max(enteras_caben[k]['mm'])
+        if arriba and abajo and abs(max(arriba[0]['mm']) + max(abajo[0]['mm']) - alto) <= alto * 0.1:
+            for a in g: a['rol'] = 'version'; a['imprimir'] = False; a['partida'] = True
     # Moldes para hacerlo en cemento: aparte, si también está el objeto para imprimir
     moldes = [a for a in arch if a['rol'] == 'pieza' and MOLDE.search(' '.join(palabras(a['nombre'])))]
     if moldes and len(moldes) < sum(1 for a in arch if a['rol'] == 'pieza'):
@@ -160,4 +177,12 @@ def analizar(arch, titulo=''):
         for a in g:
             a['rol'] = 'principal' if a is principal else 'version'
             a['imprimir'] = a is principal
+    # «Final_City», «Chess_Set»: todo el modelo en un solo archivo que no cabe; se imprimen las piezas sueltas
+    def cabe(a):
+        mm = sorted(a.get('mm') or [0])
+        return len(mm) == 3 and mm[2] <= 350
+    sueltas = [a for a in arch if a['imprimir'] and cabe(a)]
+    for a in arch:
+        if a['imprimir'] and not cabe(a) and len(sueltas) >= 2 and TODOJUNTO.search(' '.join(palabras(a['nombre']))):
+            a['rol'] = 'montado'; a['imprimir'] = False
     return {'opciones': bool(multi and enteros and len(multi) >= 3), 'versiones': hay_versiones}

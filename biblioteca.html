@@ -223,16 +223,36 @@ function cambiarPieza(id, i, marcada) {
   pintarCalculo(m);
 }
 function piezaPorDefecto(id) { delete SEL[id]; localStorage.setItem('bib3d_sel', JSON.stringify(SEL)); abrirFicha(id); }
-// Coloca las piezas en filas sobre la cama de 350 × 350 (como «Ordenar» en Slicer Next) y cuenta las tiradas
+// Coloca las piezas en la cama de 350 × 350 rellenando huecos (como «Ordenar» en Slicer Next) y cuenta las tiradas.
+// Es el mismo cálculo que colocar_en_camas() de catalogo.py, para que la tarjeta y la ficha digan lo mismo.
 function camasNecesarias(huellas, cama = 350, hueco = 6) {
-  let n = 0, x = 0, y = 0, alto = 0;
-  for (const [a, b] of huellas.map(h => [Math.max(...h), Math.min(...h)]).sort((p, q) => q[0] - p[0])) {
-    const w = Math.min(a, cama), h = Math.min(b, cama);
-    if (x > 0 && x + w > cama) { x = 0; y += alto + hueco; alto = 0; }
-    if (y > 0 && y + h > cama) { n++; x = 0; y = 0; alto = 0; }
-    x += w + hueco; alto = Math.max(alto, h);
+  if (!huellas.length) return 0;
+  const lado = cama + hueco, camas = [];
+  const orden = huellas.map((h, i) => i).sort((i, j) => huellas[j][0] * huellas[j][1] - huellas[i][0] * huellas[i][1]);
+  for (const i of orden) {
+    const [l, c] = [...huellas[i]].sort((p, q) => q - p);
+    const w = Math.min(l, cama) + hueco, h = Math.min(c, cama) + hueco;
+    let mejor = null;
+    for (let n = 0; n < camas.length && !mejor; n++)
+      for (const [x, y, a, f] of camas[n]) {
+        if (w > a || h > f) continue;
+        const nota = [Math.min(a - w, f - h), y, x];   // el hueco que mejor encaja
+        const k = mejor ? nota.findIndex((v, j) => v !== mejor.nota[j]) : -1;
+        if (!mejor || (k >= 0 && nota[k] < mejor.nota[k])) mejor = { nota, n, x, y };
+      }
+    let n, x, y;
+    if (!mejor) { camas.push([[0, 0, lado, lado]]); n = camas.length - 1; x = 0; y = 0; } else ({ n, x, y } = mejor);
+    const nuevos = [];
+    for (const [fx, fy, a, f] of camas[n]) {
+      if (x >= fx + a || x + w <= fx || y >= fy + f || y + h <= fy) { nuevos.push([fx, fy, a, f]); continue; }
+      if (x > fx) nuevos.push([fx, fy, x - fx, f]);
+      if (x + w < fx + a) nuevos.push([x + w, fy, fx + a - x - w, f]);
+      if (y > fy) nuevos.push([fx, fy, a, y - fy]);
+      if (y + h < fy + f) nuevos.push([fx, y + h, a, fy + f - y - h]);
+    }
+    camas[n] = nuevos.filter(r => !nuevos.some(o => o !== r && o[0] <= r[0] && o[1] <= r[1] && o[0] + o[2] >= r[0] + r[2] && o[1] + o[3] >= r[1] + r[3]));
   }
-  return huellas.length ? n + 1 : 0;
+  return camas.length;
 }
 function calculo(m) {
   const s = seleccion(m); let min = 0, g = 0, piezas = 0, sop = 0, cabe = true; const huellas = [];
