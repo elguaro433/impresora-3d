@@ -9,9 +9,14 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'descarga.log')
 MIO = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'vigilante.log')
 VBS = os.path.join(AQUI, 'Descargar modelos.vbs')
+PROGRAMA = 'thingiverse'
 if len(sys.argv) > 1 and sys.argv[1] == 'novedades':
     LOG = os.path.join(AQUI, 'biblioteca', 'thingiverse', 'novedades.log')
     VBS = os.path.join(AQUI, 'Descargar novedades.vbs')
+if len(sys.argv) > 1 and sys.argv[1] == 'printables':   # pythonw vigilar.py printables
+    LOG = os.path.join(AQUI, 'biblioteca', 'printables', 'printables.log')
+    VBS = os.path.join(AQUI, 'Descargar de Printables.vbs')
+    PROGRAMA = 'printables'
 
 ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
 
@@ -21,7 +26,7 @@ def apuntar(t):
 
 def descargando():
     r = subprocess.run(['powershell', '-NoProfile', '-Command',
-                        "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -match 'thingiverse\\.py' } | Measure-Object | Select-Object -ExpandProperty Count"],
+                        "Get-CimInstance Win32_Process | Where-Object { $_.Name -like 'python*' -and $_.CommandLine -match '" + PROGRAMA + "\\.py' } | Measure-Object | Select-Object -ExpandProperty Count"],
                        capture_output=True, text=True, creationflags=0x08000000)
     return (r.stdout.strip() or '0') != '0'
 

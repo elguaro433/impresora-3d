@@ -169,7 +169,7 @@ function pintarTemas() {
   $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${t === 'Todos' ? MODELOS.length : MODELOS.filter(m => m.tema === t).length}</small></span>`).join('');
-  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['mio', 'Míos']];
+  const F = [['', 'Todo'], ['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles'],  ['PLA', '🧵 PLA ' + MODELOS.filter(m => m.filamento === 'PLA').length], ['PETG', '🧵 PETG ' + MODELOS.filter(m => m.filamento === 'PETG').length], ['TPU', '🧵 TPU ' + MODELOS.filter(m => m.filamento === 'TPU').length], ['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']];
   $('#filtros').innerHTML = F.map(([k, t]) => `<span class="chip ${k === filtro ? 'on' : ''}" onclick="filtro='${k}';pintarTemas();pintar()">${t}</span>`).join('');
 }
 function visibles() {
@@ -185,7 +185,7 @@ function visibles() {
     if (filtro === 'rapido' && !(tiempo(m) && tiempo(m) <= 60)) return false;
     if (filtro === 'facil' && m.dificultad?.nivel !== 'Fácil') return false;
     if (['PLA', 'PETG', 'TPU'].includes(filtro) && m.filamento !== filtro) return false;
-    if (['anycubic', 'tv', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
+    if (['anycubic', 'tv', 'pr', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
     const txt = sinTildes([m.nombre, m.original, m.tema, m.autor, m.nota, m.filamento].join(' '));
     return q.every(w => txt.includes(w));
   });

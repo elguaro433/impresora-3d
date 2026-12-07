@@ -608,9 +608,10 @@ def hacer():
             salida.append(ficha(id_, nombre_es(m), m, tema_nasa(m), 'NASA', 'NASA', 'Dominio público (sin derechos de autor)',
                                 'https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Printing/' + m.replace(' ', '%20'),
                                 c, arch, fotos[0] if fotos else None, '', 'Un color (PLA)'))
-    # Thingiverse (los trae thingiverse.py; cada carpeta tiene info.json)
-    d = os.path.join(BIB, 'thingiverse')
-    if os.path.isdir(d):
+    # Thingiverse (los trae thingiverse.py) y Printables (printables.py, desde 07/12): cada carpeta tiene info.json
+    for carpeta_web, pref, web in (('thingiverse', 'tv-', 'Thingiverse'), ('printables', 'pr-', 'Printables')):
+      d = os.path.join(BIB, carpeta_web)
+      if os.path.isdir(d):
         presentes = set()
         for m in sorted(os.listdir(d)):
             c = os.path.join(d, m); inf = os.path.join(c, 'info.json')
@@ -623,23 +624,23 @@ def hacer():
             portada = info.get('portada_fija') or info.get('portada')   # portada_fija: elegida a mano, manda sobre la automática
             if portada and os.path.exists(os.path.join(c, portada)): foto = os.path.join(c, portada)
             presentes.add(info['id'])
-            salida.append(ficha('tv-' + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], 'Thingiverse',
+            salida.append(ficha(pref + info['id'], info.get('nombre_es') or info['nombre'], info['nombre'], info['tema'], web,
                                 info.get('autor', ''), info.get('licencia', ''), info.get('enlace', ''), c, arch, foto,
-                                '%s «me gusta» en Thingiverse' % info.get('megusta', 0), 'Un color (PLA)'))
+                                '%s «me gusta» en %s' % (info.get('megusta', 0), web), 'Un color (PLA)'))
             salida[-1]['descripcion'] = info.get('descripcion', '')[:1200]
             salida[-1]['megusta'] = info.get('megusta', 0)
             salida[-1]['llegada'] = int(min(os.path.getctime(c), os.path.getmtime(inf)))   # cuándo se bajó (la carpeta se crea al bajarlo)
-            salida[-1]['publicado'] = info.get('fecha') or fecha_por_numero(int(info['id']))
+            salida[-1]['publicado'] = info.get('fecha') or (fecha_por_numero(int(info['id'])) if pref == 'tv-' else None)
             salida[-1]['fotos'] = [os.path.relpath(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
             total = info.get('archivos') or 0
             if total > len(arch):  # el descargador solo baja los 12 primeros
                 salida[-1]['faltan'] = total - len(arch)
                 salida[-1]['kobra']['avisos'].insert(0, 'Este modelo tiene %d archivos y aquí solo hay %d: el tiempo y los gramos son '
-                                                     'solo de estos. El resto está en Thingiverse (botón «🔗 Página original», al final de la ficha).' % (total, len(arch)))
+                                                     'solo de estos. El resto está en %s (botón «🔗 Página original», al final de la ficha).' % (total, len(arch), web))
         # Lo que estaba antes y ya no está, lo borraste tú: no volver a traerlo
         antes = os.path.join(BIB, 'catalogo.json')
         if os.path.exists(antes):
-            viejos = {x['id'][3:] for x in json.load(open(antes, encoding='utf-8'))['modelos'] if x['id'].startswith('tv-')}
+            viejos = {x['id'][3:] for x in json.load(open(antes, encoding='utf-8'))['modelos'] if x['id'].startswith(pref)}
             borrados = viejos - presentes
             if borrados:
                 with open(os.path.join(d, 'quitados.txt'), 'a') as q: q.write(''.join(b + '\n' for b in sorted(borrados)))
@@ -663,7 +664,7 @@ def hacer():
     for x in salida:
         es = nombres.get(clave_nombre(x['id']))
         if es: x['nombre'] = es
-        x['sinTraducir'] = x['id'].startswith('tv-') and not es
+        x['sinTraducir'] = x['id'].startswith(('tv-', 'pr-')) and not es
         # Lo que explica el autor, resumido en castellano por Claude (si aún no está, se ve el original en inglés)
         x['resumen'] = resumenes.get(clave_nombre(x['id']), '')
     # Miniaturas que ya no se usan

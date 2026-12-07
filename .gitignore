@@ -8,3 +8,4 @@ __pycache__/
 .thingiverse_token
 biblioteca/thingiverse/
 biblioteca/medidas_cache.json
+biblioteca/printables/

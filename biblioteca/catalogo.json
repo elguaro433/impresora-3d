@@ -42891,9 +42891,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Monstruito simpático de adorno.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 2.1
   },
   {
@@ -63948,9 +63946,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Comedero automático con motor NEMA17.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 3.0
   },
   {
@@ -240609,6 +240605,226 @@
    "ritmo": 1.8
   },
   {
+   "id": "tv-6515331",
+   "nombre": "Jeep Kit Card",
+   "original": "Jeep Kit Card",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "agepbiz",
+   "licencia": "Creative Commons - Attribution - Non-Commercial - No Derivatives",
+   "enlace": "https://www.thingiverse.com/thing:6515331",
+   "carpeta": "biblioteca/thingiverse/6515331 Jeep Kit Card",
+   "foto": "biblioteca/miniaturas/tv-6515331.jpg?v=1796665728",
+   "fotoGrande": "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "jeep_kit_card.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card.stl",
+     "mb": 1.8,
+     "mm": [
+      97.4,
+      55.0,
+      10.7
+     ],
+     "g": 10,
+     "min": 25,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 6.7,
+     "esc": 1.0,
+     "es": "Tarjeta de kit",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "jeep_kit_card_canvas_top.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card_canvas_top.stl",
+     "mb": 0.13,
+     "mm": [
+      22.5,
+      13.1,
+      25.9
+     ],
+     "g": 2,
+     "min": 11,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": "Tarjeta de kit canvas (de arriba)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "jeep_kit_card_multicolor_black.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card_multicolor_black.stl",
+     "mb": 0.62,
+     "mm": [
+      39.4,
+      30.2,
+      3.3
+     ],
+     "g": 1,
+     "min": 3,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.2,
+     "esc": 1.0,
+     "es": "Tarjeta de kit multicolor black",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "jeep_kit_card_multicolor_brown.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card_multicolor_brown.stl",
+     "mb": 0.11,
+     "mm": [
+      13.0,
+      25.5,
+      9.1
+     ],
+     "g": 1,
+     "min": 5,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.3,
+     "esc": 1.0,
+     "es": "Tarjeta de kit multicolor brown",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "jeep_kit_card_multicolor_green.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card_multicolor_green.stl",
+     "mb": 1.09,
+     "mm": [
+      97.4,
+      55.0,
+      10.7
+     ],
+     "g": 8,
+     "min": 21,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 5.8,
+     "esc": 1.0,
+     "es": "Tarjeta de kit multicolor green",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "jeep_kit_card_multicolor_white.stl",
+     "ruta": "biblioteca/thingiverse/6515331 Jeep Kit Card/jeep_kit_card_multicolor_white.stl",
+     "mb": 0.03,
+     "mm": [
+      8.8,
+      8.805,
+      0.6
+     ],
+     "g": 1,
+     "min": 2,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0,
+     "esc": 1.0,
+     "es": "Tarjeta de kit multicolor white",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    97.4,
+    55.0,
+    25.9
+   ],
+   "cabe": true,
+   "nota": "12831 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 3.8,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 23,
+   "euros": 0.46,
+   "minutos": 73,
+   "minutosPieza": 31,
+   "verTodo": true,
+   "gramosVista": 23,
+   "piezasImprimir": 6,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Media",
+    "porque": [
+     "puede necesitar soportes",
+     "6 piezas que montar"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 47
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 73
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 124
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "1:64 Print-in-place kit card.\nPrint in place kit-card toy. Use a pair of flush cutters to separate the parts then assemble the toy. I have included both a single color version and a multicolor version\nThe Jeep Kit Card:\nhttps://www.thingiverse.com/thing:6515331\nThe Trailer:\nhttps://www.thingiverse.com/thing:6579180\nThe Gun:\nhttps://www.thingiverse.com/thing:6628821\nSubscribe or follow me on:\nInstagram: https://www.instagram.com/agepbiz\nYouTube: https://www.youtube.com/user/agepbiz\nTwitter: https://x.com/agepbiz\nWARNING: CHOKING HAZARD - Small parts\nNot for children under 3 yrs.\nPrintsettings:\nNo support\nNo raft\n0,16mm layer height",
+   "megusta": 12831,
+   "llegada": 1796665402,
+   "publicado": "2024-03-03",
+   "fotos": [
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/00.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/01.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/02.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/03.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/04.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/05.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/06.jpg",
+    "biblioteca/thingiverse/6515331 Jeep Kit Card/fotos/07.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 386.6
+  },
+  {
    "id": "tv-6516788",
    "nombre": "Lámpara de techo de bosque",
    "original": "Forest ceiling lamp",
@@ -244772,6 +244988,156 @@
     "novedad"
    ],
    "ritmo": 205.1
+  },
+  {
+   "id": "tv-6682243",
+   "nombre": "Fidget spiral cone",
+   "original": "Fidget spiral cone",
+   "tema": "Juguetes y figuras",
+   "fuente": "Thingiverse",
+   "autor": "lumor_",
+   "licencia": "Creative Commons - Attribution - Share Alike",
+   "enlace": "https://www.thingiverse.com/thing:6682243",
+   "carpeta": "biblioteca/thingiverse/6682243 Fidget spiral cone",
+   "foto": "biblioteca/miniaturas/tv-6682243.jpg?v=1796665728",
+   "fotoGrande": "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "Fidget_spiral_cone.stl",
+     "ruta": "biblioteca/thingiverse/6682243 Fidget spiral cone/Fidget_spiral_cone.stl",
+     "mb": 4.77,
+     "mm": [
+      44.7,
+      92.7,
+      73.0
+     ],
+     "g": 31,
+     "min": 88,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.9,
+     "esc": 1.0,
+     "es": "Espiral",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "inner_spiral_cone.stl",
+     "ruta": "biblioteca/thingiverse/6682243 Fidget spiral cone/inner_spiral_cone.stl",
+     "mb": 2.73,
+     "mm": [
+      39.6,
+      39.6,
+      73.0
+     ],
+     "g": 16,
+     "min": 54,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 0.7,
+     "esc": 1.0,
+     "es": "Espiral (de dentro)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "outer_spiral_cone_.stl",
+     "ruta": "biblioteca/thingiverse/6682243 Fidget spiral cone/outer_spiral_cone_.stl",
+     "mb": 2.03,
+     "mm": [
+      44.7,
+      44.7,
+      61.8
+     ],
+     "g": 16,
+     "min": 51,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 2.2,
+     "esc": 1.0,
+     "es": "Espiral (de fuera)",
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    44.7,
+    92.7,
+    73.0
+   ],
+   "cabe": true,
+   "nota": "9384 «me gusta» en Thingiverse",
+   "colores": "Un color (PLA)",
+   "mb": 9.5,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 63,
+   "euros": 1.26,
+   "minutos": 199,
+   "minutosPieza": 94,
+   "verTodo": true,
+   "gramosVista": 63,
+   "piezasImprimir": 3,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": false,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Fácil",
+    "porque": [
+     "puede necesitar soportes"
+    ]
+   },
+   "nColores": 1,
+   "kobra": {
+    "apto": true,
+    "avisos": [],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 129
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 199
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 338
+     }
+    ],
+    "ace": false,
+    "colores": 1
+   },
+   "descripcion": "Fidget toy that slips through itself.\nPrint without supports.\nHere is a video on how I modeled it in Fusion 360: https://youtu.be/zizDNnP6ERg?si=187rwz6L4Xts8YPh\nUpdate: Added files for separate bodies (shapes differs a tiny bit from the originals but should be compatible in whatever combination).",
+   "megusta": 9384,
+   "llegada": 1796665428,
+   "publicado": "2024-07-02",
+   "fotos": [
+    "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/00.jpg",
+    "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/01.jpg",
+    "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/02.jpg",
+    "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/03.jpg",
+    "biblioteca/thingiverse/6682243 Fidget spiral cone/fotos/04.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "reciente"
+   ],
+   "ritmo": 321.3
   },
   {
    "id": "tv-6687166",
@@ -267584,9 +267950,7 @@
    ],
    "sinTraducir": false,
    "resumen": "Dado de 20 caras que suelta chuches al rodar.",
-   "secciones": [
-    "reciente"
-   ],
+   "secciones": [],
    "ritmo": 2.3
   },
   {
@@ -272198,6 +272562,207 @@
     "top"
    ],
    "ritmo": 231.0
+  },
+  {
+   "id": "pr-994795",
+   "nombre": "Mini Articulated Dragon (Magnet/Keychain)",
+   "original": "Mini Articulated Dragon (Magnet/Keychain)",
+   "tema": "Animales",
+   "fuente": "Printables",
+   "autor": "Printzee",
+   "licencia": "Creative Commons — Attribution  — Noncommercial  —  NoDerivatives",
+   "enlace": "https://www.printables.com/model/994795-mini-articulated-dragon-magnetkeychain",
+   "carpeta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)",
+   "foto": "biblioteca/miniaturas/pr-994795.jpg?v=1796666002",
+   "fotoGrande": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/00.jpg",
+   "archivos": [
+    {
+     "nombre": "MiniDragon_2Colors_80cm_Red.3mf",
+     "ruta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/MiniDragon_2Colors_80cm_Red.3mf",
+     "mb": 4.42,
+     "mm": [
+      25.7,
+      71.9,
+      25.6
+     ],
+     "g": 17,
+     "min": 44,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniDragon_2Colors_90cm.3mf",
+     "ruta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/MiniDragon_2Colors_90cm.3mf",
+     "mb": 4.38,
+     "mm": [
+      25.7,
+      71.9,
+      25.6
+     ],
+     "g": 17,
+     "min": 44,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniDragon_SingleColor_80cm.3mf",
+     "ruta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/MiniDragon_SingleColor_80cm.3mf",
+     "mb": 4.42,
+     "mm": [
+      25.7,
+      71.9,
+      25.6
+     ],
+     "g": 17,
+     "min": 44,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "principal",
+     "imprimir": true,
+     "opcion": ""
+    },
+    {
+     "nombre": "MiniDragon_SingleColor_90cm.3mf",
+     "ruta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/MiniDragon_SingleColor_90cm.3mf",
+     "mb": 4.42,
+     "mm": [
+      25.7,
+      71.9,
+      25.6
+     ],
+     "g": 17,
+     "min": 44,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 9.3,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "version",
+     "imprimir": false,
+     "opcion": ""
+    },
+    {
+     "nombre": "Printzee_Articulated_MiniDragon_ReadyToPrint.stl",
+     "ruta": "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/Printzee_Articulated_MiniDragon_ReadyToPrint.stl",
+     "mb": 15.42,
+     "mm": [
+      25.7,
+      71.9,
+      19.7
+     ],
+     "g": 7,
+     "min": 21,
+     "muestra": false,
+     "laminado": false,
+     "cabe": true,
+     "sop": 1.1,
+     "esc": 1.0,
+     "es": null,
+     "veces": 1,
+     "rol": "pieza",
+     "imprimir": true,
+     "opcion": ""
+    }
+   ],
+   "mm": [
+    25.7,
+    71.9,
+    25.6
+   ],
+   "cabe": true,
+   "nota": "9353 «me gusta» en Printables",
+   "colores": "Un color (PLA)",
+   "mb": 33.1,
+   "filamento": "PLA",
+   "filamentoTxt": "PLA: el fácil de siempre, para casi todo.",
+   "filamentoModelo": "PLA 1,75 mm (Anycubic PLA o High Speed PLA)",
+   "gramos": 58,
+   "euros": 1.16,
+   "minutos": 159,
+   "minutosPieza": 50,
+   "verTodo": true,
+   "gramosVista": 58,
+   "piezasImprimir": 4,
+   "tiradas": 1,
+   "opciones": false,
+   "versiones": true,
+   "soportes": true,
+   "dificultad": {
+    "nivel": "Difícil",
+    "porque": [
+     "necesita soportes",
+     "4 piezas que montar",
+     "5 colores (más que el ACE)"
+    ]
+   },
+   "nColores": 5,
+   "kobra": {
+    "apto": true,
+    "avisos": [
+     "Usa 5 colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano."
+    ],
+    "consejos": [],
+    "tiempos": [
+     {
+      "perfil": "Rápido (0,28 mm)",
+      "min": 103
+     },
+     {
+      "perfil": "Normal (0,20 mm)",
+      "min": 159
+     },
+     {
+      "perfil": "Fino (0,12 mm)",
+      "min": 270
+     }
+    ],
+    "ace": true,
+    "colores": 5
+   },
+   "descripcion": "Quick and Easy to Print Mini articulated dragon\n* for commercial license, Please visit my Patreon page\nMagnet Size 6x2mm\nMagnet Size 6x2mm\n* for commercial license, Please visit my Patreon",
+   "megusta": 9353,
+   "llegada": 1796665875,
+   "publicado": "2025-12-02",
+   "fotos": [
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/00.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/01.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/02.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/03.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/04.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/05.jpg",
+    "biblioteca/printables/994795 Mini Articulated Dragon (MagnetKeychain)/fotos/06.jpg"
+   ],
+   "sinTraducir": true,
+   "resumen": "",
+   "secciones": [
+    "novedad",
+    "tendencia",
+    "reciente"
+   ],
+   "ritmo": 768.5
   }
  ]
 }
