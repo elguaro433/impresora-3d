@@ -472,8 +472,18 @@ PERFILES = [('Rápido (0,28 mm)', 0.65), ('Normal (0,20 mm)', 1.0), ('Fino (0,12
 def kobra(arch, cabe, fil, ncol, minutos_vista):
     avisos = []
     if cabe is False:
-        grandes = [x['nombre'] for x in arch if x['cabe'] is False and not x['muestra']]
-        avisos.append('Mide más de 35 cm (%s): en Slicer Next escálalo o córtalo en trozos.' % ', '.join(grandes[:3]))
+        grandes = [x for x in arch if x['cabe'] is False and not x['muestra']]
+        nombres = ', '.join(x['nombre'] for x in grandes[:3])
+        # Escala que lo hace caber (girándolo como haga falta), redondeada hacia abajo a 5 %
+        esc = min([min(b / a for a, b in zip(sorted(x['mm']), sorted(MAQUINA)) if a) for x in grandes if x.get('mm')] or [0])
+        pct = int(esc * 100 // 5 * 5)
+        if pct >= 60:
+            avisos.append('No cabe entero (%s): en Slicer Next escálalo al %d %% y ya cabe.' % (nombres, pct))
+        elif pct:
+            avisos.append('Es muy grande (%s): para que quepa habría que dejarlo al %d %%. Mejor córtalo en trozos '
+                          'en Slicer Next (botón «Cortar») y pégalos después.' % (nombres, pct))
+        else:
+            avisos.append('Mide más de 35 cm (%s): en Slicer Next escálalo o córtalo en trozos.' % nombres)
     if ncol > 4:
         avisos.append('Usa %d colores y tu ACE Pro tiene 4 huecos: o juntas colores, o te pedirá cambiar bobinas a mano.' % ncol)
     if fil == 'TPU':

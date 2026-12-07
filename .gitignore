@@ -9,3 +9,5 @@ __pycache__/
 biblioteca/thingiverse/
 biblioteca/medidas_cache.json
 biblioteca/printables/
+laminador/tmp/
+laminador/*.log
