@@ -198,7 +198,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.8';
+const APP_VERSION = '1.9';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -521,7 +521,7 @@ function pintarBiblio() {
   if (!BIB) { el.innerHTML = '<div class="vacio">Cargando…</div>'; return; }
   const temas = ['Todos', ...new Set(BIB.map(m => m.tema))];
   const q = bibBusca.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!bibCol || (m.colecciones || []).includes(bibCol)) && (bibSec === 'antiguo' ? m.antiguo : !m.antiguo && (!bibSec || (m.secciones || []).includes(bibSec))) && (!q || (m.nombre + ' ' + m.original + ' ' + m.tema).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q)));
+  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!bibCol || (m.colecciones || []).includes(bibCol)) && (q || ((bibSec === 'antiguo' ? m.antiguo : !m.antiguo && (!bibSec || (m.secciones || []).includes(bibSec))))) && (!q || (m.nombre + ' ' + m.original + ' ' + m.tema).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q)));
   // Secciones (07/12): tendencias, novedades, recién bajados, clásicos; cada una con su orden
   const ORD = { tendencia: (a, b) => (b.ritmo || 0) - (a.ritmo || 0), novedad: (a, b) => (b.publicado || '').localeCompare(a.publicado || ''),
                 reciente: (a, b) => (b.llegada || 0) - (a.llegada || 0), top: (a, b) => (b.megusta || 0) - (a.megusta || 0) };
@@ -531,7 +531,7 @@ function pintarBiblio() {
     <div class="card"><b>🗂️ ${BIB.filter(m => !m.antiguo).length} modelos gratis en el PC</b><p class="muted" style="margin:4px 0 0">Están en el ordenador (programa «Biblioteca 3D» del menú Inicio). Aquí los ves para elegir; con «Quiero imprimirlo» se apunta en 💡 Diseños.</p></div>
     <input type="search" placeholder="Buscar: panda, cohete, Marte…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
     <div style="display:flex;gap:6px;overflow-x:auto;margin-bottom:8px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:6px 10px;font-size:13px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
-    <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
+    <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
     <select onchange="bibTema=this.value;pintarBiblio()" style="width:100%;margin-bottom:10px">${temas.map(t => `<option ${t === bibTema ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${v.map(m => `
       <div class="card" style="padding:0;overflow:hidden;margin:0" onclick="fichaBiblio('${m.id}')">

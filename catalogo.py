@@ -586,6 +586,8 @@ _COLECCIONES = [
     ('coche', lambda m, t: m['tema'] in ('Repuestos de coche', 'Coche y taller') or re.search(r'\bcar\b|\bcoche\b|\bford\b|automotive', t)),
     ('fiestas', lambda m, t: m['tema'] == 'Navidad y fiestas' or re.search(r'christmas|navidad|halloween|easter|pascua|advent|adviento', t)),
     ('montado', lambda m, t: re.search(r'print[- ]?in[- ]?place|no assembly|sin montar|sale montad|se imprime montad|articulated|articulad|\bflexi\b', t)),
+    ('juegos', lambda m, t: not re.search(r'juego de (tronos|ba[ñn]o)|altavoz|speaker', t) and m['tema'] == 'Juegos de mesa' or
+        re.search(r'chess|ajedrez|dice|dados?|dice tower|card game|juego|games?|board ?game|domin[oó]|checkers|damas|tic ?tac ?toe|tres en raya|maze|laberinto|marble run|rubber band gun|pistola de gomas|catapult|cat[aá]pulta|yo-?yo|spinning top|peonza|trompo|puzzle|puzle|rompecabezas|cubo de rubik|rubik', t) and not re.search(r'juego de (tronos|ba[ñn]o)|altavoz|speaker', t)),
     ('rapido', lambda m, t: m.get('minutos') and m['minutos'] <= 60),
     ('colores', lambda m, t: (m.get('nColores') or 1) > 1 or re.search(r'multi ?colou?r|varios colores|dos colores|two ?colou?r', t)),
 ]

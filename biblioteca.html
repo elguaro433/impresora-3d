@@ -169,7 +169,7 @@ function pintarTemas() {
   const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   $('#secciones').innerHTML = S.map(([k, t]) => `<span class="chip ${k === seccion ? 'on' : ''}" onclick="seccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => k === 'antiguo' ? m.antiguo : (m.secciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   // Colecciones (07/12): grupos listos para elegir sin buscar
-  const C = [['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']];
+  const C = [['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']];
   $('#colecciones').innerHTML = C.map(([k, t]) => `<span class="chip ${k === coleccion ? 'on' : ''}" onclick="coleccion='${k}';pintarTemas();pintar()">${t}${k ? ' <small>' + MODELOS.filter(m => !m.antiguo && (m.colecciones || []).includes(k)).length + '</small>' : ''}</span>`).join('');
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<span class="chip ${t === tema ? 'on' : ''}" onclick="tema='${esc(t)}';pintarTemas();pintar()">${esc(t)} <small>${MODELOS.filter(m => (t === 'Todos' || m.tema === t) && (seccion === 'antiguo') === !!m.antiguo).length}</small></span>`).join('');
@@ -181,7 +181,9 @@ function visibles() {
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
     if (coleccion && !(m.colecciones || []).includes(coleccion)) return false;
-    if (seccion === 'antiguo') { if (!m.antiguo) return false; }
+    // Al buscar se mira en toda la biblioteca (07/12): la sección no limita
+    if (q.length) {}
+    else if (seccion === 'antiguo') { if (!m.antiguo) return false; }
     else if (seccion && !(m.secciones || []).includes(seccion)) return false;
     // Los antiguos (07/12) solo salen en «📦 Antiguos», o si los marcaste tú (❤️, 💡, ✅)
     else if (m.antiguo && !(MARCAS[m.id] || {}).fav && !NUBE[m.id]) return false;
