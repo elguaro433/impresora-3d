@@ -135,7 +135,7 @@ def api(ruta, crudo=False):
             raise
     raise RuntimeError('Thingiverse dice que hay demasiadas peticiones; prueba en un rato')
 
-def limpio(s): return ''.join(c for c in s if c not in '<>:"/\\|?*').strip()[:80]
+def limpio(s): return ''.join(c for c in s if c not in '<>:"/\\|?*')[:80].strip(' .')
 
 def falta(destino):
     """No está, o se quedó vacío porque se cortó la descarga."""
