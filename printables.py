@@ -130,7 +130,46 @@ def ronda(por_tema):
             except Exception as e:
                 print('  FALLO', pid, h.get('name'), e, flush=True)
 
+ORDEN_TENDENCIAS = [('-likes_count_7_days', 'lo que más gusta esta semana'), ('-likes_count_30_days', 'lo que más gusta este mes'),
+                    ('-makes_count_30_days', 'lo que más gente imprime este mes'), ('-download_count_30_days', 'lo más bajado este mes')]
+
+def tendencias(total, desde='2025-06-01'):
+    """Lo más actual de Printables (sin buscar por palabras): lo que más gusta, se imprime y se baja estas semanas.
+    Se reparte entre los 4 rankings; solo modelos publicados desde «desde», gratis y no para adultos."""
+    q = os.path.join(DEST, 'quitados.txt')
+    vistos = set(bajados()) | (set(open(q).read().split()) if os.path.exists(q) else set())
+    hechos = 0
+    por_orden = -(-total // len(ORDEN_TENDENCIAS))
+    for orden, txt in ORDEN_TENDENCIAS:
+        print('== %s' % txt, flush=True)
+        cursor, aqui, paginas = None, 0, 0
+        while aqui < por_orden and hechos < total and paginas < 50:
+            r = gql('query($c: String, $o: String){ r: morePrints(limit:20, ordering:$o, cursor:$c){ cursor items{ %s } } }' % CAMPOS,
+                    {'c': cursor, 'o': orden})['r']
+            paginas += 1
+            if not r or not r.get('items'): break
+            for h in r['items']:
+                if aqui >= por_orden or hechos >= total: break
+                pid = str(h['id'])
+                if pid in vistos: continue
+                vistos.add(pid)
+                if h.get('price') or h.get('premium') or h.get('nsfw') or (h.get('datePublished') or '') < desde: continue
+                cats = [c['name'] for c in (h.get('category') or {}).get('path') or []]
+                tema = tv.tema_de(h['name'], cats, [t['name'] for t in h.get('tags') or []], 'Casa y cocina')
+                try:
+                    if traer(h, tema): hechos += 1; aqui += 1; print('  [%d/%d] %s (%s)' % (hechos, total, h['name'], tema), flush=True)
+                    else: print('  sin archivos útiles:', h['name'], flush=True)
+                except Exception as e:
+                    print('  FALLO', pid, h.get('name'), e, flush=True)
+            cursor = r.get('cursor')
+            if not cursor: break
+
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'tendencias':   # python printables.py tendencias 200
+        total = int(sys.argv[2]) if len(sys.argv) > 2 else 200
+        print('#### Printables: lo más actual (hasta %d)' % total, flush=True)
+        tendencias(total)
+        print('FIN', flush=True); sys.exit()
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 25
     for tope in [x for x in (10,) if x < n] + [n]:
         print('#### Printables desde %s: hasta %d por tema' % (DESDE, tope), flush=True)
