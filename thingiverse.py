@@ -118,6 +118,8 @@ def api(ruta, crudo=False):
         if espera > 0: time.sleep(espera)
         _ultima[0] = time.time()
     url = ruta if ruta.startswith('http') else 'https://api.thingiverse.com/' + ruta
+    # Fotos con nombres en chino, japonés…: urllib solo acepta ASCII en la dirección
+    url = urllib.parse.quote(url, safe=":/?&=%+~#,;@!$*()'[]")
     req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token(), 'User-Agent': 'Biblioteca3D/1.0'})
     for _ in range(12):
         try:
