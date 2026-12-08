@@ -94,3 +94,23 @@
 5358036:Casa y cocina
 557190:Casa y cocina
 5222995:Casa y cocina
+2777005:Casa y cocina
+2016652:Casa y cocina
+55889:Casa y cocina
+2119914:Decoración
+833459:Regalos y llaveros
+1385206:Joyas y moda
+325983:Joyas y moda
+9901:Joyas y moda
+2583693:Casa y cocina
+7031817:Regalos y llaveros
+4606156:Casa y cocina
+3166322:Navidad y fiestas
+2645109:Decoración
+160988:Decoración
+4025781:Regalos y llaveros
+248421:Decoración
+678888:Regalos y llaveros
+780740:Joyas y moda
+3550912:Casa y cocina
+116239:Decoración
