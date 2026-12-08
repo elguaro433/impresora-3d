@@ -105,6 +105,7 @@
   #foto3d .f3-modo.on { border-color: var(--brand); background: #1f3350; }
   #foto3d .f3-modo b { display: block; margin-bottom: 3px; }
   #foto3d .f3-modo small { color: var(--muted); }
+  body.soltar::after { content: '📥 Suelta aquí el modelo para meterlo en «Míos»'; position: fixed; inset: 12px; border: 3px dashed var(--brand); border-radius: 18px; background: #0b1420dd; color: var(--text); font-size: 26px; display: flex; align-items: center; justify-content: center; z-index: 9999; pointer-events: none; }
   #f3-zona { border: 2px dashed var(--line); border-radius: 14px; padding: 18px; text-align: center; cursor: pointer; background: #142030; display: flex; gap: 14px; align-items: center; justify-content: center; margin: 10px 0; }
   #f3-zona:hover, #f3-zona.encima { border-color: var(--brand); background: #1a2c44; }
   #f3-zona small { color: var(--muted); }
@@ -136,6 +137,8 @@
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <select id="orden" title="Ordenar" onchange="pintar()"><option value="">Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <button class="sec" onclick="$('#foto3d').classList.add('on')" title="Convierte una foto en una pieza para imprimir">📷 Foto a 3D</button>
+    <button class="sec" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
+    <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
     <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Ayuda: qué significa cada cosa (horas, colores, «Mira la ficha»…)">❓</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
@@ -195,7 +198,7 @@
 <div id="ayuda" class="fondo2" onclick="if(event.target===this)this.classList.remove('on')"><div class="caja-ayuda">
   <button class="cerrar" onclick="$('#ayuda').classList.remove('on')">✕</button>
   <h2>❓ Qué significa cada cosa</h2>
-  <p><b>📷 Foto a 3D:</b> aquí se hacen litofanías, relieves y siluetas (llaveros) sin internet. Una figura completa en 3D desde una foto (una persona, una mascota, un coche) se hace con inteligencia artificial en la web: MakerWorld («Image to 3D»), Tripo o Meshy (tienen pruebas gratis). Bajas el STL que te dan y lo metes en <code>biblioteca\mios\&lt;nombre&gt;</code>.</p>
+  <p><b>📷 Foto a 3D:</b> aquí se hacen litofanías, relieves y siluetas (llaveros) sin internet. Una figura completa en 3D desde una foto (una persona, una mascota, un coche) se hace con inteligencia artificial en la web: MakerWorld («Image to 3D»), Tripo o Meshy (tienen pruebas gratis). Bajas el archivo que te dan y lo arrastras a esta ventana (o botón «📥 Meter modelo»): queda en «Míos». Lo mismo con lo que bajes de MakerWorld.</p>
   <dl>
     <dt>❤️ Me gustan</dt><dd>Los que marcaste con el corazón (toca el ❤️ de la esquina de cada foto; no hace falta abrirla).</dd>
     <dt>🔥 Tendencias</dt><dd>Publicados en el último año y que se llevan más de 100 «me gusta» al mes: lo que más gusta ahora.</dd>
@@ -658,6 +661,30 @@ async function actualizar() {
   } catch (e) { aviso('⚠️ No se pudo actualizar'); }
   b.disabled = false; b.textContent = '🔄 Actualizar';
 }
+
+// ── 📥 Meter modelo (08/12): archivos bajados de MakerWorld, Tripo, Meshy… → biblioteca/mios/<nombre>/ ──
+const ES_MODELO = /\.(stl|3mf|obj|step|stp|zip)$/i;
+async function importar(archivos) {
+  if (!EN_PC) return aviso('⚠️ Esto solo funciona en el PC');
+  archivos = archivos.filter(a => ES_MODELO.test(a.name) || /\.(jpe?g|png|webp)$/i.test(a.name));
+  if (!archivos.some(a => ES_MODELO.test(a.name))) return aviso('⚠️ Eso no es un modelo: tiene que ser STL, 3MF, OBJ, STEP o un ZIP');
+  const prop = archivos.find(a => ES_MODELO.test(a.name)).name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ');
+  const nombre = prompt('¿Qué nombre le pongo?', prop); if (nombre === null) return;
+  aviso('⏳ Metiendo el modelo…');
+  try {
+    const lista = await Promise.all(archivos.map(a => new Promise((ok, mal) => { const r = new FileReader(); r.onload = () => ok({ nombre: a.name, datos: r.result.split(',')[1] }); r.onerror = mal; r.readAsDataURL(a); })));
+    const r = await (await fetch('/api/importar', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ nombre: nombre || prop, archivos: lista }) })).json();
+    if (!r.ok) return aviso('⚠️ ' + r.error);
+    aviso(`✓ «${r.carpeta}» guardado en Míos. Actualizando…`); $('#b-act').disabled = false; await actualizar();
+  } catch (e) { aviso('⚠️ No se pudo: ' + e.message); }
+}
+document.addEventListener('dragover', e => { if (!$('#foto3d').classList.contains('on') && [...e.dataTransfer.types].includes('Files')) { e.preventDefault(); document.body.classList.add('soltar'); } });
+document.addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('soltar'); });
+document.addEventListener('drop', e => {
+  document.body.classList.remove('soltar');
+  if ($('#foto3d').classList.contains('on') || !e.dataTransfer.files.length) return;
+  e.preventDefault(); importar([...e.dataTransfer.files]);
+});
 
 // ── Buscar en Thingiverse ──
 function modo(m) {

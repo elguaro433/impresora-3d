@@ -71,6 +71,7 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         if self.headers.get('X-Biblioteca') != '1': return self.send_error(403)
         try:
             if self.path.startswith('/api/foto3d'): return _post_foto3d(self, self.path)
+            if self.path == '/api/importar': return _post_importar(self)
             self.send_error(404)
         except Exception as e:
             self.responder({'ok': False, 'error': str(e)}, 500)
@@ -255,6 +256,49 @@ def _post_foto3d(self, ruta):
         stl = [os.path.join(carpeta, x) for x in os.listdir(carpeta) if x.lower().endswith('.stl')]
         subprocess.Popen([SLICER] + stl, cwd=os.path.dirname(SLICER)); return self.responder({'ok': True})
     return self.responder({'ok': False, 'error': 'No sé hacer eso'}, 404)
+
+def _post_importar(self):
+    """📥 Meter modelo: guarda en biblioteca/mios/<nombre>/ los STL/3MF/OBJ/STEP (o un ZIP con ellos) que se arrastran
+    a la ventana, p. ej. lo bajado de MakerWorld, Tripo o Meshy. Los STEP se pasan a STL."""
+    import base64, re, zipfile, io as _io
+    n = int(self.headers.get('Content-Length') or 0)
+    if n > 400e6: return self.responder({'ok': False, 'error': 'Es demasiado grande (más de 300 MB)'}, 413)
+    d = json.loads(self.rfile.read(n) or b'{}')
+    VALE = ('.stl', '.3mf', '.obj', '.step', '.stp', '.jpg', '.jpeg', '.png', '.webp')
+    limpio = lambda x: re.sub(r'[<>:"/\\|?*\x00-\x1f]+', ' ', x).strip(' .')[:80]
+    nombre = limpio(str(d.get('nombre') or '')) or 'Modelo'
+    mios = os.path.join(AQUI, 'biblioteca', 'mios'); carpeta = os.path.join(mios, nombre); k = 2
+    while os.path.exists(carpeta): carpeta = os.path.join(mios, '%s %d' % (nombre, k)); k += 1
+    guardados = []
+    def guardar(nom, datos):
+        nom = limpio(os.path.basename(nom.replace('\\', '/')))
+        if not nom.lower().endswith(VALE): return
+        os.makedirs(carpeta, exist_ok=True)
+        base, ext = os.path.splitext(nom); destino = os.path.join(carpeta, nom); j = 2
+        while os.path.exists(destino): destino = os.path.join(carpeta, '%s %d%s' % (base, j, ext)); j += 1
+        open(destino, 'wb').write(datos); guardados.append(destino)
+    for a in d.get('archivos') or []:
+        datos = base64.b64decode(a.get('datos') or '')
+        if str(a.get('nombre', '')).lower().endswith('.zip'):
+            with zipfile.ZipFile(_io.BytesIO(datos)) as z:
+                for i in z.infolist():
+                    if not i.is_dir() and i.file_size < 300e6: guardar(i.filename, z.read(i))
+        else: guardar(str(a.get('nombre') or ''), datos)
+    modelos = [g for g in guardados if g.lower().endswith(('.stl', '.3mf', '.obj', '.step', '.stp'))]
+    if not modelos:
+        for g in guardados: os.remove(g)
+        if os.path.isdir(carpeta): os.rmdir(carpeta)
+        return self.responder({'ok': False, 'error': 'No había ningún modelo (STL, 3MF, OBJ o STEP)'})
+    steps = [g for g in modelos if g.lower().endswith(('.step', '.stp'))]
+    if steps:
+        try:
+            import step_a_stl
+            os.makedirs(os.path.join(carpeta, 'original step'), exist_ok=True)
+            for g in steps:
+                step_a_stl.convertir(g, os.path.splitext(g)[0] + '.stl')
+                os.replace(g, os.path.join(carpeta, 'original step', os.path.basename(g)))
+        except Exception: pass
+    return self.responder({'ok': True, 'carpeta': os.path.basename(carpeta), 'modelos': len(modelos)})
 
 def _traer_imagen(self, url):
     """Baja una imagen de internet (enlace pegado o arrastrado) y la devuelve tal cual, comprobando que es una imagen."""
