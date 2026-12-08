@@ -791,7 +791,11 @@
  ],
  "maqueta": [
   "model",
-  "miniature"
+  "miniature",
+  "scale model",
+  "car model",
+  "model kit",
+  "kit card"
  ],
  "miniatura": [
   "miniature",
@@ -937,7 +941,11 @@
   "switch"
  ],
  "camara": [
-  "camera"
+  "camera",
+  "gopro",
+  "tripod",
+  "webcam",
+  "lens"
  ],
  "tripode": [
   "tripod"
@@ -1396,7 +1404,8 @@
   "kit"
  ],
  "tarjeta": [
-  "card"
+  "card",
+  "business card"
  ],
  "texto": [
   "text"
@@ -1830,7 +1839,8 @@
   "idler"
  ],
  "carro": [
-  "carriage"
+  "carriage",
+  "car"
  ],
  "extrusor": [
   "extruder"
@@ -2283,5 +2293,61 @@
  ],
  "inodoro": [
   "toilet"
+ ],
+ "toyota": [
+  "toyota",
+  "supra",
+  "hilux",
+  "land cruiser"
+ ],
+ "supra": [
+  "supra"
+ ],
+ "hilux": [
+  "hilux"
+ ],
+ "mustang": [
+  "mustang"
+ ],
+ "bronco": [
+  "bronco"
+ ],
+ "cochecito": [
+  "toy car",
+  "car model",
+  "hot wheels",
+  "race car"
+ ],
+ "oficina": [
+  "office",
+  "desk",
+  "pen holder",
+  "business card",
+  "monitor",
+  "document"
+ ],
+ "lapicero": [
+  "pen",
+  "pencil"
+ ],
+ "objetivo": [
+  "lens"
+ ],
+ "webcam": [
+  "webcam"
+ ],
+ "aspiradora": [
+  "vacuum",
+  "dyson",
+  "roborock",
+  "robot vacuum",
+  "hose"
+ ],
+ "aspirador": [
+  "vacuum",
+  "dyson"
+ ],
+ "dyson": [
+  "dyson"
  ]
 }

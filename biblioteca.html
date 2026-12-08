@@ -644,8 +644,8 @@ $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO ==
 
 // ── Sugerencias al escribir (08/12): «lo nuestro» (consolas, relojes, coches, trabajo, Andorra, Venezuela…) y palabras de la biblioteca ──
 const NUESTRO = [['🎮 PS5', 'ps5'], ['🎮 Nintendo Switch', 'switch'], ['⌚ Relojes Seiko', 'reloj'], ['🚙 Dacia Duster', 'duster'], ['🚙 Ford Explorer', 'ford explorer'],
-  ['🚗 Coche', 'coche'], ['📱 iPhone', 'iphone'], ['📱 Tablet', 'tablet'], ['🛁 Baño', 'baño'], ['🪙 Monedas', 'monedas'], ['💵 Billetes', 'billetes'],
-  ['🩺 Enfermería', 'enfermera'], ['💻 Informática', 'informatica'], ['👷 Obra', 'obra'], ['⛷️ Esquí y nieve', 'esqui'], ['🏔️ Andorra', 'andorra'], ['🇻🇪 Venezuela', 'venezuela']];
+  ['🚗 Coche', 'coche'], ['🏎️ Coches para imprimir', 'maqueta'], ['🚙 Toyota', 'toyota'], ['🚙 Ford', 'ford'], ['📱 iPhone', 'iphone'], ['📱 Tablet', 'tablet'], ['🛁 Baño', 'baño'], ['🪙 Monedas', 'monedas'], ['💵 Billetes', 'billetes'],
+  ['🖊️ Oficina', 'oficina'], ['📷 Cámaras', 'camara'], ['🧹 Aspiradoras', 'aspiradora'], ['🩺 Enfermería', 'enfermera'], ['💻 Informática', 'informatica'], ['👷 Obra', 'obra'], ['⛷️ Esquí y nieve', 'esqui'], ['🏔️ Andorra', 'andorra'], ['🇻🇪 Venezuela', 'venezuela']];
 let SUG = [], SUGi = -1, PALABRAS = null;
 function cuantos(texto) { const q = sinTildes(texto).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); return q.length ? MODELOS.filter(m => puntos(m, q) > 0).length : 0; }
 function palabrasBiblio() {  // palabras de los nombres en castellano, con cuántas veces salen
