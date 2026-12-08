@@ -17,6 +17,12 @@
   h1 small { font-size: 13px; color: var(--muted); font-weight: 400; }
   input[type=search], select { background: #0f1823; border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 10px 14px; font: inherit; }
   #buscar { flex: 1; min-width: 220px; }
+  /* Sugerencias al escribir (08/12): lo nuestro primero y lo que hay en la biblioteca */
+  #sug { position: fixed; z-index: 20; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 30px #0008; max-height: 60vh; overflow: auto; padding: 6px; }
+  #sug .t { font-size: 12px; color: var(--muted); padding: 6px 10px 2px; }
+  #sug .o { padding: 8px 10px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; }
+  #sug .o:hover, #sug .o.sel { background: #24344a; }
+  #sug .o small { color: var(--muted); }
   button, .btn { background: var(--brand); color: #fff; border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
   button:disabled { opacity: .5; cursor: default; }
   [hidden] { display: none !important; }
@@ -120,6 +126,7 @@
     <span class="chip quitar" id="quitar" hidden onclick="quitarFiltros()">✖ Quitar filtros</span>
   </div>
 </header>
+<div id="sug" hidden></div>
 <main>
   <p class="info" id="info"></p>
   <div class="rejilla" id="rejilla"></div>
@@ -634,6 +641,60 @@ async function descarga(seguir) {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#ayuda').classList.remove('on'); cerrar(); } });
 $('#buscar').addEventListener('input', () => { if (MODO === 'mis') { pintarTemas(); pintar(); } });
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
+
+// ── Sugerencias al escribir (08/12): «lo nuestro» (consolas, relojes, coches, trabajo, Andorra, Venezuela…) y palabras de la biblioteca ──
+const NUESTRO = [['🎮 PS5', 'ps5'], ['🎮 Nintendo Switch', 'switch'], ['⌚ Relojes Seiko', 'reloj'], ['🚙 Dacia Duster', 'duster'], ['🚙 Ford Explorer', 'ford explorer'],
+  ['🚗 Coche', 'coche'], ['📱 iPhone', 'iphone'], ['📱 Tablet', 'tablet'], ['🛁 Baño', 'baño'], ['🪙 Monedas', 'monedas'], ['💵 Billetes', 'billetes'],
+  ['🩺 Enfermería', 'enfermera'], ['💻 Informática', 'informatica'], ['👷 Obra', 'obra'], ['⛷️ Esquí y nieve', 'esqui'], ['🏔️ Andorra', 'andorra'], ['🇻🇪 Venezuela', 'venezuela']];
+let SUG = [], SUGi = -1, PALABRAS = null;
+function cuantos(texto) { const q = sinTildes(texto).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); return q.length ? MODELOS.filter(m => puntos(m, q) > 0).length : 0; }
+function palabrasBiblio() {  // palabras de los nombres en castellano, con cuántas veces salen
+  if (PALABRAS && PALABRAS._n === MODELOS.length) return PALABRAS;
+  const c = {};
+  for (const m of MODELOS) for (const w of new Set(sinTildes(m.nombre).split(/[^a-z0-9ñ]+/))) if (w.length >= 4 && !VACIAS.has(w)) c[w] = (c[w] || 0) + 1;
+  for (const k of Object.keys(DIC)) if (k.length >= 3) c[k] = c[k] || 0.5;
+  PALABRAS = Object.entries(c).sort((a, b) => b[1] - a[1]).map(x => x[0]); PALABRAS._n = MODELOS.length; return PALABRAS;
+}
+function sugerir() {
+  const caja = $('#sug'), inp = $('#buscar');
+  if (MODO !== 'mis' || document.activeElement !== inp) { caja.hidden = true; return; }
+  const txt = sinTildes(inp.value).trim(), ult = txt.split(/\s+/).pop() || '';
+  let html = '';
+  SUG = [];
+  const nuestro = NUESTRO.filter(([t, q]) => !txt || sinTildes(t + ' ' + q).includes(ult));
+  if (nuestro.length) {
+    html += `<div class="t">${txt ? 'Lo nuestro' : 'Lo nuestro: toca para verlo'}</div>`;
+    for (const [t, q] of nuestro.slice(0, txt ? 5 : 20)) { const n = cuantos(q); SUG.push(q); html += `<div class="o" data-i="${SUG.length - 1}"><span>${t}</span><small>${n} modelos</small></div>`; }
+  }
+  if (ult.length >= 2) {
+    const pre = txt.slice(0, txt.length - ult.length);
+    const ws = palabrasBiblio().filter(w => w.startsWith(ult) && w !== ult).slice(0, 25)
+      .map(w => [pre + w, cuantos(pre + w)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    if (ws.length) {
+      html += '<div class="t">En la biblioteca</div>';
+      for (const [w, n] of ws) { SUG.push(w); html += `<div class="o" data-i="${SUG.length - 1}"><span>${esc(w)}</span><small>${n} modelos</small></div>`; }
+    }
+  }
+  SUGi = -1;
+  if (!html) { caja.hidden = true; return; }
+  caja.innerHTML = html;
+  const r = inp.getBoundingClientRect();
+  Object.assign(caja.style, { left: r.left + 'px', top: (r.bottom + 4) + 'px', width: Math.max(r.width, 280) + 'px' });
+  caja.hidden = false;
+}
+function elegir(i) { $('#buscar').value = SUG[i] || $('#buscar').value; $('#sug').hidden = true; pintarTemas(); pintar(); $('#buscar').blur(); }
+$('#sug').addEventListener('mousedown', e => { const o = e.target.closest('.o'); if (o) { e.preventDefault(); elegir(+o.dataset.i); } });
+$('#buscar').addEventListener('focus', sugerir);
+$('#buscar').addEventListener('input', sugerir);
+$('#buscar').addEventListener('blur', () => setTimeout(() => $('#sug').hidden = true, 150));
+$('#buscar').addEventListener('keydown', e => {
+  const caja = $('#sug'); if (caja.hidden || !SUG.length) return;
+  const os = caja.querySelectorAll('.o');
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); SUGi = (SUGi + (e.key === 'ArrowDown' ? 1 : -1) + os.length) % os.length; os.forEach((o, k) => o.classList.toggle('sel', k === SUGi)); }
+  else if (e.key === 'Enter' && SUGi >= 0) { e.preventDefault(); elegir(SUGi); }
+  else if (e.key === 'Escape') caja.hidden = true;
+});
+window.addEventListener('resize', () => $('#sug').hidden = true);
 if (!EN_PC) $('#p-tv').hidden = true;
 if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
 cargar().then(() => { cargarNube(); if (EN_PC) descarga(false); });

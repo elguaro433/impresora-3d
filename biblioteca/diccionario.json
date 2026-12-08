@@ -1,1 +1,2287 @@
-{"maceta":["planter","pot","flower pot","netpot"],"macetero":["planter","pot"],"jarron":["vase"],"florero":["vase"],"gancho":["hook"],"percha":["hanger","hook"],"colgador":["hanger","hook"],"soporte":["holder","stand","mount","support","piece_holder"],"base":["stand","base","dock"],"caja":["box","case","container","bin","crate","gearbox"],"cajita":["box"],"organizador":["organizer","storage","organiser"],"estante":["shelf","rack"],"cajon":["drawer"],"bandeja":["tray"],"tapa":["lid","cover","cap"],"llavero":["keychain","keyring"],"llave":["key","wrench"],"movil":["phone","smartphone"],"telefono":["phone"],"cargador":["charger","magazine","mag"],"cable":["cable","cord","wire"],"auriculares":["headphones","earbuds"],"cascos":["headphones","helmet"],"casco":["helmet","hull","helm"],"mascara":["mask"],"espada":["sword"],"escudo":["shield"],"pistola":["gun","pistol","blaster"],"dinosaurio":["dinosaur","dino","rex","t-rex"],"dragon":["dragon"],"gato":["cat","kitty"],"perro":["dog","puppy"],"pez":["fish"],"pajaro":["bird"],"buho":["owl"],"tortuga":["turtle"],"conejo":["bunny","rabbit"],"oso":["bear"],"panda":["panda"],"unicornio":["unicorn"],"caballo":["horse","knight"],"vaca":["cow"],"cerdo":["pig"],"pulpo":["octopus"],"tiburon":["shark"],"ballena":["whale"],"serpiente":["snake"],"arana":["spider"],"abeja":["bee"],"mariposa":["butterfly"],"rana":["frog"],"zorro":["fox"],"lobo":["wolf"],"leon":["lion"],"tigre":["tiger"],"elefante":["elephant"],"mono":["monkey"],"cocodrilo":["crocodile"],"axolote":["axolotl"],"ajolote":["axolotl"],"esqueleto":["skeleton"],"calavera":["skull"],"cohete":["rocket"],"nave":["ship","spaceship"],"avion":["plane","airplane"],"helicoptero":["helicopter"],"barco":["boat","ship"],"coche":["car"],"camion":["truck"],"tren":["train"],"moto":["motorcycle","motorbike"],"bici":["bike","bicycle"],"bicicleta":["bike","bicycle"],"rueda":["wheel","dial"],"dron":["drone"],"robot":["robot"],"juguete":["toy"],"juego":["game","set"],"juegos":["games"],"ajedrez":["chess"],"dados":["dice"],"dado":["dice"],"cartas":["cards"],"carta":["card"],"puzle":["puzzle"],"rompecabezas":["puzzle"],"laberinto":["maze"],"peonza":["spinning top","spinner"],"yoyo":["yoyo"],"pelota":["ball"],"canica":["marble"],"canicas":["marbles"],"figura":["figure","figurine"],"muneco":["doll","figure"],"articulado":["articulated","flexi"],"flexible":["flexi","flexible"],"fidget":["fidget"],"lampara":["lamp","light"],"luz":["light","lamp"],"vela":["candle","tealight"],"portavelas":["candle holder"],"navidad":["christmas","xmas"],"arbol":["tree"],"estrella":["star"],"adorno":["ornament","decoration"],"halloween":["halloween"],"calabaza":["pumpkin"],"fantasma":["ghost"],"bruja":["witch"],"pascua":["easter"],"huevo":["egg"],"corazon":["heart"],"regalo":["gift"],"cumpleanos":["birthday"],"reloj":["clock","watch"],"marco":["frame","doorframe","drawerframe"],"cuadro":["wall art","frame","picture"],"cartel":["sign"],"letrero":["sign"],"letra":["letter"],"letras":["letters"],"nombre":["name"],"numero":["number"],"cocina":["kitchen"],"taza":["cup","mug"],"vaso":["cup","glass"],"plato":["plate","saucer","turntable"],"cuchara":["spoon"],"tenedor":["fork"],"cuchillo":["knife"],"botella":["bottle"],"abrebotellas":["bottle opener"],"abridor":["opener"],"embudo":["funnel"],"cortador":["cutter"],"galletas":["cookie"],"molde":["mold","mould"],"especias":["spice"],"bano":["bathroom"],"jabon":["soap"],"cepillo":["brush"],"peine":["comb"],"toalla":["towel"],"papel":["paper"],"rollo":["roll"],"escritorio":["desk"],"boligrafo":["pen"],"lapiz":["pencil"],"portalapices":["pencil holder","pen holder"],"cuaderno":["notebook"],"libro":["book"],"marcapaginas":["bookmark"],"regla":["ruler"],"tijeras":["scissors"],"herramienta":["tool"],"herramientas":["tools"],"destornillador":["screwdriver"],"martillo":["hammer"],"tornillo":["screw","bolt","set-screw","vice","vise"],"tuerca":["nut"],"clavo":["nail"],"pinza":["clip","clamp"],"clip":["clip"],"abrazadera":["clamp"],"bisagra":["hinge"],"tirador":["handle","knob"],"pomo":["knob","pommel"],"asa":["handle"],"mango":["handle"],"tope":["stopper","stop"],"puerta":["door","doorframe","gate"],"ventana":["window"],"pared":["wall"],"enchufe":["plug","socket"],"interruptor":["switch"],"jardin":["garden"],"planta":["plant"],"plantas":["plants"],"riego":["watering"],"manguera":["hose"],"pajarera":["birdhouse"],"comedero":["feeder"],"mascota":["pet"],"collar":["collar","necklace"],"cuenco":["bowl"],"joya":["jewelry"],"anillo":["ring"],"pulsera":["bracelet"],"pendientes":["earrings"],"colgante":["pendant","charm"],"gafas":["glasses"],"sombrero":["hat"],"gorra":["cap"],"zapato":["shoe"],"bolso":["bag"],"cartera":["wallet"],"monedero":["wallet","coin"],"moneda":["coin"],"dinero":["money"],"hucha":["piggy bank","coin bank"],"filamento":["filament"],"bobina":["spool"],"impresora":["printer"],"boquilla":["nozzle"],"cama":["bed"],"secador":["dryer"],"guitarra":["guitar"],"musica":["music"],"altavoz":["speaker"],"pua":["pick"],"ukelele":["ukulele"],"piano":["piano"],"flauta":["flute"],"tambor":["drum"],"silbato":["whistle"],"mapa":["map"],"mundo":["world"],"globo":["globe"],"luna":["moon"],"sol":["sun"],"planeta":["planet"],"tierra":["earth"],"montana":["mountain"],"castillo":["castle"],"casa":["house","home"],"casita":["house"],"torre":["tower","rook"],"puente":["bridge"],"ciudad":["city"],"edificio":["building"],"maqueta":["model","miniature"],"miniatura":["miniature","mini"],"escenografia":["terrain","scenery"],"diorama":["diorama"],"personaje":["character"],"pokemon":["pokemon"],"mario":["mario"],"zelda":["zelda"],"minecraft":["minecraft"],"lego":["lego"],"batman":["batman"],"star wars":["star wars"],"harry potter":["harry potter"],"cosplay":["cosplay"],"disfraz":["costume"],"armadura":["armor"],"corona":["crown"],"varita":["wand"],"arco":["bow","arch"],"flecha":["arrow"],"hacha":["axe"],"martillo de thor":["mjolnir"],"matricula":["license plate"],"parasol":["sun shade"],"portavasos":["cup holder","cupholder"],"retrovisor":["mirror"],"llanta":["rim"],"tapacubos":["hub cap"],"neumatico":["tire","tyre"],"ninos":["kids"],"nino":["kid","child"],"bebe":["baby"],"escuela":["school"],"aprender":["learn","educational"],"abecedario":["alphabet"],"numeros":["numbers"],"ordenador":["computer","pc"],"teclado":["keyboard"],"raton":["mouse"],"pantalla":["screen","monitor","shade"],"portatil":["laptop"],"tablet":["tablet"],"mando":["controller","remote"],"consola":["console"],"camara":["camera"],"tripode":["tripod"],"pilas":["battery","batteries"],"bateria":["battery"],"lupa":["magnifier"],"termometro":["thermometer"],"ventilador":["fan"],"grande":["big","large"],"pequeno":["small","mini"],"gigante":["giant"],"mini":["mini"],"redondo":["round"],"cuadrado":["square"],"hexagonal":["hex","hexagon"],"espiral":["spiral"],"apilable":["stackable"],"submarino":["submarine"],"tanque":["tank"],"soldado":["soldier"],"caballero":["knight"],"princesa":["princess"],"hada":["fairy"],"sirena":["mermaid"],"pirata":["pirate"],"vikingo":["viking"],"ninja":["ninja"],"samurai":["samurai"],"alien":["alien"],"marciano":["alien"],"astronauta":["astronaut"],"satelite":["satellite"],"tractor":["tractor"],"excavadora":["excavator"],"grua":["crane"],"bombero":["firefighter"],"policia":["police"],"ambulancia":["ambulance"],"autobus":["bus"],"furgoneta":["van"],"cometa":["kite"],"paraguas":["umbrella"],"abanico":["fan"],"mesa":["table"],"silla":["chair"],"sofa":["sofa","couch"],"cama de perro":["dog bed"],"cesta":["basket"],"perchero":["coat rack"],"zapatero":["shoe rack"],"botiquin":["first aid"],"pastillero":["pill box"],"cepillo de dientes":["toothbrush"],"maquinilla":["razor"],"secador de pelo":["hair dryer"],"espejo":["mirror"],"caramelos":["candy"],"hielo":["ice"],"pizza":["pizza"],"cafe":["coffee"],"te":["tea"],"vino":["wine"],"cerveza":["beer"],"nevera":["fridge","refrigerator"],"microondas":["microwave"],"horno":["oven"],"sarten":["pan"],"olla":["pot"],"plegable":["folding","foldable"],"magnetico":["magnetic"],"iman":["magnet"],"imanes":["magnets"],"giratorio":["rotating","swivel","turntable","turncap"],"colgar":["hanging","hang"],"lata":["can"],"latas":["cans"],"soportes":["supports","holders","mounts"],"paredes":["walls"],"tapon":["cap","lockcap","turncap","plug"],"funda":["case","sheath"],"cuerpo":["body"],"cabeza":["head"],"brazo":["arm","upperarm"],"brazos":["arms"],"pata":["leg"],"patas":["legs"],"pie":["foot"],"pies":["feet"],"mano":["hand"],"cola":["tail"],"ala":["wing"],"alas":["wings"],"ojo":["eye"],"ojos":["eyes"],"oreja":["ear"],"orejas":["ears"],"nariz":["nose"],"boca":["mouth"],"mordaza":["jaw"],"ruedas":["wheels","dials"],"eje":["axle","shaft","axis"],"engranaje":["gear"],"engranajes":["gears"],"muelle":["spring"],"pasador":["pin"],"pasadores":["pins"],"tornillos":["screws"],"tuercas":["nuts"],"arandela":["washer"],"pinzas":["clips"],"ganchos":["hooks"],"boton":["button"],"palanca":["lever"],"tejado":["roof"],"ventanas":["windows"],"suelo":["floor"],"placa":["plate","plaque"],"tubo":["tube","pipe"],"rail":["rail"],"oruga":["track"],"rampa":["ramp"],"cajones":["drawers","drawerframe"],"inserto":["insert"],"separador":["divider","spacer"],"escuadra":["bracket"],"sargento":["clamp"],"pala":["blade"],"punta":["tip","nosecone"],"conducto":["duct"],"chimenea":["chimney"],"carga":["cargo"],"cubierta":["deck"],"visera":["visor"],"pecho":["chest"],"espalda":["back"],"hombro":["shoulder"],"torso":["torso"],"cuello":["neck"],"columna":["spine","column","pillar"],"costilla":["rib"],"costillas":["ribs"],"pieza":["piece","part"],"piezas":["pieces","parts"],"kit":["kit"],"tarjeta":["card"],"texto":["text"],"logo":["logo"],"sello":["stamp"],"cables":["cables"],"pila":["battery","stack"],"tablero":["board"],"rey":["king"],"reina":["queen"],"alfil":["bishop"],"peon":["pawn"],"escalera":["stairs","stair","staircase","ladder"],"blanco":["blank"],"sujecion":["fixture"],"barra":["beam"],"linterna":["flashlight"],"cierre":["locking","lock"],"deslizante":["sliding"],"borda":["gunwale"],"popa":["stern"],"estribor":["starboard"],"babor":["port"],"bota":["boot"],"boli":["pen"],"pincel":["brush"],"modulo":["module"],"modulos":["modules"],"conector":["connector"],"conectores":["connectors"],"adaptador":["adapter"],"panel":["panel"],"paneles":["panels"],"bola":["ball"],"bolas":["balls"],"rodamiento":["bearing"],"rodamientos":["bearings"],"hueso":["bone"],"huesos":["bones"],"agujero":["hole"],"agujeros":["holes"],"esquina":["corner","cornerpart"],"esquinas":["corners"],"extremo":["end"],"etiqueta":["label","tag"],"etiquetas":["labels","tags"],"jaula":["cage"],"separadores":["spacers"],"simbolo":["symbol"],"simbolos":["symbols"],"plantilla":["stencil"],"cajas":["bins"],"empunadura":["grip","hilt"],"corredera":["slider","slide"],"torreta":["turret"],"anilla":["loop"],"nucleo":["core"],"varilla":["rod"],"varillas":["rods"],"clavija":["peg"],"clavijas":["pegs"],"mosqueton":["carabiner"],"eslabon":["link"],"eslabones":["links"],"carcasa":["shell","housing"],"margarita":["daisy"],"banda":["band"],"elevador":["riser"],"arboles":["trees"],"tronco":["trunk"],"flor":["flower"],"flores":["flowers"],"hoja":["leaf"],"hojas":["leaves"],"nube":["cloud"],"copo":["snowflake"],"nieve":["snowflake"],"murcielago":["bat"],"diente":["tooth"],"dientes":["teeth"],"cuerno":["horn"],"cuernos":["horns"],"garra":["claw"],"garras":["claws"],"dedo":["finger"],"dedos":["fingers"],"pulgar":["thumb"],"cadera":["hip"],"caderas":["hips"],"rodilla":["knee"],"codo":["elbow"],"muneca":["wrist"],"tobillo":["ankle"],"pelvis":["pelvis"],"muslo":["thigh"],"espinilla":["shin"],"antebrazo":["forearm"],"articulacion":["joint"],"articulaciones":["joints"],"segmento":["segment"],"segmentos":["segments"],"guarda":["guard"],"vaina":["scabbard"],"canon":["barrel"],"gatillo":["trigger"],"culata":["stock"],"mira":["scope"],"cilindro":["cylinder"],"led":["led"],"bombilla":["bulb"],"casquillo":["socket"],"tallo":["stem"],"tallos":["stems"],"seta":["mushroom"],"gnomo":["gnome"],"barba":["beard"],"cara":["face"],"pelo":["hair"],"pendiente":["earring"],"trofeo":["trophy"],"monedas":["coins"],"ficha":["token"],"fichas":["tokens"],"disco":["disc","disk"],"discos":["discs"],"rejilla":["grid","vent"],"loseta":["tile"],"losetas":["tiles"],"chasis":["wheelbase","chassis"],"motor":["motor","engine"],"servo":["servo"],"helice":["propeller"],"palas":["blades"],"gondola":["nacelle"],"rotor":["rotor"],"polea":["pulley"],"correa":["belt","strap"],"tensor":["idler"],"carro":["carriage"],"extrusor":["extruder"],"fusor":["hotend"],"guia":["guide"],"secadora":["dryer"],"cazo":["scoop","bucket"],"tarro":["jar"],"bolsa":["bag"],"estantes":["shelves"],"escuadras":["brackets"],"mastil":["pole"],"piqueta":["stake"],"tuberia":["pipeline"],"fondo":["bottom"],"ocular":["eyepiece"],"lente":["lens"],"lentes":["lenses"],"mejilla":["cheek"],"barbilla":["chin"],"frente":["forehead"],"ceja":["brow"],"antena":["antenna"],"cartucho":["cartridge"],"bolsillo":["pocket"],"ranura":["slot"],"ranuras":["slots"],"tapas":["lids"],"cambios":["gearbox"],"banco":["vice","vise"],"dispensador":["dispenser"],"aguja":["pointer"],"manos":["hands"],"pendulo":["pendulum"],"pesa":["weight"],"pesas":["weights"],"escape":["escapement"],"trinquete":["ratchet","pawl"],"pinon":["sprocket","pinion"],"cadena":["chain"],"orugas":["tracks"],"pluma":["boom"],"cabina":["cab","cabin"],"remolque":["trailer"],"motores":["engines"],"aleta":["fin"],"aletas":["fins"],"etapa":["stage"],"deposito":["tank","reservoir"],"red":["netpot"],"cupula":["dome"],"valla":["fence"],"roca":["rock"],"rocas":["rocks"],"arbusto":["bush"],"arbustos":["bushes"],"hierba":["grass"],"agua":["water"],"farol":["lantern"],"portaanillos":["ringholder"],"insertos":["inserts"],"placas":["plates"],"almohadilla":["pad"],"almohadillas":["pads"],"hebilla":["buckle"]}
+{
+ "maceta": [
+  "planter",
+  "pot",
+  "flower pot",
+  "netpot"
+ ],
+ "macetero": [
+  "planter",
+  "pot"
+ ],
+ "jarron": [
+  "vase"
+ ],
+ "florero": [
+  "vase"
+ ],
+ "gancho": [
+  "hook"
+ ],
+ "percha": [
+  "hanger",
+  "hook"
+ ],
+ "colgador": [
+  "hanger",
+  "hook"
+ ],
+ "soporte": [
+  "holder",
+  "stand",
+  "mount",
+  "support",
+  "piece_holder"
+ ],
+ "base": [
+  "stand",
+  "base",
+  "dock"
+ ],
+ "caja": [
+  "box",
+  "case",
+  "container",
+  "bin",
+  "crate",
+  "gearbox"
+ ],
+ "cajita": [
+  "box"
+ ],
+ "organizador": [
+  "organizer",
+  "storage",
+  "organiser"
+ ],
+ "estante": [
+  "shelf",
+  "rack"
+ ],
+ "cajon": [
+  "drawer"
+ ],
+ "bandeja": [
+  "tray"
+ ],
+ "tapa": [
+  "lid",
+  "cover",
+  "cap"
+ ],
+ "llavero": [
+  "keychain",
+  "keyring"
+ ],
+ "llave": [
+  "key",
+  "wrench"
+ ],
+ "movil": [
+  "phone",
+  "smartphone",
+  "iphone"
+ ],
+ "telefono": [
+  "phone"
+ ],
+ "cargador": [
+  "charger",
+  "magazine",
+  "mag"
+ ],
+ "cable": [
+  "cable",
+  "cord",
+  "wire"
+ ],
+ "auriculares": [
+  "headphones",
+  "earbuds",
+  "headphone",
+  "headset"
+ ],
+ "cascos": [
+  "headphones",
+  "helmet",
+  "headphone",
+  "headset"
+ ],
+ "casco": [
+  "helmet",
+  "hull",
+  "helm",
+  "hard hat"
+ ],
+ "mascara": [
+  "mask"
+ ],
+ "espada": [
+  "sword"
+ ],
+ "escudo": [
+  "shield"
+ ],
+ "pistola": [
+  "gun",
+  "pistol",
+  "blaster"
+ ],
+ "dinosaurio": [
+  "dinosaur",
+  "dino",
+  "rex",
+  "t-rex"
+ ],
+ "dragon": [
+  "dragon"
+ ],
+ "gato": [
+  "cat",
+  "kitty"
+ ],
+ "perro": [
+  "dog",
+  "puppy"
+ ],
+ "pez": [
+  "fish"
+ ],
+ "pajaro": [
+  "bird"
+ ],
+ "buho": [
+  "owl"
+ ],
+ "tortuga": [
+  "turtle"
+ ],
+ "conejo": [
+  "bunny",
+  "rabbit"
+ ],
+ "oso": [
+  "bear"
+ ],
+ "panda": [
+  "panda"
+ ],
+ "unicornio": [
+  "unicorn"
+ ],
+ "caballo": [
+  "horse",
+  "knight"
+ ],
+ "vaca": [
+  "cow"
+ ],
+ "cerdo": [
+  "pig"
+ ],
+ "pulpo": [
+  "octopus"
+ ],
+ "tiburon": [
+  "shark"
+ ],
+ "ballena": [
+  "whale"
+ ],
+ "serpiente": [
+  "snake"
+ ],
+ "arana": [
+  "spider"
+ ],
+ "abeja": [
+  "bee"
+ ],
+ "mariposa": [
+  "butterfly"
+ ],
+ "rana": [
+  "frog"
+ ],
+ "zorro": [
+  "fox"
+ ],
+ "lobo": [
+  "wolf"
+ ],
+ "leon": [
+  "lion"
+ ],
+ "tigre": [
+  "tiger"
+ ],
+ "elefante": [
+  "elephant"
+ ],
+ "mono": [
+  "monkey"
+ ],
+ "cocodrilo": [
+  "crocodile"
+ ],
+ "axolote": [
+  "axolotl"
+ ],
+ "ajolote": [
+  "axolotl"
+ ],
+ "esqueleto": [
+  "skeleton"
+ ],
+ "calavera": [
+  "skull"
+ ],
+ "cohete": [
+  "rocket"
+ ],
+ "nave": [
+  "ship",
+  "spaceship"
+ ],
+ "avion": [
+  "plane",
+  "airplane"
+ ],
+ "helicoptero": [
+  "helicopter"
+ ],
+ "barco": [
+  "boat",
+  "ship"
+ ],
+ "coche": [
+  "car"
+ ],
+ "camion": [
+  "truck"
+ ],
+ "tren": [
+  "train"
+ ],
+ "moto": [
+  "motorcycle",
+  "motorbike"
+ ],
+ "bici": [
+  "bike",
+  "bicycle"
+ ],
+ "bicicleta": [
+  "bike",
+  "bicycle"
+ ],
+ "rueda": [
+  "wheel",
+  "dial"
+ ],
+ "dron": [
+  "drone"
+ ],
+ "robot": [
+  "robot"
+ ],
+ "juguete": [
+  "toy"
+ ],
+ "juego": [
+  "game",
+  "set"
+ ],
+ "juegos": [
+  "games"
+ ],
+ "ajedrez": [
+  "chess"
+ ],
+ "dados": [
+  "dice"
+ ],
+ "dado": [
+  "dice"
+ ],
+ "cartas": [
+  "cards"
+ ],
+ "carta": [
+  "card"
+ ],
+ "puzle": [
+  "puzzle"
+ ],
+ "rompecabezas": [
+  "puzzle"
+ ],
+ "laberinto": [
+  "maze"
+ ],
+ "peonza": [
+  "spinning top",
+  "spinner"
+ ],
+ "yoyo": [
+  "yoyo"
+ ],
+ "pelota": [
+  "ball"
+ ],
+ "canica": [
+  "marble"
+ ],
+ "canicas": [
+  "marbles"
+ ],
+ "figura": [
+  "figure",
+  "figurine"
+ ],
+ "muneco": [
+  "doll",
+  "figure"
+ ],
+ "articulado": [
+  "articulated",
+  "flexi"
+ ],
+ "flexible": [
+  "flexi",
+  "flexible"
+ ],
+ "fidget": [
+  "fidget"
+ ],
+ "lampara": [
+  "lamp",
+  "light"
+ ],
+ "luz": [
+  "light",
+  "lamp"
+ ],
+ "vela": [
+  "candle",
+  "tealight"
+ ],
+ "portavelas": [
+  "candle holder"
+ ],
+ "navidad": [
+  "christmas",
+  "xmas"
+ ],
+ "arbol": [
+  "tree"
+ ],
+ "estrella": [
+  "star"
+ ],
+ "adorno": [
+  "ornament",
+  "decoration"
+ ],
+ "halloween": [
+  "halloween"
+ ],
+ "calabaza": [
+  "pumpkin"
+ ],
+ "fantasma": [
+  "ghost"
+ ],
+ "bruja": [
+  "witch"
+ ],
+ "pascua": [
+  "easter"
+ ],
+ "huevo": [
+  "egg"
+ ],
+ "corazon": [
+  "heart"
+ ],
+ "regalo": [
+  "gift"
+ ],
+ "cumpleanos": [
+  "birthday"
+ ],
+ "reloj": [
+  "clock",
+  "watch"
+ ],
+ "marco": [
+  "frame",
+  "doorframe",
+  "drawerframe"
+ ],
+ "cuadro": [
+  "wall art",
+  "frame",
+  "picture"
+ ],
+ "cartel": [
+  "sign"
+ ],
+ "letrero": [
+  "sign"
+ ],
+ "letra": [
+  "letter"
+ ],
+ "letras": [
+  "letters"
+ ],
+ "nombre": [
+  "name"
+ ],
+ "numero": [
+  "number"
+ ],
+ "cocina": [
+  "kitchen"
+ ],
+ "taza": [
+  "cup",
+  "mug"
+ ],
+ "vaso": [
+  "cup",
+  "glass"
+ ],
+ "plato": [
+  "plate",
+  "saucer",
+  "turntable"
+ ],
+ "cuchara": [
+  "spoon"
+ ],
+ "tenedor": [
+  "fork"
+ ],
+ "cuchillo": [
+  "knife"
+ ],
+ "botella": [
+  "bottle"
+ ],
+ "abrebotellas": [
+  "bottle opener"
+ ],
+ "abridor": [
+  "opener"
+ ],
+ "embudo": [
+  "funnel"
+ ],
+ "cortador": [
+  "cutter"
+ ],
+ "galletas": [
+  "cookie"
+ ],
+ "molde": [
+  "mold",
+  "mould"
+ ],
+ "especias": [
+  "spice"
+ ],
+ "bano": [
+  "bathroom"
+ ],
+ "jabon": [
+  "soap"
+ ],
+ "cepillo": [
+  "brush",
+  "toothbrush"
+ ],
+ "peine": [
+  "comb"
+ ],
+ "toalla": [
+  "towel"
+ ],
+ "papel": [
+  "paper",
+  "toilet paper"
+ ],
+ "rollo": [
+  "roll"
+ ],
+ "escritorio": [
+  "desk"
+ ],
+ "boligrafo": [
+  "pen"
+ ],
+ "lapiz": [
+  "pencil"
+ ],
+ "portalapices": [
+  "pencil holder",
+  "pen holder"
+ ],
+ "cuaderno": [
+  "notebook"
+ ],
+ "libro": [
+  "book"
+ ],
+ "marcapaginas": [
+  "bookmark"
+ ],
+ "regla": [
+  "ruler"
+ ],
+ "tijeras": [
+  "scissors"
+ ],
+ "herramienta": [
+  "tool"
+ ],
+ "herramientas": [
+  "tools"
+ ],
+ "destornillador": [
+  "screwdriver"
+ ],
+ "martillo": [
+  "hammer"
+ ],
+ "tornillo": [
+  "screw",
+  "bolt",
+  "set-screw",
+  "vice",
+  "vise"
+ ],
+ "tuerca": [
+  "nut"
+ ],
+ "clavo": [
+  "nail"
+ ],
+ "pinza": [
+  "clip",
+  "clamp"
+ ],
+ "clip": [
+  "clip"
+ ],
+ "abrazadera": [
+  "clamp"
+ ],
+ "bisagra": [
+  "hinge"
+ ],
+ "tirador": [
+  "handle",
+  "knob"
+ ],
+ "pomo": [
+  "knob",
+  "pommel"
+ ],
+ "asa": [
+  "handle"
+ ],
+ "mango": [
+  "handle"
+ ],
+ "tope": [
+  "stopper",
+  "stop"
+ ],
+ "puerta": [
+  "door",
+  "doorframe",
+  "gate"
+ ],
+ "ventana": [
+  "window"
+ ],
+ "pared": [
+  "wall"
+ ],
+ "enchufe": [
+  "plug",
+  "socket"
+ ],
+ "interruptor": [
+  "switch"
+ ],
+ "jardin": [
+  "garden"
+ ],
+ "planta": [
+  "plant"
+ ],
+ "plantas": [
+  "plants"
+ ],
+ "riego": [
+  "watering"
+ ],
+ "manguera": [
+  "hose"
+ ],
+ "pajarera": [
+  "birdhouse"
+ ],
+ "comedero": [
+  "feeder"
+ ],
+ "mascota": [
+  "pet"
+ ],
+ "collar": [
+  "collar",
+  "necklace"
+ ],
+ "cuenco": [
+  "bowl"
+ ],
+ "joya": [
+  "jewelry"
+ ],
+ "anillo": [
+  "ring"
+ ],
+ "pulsera": [
+  "bracelet"
+ ],
+ "pendientes": [
+  "earrings"
+ ],
+ "colgante": [
+  "pendant",
+  "charm"
+ ],
+ "gafas": [
+  "glasses"
+ ],
+ "sombrero": [
+  "hat"
+ ],
+ "gorra": [
+  "cap"
+ ],
+ "zapato": [
+  "shoe"
+ ],
+ "bolso": [
+  "bag"
+ ],
+ "cartera": [
+  "wallet"
+ ],
+ "monedero": [
+  "wallet",
+  "coin"
+ ],
+ "moneda": [
+  "coin"
+ ],
+ "dinero": [
+  "money"
+ ],
+ "hucha": [
+  "piggy bank",
+  "coin bank"
+ ],
+ "filamento": [
+  "filament"
+ ],
+ "bobina": [
+  "spool"
+ ],
+ "impresora": [
+  "printer"
+ ],
+ "boquilla": [
+  "nozzle"
+ ],
+ "cama": [
+  "bed"
+ ],
+ "secador": [
+  "dryer"
+ ],
+ "guitarra": [
+  "guitar"
+ ],
+ "musica": [
+  "music"
+ ],
+ "altavoz": [
+  "speaker"
+ ],
+ "pua": [
+  "pick"
+ ],
+ "ukelele": [
+  "ukulele"
+ ],
+ "piano": [
+  "piano"
+ ],
+ "flauta": [
+  "flute"
+ ],
+ "tambor": [
+  "drum"
+ ],
+ "silbato": [
+  "whistle"
+ ],
+ "mapa": [
+  "map"
+ ],
+ "mundo": [
+  "world"
+ ],
+ "globo": [
+  "globe"
+ ],
+ "luna": [
+  "moon"
+ ],
+ "sol": [
+  "sun"
+ ],
+ "planeta": [
+  "planet"
+ ],
+ "tierra": [
+  "earth"
+ ],
+ "montana": [
+  "mountain",
+  "relief"
+ ],
+ "castillo": [
+  "castle"
+ ],
+ "casa": [
+  "house",
+  "home"
+ ],
+ "casita": [
+  "house"
+ ],
+ "torre": [
+  "tower",
+  "rook"
+ ],
+ "puente": [
+  "bridge"
+ ],
+ "ciudad": [
+  "city"
+ ],
+ "edificio": [
+  "building"
+ ],
+ "maqueta": [
+  "model",
+  "miniature"
+ ],
+ "miniatura": [
+  "miniature",
+  "mini"
+ ],
+ "escenografia": [
+  "terrain",
+  "scenery"
+ ],
+ "diorama": [
+  "diorama"
+ ],
+ "personaje": [
+  "character"
+ ],
+ "pokemon": [
+  "pokemon"
+ ],
+ "mario": [
+  "mario"
+ ],
+ "zelda": [
+  "zelda"
+ ],
+ "minecraft": [
+  "minecraft"
+ ],
+ "lego": [
+  "lego"
+ ],
+ "batman": [
+  "batman"
+ ],
+ "star wars": [
+  "star wars"
+ ],
+ "harry potter": [
+  "harry potter"
+ ],
+ "cosplay": [
+  "cosplay"
+ ],
+ "disfraz": [
+  "costume"
+ ],
+ "armadura": [
+  "armor"
+ ],
+ "corona": [
+  "crown"
+ ],
+ "varita": [
+  "wand"
+ ],
+ "arco": [
+  "bow",
+  "arch"
+ ],
+ "flecha": [
+  "arrow"
+ ],
+ "hacha": [
+  "axe"
+ ],
+ "martillo de thor": [
+  "mjolnir"
+ ],
+ "matricula": [
+  "license plate"
+ ],
+ "parasol": [
+  "sun shade"
+ ],
+ "portavasos": [
+  "cup holder",
+  "cupholder"
+ ],
+ "retrovisor": [
+  "mirror"
+ ],
+ "llanta": [
+  "rim"
+ ],
+ "tapacubos": [
+  "hub cap"
+ ],
+ "neumatico": [
+  "tire",
+  "tyre"
+ ],
+ "ninos": [
+  "kids"
+ ],
+ "nino": [
+  "kid",
+  "child"
+ ],
+ "bebe": [
+  "baby"
+ ],
+ "escuela": [
+  "school"
+ ],
+ "aprender": [
+  "learn",
+  "educational"
+ ],
+ "abecedario": [
+  "alphabet"
+ ],
+ "numeros": [
+  "numbers"
+ ],
+ "ordenador": [
+  "computer",
+  "pc"
+ ],
+ "teclado": [
+  "keyboard"
+ ],
+ "raton": [
+  "mouse"
+ ],
+ "pantalla": [
+  "screen",
+  "monitor",
+  "shade"
+ ],
+ "portatil": [
+  "laptop"
+ ],
+ "tablet": [
+  "tablet"
+ ],
+ "mando": [
+  "controller",
+  "remote"
+ ],
+ "consola": [
+  "console",
+  "controller",
+  "ps5",
+  "switch"
+ ],
+ "camara": [
+  "camera"
+ ],
+ "tripode": [
+  "tripod"
+ ],
+ "pilas": [
+  "battery",
+  "batteries"
+ ],
+ "bateria": [
+  "battery"
+ ],
+ "lupa": [
+  "magnifier"
+ ],
+ "termometro": [
+  "thermometer"
+ ],
+ "ventilador": [
+  "fan"
+ ],
+ "grande": [
+  "big",
+  "large"
+ ],
+ "pequeno": [
+  "small",
+  "mini"
+ ],
+ "gigante": [
+  "giant"
+ ],
+ "mini": [
+  "mini"
+ ],
+ "redondo": [
+  "round"
+ ],
+ "cuadrado": [
+  "square"
+ ],
+ "hexagonal": [
+  "hex",
+  "hexagon"
+ ],
+ "espiral": [
+  "spiral"
+ ],
+ "apilable": [
+  "stackable"
+ ],
+ "submarino": [
+  "submarine"
+ ],
+ "tanque": [
+  "tank"
+ ],
+ "soldado": [
+  "soldier"
+ ],
+ "caballero": [
+  "knight"
+ ],
+ "princesa": [
+  "princess"
+ ],
+ "hada": [
+  "fairy"
+ ],
+ "sirena": [
+  "mermaid"
+ ],
+ "pirata": [
+  "pirate"
+ ],
+ "vikingo": [
+  "viking"
+ ],
+ "ninja": [
+  "ninja"
+ ],
+ "samurai": [
+  "samurai"
+ ],
+ "alien": [
+  "alien"
+ ],
+ "marciano": [
+  "alien"
+ ],
+ "astronauta": [
+  "astronaut"
+ ],
+ "satelite": [
+  "satellite"
+ ],
+ "tractor": [
+  "tractor"
+ ],
+ "excavadora": [
+  "excavator"
+ ],
+ "grua": [
+  "crane"
+ ],
+ "bombero": [
+  "firefighter"
+ ],
+ "policia": [
+  "police"
+ ],
+ "ambulancia": [
+  "ambulance"
+ ],
+ "autobus": [
+  "bus"
+ ],
+ "furgoneta": [
+  "van"
+ ],
+ "cometa": [
+  "kite"
+ ],
+ "paraguas": [
+  "umbrella"
+ ],
+ "abanico": [
+  "fan"
+ ],
+ "mesa": [
+  "table"
+ ],
+ "silla": [
+  "chair"
+ ],
+ "sofa": [
+  "sofa",
+  "couch"
+ ],
+ "cama de perro": [
+  "dog bed"
+ ],
+ "cesta": [
+  "basket"
+ ],
+ "perchero": [
+  "coat rack"
+ ],
+ "zapatero": [
+  "shoe rack"
+ ],
+ "botiquin": [
+  "first aid"
+ ],
+ "pastillero": [
+  "pill box"
+ ],
+ "cepillo de dientes": [
+  "toothbrush"
+ ],
+ "maquinilla": [
+  "razor"
+ ],
+ "secador de pelo": [
+  "hair dryer"
+ ],
+ "espejo": [
+  "mirror"
+ ],
+ "caramelos": [
+  "candy"
+ ],
+ "hielo": [
+  "ice"
+ ],
+ "pizza": [
+  "pizza"
+ ],
+ "cafe": [
+  "coffee"
+ ],
+ "te": [
+  "tea"
+ ],
+ "vino": [
+  "wine"
+ ],
+ "cerveza": [
+  "beer"
+ ],
+ "nevera": [
+  "fridge",
+  "refrigerator"
+ ],
+ "microondas": [
+  "microwave"
+ ],
+ "horno": [
+  "oven"
+ ],
+ "sarten": [
+  "pan"
+ ],
+ "olla": [
+  "pot"
+ ],
+ "plegable": [
+  "folding",
+  "foldable"
+ ],
+ "magnetico": [
+  "magnetic"
+ ],
+ "iman": [
+  "magnet"
+ ],
+ "imanes": [
+  "magnets"
+ ],
+ "giratorio": [
+  "rotating",
+  "swivel",
+  "turntable",
+  "turncap"
+ ],
+ "colgar": [
+  "hanging",
+  "hang"
+ ],
+ "lata": [
+  "can"
+ ],
+ "latas": [
+  "cans"
+ ],
+ "soportes": [
+  "supports",
+  "holders",
+  "mounts"
+ ],
+ "paredes": [
+  "walls"
+ ],
+ "tapon": [
+  "cap",
+  "lockcap",
+  "turncap",
+  "plug"
+ ],
+ "funda": [
+  "case",
+  "sheath"
+ ],
+ "cuerpo": [
+  "body"
+ ],
+ "cabeza": [
+  "head"
+ ],
+ "brazo": [
+  "arm",
+  "upperarm"
+ ],
+ "brazos": [
+  "arms"
+ ],
+ "pata": [
+  "leg"
+ ],
+ "patas": [
+  "legs"
+ ],
+ "pie": [
+  "foot"
+ ],
+ "pies": [
+  "feet"
+ ],
+ "mano": [
+  "hand"
+ ],
+ "cola": [
+  "tail"
+ ],
+ "ala": [
+  "wing"
+ ],
+ "alas": [
+  "wings"
+ ],
+ "ojo": [
+  "eye"
+ ],
+ "ojos": [
+  "eyes"
+ ],
+ "oreja": [
+  "ear"
+ ],
+ "orejas": [
+  "ears"
+ ],
+ "nariz": [
+  "nose"
+ ],
+ "boca": [
+  "mouth"
+ ],
+ "mordaza": [
+  "jaw"
+ ],
+ "ruedas": [
+  "wheels",
+  "dials"
+ ],
+ "eje": [
+  "axle",
+  "shaft",
+  "axis"
+ ],
+ "engranaje": [
+  "gear"
+ ],
+ "engranajes": [
+  "gears"
+ ],
+ "muelle": [
+  "spring"
+ ],
+ "pasador": [
+  "pin"
+ ],
+ "pasadores": [
+  "pins"
+ ],
+ "tornillos": [
+  "screws"
+ ],
+ "tuercas": [
+  "nuts"
+ ],
+ "arandela": [
+  "washer"
+ ],
+ "pinzas": [
+  "clips"
+ ],
+ "ganchos": [
+  "hooks"
+ ],
+ "boton": [
+  "button"
+ ],
+ "palanca": [
+  "lever"
+ ],
+ "tejado": [
+  "roof"
+ ],
+ "ventanas": [
+  "windows"
+ ],
+ "suelo": [
+  "floor"
+ ],
+ "placa": [
+  "plate",
+  "plaque"
+ ],
+ "tubo": [
+  "tube",
+  "pipe"
+ ],
+ "rail": [
+  "rail"
+ ],
+ "oruga": [
+  "track"
+ ],
+ "rampa": [
+  "ramp"
+ ],
+ "cajones": [
+  "drawers",
+  "drawerframe"
+ ],
+ "inserto": [
+  "insert"
+ ],
+ "separador": [
+  "divider",
+  "spacer"
+ ],
+ "escuadra": [
+  "bracket"
+ ],
+ "sargento": [
+  "clamp"
+ ],
+ "pala": [
+  "blade"
+ ],
+ "punta": [
+  "tip",
+  "nosecone"
+ ],
+ "conducto": [
+  "duct"
+ ],
+ "chimenea": [
+  "chimney"
+ ],
+ "carga": [
+  "cargo"
+ ],
+ "cubierta": [
+  "deck"
+ ],
+ "visera": [
+  "visor"
+ ],
+ "pecho": [
+  "chest"
+ ],
+ "espalda": [
+  "back"
+ ],
+ "hombro": [
+  "shoulder"
+ ],
+ "torso": [
+  "torso"
+ ],
+ "cuello": [
+  "neck"
+ ],
+ "columna": [
+  "spine",
+  "column",
+  "pillar"
+ ],
+ "costilla": [
+  "rib"
+ ],
+ "costillas": [
+  "ribs"
+ ],
+ "pieza": [
+  "piece",
+  "part"
+ ],
+ "piezas": [
+  "pieces",
+  "parts"
+ ],
+ "kit": [
+  "kit"
+ ],
+ "tarjeta": [
+  "card"
+ ],
+ "texto": [
+  "text"
+ ],
+ "logo": [
+  "logo"
+ ],
+ "sello": [
+  "stamp"
+ ],
+ "cables": [
+  "cables"
+ ],
+ "pila": [
+  "battery",
+  "stack"
+ ],
+ "tablero": [
+  "board"
+ ],
+ "rey": [
+  "king"
+ ],
+ "reina": [
+  "queen"
+ ],
+ "alfil": [
+  "bishop"
+ ],
+ "peon": [
+  "pawn"
+ ],
+ "escalera": [
+  "stairs",
+  "stair",
+  "staircase",
+  "ladder"
+ ],
+ "blanco": [
+  "blank"
+ ],
+ "sujecion": [
+  "fixture"
+ ],
+ "barra": [
+  "beam"
+ ],
+ "linterna": [
+  "flashlight"
+ ],
+ "cierre": [
+  "locking",
+  "lock"
+ ],
+ "deslizante": [
+  "sliding"
+ ],
+ "borda": [
+  "gunwale"
+ ],
+ "popa": [
+  "stern"
+ ],
+ "estribor": [
+  "starboard"
+ ],
+ "babor": [
+  "port"
+ ],
+ "bota": [
+  "boot"
+ ],
+ "boli": [
+  "pen"
+ ],
+ "pincel": [
+  "brush"
+ ],
+ "modulo": [
+  "module"
+ ],
+ "modulos": [
+  "modules"
+ ],
+ "conector": [
+  "connector"
+ ],
+ "conectores": [
+  "connectors"
+ ],
+ "adaptador": [
+  "adapter"
+ ],
+ "panel": [
+  "panel"
+ ],
+ "paneles": [
+  "panels"
+ ],
+ "bola": [
+  "ball"
+ ],
+ "bolas": [
+  "balls"
+ ],
+ "rodamiento": [
+  "bearing"
+ ],
+ "rodamientos": [
+  "bearings"
+ ],
+ "hueso": [
+  "bone"
+ ],
+ "huesos": [
+  "bones"
+ ],
+ "agujero": [
+  "hole"
+ ],
+ "agujeros": [
+  "holes"
+ ],
+ "esquina": [
+  "corner",
+  "cornerpart"
+ ],
+ "esquinas": [
+  "corners"
+ ],
+ "extremo": [
+  "end"
+ ],
+ "etiqueta": [
+  "label",
+  "tag"
+ ],
+ "etiquetas": [
+  "labels",
+  "tags"
+ ],
+ "jaula": [
+  "cage"
+ ],
+ "separadores": [
+  "spacers"
+ ],
+ "simbolo": [
+  "symbol"
+ ],
+ "simbolos": [
+  "symbols"
+ ],
+ "plantilla": [
+  "stencil"
+ ],
+ "cajas": [
+  "bins"
+ ],
+ "empunadura": [
+  "grip",
+  "hilt"
+ ],
+ "corredera": [
+  "slider",
+  "slide"
+ ],
+ "torreta": [
+  "turret"
+ ],
+ "anilla": [
+  "loop"
+ ],
+ "nucleo": [
+  "core"
+ ],
+ "varilla": [
+  "rod"
+ ],
+ "varillas": [
+  "rods"
+ ],
+ "clavija": [
+  "peg"
+ ],
+ "clavijas": [
+  "pegs"
+ ],
+ "mosqueton": [
+  "carabiner"
+ ],
+ "eslabon": [
+  "link"
+ ],
+ "eslabones": [
+  "links"
+ ],
+ "carcasa": [
+  "shell",
+  "housing"
+ ],
+ "margarita": [
+  "daisy"
+ ],
+ "banda": [
+  "band"
+ ],
+ "elevador": [
+  "riser"
+ ],
+ "arboles": [
+  "trees"
+ ],
+ "tronco": [
+  "trunk"
+ ],
+ "flor": [
+  "flower"
+ ],
+ "flores": [
+  "flowers"
+ ],
+ "hoja": [
+  "leaf"
+ ],
+ "hojas": [
+  "leaves"
+ ],
+ "nube": [
+  "cloud"
+ ],
+ "copo": [
+  "snowflake"
+ ],
+ "nieve": [
+  "snowflake",
+  "ski",
+  "snowboard",
+  "snow"
+ ],
+ "murcielago": [
+  "bat"
+ ],
+ "diente": [
+  "tooth"
+ ],
+ "dientes": [
+  "teeth"
+ ],
+ "cuerno": [
+  "horn"
+ ],
+ "cuernos": [
+  "horns"
+ ],
+ "garra": [
+  "claw"
+ ],
+ "garras": [
+  "claws"
+ ],
+ "dedo": [
+  "finger"
+ ],
+ "dedos": [
+  "fingers"
+ ],
+ "pulgar": [
+  "thumb"
+ ],
+ "cadera": [
+  "hip"
+ ],
+ "caderas": [
+  "hips"
+ ],
+ "rodilla": [
+  "knee"
+ ],
+ "codo": [
+  "elbow"
+ ],
+ "muneca": [
+  "wrist"
+ ],
+ "tobillo": [
+  "ankle"
+ ],
+ "pelvis": [
+  "pelvis"
+ ],
+ "muslo": [
+  "thigh"
+ ],
+ "espinilla": [
+  "shin"
+ ],
+ "antebrazo": [
+  "forearm"
+ ],
+ "articulacion": [
+  "joint"
+ ],
+ "articulaciones": [
+  "joints"
+ ],
+ "segmento": [
+  "segment"
+ ],
+ "segmentos": [
+  "segments"
+ ],
+ "guarda": [
+  "guard"
+ ],
+ "vaina": [
+  "scabbard"
+ ],
+ "canon": [
+  "barrel"
+ ],
+ "gatillo": [
+  "trigger"
+ ],
+ "culata": [
+  "stock"
+ ],
+ "mira": [
+  "scope"
+ ],
+ "cilindro": [
+  "cylinder"
+ ],
+ "led": [
+  "led"
+ ],
+ "bombilla": [
+  "bulb"
+ ],
+ "casquillo": [
+  "socket"
+ ],
+ "tallo": [
+  "stem"
+ ],
+ "tallos": [
+  "stems"
+ ],
+ "seta": [
+  "mushroom"
+ ],
+ "gnomo": [
+  "gnome"
+ ],
+ "barba": [
+  "beard"
+ ],
+ "cara": [
+  "face"
+ ],
+ "pelo": [
+  "hair"
+ ],
+ "pendiente": [
+  "earring"
+ ],
+ "trofeo": [
+  "trophy"
+ ],
+ "monedas": [
+  "coins",
+  "coin",
+  "challenge coin",
+  "coin holder"
+ ],
+ "ficha": [
+  "token"
+ ],
+ "fichas": [
+  "tokens"
+ ],
+ "disco": [
+  "disc",
+  "disk"
+ ],
+ "discos": [
+  "discs"
+ ],
+ "rejilla": [
+  "grid",
+  "vent"
+ ],
+ "loseta": [
+  "tile"
+ ],
+ "losetas": [
+  "tiles"
+ ],
+ "chasis": [
+  "wheelbase",
+  "chassis"
+ ],
+ "motor": [
+  "motor",
+  "engine"
+ ],
+ "servo": [
+  "servo"
+ ],
+ "helice": [
+  "propeller"
+ ],
+ "palas": [
+  "blades"
+ ],
+ "gondola": [
+  "nacelle"
+ ],
+ "rotor": [
+  "rotor"
+ ],
+ "polea": [
+  "pulley"
+ ],
+ "correa": [
+  "belt",
+  "strap",
+  "band"
+ ],
+ "tensor": [
+  "idler"
+ ],
+ "carro": [
+  "carriage"
+ ],
+ "extrusor": [
+  "extruder"
+ ],
+ "fusor": [
+  "hotend"
+ ],
+ "guia": [
+  "guide"
+ ],
+ "secadora": [
+  "dryer"
+ ],
+ "cazo": [
+  "scoop",
+  "bucket"
+ ],
+ "tarro": [
+  "jar"
+ ],
+ "bolsa": [
+  "bag"
+ ],
+ "estantes": [
+  "shelves"
+ ],
+ "escuadras": [
+  "brackets"
+ ],
+ "mastil": [
+  "pole"
+ ],
+ "piqueta": [
+  "stake"
+ ],
+ "tuberia": [
+  "pipeline"
+ ],
+ "fondo": [
+  "bottom"
+ ],
+ "ocular": [
+  "eyepiece"
+ ],
+ "lente": [
+  "lens"
+ ],
+ "lentes": [
+  "lenses"
+ ],
+ "mejilla": [
+  "cheek"
+ ],
+ "barbilla": [
+  "chin"
+ ],
+ "frente": [
+  "forehead"
+ ],
+ "ceja": [
+  "brow"
+ ],
+ "antena": [
+  "antenna"
+ ],
+ "cartucho": [
+  "cartridge",
+  "game card"
+ ],
+ "bolsillo": [
+  "pocket"
+ ],
+ "ranura": [
+  "slot"
+ ],
+ "ranuras": [
+  "slots"
+ ],
+ "tapas": [
+  "lids"
+ ],
+ "cambios": [
+  "gearbox"
+ ],
+ "banco": [
+  "vice",
+  "vise"
+ ],
+ "dispensador": [
+  "dispenser"
+ ],
+ "aguja": [
+  "pointer"
+ ],
+ "manos": [
+  "hands"
+ ],
+ "pendulo": [
+  "pendulum"
+ ],
+ "pesa": [
+  "weight"
+ ],
+ "pesas": [
+  "weights"
+ ],
+ "escape": [
+  "escapement"
+ ],
+ "trinquete": [
+  "ratchet",
+  "pawl"
+ ],
+ "pinon": [
+  "sprocket",
+  "pinion"
+ ],
+ "cadena": [
+  "chain"
+ ],
+ "orugas": [
+  "tracks"
+ ],
+ "pluma": [
+  "boom"
+ ],
+ "cabina": [
+  "cab",
+  "cabin"
+ ],
+ "remolque": [
+  "trailer"
+ ],
+ "motores": [
+  "engines"
+ ],
+ "aleta": [
+  "fin"
+ ],
+ "aletas": [
+  "fins"
+ ],
+ "etapa": [
+  "stage"
+ ],
+ "deposito": [
+  "tank",
+  "reservoir"
+ ],
+ "red": [
+  "netpot"
+ ],
+ "cupula": [
+  "dome"
+ ],
+ "valla": [
+  "fence"
+ ],
+ "roca": [
+  "rock"
+ ],
+ "rocas": [
+  "rocks"
+ ],
+ "arbusto": [
+  "bush"
+ ],
+ "arbustos": [
+  "bushes"
+ ],
+ "hierba": [
+  "grass"
+ ],
+ "agua": [
+  "water"
+ ],
+ "farol": [
+  "lantern"
+ ],
+ "portaanillos": [
+  "ringholder"
+ ],
+ "insertos": [
+  "inserts"
+ ],
+ "placas": [
+  "plates"
+ ],
+ "almohadilla": [
+  "pad"
+ ],
+ "almohadillas": [
+  "pads"
+ ],
+ "hebilla": [
+  "buckle"
+ ],
+ "enfermera": [
+  "nurse",
+  "stethoscope",
+  "medical",
+  "badge reel",
+  "pill"
+ ],
+ "enfermero": [
+  "nurse",
+  "stethoscope",
+  "medical"
+ ],
+ "enfermeria": [
+  "nurse",
+  "medical",
+  "stethoscope",
+  "pill"
+ ],
+ "medico": [
+  "medical",
+  "doctor",
+  "stethoscope"
+ ],
+ "medicina": [
+  "medical",
+  "pill"
+ ],
+ "estetoscopio": [
+  "stethoscope"
+ ],
+ "fonendo": [
+  "stethoscope"
+ ],
+ "fonendoscopio": [
+  "stethoscope"
+ ],
+ "acreditacion": [
+  "badge",
+  "badge reel",
+  "id holder"
+ ],
+ "identificacion": [
+  "badge",
+  "id holder"
+ ],
+ "tarjetero": [
+  "card holder",
+  "badge"
+ ],
+ "pastilla": [
+  "pill"
+ ],
+ "informatica": [
+  "computer",
+  "pc",
+  "raspberry",
+  "keyboard",
+  "laptop",
+  "usb",
+  "cable",
+  "desk",
+  "monitor"
+ ],
+ "programador": [
+  "computer",
+  "keyboard",
+  "raspberry"
+ ],
+ "raspberry": [
+  "raspberry pi"
+ ],
+ "tecla": [
+  "keycap"
+ ],
+ "obra": [
+  "construction",
+  "drill",
+  "screwdriver",
+  "tool",
+  "trowel",
+  "tape measure",
+  "level",
+  "helmet"
+ ],
+ "construccion": [
+  "construction",
+  "drill",
+  "tool",
+  "trowel",
+  "tape measure"
+ ],
+ "albanil": [
+  "trowel",
+  "construction",
+  "tape measure",
+  "level"
+ ],
+ "llana": [
+  "trowel"
+ ],
+ "paleta": [
+  "trowel"
+ ],
+ "taladro": [
+  "drill",
+  "drill bit"
+ ],
+ "broca": [
+  "drill bit"
+ ],
+ "metro": [
+  "tape measure"
+ ],
+ "cinta": [
+  "tape"
+ ],
+ "nivel": [
+  "level"
+ ],
+ "pladur": [
+  "drywall"
+ ],
+ "andorra": [
+  "andorra",
+  "pyrenees",
+  "ski",
+  "snowboard",
+  "europe"
+ ],
+ "pirineo": [
+  "pyrenees"
+ ],
+ "pirineos": [
+  "pyrenees"
+ ],
+ "esqui": [
+  "ski"
+ ],
+ "venezuela": [
+  "venezuela",
+  "south america",
+  "arepa"
+ ],
+ "venezolano": [
+  "venezuela"
+ ],
+ "sudamerica": [
+  "south america"
+ ],
+ "latinoamerica": [
+  "south america"
+ ],
+ "seiko": [
+  "seiko",
+  "watch",
+  "nh movement",
+  "caseback"
+ ],
+ "relojes": [
+  "watch",
+  "clock"
+ ],
+ "automatico": [
+  "automatic",
+  "watch winder"
+ ],
+ "ps5": [
+  "ps5",
+  "playstation",
+  "dualsense",
+  "ps4"
+ ],
+ "playstation": [
+  "playstation",
+  "ps5",
+  "dualsense",
+  "ps4"
+ ],
+ "play": [
+  "playstation",
+  "ps5"
+ ],
+ "dualsense": [
+  "dualsense"
+ ],
+ "switch": [
+  "nintendo switch",
+  "switch",
+  "joycon",
+  "joy con"
+ ],
+ "nintendo": [
+  "nintendo",
+  "switch",
+  "joycon"
+ ],
+ "joycon": [
+  "joycon",
+  "joy con"
+ ],
+ "videojuego": [
+  "game",
+  "controller",
+  "console"
+ ],
+ "dacia": [
+  "dacia",
+  "duster"
+ ],
+ "duster": [
+  "duster",
+  "dacia"
+ ],
+ "ford": [
+  "ford"
+ ],
+ "explorer": [
+  "explorer",
+  "ford explorer"
+ ],
+ "billete": [
+  "banknote",
+  "bill",
+  "money"
+ ],
+ "billetes": [
+  "banknote",
+  "bill",
+  "money"
+ ],
+ "numismatica": [
+  "coin",
+  "banknote"
+ ],
+ "capsula": [
+  "capsule"
+ ],
+ "iphone": [
+  "iphone",
+  "magsafe",
+  "phone"
+ ],
+ "ipad": [
+  "ipad",
+  "tablet"
+ ],
+ "ducha": [
+  "shower",
+  "shower caddy"
+ ],
+ "vater": [
+  "toilet"
+ ],
+ "inodoro": [
+  "toilet"
+ ]
+}
