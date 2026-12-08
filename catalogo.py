@@ -81,14 +81,42 @@ def _mallas_3mf(ruta):
     """Triángulos de todas las piezas de un 3MF (sin aplicar colocación: basta para medir y pesar)."""
     import numpy as np
     z = zipfile.ZipFile(ruta)
-    for n in z.namelist():
-        if not n.lower().endswith('.model'): continue
+    modelos = [n for n in z.namelist() if n.lower().endswith('.model')]
+    # La escala de cada pieza (sin moverla): hay 3MF dibujados en pulgadas que se agrandan ×25,4 al colocarlos
+    escala = {}
+    principal = next((n for n in modelos if n.lower() == '3d/3dmodel.model'), None)
+    if principal:
+        xml = z.read(principal)
+        comps = {}
+        for o in re.finditer(rb'<object\b([^>]*)>(.*?)</object>', xml, re.S):
+            oid = re.search(rb'\bid="(\d+)"', o.group(1)).group(1)
+            for c in re.finditer(rb'<component\b([^>]*)/?>', o.group(2)):
+                if b'p:path' in c.group(1): continue
+                tf = re.search(rb'transform="([^"]+)"', c.group(1))
+                comps.setdefault(oid, []).append((re.search(rb'objectid="(\d+)"', c.group(1)).group(1), _matriz(tf.group(1) if tf else None)[:3]))
+        def bajar(oid, M, prof=0):  # piezas dentro de piezas: se multiplican las escalas hasta llegar a la malla
+            if prof > 8: return
+            if oid in comps:
+                for cid, Mc in comps[oid]: bajar(cid, Mc @ M, prof + 1)
+            else: escala.setdefault(oid, M)
+        for a in re.findall(rb'<item\b([^>]*)/?>', xml):
+            tf = re.search(rb'transform="([^"]+)"', a)
+            bajar(re.search(rb'objectid="(\d+)"', a).group(1), _matriz(tf.group(1) if tf else None)[:3])
+    for n in modelos:
         xml = z.read(n)
-        for obj in re.finditer(rb'<mesh>(.*?)</mesh>', xml, re.S):
-            m = obj.group(1)
+        for obj in re.finditer(rb'<object\b([^>]*)>(.*?)</object>', xml, re.S):
+            mm = re.search(rb'<mesh>(.*?)</mesh>', obj.group(2), re.S)
+            if not mm: continue
+            m = mm.group(1)
             v = np.array(re.findall(rb'<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"', m), dtype=float)
             t = np.array(re.findall(rb'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"', m), dtype=int)
-            if len(v) and len(t): yield v[t]
+            if not (len(v) and len(t)): continue
+            M = escala.get(re.search(rb'\bid="(\d+)"', obj.group(1)).group(1)) if n == principal else None
+            if M is not None:
+                sv = np.linalg.svd(M, compute_uv=False)
+                # Solo una escala igual en los 3 ejes (pulgadas, cm…): las estiradas son cubos modificadores de Cura
+                if abs(sv[0] - 1) > 0.01 and sv[0] / max(sv[2], 1e-9) < 1.02: v = v @ M
+            yield v[t]
 
 # ── Un 3MF tal como se ve en Slicer Next: cada pieza en su sitio y con su color ──
 def _matriz(txt):
@@ -257,7 +285,10 @@ def medir_con_cache(ruta):
     v = _CACHE.get(k)
     raro = v and v.get('v') != 2 and v.get('mm') and not (15 <= max(v['mm']) <= 2000)  # medido antes de cambiar la unidad
     obj_sin_medir = v is None and ruta.lower().endswith('.obj')  # antes no se leían los OBJ
-    if k not in _CACHE or (v and 'sop' not in v) or raro or obj_sin_medir: _CACHE[k] = medir(ruta)
+    tmf_viejo = v is not None and ruta.lower().endswith('.3mf') and not v.get('e4')  # antes no se aplicaba la escala de las piezas del 3MF
+    if k not in _CACHE or (v and 'sop' not in v) or raro or obj_sin_medir or tmf_viejo:
+        _CACHE[k] = medir(ruta)
+        if _CACHE[k] and ruta.lower().endswith('.3mf'): _CACHE[k]['e4'] = 1
     return _CACHE[k]
 
 # Filamento: qué usar según el tema y el nombre (la misma idea que el asistente de la app)
@@ -296,6 +327,7 @@ def foto_de_3mf(ruta):
     return None
 
 _PIEZAS_ES = {}
+_SURTIDOS = None
 def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta, archivos, foto, nota='', colores=''):
     rel = lambda p: os.path.relpath(p, AQUI).replace('\\', '/')
     mini = os.path.join(MINI, id_ + '.jpg')
@@ -358,6 +390,20 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
                      'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0, 'esc': med.get('esc', 1)})
     # Para qué es cada archivo (principal, x2, otra versión, repuesto, montado) y cuáles se imprimen
     info_piezas = piezas.analizar(arch, original)
+    # Colecciones (tallas, fuentes, colores…): de entrada se marca solo lo puesto a mano
+    # (biblioteca/colecciones_es.json, nº de Thingiverse o pr-id → expresión con los archivos a imprimir)
+    if _SURTIDOS is None:
+        rc = os.path.join(BIB, 'colecciones_es.json')
+        globals()['_SURTIDOS'] = json.load(open(rc, encoding='utf-8')) if os.path.exists(rc) else {}
+    patron = _SURTIDOS.get(id_[3:] if id_.startswith('tv-') else id_)
+    if patron and any(re.search(patron, x['nombre'], re.I) for x in arch):
+        for x in arch:
+            if x.get('muestra') or x.get('rol') == 'cad': continue
+            si = bool(re.search(patron, x['nombre'], re.I))
+            x['imprimir'] = si
+            if not si and x.get('rol') not in ('montado', 'repuesto'): x['rol'] = 'version'
+            elif si and x.get('rol') == 'version': x['rol'] = 'pieza'
+        info_piezas['versiones'] = True
     # Nombre en castellano de cada pieza: puesto a mano (biblioteca/piezas_es.json, por ruta);
     # si el modelo tiene un solo archivo, la pieza se llama como el modelo; «1», «B»… → «Pieza 1», «Pieza B»
     if not _PIEZAS_ES:

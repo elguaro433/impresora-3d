@@ -1,0 +1,22 @@
+{
+ "_": "Colecciones (tallas, fuentes, colores, medidas…): de entrada se marcan solo los archivos que casan con la expresión; el resto queda como «otra versión». Clave: nº de Thingiverse o pr-id.",
+ "2873578": "^Red_box_lattice(_2)?\\.stl$",
+ "6475392": "^Clamp_under_desk_drawer(_25mm_desk|_back|_screws)?\\.stl$",
+ "2339441": "^AA_X2\\.stl$",
+ "456900": "^flexbatterAAx2\\.stl$",
+ "6829310": "^Christmas_Tree_with_Ornaments_30_ribs\\.3mf$",
+ "7228990": "^Ball_2X_3_60\\.3mf$",
+ "7146574": "^HDD_(Caddy|Cage_2Bay)\\.stl$",
+ "pr-1094566": "^40mm\\.stl$",
+ "pr-1008467": "^5x1(Body|Cap|Case|Gear|GearCenter|Lever|Mag|Picker|Tip)\\.stl$",
+ "891147": "^sotvl1\\.stl$",
+ "pr-763357": "^Wall Hook 0[1-4](\\.3mf| - 5mm\\.3mf)$",
+ "6761838": "^AA_stackable_beer_crate_labelled\\.stl$",
+ "pr-757297": "4x2x6-(bottom-label|top|label-blank)\\.stl$|^(clip|draw|stacking)-latch\\.stl$",
+ "pr-376225": "^(Container100x100|Connector_fit|Plug_fit)\\.stl$",
+ "pr-399667": "^(Container100x100_stack|Connector_fit|Plug_fit)\\.stl$",
+ "pr-212195": "^(Box-PrintInPlace|Sample-A)\\.stl$",
+ "pr-518940": "^WildWildWest Alphabet\\.stl$",
+ "pr-227702": "Base - 125 x 125 mm\\.stl$|Pot - 125 x 125 x 125 mm\\.stl$|^Gasket\\.stl$|^Adapter\\.stl$",
+ "pr-335575": "- (base|insert|shade|spacer 1|spacer 2) \\("
+}
