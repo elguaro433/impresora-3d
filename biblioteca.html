@@ -190,7 +190,7 @@ function contar(c) {  // cuántos saldrían cambiando un filtro (los demás se q
   if ('tema' in c) tema = c.tema; if ('coleccion' in c) coleccion = c.coleccion; if ('seccion' in c) seccion = c.seccion; if ('filtro' in c) filtro = c.filtro;
   const n = visibles().length; [tema, coleccion, seccion, filtro] = g; return n;
 }
-function quitarFiltros() { tema = 'Todos'; coleccion = ''; filtro = ''; seccion = ''; $('#buscar').value = ''; pintarTemas(); pintar(); }
+function quitarFiltros() { grupo = ''; tema = 'Todos'; coleccion = ''; filtro = ''; seccion = ''; $('#buscar').value = ''; pintarTemas(); pintar(); }
 function pintarTemas() {
   if (MODO !== 'mis') return;
   $('#fila-sel').hidden = false;
@@ -212,15 +212,20 @@ function pintarTemas() {
   const op = (k, t) => `<option value="${k}" ${k === filtro ? 'selected' : ''}>${t}${k ? ' (' + contar({ filtro: k }) + ')' : ''}</option>`;
   $('#filtros').innerHTML = F.map(([a, b]) => Array.isArray(b) ? `<optgroup label="${a}">${b.map(([k, t]) => op(k, t)).join('')}</optgroup>` : op(a, b)).join('');
   $('#filtros').classList.toggle('on', !!filtro);
-  $('#quitar').hidden = !(tema !== 'Todos' || coleccion || filtro || seccion || $('#buscar').value);
+  $('#quitar').hidden = !(grupo || tema !== 'Todos' || coleccion || filtro || seccion || $('#buscar').value);
 }
 function visibles() {
-  const q = palabrasQ();
+  let q = palabrasQ();
+  const ga = ALIAS[q.join(' ')];
+  if (ga) q = [];
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
     if (coleccion && !(m.colecciones || []).includes(coleccion)) return false;
+    if (grupo && !enGrupo(m, grupo)) return false;
+    if (ga && !enGrupo(m, ga)) return false;
+    if (ga) m._p = 1 + Math.log10((m.megusta || 0) + 1);
     // Al buscar se mira en toda la biblioteca (07/12): la sección no limita
-    if (q.length) {}
+    if (q.length || grupo || ga) {}
     else if (seccion === 'antiguo') { if (!m.antiguo) return false; }
     else if (seccion && !(m.secciones || []).includes(seccion)) return false;
     // Los antiguos (07/12) solo salen en «📦 Antiguos», o si los marcaste tú (❤️, 💡, ✅)
@@ -278,11 +283,12 @@ function puntos(m, q) {  // 0 = no sale; más puntos = más arriba
     let p = 0;
     for (const v of variantes(w)) {
       const k = ' ' + v;   // por el principio de la palabra: «pot» no encuentra «spotlight»
-      if (ix.nom.includes(k)) p = Math.max(p, v === w ? 5 : 4);
-      else if (ix.ori.includes(k)) p = Math.max(p, 3);
-      else if (ix.res.includes(k)) p = Math.max(p, 1);
+      const hay = x => v === w ? x.includes(k) : [' ', 's ', 'es '].some(f => x.includes(k + f));
+      if (hay(ix.nom)) p = Math.max(p, v === w ? 5 : 4);
+      else if (hay(ix.ori)) p = Math.max(p, 3);
+      else if (hay(ix.res)) p = Math.max(p, 1);
     }
-    if (!p && w.length >= 4 && ix.pal.some(x => casi(w, x) || casi(singular(w), x))) p = 0.5;
+    if (!p && w.length >= 6 && !DIC[w] && ix.pal.some(x => casi(w, x) || casi(singular(w), x))) p = 0.5;
     if (!p) return 0;
     t += p;
   }
@@ -329,8 +335,9 @@ function pintar() {
   const nVis = MODELOS.filter(m => !m.antiguo).length;
   $('#cuenta').textContent = MODELOS.length + ' modelos';   // el total de verdad (08/12)
   $('#cuenta').title = `${nVis} a la vista; ${MODELOS.length - nVis} antiguos solo salen en «📦 Antiguos»`;
-  const tb = q.flatMap(w => variantes(w).filter(x => x !== w && x !== singular(w))).slice(0, 6);
-  $('#info').textContent = q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
+  const tb = ALIAS[q.join(' ')] ? [] : q.flatMap(w => variantes(w).filter(x => x !== w && x !== singular(w))).slice(0, 6);
+  $('#info').textContent = grupo && !q.length ? `${(NUESTRO.find(x => x[1] === grupo) || [''])[0]}: ${v.length} modelos (✖ Quitar filtros para volver)`
+    : q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
     : v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
   $('#masTV').hidden = true;
   $('#rejilla').innerHTML = v.length ? v.map(m => {
@@ -643,10 +650,20 @@ $('#buscar').addEventListener('input', () => { if (MODO === 'mis') { pintarTemas
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 
 // ── Sugerencias al escribir (08/12): «lo nuestro» (consolas, relojes, coches, trabajo, Andorra, Venezuela…) y palabras de la biblioteca ──
-const NUESTRO = [['🎮 PS5', 'ps5'], ['🎮 Nintendo Switch', 'switch'], ['⌚ Relojes Seiko', 'reloj'], ['🚙 Dacia Duster', 'duster'], ['🚙 Ford Explorer', 'ford explorer'],
-  ['🚗 Coche', 'coche'], ['🏎️ Coches para imprimir', 'maqueta'], ['🚙 Toyota', 'toyota'], ['🚙 Ford', 'ford'], ['📱 iPhone', 'iphone'], ['📱 Tablet', 'tablet'], ['🛁 Baño', 'baño'], ['🪙 Monedas', 'monedas'], ['💵 Billetes', 'billetes'],
-  ['🖊️ Oficina', 'oficina'], ['📷 Cámaras', 'camara'], ['🧹 Aspiradoras', 'aspiradora'], ['🩺 Enfermería', 'enfermera'], ['💻 Informática', 'informatica'], ['👷 Obra', 'obra'], ['⛷️ Esquí y nieve', 'esqui'], ['🏔️ Andorra', 'andorra'], ['🇻🇪 Venezuela', 'venezuela']];
+// Cada grupo: [nombre, clave, sí (expresión), además debe tener (opcional), no]. Se mira el nombre en castellano y el original
+const NUESTRO = [["🎮 PS5", "ps5", "\\bps5\\b|playstation|dualsense|\\bps4\\b|pulse 3d", "", ""], ["🎮 Nintendo Switch", "switch", "nintendo|joy-?cons?\\b|switch (pro|dock|oled|lite|game|controller|cartridge|card|wall)|(de|la|para) switch\\b|switch 2\\b", "", "light switch|interruptor|limit switch|final de carrera|game ?& ?watch"], ["⌚ Relojes (Seiko)", "reloj", "seiko|\\bwatch(es)?\\b|reloj(es)? de pulsera|relojes|watch winder|\\breloj\\b", "", "apple watch|clock|pared|despertador|cuco|smartwatch|pixel watch|galaxy watch|fitbit|garmin|cargador|charger|wall clock|de mesa|rally|volvo|gauge|reloj de sol|game ?& ?watch|escape de reloj|juguete|sundial"], ["🚙 Dacia Duster", "duster", "dacia|duster", "", ""], ["🚙 Ford Explorer", "explorer", "explorer", "", "internet explorer|space|espacial"], ["🏎️ Coches para imprimir", "maqueta", "\\bcars?\\b|\\bcoches?\\b|\\bcarros?\\b|camioneta|\\btrucks?\\b|camion|pickup|\\bjeep|mustang|supra|bronco|porsche|\\bf1\\b|formula 1|hilux|land cruiser|\\bford\\b|toyota|dodge|mazda|miata|\\b4x4\\b|race car|hot ?wheels|lamborghini|ferrari|\\bbmw\\b|\\baudi\\b|mercedes|volkswagen|beetle|skoda|unimog|g-wagon|todoterreno|deportivo|furgoneta|\\bvan\\b", "maquet|para montar|kit ?card|escala|\\bscale|1[:/]\\d|sale montad|print in place|silueta|silhouette|cuadro|low ?poly|de cuerda|juguete|\\btoy|teledirigid|\\brc\\b|portacoches|carroceria|\\bbody\\b|car model|model car|miniatura|caja de cambios|transmission|lego|elevador|car lift", "conejo|stanford|altavoz|tapon|gasolina|\\bpata\\b|rejilla|ventilacion|herramientas para|nivelacion|puzle|carrusel|lampara|llantas|zanahoria|tienda|remote case|mando a distancia|soporte para (el )?movil|phone|cup ?holder|portavasos|\\bclip|grapa|knob|pomo|hitch|cargador|charger|gancho|hook|battery|bateria|cierre de la puerta|chasis|chassis|warhammer|orko|switch blank|snorkel|grille|misc parts|vagon|tolva|elevalunas"], ["🚙 Toyota", "toyota", "toyota|hilux|supra|land cruiser|4runner|tacoma|corolla|trueno|fortuner|\\bprado\\b|hiace|yaris|rav4|prius", "", ""], ["🚙 Ford", "ford", "\\bford\\b|mustang|bronco|f-?150|ford explorer|gt ?40|transit|mondeo|shelby|eleanor|model t\\b|ford t\\b|focus|fiesta st", "", ""], ["📱 iPhone", "iphone", "iphone|magsafe|airpods", "", ""], ["📱 Tablet", "tablet", "\\btablets?\\b|\\bipad|\\btableta\\b", "", ""], ["🛁 Baño", "bano", "\\bbano|bathroom|toilet|toothbrush|cepillo de dientes|cepillos de dientes|ducha|shower|vater|inodoro|papel higienico|jabon|soap|maquinilla|razor|toalla|towel|dentifrico|toothpaste", "", "bano de (oro|plata)|bano maria"], ["🪙 Monedas", "monedas", "\\bcoins?\\b|monedas?\\b|monedero", "", "coin ?cell|cr20|pila de boton|coin op|bitcoin|crypto|truco de magia|trampa"], ["💵 Billetes", "billetes", "banknotes?|billetes?|\\bmoney\\b|dinero|bill holder", "", "billetera|wallet"], ["🖊️ Oficina", "oficina", "office|oficina|desk organi|organizador de (mesa|escritorio)|escritorio|pen holder|portalapic|portaboli|lapicero|business card|tarjetas de visita|monitor (stand|riser)|alzador|document|grapadora|stapler|clip de papel|paper clip|cuaderno|notebook|post-?it|sticky note", "", "notebook webcam"], ["📷 Cámaras", "camara", "camera|camara|gopro|tripod|tripode|\\blens|objetivo|webcam|dslr|mirrorless|insta360", "", "camara de aire|inner tube|camarote|security camera dummy"], ["🧹 Aspiradoras", "aspiradora", "vacuum|aspirador|dyson|roborock|roomba|robot vacuum|shop ?vac", "", "vacuum form|termoform|vacuum tube|vacio"], ["🩺 Enfermería", "enfermera", "\\bnurses?\\b|enfermer|stethoscope|estetoscopio|fonendo|badge reel|carrete de identificacion|portaidentificacion|\\bmedical\\b|\\bmedic[oa]s?\\b|\\bpills?\\b|pastillero|pastillas|syringe|jeringa|\\bscrubs\\b|hospital", "", "shark|tiburon|joker|silent hill|bane|jarron|vase|litofania|gotic"], ["💻 Informática", "informatica", "raspberry|keyboard|teclado|keycap|teclas?\\b|laptop|portatil|monitor|\\busb\\b|\\bpc\\b|computer|ordenador|headphone|headset|auricular|cascos|\\bcables?\\b|\\bssd\\b|\\bhdd\\b|router|arduino|\\bgpu\\b|tarjeta grafica|\\bmouse\\b|server|servidor|\\bnas\\b|esp32", "", "mouse trap|raton de juguete|cat|gato|tarjetero|mascota|dremel|bridas|zip tie|gopro|elevalunas|bobina|spool|marcapaginas|bookmark|cadenas"], ["👷 Obra y herramientas", "obra", "drill|taladro|broca|screwdriver|destornillador|trowel|llana|tape measure|cinta metrica|\\blevel\\b|\\bnivel\\b|drywall|pladur|construction|\\bobra\\b|hard hat|casco de obra|hammer|martillo|plier|alicate|wrench|llave inglesa|llaves inglesas|llaves fijas|makita|dewalt|milwaukee|bosch|ryobi|parkside|bit holder|\\bsaw\\b|sierra|cincel|chisel|carpenter|carpinter|plumb|plomada|herramientas?\\b|\\btools?\\b|sargento|tornillo de banco|vise|carraca|ratchet|allen", "", "maqueta|lego|juguete|\\btoy|cono de trafico|costura|sewing|tiburon|shark|doctor|sonic|warhammer|orko|dremel|nasa|impresora|printer|3d print|extrusor|hotend|nozzle|filament|cama|bed|pegboard de juguete|cocina|kitchen|jardin|garden|ballena|hoja caida|challenge coin|coin display|ladrillo|turbina|conos de trafico|buildfinity|aspirador|anet|prusa|minecraft|aprender|navegar|busto|buho|maqueti|pincel|resistencias|ender|desatascador|limpiador de puertos|imanes|embellecedor|carroceria|velero|portalapices"], ["⛷️ Esquí y nieve", "esqui", "\\bskis?\\b|\\besqui(s|ar|ador|adores)?\\b|snowboard|\\bnieve\\b|\\bsnow\\b|trineo|\\bsled\\b|telesilla|ski lift", "", "snowflake|copo|christmas|navidad|snowman|muneco de nieve|snow white|blancanieves|\\brc\\b|quitanieves"], ["🏔️ Andorra y montaña", "andorra", "andorra|pirineo|pyrene|\\bskis?\\b|\\besqui(s|ar|ador|adores)?\\b|snowboard|\\bmontanas?\\b|\\bmountains?\\b", "", "great pyrenees|perro|dog|dragon|rusa|bici|bike|roller coaster|silbato"], ["🇻🇪 Venezuela", "venezuela", "venezuel|sudamerica|south america|latinoamerica|arepa|bolivar", "", ""]];
+const RX = {}; NUESTRO.forEach(([t, k, si, need, no]) => RX[k] = [new RegExp(si), need && new RegExp(need), no && new RegExp(no)]);
+function enGrupo(m, k) {
+  const t = sinTildes(m.nombre + ' | ' + (m.original || '')), [si, need, no] = RX[k] || [];
+  if (!si || !si.test(t) || (no && no.test(t))) return false;
+  return !need || need.test(t) || m.tema === 'Maquetas y miniaturas';
+}
+let grupo = '';
+// Lo que escribes y es una de tus cosas usa la regla del grupo (revisada a mano), no la búsqueda suelta
+const ALIAS = {"ps5": "ps5", "playstation": "ps5", "play": "ps5", "play 5": "ps5", "playstation 5": "ps5", "dualsense": "ps5", "switch": "switch", "nintendo": "switch", "nintendo switch": "switch", "reloj": "reloj", "relojes": "reloj", "seiko": "reloj", "relojes seiko": "reloj", "dacia": "duster", "duster": "duster", "dacia duster": "duster", "explorer": "explorer", "ford explorer": "explorer", "coches para imprimir": "maqueta", "maqueta coche": "maqueta", "maquetas de coches": "maqueta", "coches de juguete": "maqueta", "toyota": "toyota", "hilux": "toyota", "toyota hilux": "toyota", "ford": "ford", "iphone": "iphone", "tablet": "tablet", "tablets": "tablet", "ipad": "tablet", "bano": "bano", "banos": "bano", "moneda": "monedas", "monedas": "monedas", "billete": "billetes", "billetes": "billetes", "oficina": "oficina", "camara": "camara", "camaras": "camara", "aspiradora": "aspiradora", "aspiradoras": "aspiradora", "aspirador": "aspiradora", "enfermera": "enfermera", "enfermero": "enfermera", "enfermeria": "enfermera", "enfermeras": "enfermera", "informatica": "informatica", "obra": "obra", "construccion": "obra", "herramientas de obra": "obra", "esqui": "esqui", "nieve": "esqui", "andorra": "andorra", "venezuela": "venezuela", "venezolano": "venezuela"};
+
 let SUG = [], SUGi = -1, PALABRAS = null;
+function cuantosGrupo(k) { return MODELOS.filter(m => enGrupo(m, k)).length; }
 function cuantos(texto) { const q = sinTildes(texto).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); return q.length ? MODELOS.filter(m => puntos(m, q) > 0).length : 0; }
 function palabrasBiblio() {  // palabras de los nombres en castellano, con cuántas veces salen
   if (PALABRAS && PALABRAS._n === MODELOS.length) return PALABRAS;
@@ -661,10 +678,10 @@ function sugerir() {
   const txt = sinTildes(inp.value).trim(), ult = txt.split(/\s+/).pop() || '';
   let html = '';
   SUG = [];
-  const nuestro = NUESTRO.filter(([t, q]) => !txt || sinTildes(t + ' ' + q).includes(ult));
+  const nuestro = NUESTRO.filter(([t, q]) => !txt || sinTildes(t + ' ' + q).split(/[^a-z0-9ñ]+/).some(w => w.startsWith(ult)));
   if (nuestro.length) {
     html += `<div class="t">${txt ? 'Lo nuestro' : 'Lo nuestro: toca para verlo'}</div>`;
-    for (const [t, q] of nuestro.slice(0, txt ? 5 : 20)) { const n = cuantos(q); SUG.push(q); html += `<div class="o" data-i="${SUG.length - 1}"><span>${t}</span><small>${n} modelos</small></div>`; }
+    for (const [t, q] of nuestro.slice(0, txt ? 5 : 30)) { const n = cuantosGrupo(q); SUG.push('#' + q); html += `<div class="o" data-i="${SUG.length - 1}"><span>${t}</span><small>${n} modelos</small></div>`; }
   }
   if (ult.length >= 2) {
     const pre = txt.slice(0, txt.length - ult.length);
@@ -682,10 +699,13 @@ function sugerir() {
   Object.assign(caja.style, { left: r.left + 'px', top: (r.bottom + 4) + 'px', width: Math.max(r.width, 280) + 'px' });
   caja.hidden = false;
 }
-function elegir(i) { $('#buscar').value = SUG[i] || $('#buscar').value; $('#sug').hidden = true; pintarTemas(); pintar(); $('#buscar').blur(); }
+function elegir(i) {
+  const v = SUG[i] || '';
+  if (v.startsWith('#')) { grupo = v.slice(1); $('#buscar').value = ''; } else { grupo = ''; $('#buscar').value = v || $('#buscar').value; }
+  $('#sug').hidden = true; pintarTemas(); pintar(); $('#buscar').blur(); }
 $('#sug').addEventListener('mousedown', e => { const o = e.target.closest('.o'); if (o) { e.preventDefault(); elegir(+o.dataset.i); } });
 $('#buscar').addEventListener('focus', sugerir);
-$('#buscar').addEventListener('input', sugerir);
+$('#buscar').addEventListener('input', () => { if (grupo && $('#buscar').value) { grupo = ''; pintarTemas(); pintar(); } sugerir(); });
 $('#buscar').addEventListener('blur', () => setTimeout(() => $('#sug').hidden = true, 150));
 $('#buscar').addEventListener('keydown', e => {
   const caja = $('#sug'); if (caja.hidden || !SUG.length) return;
