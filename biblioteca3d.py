@@ -94,7 +94,9 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 return self.responder({'ok': True, 'v': int(os.path.getmtime(os.path.join(AQUI, 'biblioteca.html'))),
                                        'c': int(os.path.getmtime(cat)) if os.path.exists(cat) else 0})
             if u.path == '/api/actualizar':
-                n = len(hacer_catalogo()); return self.responder({'ok': True, 'modelos': n})
+                t0 = time.time(); cat = hacer_catalogo()
+                nuevos = sum(1 for m in cat if (m.get('llegada') or 0) >= t0 - 2)
+                return self.responder({'ok': True, 'modelos': len(cat), 'nuevos': nuevos, 'segundos': round(time.time() - t0)})
             if u.path == '/api/tv/buscar':
                 return self.responder({'ok': True, 'hits': thingiverse.buscar(q.get('q', ''), int(q.get('p', '1')))})
             if u.path == '/api/tv/traer':

@@ -116,12 +116,16 @@ CAD = re.compile(r'\.(step|stp)$', re.I)   # archivos para editar en CAD: si hay
 REPUESTO = re.compile(r'\b(spare|extra|replacement)\b', re.I)
 VECES = re.compile(r'(?:\b[x×]\s?(\d+)\b|\b(\d+)\s?[x×]\b|\b(\d+)\s?(?:pcs|pieces|stk)\b)', re.I)
 
-def palabras(nombre):
+import functools
+@functools.lru_cache(maxsize=None)
+def _palabras(nombre):
     n = re.sub(r'\.(stl|3mf|obj|step|stp)$', '', nombre, flags=re.I)
     n = re.sub(r'\+Model from @.*$', '', n)
     n = re.sub(r'\s+-\s+[\w.]+\.com$', '', n.replace('_', ' '), flags=re.I)
     n = re.sub(r'([a-z])([A-Z])', r'\1 \2', n)         # CamelCase → Camel Case
-    return [w for w in re.split(r'[\s\-]+', n) if w]
+    return tuple(w for w in re.split(r'[\s\-]+', n) if w)
+
+def palabras(nombre): return list(_palabras(nombre))
 
 def castellano(nombre, titulo_modelo=''):
     """«Can_Holder_Shelf_lower_front.stl» → «Estante de soporte de lata (de abajo, de delante)»."""

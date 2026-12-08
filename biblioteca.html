@@ -14,6 +14,7 @@
   .fila1 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   h1 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 10px; }
   h1 img { width: 34px; height: 34px; border-radius: 8px; }
+  h1 .dueno { display: block; font-size: 12px; font-weight: 600; color: var(--acc); letter-spacing: .3px; margin-top: 1px; }
   h1 small { font-size: 13px; color: var(--muted); font-weight: 400; }
   input[type=search], select { background: #0f1823; border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 10px 14px; font: inherit; }
   #buscar { flex: 1; min-width: 220px; }
@@ -47,6 +48,10 @@
   .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
   .tarjeta { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: pointer; transition: transform .12s, border-color .12s; position: relative; }
   .tarjeta:hover { transform: translateY(-3px); border-color: var(--brand); }
+  .tarjeta .corazon { position: absolute; top: 8px; right: 8px; z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 0; padding: 0;
+    background: rgba(15,20,27,.6); font-size: 20px; line-height: 40px; text-align: center; cursor: pointer; justify-content: center; box-shadow: 0 1px 4px #0006; }
+  .tarjeta .corazon:hover { transform: scale(1.12); background: rgba(15,20,27,.85); }
+  .tarjeta .corazon.on { background: rgba(255,255,255,.9); }
   .tarjeta .foto { aspect-ratio: 1; background: #fff center/contain no-repeat; }
   .tarjeta .txt { padding: 10px 12px 12px; }
   .tarjeta h3 { margin: 0; font-size: 15px; }
@@ -120,13 +125,13 @@
 <body>
 <header>
   <div class="fila1">
-    <h1><img src="icon-192.png" alt="">Biblioteca 3D <small id="cuenta"></small></h1>
+    <h1><img src="icon-192.png" alt=""><span>Biblioteca 3D <small id="cuenta"></small><span class="dueno">de Emmanuel Díaz</span></span></h1>
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <select id="orden" title="Ordenar" onchange="pintar()"><option value="">Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <button class="sec" onclick="$('#foto3d').classList.add('on')" title="Convierte una foto en una pieza para imprimir">📷 Foto a 3D</button>
-    <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Qué significa cada cosa">❓ Ayuda</button>
+    <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Ayuda: qué significa cada cosa (horas, colores, «Mira la ficha»…)">❓</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
   <div class="chips" id="secciones"></div>
@@ -174,6 +179,12 @@
   <h2>❓ Qué significa cada cosa</h2>
   <p><b>📷 Foto a 3D:</b> aquí se hacen litofanías, relieves y siluetas (llaveros) sin internet. Una figura completa en 3D desde una foto (una persona, una mascota, un coche) se hace con inteligencia artificial en la web: MakerWorld («Image to 3D»), Tripo o Meshy (tienen pruebas gratis). Bajas el STL que te dan y lo metes en <code>biblioteca\mios\&lt;nombre&gt;</code>.</p>
   <dl>
+    <dt>❤️ Me gustan</dt><dd>Los que marcaste con el corazón (toca el ❤️ de la esquina de cada foto; no hace falta abrirla).</dd>
+    <dt>🔥 Tendencias</dt><dd>Publicados en el último año y que se llevan más de 100 «me gusta» al mes: lo que más gusta ahora.</dd>
+    <dt>🆕 Novedades</dt><dd>Publicados en los últimos 3 meses.</dd>
+    <dt>🕒 Recién bajados</dt><dd>Los que han entrado en tu biblioteca en las últimas 24 horas.</dd>
+    <dt>🏆 Clásicos</dt><dd>Los de siempre: más de 10 000 «me gusta».</dd>
+    <dt>📦 Antiguos</dt><dd>Modelos viejos que se esconden para no llenar la lista (no se borran).</dd>
     <dt>🧵 PLA</dt><dd>El filamento más fácil y barato. Para casi todo: figuras, cajas, decoración. No le gusta el calor (dentro del coche en verano se deforma).</dd>
     <dt>🧵 PETG</dt><dd>Más fuerte y aguanta agua, sol y calor. Para el coche, el jardín y piezas que hacen fuerza. Se imprime un poco más despacio.</dd>
     <dt>🧵 TPU</dt><dd>Flexible, como goma: fundas, topes, ruedas. Va directo al cabezal (no por el ACE) y muy despacio.</dd>
@@ -209,6 +220,11 @@ async function api(ruta) {  // las órdenes al programa llevan su cabecera
   const r = await fetch('/api/' + ruta, { headers: { 'X-Biblioteca': '1' } });
   return r.json();
 }
+function corazon(id, b) {  // ❤️ desde la tarjeta, sin abrirla y sin mover la lista
+  MARCAS[id] = Object.assign({}, MARCAS[id], { fav: !(MARCAS[id] || {}).fav }); localStorage.setItem('bib3d_marcas', JSON.stringify(MARCAS));
+  b.classList.toggle('on', MARCAS[id].fav); b.textContent = MARCAS[id].fav ? '❤️' : '🤍'; b.title = MARCAS[id].fav ? 'Quitar de «Me gustan»' : 'Me gusta';
+  if (filtro === 'fav' || seccion === 'fav') { pintarTemas(); pintar(); } else pintarTemas();
+}
 function marcar(id, k) { MARCAS[id] = Object.assign({}, MARCAS[id], { [k]: !(MARCAS[id] || {})[k] }); localStorage.setItem('bib3d_marcas', JSON.stringify(MARCAS)); pintar(); abrirFicha(id); }
 
 // ── Mis modelos ──
@@ -231,7 +247,7 @@ function pintarTemas() {
   $('#fila-sel').hidden = false;
   const chip = (on, n, click, t) => `<span class="chip ${on ? 'on' : ''} ${!on && n === 0 ? 'cero' : ''}" onclick="${click};pintarTemas();pintar()">${t}${n !== null ? ' <small>' + n + '</small>' : ''}</span>`;
   // Secciones (07/12): para encontrar lo bueno y lo nuevo. Los números ya cuentan con los demás filtros puestos
-  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Clásicos'], ['antiguo', '📦 Antiguos']];
+  const S = [['', '✨ Todo'], ['fav', '❤️ Me gustan'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Clásicos'], ['antiguo', '📦 Antiguos']];
   $('#secciones').innerHTML = S.map(([k, t]) => chip(k === seccion, k ? contar({ seccion: k }) : null, `seccion='${k}'`, t)).join('');
   // Colecciones (07/12): grupos listos para elegir sin buscar
   const C = [['', '📚 Todas'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ Menos de 1 h'], ['colores', '🎨 Colores']];
@@ -262,6 +278,7 @@ function visibles() {
     // Al buscar se mira en toda la biblioteca (07/12): la sección no limita
     if (q.length || grupo || ga) {}
     else if (seccion === 'antiguo') { if (!m.antiguo) return false; }
+    else if (seccion === 'fav') { if (!(MARCAS[m.id] || {}).fav) return false; }
     else if (seccion && !(m.secciones || []).includes(seccion)) return false;
     // Los antiguos (07/12) solo salen en «📦 Antiguos», o si los marcaste tú (❤️, 💡, ✅)
     else if (m.antiguo && !(MARCAS[m.id] || {}).fav && !NUBE[m.id]) return false;
@@ -378,7 +395,8 @@ function pintar() {
   $('#rejilla').innerHTML = v.length ? v.map(m => {
     const mk = MARCAS[m.id] || {}, n = NUBE[m.id];
     return `<div class="tarjeta" onclick="abrirFicha('${m.id}')">
-      <div class="marcas">${mk.fav ? '<span class="marca">❤️</span>' : ''}${n === 'quiero' ? '<span class="marca">💡</span>' : ''}${n === 'impreso' ? '<span class="marca">✅</span>' : ''}</div>
+      <button class="corazon ${mk.fav ? 'on' : ''}" title="${mk.fav ? 'Quitar de «Me gustan»' : 'Me gusta'}" onclick="event.stopPropagation();corazon('${m.id}',this)">${mk.fav ? '❤️' : '🤍'}</button>
+      <div class="marcas">${n === 'quiero' ? '<span class="marca">💡</span>' : ''}${n === 'impreso' ? '<span class="marca">✅</span>' : ''}</div>
       <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
@@ -613,9 +631,14 @@ async function quitar(id) {
 }
 async function actualizar() {
   if (!EN_PC) return cargar();
-  aviso('🔄 Leyendo la carpeta… (puede tardar un poco)');
-  try { const r = await api('actualizar'); await cargar(); cargarNube(); aviso(r.ok ? `✓ ${r.modelos} modelos` : '⚠️ ' + r.error); }
-  catch (e) { aviso('⚠️ No se pudo actualizar'); }
+  const b = $('#b-act'); if (b.disabled) return;
+  b.disabled = true; b.textContent = '⏳ Actualizando…';
+  aviso('🔄 Leyendo la carpeta… (unos 15 segundos)');
+  try {
+    const r = await api('actualizar'); await cargar(); cargarNube();
+    aviso(r.ok ? `✓ ${r.modelos} modelos` + (r.nuevos ? ` · ${r.nuevos} nuevos (están en «🕒 Recién bajados»)` : ' · nada nuevo') + ` · ${r.segundos} s` : '⚠️ ' + r.error);
+  } catch (e) { aviso('⚠️ No se pudo actualizar'); }
+  b.disabled = false; b.textContent = '🔄 Actualizar';
 }
 
 // ── Buscar en Thingiverse ──

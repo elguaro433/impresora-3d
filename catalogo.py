@@ -2,7 +2,7 @@
 # Lee las carpetas de biblioteca/: anycubic (los 10 de Anycubic), nasa (uno por carpeta) y mios (los tuyos).
 # Para añadir un modelo tuyo: crea biblioteca/mios/<Nombre>/ y mete dentro los .stl/.3mf y una foto (.jpg/.png).
 # Uso: python catalogo.py   (el programa «Biblioteca 3D» lo llama solo al pulsar «Actualizar»)
-import io, json, os, re, struct, zipfile
+import time, io, json, os, re, struct, zipfile
 import piezas
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -280,8 +280,18 @@ def medir(ruta):
         return None
 
 _CACHE = {}
+# Más rápido (08/12): cada archivo se mira una sola vez por vuelta, y las rutas relativas se cortan sin os.path.relpath (lento en Windows)
+_STAT = {}
+def _stat(ruta):
+    st = _STAT.get(ruta)
+    if st is None: st = _STAT[ruta] = os.stat(ruta)
+    return st
+def _rel(p, base):
+    b = base.rstrip('\\/') + os.sep
+    return p[len(b):] if p.startswith(b) else os.path.relpath(p, base)
+
 def medir_con_cache(ruta):
-    st = os.stat(ruta); k = '%s|%d|%d' % (os.path.relpath(ruta, BIB), st.st_size, int(st.st_mtime))
+    st = _stat(ruta); k = '%s|%d|%d' % (_rel(ruta, BIB), st.st_size, int(st.st_mtime))
     v = _CACHE.get(k)
     raro = v and v.get('v') != 2 and v.get('mm') and not (15 <= max(v['mm']) <= 2000)  # medido antes de cambiar la unidad
     obj_sin_medir = v is None and ruta.lower().endswith('.obj')  # antes no se leían los OBJ
@@ -329,7 +339,7 @@ def foto_de_3mf(ruta):
 _PIEZAS_ES = {}
 _SURTIDOS = None
 def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta, archivos, foto, nota='', colores=''):
-    rel = lambda p: os.path.relpath(p, AQUI).replace('\\', '/')
+    rel = lambda p: _rel(p, AQUI).replace('\\', '/')
     mini = os.path.join(MINI, id_ + '.jpg')
     try:
         # Se rehace si la foto es más nueva o si ahora la portada es OTRA foto (aunque sea más antigua)
@@ -385,7 +395,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         if lam:   # tiempo y gramos reales del Anycubic Slicer Next (laminado en PLA)
             mins = max(1, round(lam['min'] * VELOCIDAD_FIL.get(fil, 1)))
             if lam.get('g'): g = max(1, round(lam['g']))
-        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(os.path.getsize(a) / 1e6, 2), 'mm': m,
+        arch.append({'nombre': os.path.basename(a), 'ruta': rel(a), 'mb': round(_stat(a).st_size / 1e6, 2), 'mm': m,
                      'g': None if muestra else g, 'min': mins, 'muestra': muestra, 'laminado': bool(lam),
                      'cabe': cabe_en_maquina(m), 'sop': med.get('sop') or 0, 'esc': med.get('esc', 1)})
     # Para qué es cada archivo (principal, x2, otra versión, repuesto, montado) y cuáles se imprimen
@@ -577,8 +587,8 @@ def laminado(ruta, med):
     if not _LAMINADO:
         rl = os.path.join(BIB, 'laminado_cache.json')
         _LAMINADO.update(json.load(open(rl, encoding='utf-8')) if os.path.exists(rl) else {'': {}})
-    st = os.stat(ruta)
-    k = '%s|%d|%d|%g|%d' % (os.path.relpath(ruta, AQUI).replace('\\', '/'),st.st_size, int(st.st_mtime), med.get('esc', 1), (med.get('sop') or 0) > 2)
+    st = _stat(ruta)
+    k = '%s|%d|%d|%g|%d' % (_rel(ruta, AQUI).replace('\\', '/'),st.st_size, int(st.st_mtime), med.get('esc', 1), (med.get('sop') or 0) > 2)
     r = _LAMINADO.get(k)
     return r if r and r.get('ok') and r.get('min') else None
 
@@ -600,27 +610,27 @@ def fecha_por_numero(n):
             return dt.date.fromordinal(round(d(fa) + k * (d(fb) - d(fa)))).isoformat()
     return _FECHAS_ID[-1][1]
 
-# ── Secciones para encontrar lo mejor (Emmanuel, 07/12: «tendencias, novedades, recientes») ──
-#   tendencia: lo que está gustando AHORA: publicado en los últimos 2 años y con muchos «me gusta» por mes
-#   novedad:   publicado desde 2024
-#   reciente:  los 60 últimos que han entrado en la biblioteca
-#   top:       los 100 con más «me gusta» de siempre (los clásicos)
+# ── Secciones para encontrar lo mejor (Emmanuel, 07/12; revisado 08/12: antes eran listas fijas de 60 y 100) ──
+#   tendencia: publicado en el último año y con más de 100 «me gusta» al mes (lo que gusta AHORA)
+#   novedad:   publicado en los últimos 3 meses
+#   reciente:  entró en la biblioteca en las últimas 24 horas
+#   top:       los clásicos de siempre: más de 10 000 «me gusta»
 def secciones(modelos):
-    import datetime as dt
+    import datetime as dt, time
     hoy = dt.date.today()
-    hace2 = hoy.replace(year=hoy.year - 2).isoformat()
+    hace1 = (hoy - dt.timedelta(days=365)).isoformat()
+    hace3m = (hoy - dt.timedelta(days=91)).isoformat()
+    ayer = time.time() - 86400
     for m in modelos:
         m['secciones'] = []
         pub = m.get('publicado')
         if pub:
             meses = max(2, (hoy - dt.date.fromisoformat(pub)).days / 30.4)
             m['ritmo'] = round((m.get('megusta') or 0) / meses, 1)   # «me gusta» al mes
-            if pub >= '2024-01-01': m['secciones'].append('novedad')
-    recientes = [m for m in modelos if m.get('ritmo') is not None and m['publicado'] >= hace2]
-    for m in sorted(recientes, key=lambda m: -m['ritmo'])[:60]:
-        if m['ritmo'] >= 20: m['secciones'].append('tendencia')
-    for m in sorted([m for m in modelos if m.get('llegada')], key=lambda m: -m['llegada'])[:60]: m['secciones'].append('reciente')
-    for m in sorted([m for m in modelos if m.get('megusta')], key=lambda m: -m['megusta'])[:100]: m['secciones'].append('top')
+            if pub >= hace1 and m['ritmo'] >= 100: m['secciones'].append('tendencia')
+            if pub >= hace3m: m['secciones'].append('novedad')
+        if (m.get('llegada') or 0) >= ayer: m['secciones'].append('reciente')
+        if (m.get('megusta') or 0) >= 10000: m['secciones'].append('top')
     # «Antiguos» (Emmanuel, 07/12: «limpiar lo viejo»): no se borran, se esconden y hay un botón para verlos.
     # Publicados antes de 2017 con menos de 3000 «me gusta», o hasta 2019 si la portada es solo un render.
     # Nunca los útiles (repuestos, herramientas, electrónica, impresora, coche) ni los 100 clásicos.
@@ -657,7 +667,12 @@ def colecciones(modelos):
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
 
+_LLEGADAS = {}
 def hacer():
+    _STAT.clear()
+    rl = os.path.join(BIB, 'llegadas.json')
+    _LLEGADAS.clear()
+    if os.path.exists(rl): _LLEGADAS.update(json.load(open(rl, encoding='utf-8')))
     os.makedirs(MINI, exist_ok=True)
     rn = os.path.join(BIB, 'nombres_es.json')
     nombres = json.load(open(rn, encoding='utf-8')) if os.path.exists(rn) else {}
@@ -717,11 +732,13 @@ def hacer():
                                 '%s «me gusta» en %s' % (info.get('megusta', 0), web), 'Un color (PLA)'))
             salida[-1]['descripcion'] = info.get('descripcion', '')[:1200]
             salida[-1]['megusta'] = info.get('megusta', 0)
-            salida[-1]['llegada'] = int(min(os.path.getctime(c), os.path.getmtime(inf)))   # cuándo se bajó (la carpeta se crea al bajarlo)
+            # Cuándo entró (08/12): se apunta la primera vez que se ve en llegadas.json; Windows cambia la fecha de las carpetas al tocarlas
+            if pref + info['id'] not in _LLEGADAS: _LLEGADAS[pref + info['id']] = int(time.time())
+            salida[-1]['llegada'] = _LLEGADAS[pref + info['id']]
             salida[-1]['publicado'] = info.get('fecha') or (fecha_por_numero(int(info['id'])) if pref == 'tv-' else None)
             _det = {x.get('f'): x for x in info.get('detalle', [])}
             salida[-1]['portadaRender'] = bool(_det.get(info.get('portada_fija') or info.get('portada'), {}).get('render'))
-            salida[-1]['fotos'] = [os.path.relpath(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
+            salida[-1]['fotos'] = [_rel(os.path.join(c, f), AQUI).replace(os.sep, '/') for f in info.get('fotos', []) if os.path.exists(os.path.join(c, f))]
             total = info.get('archivos') or 0
             if total > len(arch):  # el descargador solo baja los 12 primeros
                 salida[-1]['faltan'] = total - len(arch)
@@ -771,15 +788,16 @@ def hacer():
     for x in salida:
         t = temas_fijos.get(clave_nombre(x['id']))
         if t: x['tema'] = t
-    json.dump(_CACHE, open(cache, 'w', encoding='utf-8'))
-    json.dump(_ORIGEN, open(ORIGEN_MINI, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    open(cache, 'w', encoding='utf-8').write(json.dumps(_CACHE))
+    open(os.path.join(BIB, 'llegadas.json'), 'w', encoding='utf-8').write(json.dumps(_LLEGADAS))
+    open(ORIGEN_MINI, 'w', encoding='utf-8').write(json.dumps(_ORIGEN, ensure_ascii=False))
     secciones(salida)
     colecciones(salida)
     # Se escribe en un archivo aparte y luego se cambia de golpe (07/12): si dos lo hacen a la vez, no se rompe
     tmp = os.path.join(BIB, 'catalogo.json.%d.tmp' % os.getpid())
     with open(tmp, 'w', encoding='utf-8') as f_:
-        json.dump({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
-                  f_, ensure_ascii=False, indent=1)
+        f_.write(json.dumps({'actualizado': __import__('datetime').date.today().isoformat(), 'maquina': MAQUINA, 'modelos': salida},
+                            ensure_ascii=False, separators=(',', ':')))
     os.replace(tmp, os.path.join(BIB, 'catalogo.json'))
     return salida
 
