@@ -139,3 +139,56 @@ if __name__ == '__main__':
     stl, png, txt = convertir(open(foto, 'rb').read(), modo, ancho, anilla='anilla' in sys.argv)
     base = os.path.splitext(foto)[0] + '_' + modo
     open(base + '.stl', 'wb').write(stl); open(base + '.png', 'wb').write(png); print(txt)
+
+
+# ── 🤖 Figura con IA (08/12): la hace ia\figura.py (TripoSR) con su propio Python, en la gráfica del PC ──
+IA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ia')
+
+
+def ia_instalada():
+    return os.path.exists(os.path.join(IA, 'venv', 'Scripts', 'python.exe')) and os.path.exists(os.path.join(IA, 'figura.py'))
+
+
+def vista_malla(stl_bytes, lado=420):
+    """Dibujo sombreado de la figura vista de frente y un poco desde arriba (sin programas extra)."""
+    from PIL import ImageDraw
+    n = struct.unpack('<I', stl_bytes[80:84])[0]
+    d = np.frombuffer(stl_bytes[84:84 + n * 50], dtype=np.dtype([('n', '<f4', 3), ('v', '<f4', (3, 3)), ('a', '<u2')]))
+    v = d['v'].astype(np.float64)
+    a, b = np.radians(-25), np.radians(20)        # gira un poco para que se vea el volumen
+    rz = np.array([[np.cos(a), -np.sin(a), 0], [np.sin(a), np.cos(a), 0], [0, 0, 1]])
+    rx = np.array([[1, 0, 0], [0, np.cos(b), -np.sin(b)], [0, np.sin(b), np.cos(b)]])
+    v = v @ rz.T @ rx.T
+    nor = np.cross(v[:, 1] - v[:, 0], v[:, 2] - v[:, 0]); nor /= np.linalg.norm(nor, axis=1, keepdims=True) + 1e-12
+    luz = np.clip(-nor[:, 1] * 0.75 + nor[:, 2] * 0.45 + 0.25, 0.12, 1)
+    x, z, prof = v[..., 0], v[..., 2], v[..., 1].mean(1)
+    esc = (lado - 30) / max(np.ptp(x), np.ptp(z))
+    px = (x - x.min()) * esc + (lado - np.ptp(x) * esc) / 2
+    pz = lado - ((z - z.min()) * esc + (lado - np.ptp(z) * esc) / 2)
+    img = Image.new('RGB', (lado, lado), (16, 24, 35)); dib = ImageDraw.Draw(img)
+    for i in np.argsort(-prof):                  # de atrás hacia delante
+        c = int(70 + 170 * luz[i])
+        dib.polygon([(px[i, 0], pz[i, 0]), (px[i, 1], pz[i, 1]), (px[i, 2], pz[i, 2])], fill=(c, int(c * 0.93), int(c * 0.85)))
+    s = io.BytesIO(); img.save(s, 'PNG'); return s.getvalue()
+
+
+def figura_ia(datos, alto=80, detalle=192):
+    """Devuelve (stl, png, texto). Tarda 1-3 minutos; la primera vez carga el modelo (1,7 GB)."""
+    import subprocess, tempfile, shutil
+    if not ia_instalada(): raise RuntimeError('La IA no está instalada (falta la carpeta Impresora3D/ia)')
+    t = tempfile.mkdtemp()
+    try:
+        foto, stl = os.path.join(t, 'foto.png'), os.path.join(t, 'figura.stl')
+        Image.open(io.BytesIO(datos)).convert('RGB').save(foto)
+        r = subprocess.run([os.path.join(IA, 'venv', 'Scripts', 'python.exe'), os.path.join(IA, 'figura.py'), foto, stl, str(alto), str(detalle)],
+                           capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=900,
+                           env=dict(os.environ, PYTHONIOENCODING='utf-8'), creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        linea = next((l for l in r.stdout.splitlines() if l.startswith('OK ')), None)
+        if not linea or not os.path.exists(stl):
+            err = (r.stderr or r.stdout).strip().splitlines()
+            raise RuntimeError('la IA falló: ' + (err[-1] if err else 'sin mensaje'))
+        stl_b = open(stl, 'rb').read()
+        medida = linea[3:].split(' · ')[0]
+        return stl_b, vista_malla(stl_b), 'Figura de %s. La parte de atrás se la imagina la IA: revísala en el laminador (puede necesitar soportes).' % medida
+    finally:
+        shutil.rmtree(t, ignore_errors=True)

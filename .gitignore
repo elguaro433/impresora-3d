@@ -12,3 +12,5 @@ biblioteca/printables/
 laminador/tmp/
 laminador/*.log
 biblioteca/*.tmp
+ia/*
+!ia/figura.py

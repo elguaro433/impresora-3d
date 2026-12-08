@@ -232,13 +232,15 @@ def _post_foto3d(self, ruta):
     if ruta == '/api/foto3d/traer':
         return _traer_imagen(self, str(d.get('url') or ''))
     if ruta == '/api/foto3d':
-        modo = d.get('modo') if d.get('modo') in ('litofania', 'relieve', 'silueta') else 'litofania'
+        modo = d.get('modo') if d.get('modo') in ('litofania', 'relieve', 'silueta', 'figura') else 'litofania'
         datos = base64.b64decode(d['foto'])
-        stl, png, txt = foto3d.convertir(datos, modo, min(330, max(20, float(d.get('ancho') or 100))),
+        if modo == 'figura':
+            stl, png, txt = foto3d.figura_ia(datos, min(330, max(20, float(d.get('ancho') or 80))))
+        else: stl, png, txt = foto3d.convertir(datos, modo, min(330, max(20, float(d.get('ancho') or 100))),
                                          min(15, max(0.5, float(d.get('grosor') or 3))), bool(d.get('invertir')),
                                          bool(d.get('anilla')), bool(d.get('marco', True)))
         nombre = re.sub(r'[<>:"/\\|?*]+', ' ', str(d.get('nombre') or 'Foto')).strip()[:60] or 'Foto'
-        etiqueta = {'litofania': 'litofanía', 'relieve': 'relieve', 'silueta': 'silueta'}[modo]
+        etiqueta = {'litofania': 'litofanía', 'relieve': 'relieve', 'silueta': 'silueta', 'figura': 'figura IA'}[modo]
         carpeta = os.path.join(mios, '%s (%s)' % (nombre, etiqueta))
         k = 2
         while os.path.exists(carpeta): carpeta = os.path.join(mios, '%s (%s %d)' % (nombre, etiqueta, k)); k += 1
