@@ -254,6 +254,20 @@ async function cargar() {
   const r = await fetch('biblioteca/catalogo.json?' + Date.now()); const d = await r.json();
   MODELOS = d.modelos; if (MODO === 'mis') { pintarTemas(); pintar(); }
 }
+// Se actualiza sola (08/12): si el catálogo cambia en el PC (descargas que siguen solas), se vuelve a leer
+let CAT_FECHA = '';
+async function vigilarCatalogo() {
+  try {
+    const f = (await fetch('biblioteca/catalogo.json', { method: 'HEAD', cache: 'no-store' })).headers.get('Last-Modified') || '';
+    if (CAT_FECHA && f && f !== CAT_FECHA && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on') && !$('#b-act').disabled) {
+      const antes = MODELOS.length, y = window.scrollY;
+      await cargar(); window.scrollTo(0, y);
+      if (MODELOS.length > antes) aviso(`🆕 ${MODELOS.length - antes} modelos nuevos (míralos en «🕒 Recién bajados»)`);
+    }
+    if (f && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on')) CAT_FECHA = f;
+  } catch (e) {}
+}
+setInterval(vigilarCatalogo, 90000); setTimeout(vigilarCatalogo, 3000);
 async function cargarNube() {
   if (!EN_PC) return;
   try { const r = await api('nube'); if (r.ok) { NUBE = r.marcas; if (MODO === 'mis') { pintarTemas(); pintar(); } } } catch (e) {}
