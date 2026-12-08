@@ -228,6 +228,8 @@ def _post_foto3d(self, ruta):
     if n > 40e6: return self.responder({'ok': False, 'error': 'La foto es demasiado grande'}, 413)
     d = json.loads(self.rfile.read(n) or b'{}')
     mios = os.path.join(AQUI, 'biblioteca', 'mios')
+    if ruta == '/api/foto3d/traer':
+        return _traer_imagen(self, str(d.get('url') or ''))
     if ruta == '/api/foto3d':
         modo = d.get('modo') if d.get('modo') in ('litofania', 'relieve', 'silueta') else 'litofania'
         datos = base64.b64decode(d['foto'])
@@ -253,6 +255,34 @@ def _post_foto3d(self, ruta):
         stl = [os.path.join(carpeta, x) for x in os.listdir(carpeta) if x.lower().endswith('.stl')]
         subprocess.Popen([SLICER] + stl, cwd=os.path.dirname(SLICER)); return self.responder({'ok': True})
     return self.responder({'ok': False, 'error': 'No sé hacer eso'}, 404)
+
+def _traer_imagen(self, url):
+    """Baja una imagen de internet (enlace pegado o arrastrado) y la devuelve tal cual, comprobando que es una imagen."""
+    import urllib.request, urllib.parse, ipaddress, socket, io as _io
+    from PIL import Image
+    try:
+        u = urllib.parse.urlparse(url)
+        if u.scheme not in ('http', 'https') or not u.hostname: raise ValueError('el enlace no es de internet')
+        for info in socket.getaddrinfo(u.hostname, None):
+            ip = ipaddress.ip_address(info[4][0])
+            if ip.is_private or ip.is_loopback or ip.is_link_local: raise ValueError('ese enlace no vale')
+        # curl de Windows usa los certificados del sistema (Python falla con algunas webs, p. ej. Wikipedia)
+        r = subprocess.run(['curl.exe', '-sSfL', '--max-time', '25', '--max-filesize', '25000000', '--proto', '=http,https',
+                            '-A', 'Mozilla/5.0', '-H', 'Accept: image/*,*/*', url], capture_output=True, timeout=40,
+                           creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        if r.returncode: raise ValueError('la página no deja bajarla')
+        datos = r.stdout
+        if len(datos) > 25_000_000: raise ValueError('la imagen es demasiado grande')
+        im = Image.open(_io.BytesIO(datos)); im.load()
+        if im.format not in ('JPEG', 'PNG', 'WEBP', 'GIF', 'BMP'):
+            b = _io.BytesIO(); im.convert('RGB').save(b, 'PNG'); datos, fmt = b.getvalue(), 'PNG'
+        else: fmt = im.format
+    except Exception as e:
+        msg = str(e) if isinstance(e, ValueError) else 'no es una imagen o la página no deja bajarla'
+        return self.responder({'ok': False, 'error': msg}, 400)
+    self.send_response(200)
+    self.send_header('Content-Type', 'image/' + fmt.lower()); self.send_header('Content-Length', str(len(datos)))
+    self.end_headers(); self.wfile.write(datos)
 
 def abrir_ventana():
     url = 'http://127.0.0.1:%d/biblioteca.html' % PUERTO

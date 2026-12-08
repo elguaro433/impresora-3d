@@ -105,6 +105,11 @@
   #foto3d .f3-modo.on { border-color: var(--brand); background: #1f3350; }
   #foto3d .f3-modo b { display: block; margin-bottom: 3px; }
   #foto3d .f3-modo small { color: var(--muted); }
+  #f3-zona { border: 2px dashed var(--line); border-radius: 14px; padding: 18px; text-align: center; cursor: pointer; background: #142030; display: flex; gap: 14px; align-items: center; justify-content: center; margin: 10px 0; }
+  #f3-zona:hover, #f3-zona.encima { border-color: var(--brand); background: #1a2c44; }
+  #f3-zona small { color: var(--muted); }
+  #f3-mini { max-height: 90px; max-width: 140px; border-radius: 8px; }
+  #foto3d kbd { background: #0f1823; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 12px; }
   #foto3d .f3-vistas { display: flex; gap: 12px; flex-wrap: wrap; }
   #foto3d .f3-vistas img { max-width: 360px; max-height: 300px; border-radius: 10px; background: #000; }
   #foto3d input[type=number], #foto3d input[type=text] { background: #0f1823; border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 7px 10px; font: inherit; width: 90px; }
@@ -155,7 +160,20 @@
   <button class="cerrar" onclick="$('#foto3d').classList.remove('on')">✕</button>
   <h2>📷 Foto a 3D</h2>
   <p style="color:var(--muted);margin-top:0">Elige una foto, cómo la quieres y pulsa «Hacer». Se guarda en <b>Míos</b> y la puedes abrir en el laminador.</p>
-  <div class="f3-fila"><input type="file" id="f3-foto" accept="image/*" onchange="f3Ver()"></div>
+  <div id="f3-zona" onclick="$('#f3-foto').click()">
+    <div id="f3-zona-t"><b>📥 Arrastra aquí una foto</b> o pégala con <kbd>Ctrl</kbd>+<kbd>V</kbd><br><small>También vale arrastrar una imagen desde una página de internet · o toca aquí para elegirla del PC</small></div>
+    <img id="f3-mini" hidden alt="">
+  </div>
+  <input type="file" id="f3-foto" accept="image/*" hidden onchange="f3Usar(this.files[0])">
+  <div class="f3-fila">
+    <input type="text" id="f3-url" placeholder="…o pega aquí el enlace de una imagen" style="flex:1;min-width:240px" onkeydown="if(event.key==='Enter')f3Traer()">
+    <button class="sec" onclick="f3Traer()">⬇️ Traer</button>
+  </div>
+  <div class="f3-fila">
+    <input type="text" id="f3-busca" placeholder="Buscar una imagen: logo Venezuela, silueta Hilux…" style="flex:1;min-width:240px" onkeydown="if(event.key==='Enter')f3Buscar()">
+    <button class="sec" onclick="f3Buscar()">🔎 Buscar en internet</button>
+  </div>
+  <div style="color:var(--muted);font-size:13px;margin-top:-4px">Al buscar se abre Google Imágenes: arrastra la imagen que te guste hasta este cuadro, o clic derecho → «Copiar imagen» y aquí <kbd>Ctrl</kbd>+<kbd>V</kbd>.</div>
   <div class="f3-fila">
     <div class="f3-modo on" data-m="litofania" onclick="f3Modo(this)"><b>💡 Litofanía</b><small>Placa fina: a contraluz se ve la foto. Para lámparas, ventanas, regalos con fotos de la familia.</small></div>
     <div class="f3-modo" data-m="relieve" onclick="f3Modo(this)"><b>🗿 Relieve</b><small>La foto en relieve sobre una placa: cuadro, posavasos, placa con un dibujo.</small></div>
@@ -714,18 +732,56 @@ function f3Modo(el) {
   $('#f3-grosor').value = F3.modo === 'silueta' ? 4 : 3;
   $('#f3-ancho').value = F3.modo === 'silueta' ? 50 : 100;
 }
-function f3Ver() {
-  const a = $('#f3-foto').files[0]; if (!a) return;
-  $('#f3-orig').src = URL.createObjectURL(a); $('#f3-orig').hidden = false; $('#f3-vista').hidden = true; $('#f3-botones').hidden = true;
-  if (!$('#f3-nombre').value) $('#f3-nombre').value = a.name.replace(/\.[^.]+$/, '');
+function f3Usar(a, nombre) {
+  if (!a || !/^image\//.test(a.type)) { $('#f3-estado').textContent = '⚠️ Eso no es una imagen.'; return; }
+  F3.archivo = a; const u = URL.createObjectURL(a);
+  $('#f3-orig').src = u; $('#f3-orig').hidden = false; $('#f3-mini').src = u; $('#f3-mini').hidden = false;
+  $('#f3-zona-t').innerHTML = '<b>✅ Foto lista</b><br><small>Arrastra o pega otra para cambiarla</small>';
+  $('#f3-vista').hidden = true; $('#f3-botones').hidden = true; $('#f3-estado').textContent = '';
+  if (!$('#f3-nombre').value) $('#f3-nombre').value = (nombre || a.name || 'Foto').replace(/\.[^.]+$/, '').slice(0, 50);
 }
+async function f3Traer(url) {
+  url = (url || $('#f3-url').value).trim(); if (!url) return;
+  $('#f3-estado').textContent = '⏳ Trayendo la imagen…';
+  try {
+    if (url.startsWith('data:image/')) { const b = await (await fetch(url)).blob(); return f3Usar(b, 'Imagen'); }
+    const r = await fetch('/api/foto3d/traer', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) });
+    if (!r.ok) throw new Error((await r.json()).error);
+    const b = await r.blob(); f3Usar(b, decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || 'Imagen'));
+    $('#f3-url').value = '';
+  } catch (e) { $('#f3-estado').textContent = '⚠️ No se pudo traer: ' + e.message; }
+}
+function f3Buscar() {
+  const q = $('#f3-busca').value.trim(); if (!q) { $('#f3-busca').focus(); return; }
+  window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank');
+}
+(() => {
+  const z = $('#f3-zona'), caja = $('#foto3d');
+  ['dragenter', 'dragover'].forEach(t => caja.addEventListener(t, e => { e.preventDefault(); z.classList.add('encima'); }));
+  ['dragleave', 'drop'].forEach(t => caja.addEventListener(t, () => z.classList.remove('encima')));
+  caja.addEventListener('drop', e => {
+    e.preventDefault(); const dt = e.dataTransfer;
+    const f = [...dt.files].find(x => /^image\//.test(x.type)); if (f) return f3Usar(f);
+    let url = (dt.getData('text/uri-list') || '').split('\n').find(l => l && !l.startsWith('#'));
+    const html = dt.getData('text/html'); const m = html && html.match(/<img[^>]+src="([^"]+)"/i);
+    if (m) url = m[1].replace(/&amp;/g, '&');
+    url = url || dt.getData('text/plain'); if (url) f3Traer(url);
+  });
+  document.addEventListener('paste', e => {
+    if (!caja.classList.contains('on')) return;
+    const it = [...e.clipboardData.items].find(x => x.type.startsWith('image/'));
+    if (it) { e.preventDefault(); return f3Usar(it.getAsFile(), 'Imagen pegada'); }
+    const t = e.clipboardData.getData('text').trim();
+    if (/^(https?:|data:image)/.test(t) && document.activeElement.id !== 'f3-busca') { e.preventDefault(); f3Traer(t); }
+  });
+})();
 async function f3Hacer() {
-  const a = $('#f3-foto').files[0];
-  if (!a) { $('#f3-estado').textContent = 'Primero elige una foto.'; return; }
+  const a = F3.archivo;
+  if (!a) { $('#f3-estado').textContent = 'Primero pon una foto (arrástrala, pégala o elígela).'; return; }
   $('#f3-hacer').disabled = true; $('#f3-estado').textContent = '⏳ Haciendo la pieza…';
   try {
     const foto = await new Promise((ok, mal) => { const r = new FileReader(); r.onload = () => ok(r.result.split(',')[1]); r.onerror = mal; r.readAsDataURL(a); });
-    const cuerpo = { foto, modo: F3.modo, nombre: $('#f3-nombre').value || a.name, ancho: +$('#f3-ancho').value, grosor: +$('#f3-grosor').value,
+    const cuerpo = { foto, modo: F3.modo, nombre: $('#f3-nombre').value || a.name || 'Foto', ancho: +$('#f3-ancho').value, grosor: +$('#f3-grosor').value,
                      invertir: $('#f3-inv').checked, anilla: $('#f3-anilla').checked, marco: $('#f3-marco').checked };
     const r = await (await fetch('/api/foto3d', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) })).json();
     if (!r.ok) throw new Error(r.error);
