@@ -67,6 +67,13 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         cuerpo = json.dumps(datos, ensure_ascii=False).encode('utf-8')
         self.send_response(codigo); self.send_header('Content-Type', 'application/json; charset=utf-8')
         self.send_header('Content-Length', str(len(cuerpo))); self.end_headers(); self.wfile.write(cuerpo)
+    def do_POST(self):
+        if self.headers.get('X-Biblioteca') != '1': return self.send_error(403)
+        try:
+            if self.path.startswith('/api/foto3d'): return _post_foto3d(self, self.path)
+            self.send_error(404)
+        except Exception as e:
+            self.responder({'ok': False, 'error': str(e)}, 500)
     def do_GET(self):
         global ultimo_latido
         u = urllib.parse.urlparse(self.path); q = dict(urllib.parse.parse_qsl(u.query))
@@ -211,6 +218,39 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
             self.responder({'ok': False, 'error': 'No sé hacer eso'}, 404)
         except Exception as e:
             self.responder({'ok': False, 'error': str(e)}, 500)
+
+def _post_foto3d(self, ruta):
+    """📷 Foto a 3D: guarda la pieza en biblioteca/mios/<nombre>/ (con la foto) y la abre si se pide."""
+    import base64, re, foto3d
+    n = int(self.headers.get('Content-Length') or 0)
+    if n > 40e6: return self.responder({'ok': False, 'error': 'La foto es demasiado grande'}, 413)
+    d = json.loads(self.rfile.read(n) or b'{}')
+    mios = os.path.join(AQUI, 'biblioteca', 'mios')
+    if ruta == '/api/foto3d':
+        modo = d.get('modo') if d.get('modo') in ('litofania', 'relieve', 'silueta') else 'litofania'
+        datos = base64.b64decode(d['foto'])
+        stl, png, txt = foto3d.convertir(datos, modo, min(330, max(20, float(d.get('ancho') or 100))),
+                                         min(15, max(0.5, float(d.get('grosor') or 3))), bool(d.get('invertir')),
+                                         bool(d.get('anilla')), bool(d.get('marco', True)))
+        nombre = re.sub(r'[<>:"/\\|?*]+', ' ', str(d.get('nombre') or 'Foto')).strip()[:60] or 'Foto'
+        etiqueta = {'litofania': 'litofanía', 'relieve': 'relieve', 'silueta': 'silueta'}[modo]
+        carpeta = os.path.join(mios, '%s (%s)' % (nombre, etiqueta))
+        k = 2
+        while os.path.exists(carpeta): carpeta = os.path.join(mios, '%s (%s %d)' % (nombre, etiqueta, k)); k += 1
+        os.makedirs(carpeta)
+        open(os.path.join(carpeta, '%s.stl' % nombre), 'wb').write(stl)
+        open(os.path.join(carpeta, 'foto.png'), 'wb').write(png)
+        open(os.path.join(carpeta, 'original.jpg'), 'wb').write(datos)
+        return self.responder({'ok': True, 'carpeta': os.path.basename(carpeta), 'texto': txt, 'vista': base64.b64encode(png).decode()})
+    carpeta = os.path.normpath(os.path.join(mios, str(d.get('carpeta') or '')))
+    if not carpeta.startswith(mios + os.sep) or not os.path.isdir(carpeta): return self.responder({'ok': False, 'error': 'No encuentro la pieza'})
+    if ruta == '/api/foto3d/carpeta':
+        subprocess.Popen(['explorer', carpeta]); return self.responder({'ok': True})
+    if ruta == '/api/foto3d/laminar':
+        if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
+        stl = [os.path.join(carpeta, x) for x in os.listdir(carpeta) if x.lower().endswith('.stl')]
+        subprocess.Popen([SLICER] + stl, cwd=os.path.dirname(SLICER)); return self.responder({'ok': True})
+    return self.responder({'ok': False, 'error': 'No sé hacer eso'}, 404)
 
 def abrir_ventana():
     url = 'http://127.0.0.1:%d/biblioteca.html' % PUERTO
