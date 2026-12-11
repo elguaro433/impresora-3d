@@ -242,7 +242,7 @@ const gramosV = m => calculo(m).g;
 const peso = m => gramosV(m) ? `${gramosV(m)} g · ${eur(gramosV(m) * ({ PLA: 20, PETG: 22, TPU: 30, ASA: 25 }[m.filamento] || 20) / 1000)}` : '';
 // Nombre de pieza legible: sin extensión, sin «- 3DBenchy.com», sin guiones bajos
 const pieza = n => n.replace(/\.(stl|3mf|obj|step|stp)$/i, '').replace(/\+Model from @.*$/, '').replace(/[_]+/g, ' ').replace(/\s+-\s+[\w.]+\.com$/i, '').trim();
-function aviso(t) { const a = $('#aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', 4000); }
+function aviso(t, ms = 4000) { const a = $('#aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(a._t); a._t = setTimeout(() => a.style.display = 'none', ms); }
 async function api(ruta) {  // las órdenes al programa llevan su cabecera
   const r = await fetch('/api/' + ruta, { headers: { 'X-Biblioteca': '1' } });
   return r.json();
@@ -555,7 +555,7 @@ function abrirFicha(id) {
 function pintarCalculo(m) {
   const c = calculo(m), k = m.kobra || { avisos: [], consejos: [] };
   const ok = s => `<div class="ok">✅ ${s}</div>`, ojo = s => `<div class="ojo">⚠️ ${s}</div>`;
-  const avisos = k.avisos.filter(a => !/Mide más de 35|más de un día/.test(a));
+  const avisos = k.avisos.filter(a => !/Mide más de 35|más de un día|No cabe entero|Es muy grande/.test(a));
   $('#calculo').innerHTML = `
     <div class="resumen">
       <div class="caja"><small>⏱️ Tiempo aprox.</small><b>${c.min ? horas(c.min) : '—'}</b><i>${c.piezas > 1 ? c.piezas + ' piezas' : c.piezas ? '1 pieza' : 'ninguna pieza marcada'}</i></div>
@@ -563,10 +563,10 @@ function pintarCalculo(m) {
       <div class="caja"><small>🎯 Dificultad</small><b style="font-size:15px">${nivelHTML(m.dificultad)}</b><i>${esc((m.dificultad?.porque || []).join(', ') || 'sin complicaciones')}</i></div>
     </div>
     <div class="kobra"><h4>${c.cabe ? '✅' : '⚠️'} Para tu Kobra S1 Max</h4>
-      ${c.cabe ? ok(`Cabe en la cama (350 × 350 × 350 mm)${m.mm ? '. Pieza más grande: ' + mm(m.mm) : ''}`) : ojo('Alguna pieza mide más de 35 cm: en Slicer Next escálala o córtala.')}
+      ${c.cabe ? ok(`Cabe en la cama (350 × 350 × 350 mm)${m.mm ? '. Pieza más grande: ' + mm(m.mm) : ''}`) : m.archivos.filter(a => a.imprimir).length <= 1 ? ojo('Mide más de 35 cm: al abrirlo <b>se reduce solo</b> para que quepa.') : ojo('Alguna pieza mide más de 35 cm: en Slicer Next córtala (si se reduce, dejaría de encajar con las demás).')}
       ${c.piezas ? (c.camas <= 1 ? ok(c.piezas > 1 ? `<b>Todo en una sola tirada</b>: las ${c.piezas} piezas caben juntas en la cama` : 'Una sola tirada') :
         `<div class="ojo">🧩 <b>${c.camas} tiradas</b>: las ${c.piezas} piezas no caben a la vez; Slicer Next las reparte en ${c.camas} placas</div>`) : ''}
-      ${c.sop > 2 ? ojo('Tiene partes al aire: en Slicer Next activa <b>Soportes</b> (mejor «árbol»)') : ok('No necesita soportes')}
+      ${c.sop > 2 ? (m.colecciones || []).includes('montado') ? ok('Sale montado: se abre <b>sin soportes</b>, que lo dejarían pegado') : ok('Lleva <b>soportes</b> de árbol: ya se ponen solos al abrirlo') : ok('No necesita soportes')}
       ${ok(`Filamento: <b>${esc(m.filamentoModelo || 'PLA 1,75 mm')}</b>. ${esc(m.filamentoTxt || '')}`)}
       ${m.nColores > 1 && m.nColores <= 4 ? ok(`${m.nColores} colores: el ACE Pro los cambia solo (pon una bobina en cada hueco)`) : m.nColores <= 1 ? ok('Un solo color: sirve cualquier bobina') : ''}
       ${(k.consejos || []).map(s => `<div class="ok">💡 ${esc(s)}</div>`).join('')}${avisos.map(s => ojo(esc(s))).join('')}
@@ -597,15 +597,19 @@ function abrirElegidas(id) {
   const m = MODELOS.find(x => x.id === id), s = seleccion(m), ns = [];
   s.forEach((v, i) => { for (let k = 0; k < v; k++) ns.push(i); });
   if (!ns.length) return aviso('Marca al menos una pieza');
-  api(`abrir?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`).then(r => aviso(r.ok ? `🖨️ Abriendo ${ns.length} pieza${ns.length > 1 ? 's' : ''} en Slicer Next. Pulsa «Ordenar» (tecla A) para colocarlas.` : '⚠️ ' + r.error))
+  const b = $('#b-abrir'); if (b) b.disabled = true;
+  aviso('🔧 Preparándolo para tu Kobra S1 Max… (los grandes tardan hasta un minuto)', 180000);
+  api(`abrir?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`).then(r => aviso(!r.ok ? '⚠️ ' + r.error
+      : `${r.adaptado ? '🖨️ Listo para tu Kobra' + (r.ventanas > 1 ? ` (${r.ventanas} ventanas)` : '') + ': pulsa «Laminar»' : '⚠️ Abriendo'}${r.notas && r.notas.length ? ' · ' + r.notas.join(' · ') : ''}`, 12000))
+    .finally(() => { if (b) b.disabled = false; })
     .catch(() => aviso('⚠️ El programa no responde. Ciérralo y vuelve a abrir «Biblioteca 3D».'));
 }
 function pasosHTML(m) {
   const c = calculo(m), pasos = [
     `Pon en la impresora una bobina de <b>${esc(m.filamento || 'PLA')}</b>${m.nColores > 1 ? ` (${m.nColores} colores: una en cada hueco del ACE Pro)` : m.filamento === 'TPU' ? ' directa al cabezal, sin pasar por el ACE' : ''}.`,
-    `Pulsa <b>🖨️ Abrir en Slicer Next</b>: se abren juntas las piezas marcadas.`,
-    c.piezas > 1 ? `En Slicer Next pulsa <b>Ordenar</b> (tecla A) para colocarlas en la cama${c.camas > 1 ? `; saldrán ${c.camas} placas` : ''}.` : '',
-    `Elige el perfil (<b>0,20 mm Normal</b> si dudas) y el filamento${c.sop > 2 ? ', y activa <b>Soportes</b>' : ''}.`,
+    `Pulsa <b>🖨️ Abrir en Slicer Next</b>: se abre ya preparado para tu Kobra S1 Max, con las piezas colocadas, el tamaño real y soportes donde hagan falta.`,
+    c.camas > 1 ? `Saldrán ${c.camas} placas: se imprimen de una en una.` : '',
+    `Mira que los colores y el filamento sean los que tienes puestos.`,
     `Pulsa <b>Laminar</b>: verás el tiempo y los gramos exactos. Luego <b>Imprimir</b> (por wifi o con la memoria USB).`,
     `Cuando acabe, márcalo aquí con <b>✅ Ya lo imprimí</b>.`].filter(Boolean);
   return `<details class="pasos"><summary>🪜 Cómo imprimirlo, paso a paso</summary><ol>${pasos.map(p => `<li>${p}</li>`).join('')}</ol></details>`;

@@ -377,7 +377,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
         if f == 1000: txt = 'en metros: escálalo al 100000 %'
         elif f == 10: txt = 'en centímetros: escálalo al 1000 %'
         elif f != 25.4: txt = 'en otra unidad: escálalo ' + txt
-        aviso_unidad = 'Los archivos vienen %s en el laminador (aquí ya se ve el tamaño real).' % txt
+        aviso_unidad = 'Los archivos originales vienen en otra unidad: al abrirlo desde aquí ya sale a su tamaño real.'
     todo_muestra = all(MUESTRA.search(os.path.basename(a).replace('_', ' ').replace('-', ' ')) for a in archivos)
     for a in archivos:
         med = meds[a]
@@ -440,7 +440,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     soportes = max([x['sop'] for x in usar] or [0])
     dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
     kb = kobra(arch, cabe, fil, ncol, total_min)
-    if aviso_unidad: kb['avisos'].insert(0, aviso_unidad)
+    if aviso_unidad: kb['consejos'].insert(0, aviso_unidad)
     return {'id': id_, 'nombre': nombre, 'original': original, 'tema': tema, 'fuente': fuente, 'autor': autor,
             'licencia': licencia, 'enlace': enlace, 'carpeta': rel(carpeta), 'foto': (rel(mini) + '?v=%d' % int(os.path.getmtime(mini))) if mini else '',  # ?v=: si cambia la foto, el navegador no enseña la vieja
             'fotoGrande': rel(foto) if foto and os.path.exists(foto) else '',

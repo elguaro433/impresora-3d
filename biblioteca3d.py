@@ -128,8 +128,19 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 elif q.get('n', '') != '': arch = [m['archivos'][int(q['n'])]]
                 else: arch = [a for a in m['archivos'] if a.get('imprimir', True) for _ in range(a.get('veces', 1))] or m['archivos']
                 if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
-                subprocess.Popen([SLICER] + [ruta_segura(a['ruta']) for a in arch], cwd=os.path.dirname(SLICER))
-                return self.responder({'ok': True})
+                # (11/12) Se abre un proyecto ya preparado para la Kobra S1 Max (adaptar.py); los originales no se tocan
+                notas, adaptado = [], True
+                try:
+                    import adaptar
+                    importlib.reload(adaptar)
+                    cuales = [m['archivos'].index(a) for a in arch]
+                    rutas, notas = adaptar.preparar(m, cuales[:60])
+                except Exception as e:
+                    adaptado = False; rutas = [ruta_segura(a['ruta']) for a in arch]; notas = ['no se pudo preparar (%s): se abre el original' % str(e)[:80]]
+                if adaptado:
+                    for r in rutas: subprocess.Popen([SLICER, r], cwd=os.path.dirname(SLICER))   # cada proyecto, en su ventana
+                else: subprocess.Popen([SLICER] + rutas, cwd=os.path.dirname(SLICER))
+                return self.responder({'ok': True, 'adaptado': adaptado, 'notas': notas, 'ventanas': len(rutas) if adaptado else 1})
             if u.path == '/api/quitar':
                 carpeta = ruta_segura(m['carpeta'])
                 if os.path.basename(carpeta.rstrip(os.sep)) in ('anycubic', 'nasa', 'thingiverse', 'mios', 'biblioteca'):

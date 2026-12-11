@@ -14,3 +14,4 @@ laminador/*.log
 biblioteca/*.tmp
 ia/*
 !ia/figura.py
+biblioteca/listos/
