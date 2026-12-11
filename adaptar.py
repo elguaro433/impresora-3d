@@ -89,6 +89,12 @@ def _comprobar(ruta):
     if p.get('printer_model') != 'Anycubic Kobra S1 Max' or not piezas: raise RuntimeError('el proyecto no salió bien')
     return camas
 
+def sin_soportes(m):
+    """Articulados (los soportes los dejarían pegados) y modelos cuyo autor dice que no los llevan."""
+    t = ' '.join(str(m.get(k) or '') for k in ('nombre', 'original', 'resumen', 'descripcion')).lower()
+    return 'montado' in (m.get('colecciones') or []) or bool(re.search(
+        r'sin soportes|no (?:need for )?supports?\b|without (?:any )?supports?|zero supports|support[- ]?free|supports?:? not (?:required|needed)', t))
+
 def de_piezas(m, piezas, destino, tmp):
     """piezas: entradas de m['archivos'] (repetidas si van varias veces) → un proyecto con todas en la cama."""
     notas, rutas, con_soporte = [], [], set()
@@ -100,7 +106,7 @@ def de_piezas(m, piezas, destino, tmp):
             reducir = CAMA / max(mm); notas.append('reducido al %d %% para que quepa' % int(reducir * 100))
     grandes = [p for p in piezas if p.get('cabe') is False] if reducir == 1 else []
     if grandes: notas.append('ojo: %d pieza(s) miden más de 35 cm, córtalas en Slicer Next' % len({p['ruta'] for p in grandes}))
-    montado = 'montado' in (m.get('colecciones') or [])   # articulados: los soportes los dejarían pegados
+    montado = sin_soportes(m)
     hechas = {}
     for p in piezas:
         orig = os.path.join(AQUI, p['ruta']); esc = float(p.get('esc') or 1) * reducir
@@ -199,7 +205,7 @@ def preparar(m, ns, guardar=LISTOS):
     os.makedirs(guardar, exist_ok=True)
     rutas, notas = [], []
     for tipo, ps in tareas:
-        firma = json.dumps([VERSION, tipo, m.get('filamento'), bobinas(), 'montado' in (m.get('colecciones') or []),
+        firma = json.dumps([VERSION, tipo, m.get('filamento'), bobinas(), sin_soportes(m),
                             [(p['ruta'], os.path.getmtime(os.path.join(AQUI, p['ruta'])), p.get('esc'), p.get('sop')) for p in ps]])
         nom = re.sub(r'[<>:"/\\|?*]+', ' ', m['nombre']).strip()[:60]
         dest = os.path.join(guardar, '%s [%s].3mf' % (nom, hashlib.md5(firma.encode()).hexdigest()[:8]))
