@@ -545,6 +545,9 @@ function abrirFicha(id) {
         ${m.enlace ? `<button class="sec wa" onclick="compartirWA('${m.id}')" title="Mandar este modelo por WhatsApp">🟢 WhatsApp</button>` : ''}
       </div>
       <div id="lista-piezas"></div>
+      ${(m.vaCon || []).map(i => MODELOS.find(x => x.id === i)).filter(Boolean).length ? `<div class="autor vacon"><b>🧩 Faltan piezas: el autor las subió aparte</b>
+        <p>Para que salga completo, abre también esto (se añade a la misma cama si Slicer Next ya está abierto):</p>
+        ${(m.vaCon || []).map(i => MODELOS.find(x => x.id === i)).filter(Boolean).map(o => `<button class="sec" onclick="abrirFicha('${o.id}')">🧩 ${esc(o.nombre)}</button>`).join(' ')}</div>` : ''}
       ${texto ? `<div class="autor"><b>📝 Lo que explica el autor${m.resumen ? '' : ' (en inglés, aún sin resumir)'}</b>
         ${m.resumen ? `<p>${esc(m.resumen)}</p>` : `<details><summary>Ver el texto original</summary><p>${esc(m.descripcion)}</p></details>`}</div>` : ''}
       ${pasosHTML(m)}

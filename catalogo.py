@@ -687,6 +687,24 @@ def apartado_impresora(m):
         if re.search(rx, (m.get('nombre') or '').lower() if k == 'calibrar' else t): return k
     return 'otros'
 
+# (11/12) Piezas que el autor subió en OTRA página («compatible con…», «el soporte está en…»):
+# la ficha avisa y deja abrirlas, para que el modelo salga completo
+_VA_CON = r"compatible with|can be downloaded|files for the .{0,30}(?:are|can)|you(?:'ll| will)? (?:also )?need|requires?|needed|works? with|goes? with|" \
+          r"to be used with|for use with|designed (?:to fit|for)|other parts?|rest of the|display stand is"
+def va_con(modelos):
+    hay = {x['id'] for x in modelos}
+    for m in modelos:
+        m.pop('vaCon', None)
+        if not m['id'].startswith('tv-'): continue
+        ids = []
+        for linea in (m.get('descripcion') or '').split('\n'):
+            for mm in re.finditer(r'thing:(\d+)', linea):
+                antes = re.sub(r'https?://\S*', '', linea[:mm.start()]).lower()
+                if re.search(_VA_CON, antes) and not re.search(r'remix|based on|inspired|my other|see also', antes):
+                    t = 'tv-' + mm.group(1)
+                    if t != m['id'] and t in hay and t not in ids: ids.append(t)
+        if ids: m['vaCon'] = ids
+
 def colecciones(modelos):
     for m in modelos:
         t = ' '.join(str(m.get(k) or '') for k in ('nombre', 'original')).lower()
@@ -824,6 +842,7 @@ def hacer():
     open(ORIGEN_MINI, 'w', encoding='utf-8').write(json.dumps(_ORIGEN, ensure_ascii=False))
     secciones(salida)
     colecciones(salida)
+    va_con(salida)
     # Se escribe en un archivo aparte y luego se cambia de golpe (07/12): si dos lo hacen a la vez, no se rompe
     tmp = os.path.join(BIB, 'catalogo.json.%d.tmp' % os.getpid())
     with open(tmp, 'w', encoding='utf-8') as f_:
