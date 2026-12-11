@@ -42,6 +42,9 @@
   .fila-sel { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
   .fila-sel select { background: #1f2a38; color: var(--txt, #e8eef5); border: 1px solid var(--line); border-radius: 99px; padding: 5px 10px; font: inherit; font-size: 13px; font-weight: 600; max-width: 280px; }
   .fila-sel select.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+  .chips, .fila-sel { align-items: center; }
+  .rot { flex: 0 0 52px; font-size: 11px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
+  .grupo-chips { display: flex; gap: 6px; flex-wrap: wrap; flex: 1; }
   .quitar { background: #3a2530; color: #ffc9d6; border-color: #5a3040; }
   main { padding: 18px 22px 40px; }
   .info { color: var(--muted); margin: 0 0 14px; }
@@ -135,18 +138,20 @@
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
-    <select id="orden" title="Ordenar" onchange="pintar()"><option value="">Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <button class="sec" onclick="$('#foto3d').classList.add('on')" title="Convierte una foto en una pieza para imprimir">📷 Foto a 3D</button>
     <button class="sec" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
     <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
     <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Ayuda: qué significa cada cosa (horas, colores, «Mira la ficha»…)">❓</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
-  <div class="chips" id="secciones"></div>
-  <div class="chips" id="colecciones"></div>
+  <!-- Filtros ordenados (08/12): una fila para «qué ver», otra para «para quién / dónde» y los desplegables juntos -->
+  <div class="chips"><span class="rot">Ver</span><span id="secciones" class="grupo-chips"></span></div>
+  <div class="chips"><span class="rot">Para</span><span id="colecciones" class="grupo-chips"></span></div>
   <div class="fila-sel" id="fila-sel">
+    <span class="rot">Filtrar</span>
     <select id="temas" title="Tema" onchange="tema=this.value;pintarTemas();pintar()"></select>
     <select id="filtros" title="Mostrar solo" onchange="filtro=this.value;pintarTemas();pintar()"></select>
+    <select id="orden" title="Ordenar" onchange="this.classList.toggle('on', !!this.value);pintar()"><option value="">↕️ Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <span class="chip quitar" id="quitar" hidden onclick="quitarFiltros()">✖ Quitar filtros</span>
   </div>
 </header>
@@ -283,17 +288,19 @@ function pintarTemas() {
   $('#fila-sel').hidden = false;
   const chip = (on, n, click, t) => `<span class="chip ${on ? 'on' : ''} ${!on && n === 0 ? 'cero' : ''}" onclick="${click};pintarTemas();pintar()">${t}${n !== null ? ' <small>' + n + '</small>' : ''}</span>`;
   // Secciones (07/12): para encontrar lo bueno y lo nuevo. Los números ya cuentan con los demás filtros puestos
-  const S = [['', '✨ Todo'], ['fav', '❤️ Me gustan'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Clásicos'], ['antiguo', '📦 Antiguos']];
+  // Orden (08/12): primero lo que gusta, luego lo nuevo, luego lo tuyo y al final lo escondido
+  const S = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['top', '🏆 Clásicos'], ['novedad', '🆕 Novedades'], ['reciente', '🕒 Recién bajados'], ['fav', '❤️ Me gustan'], ['antiguo', '📦 Antiguos']];
   $('#secciones').innerHTML = S.map(([k, t]) => chip(k === seccion, k ? contar({ seccion: k }) : null, `seccion='${k}'`, t)).join('');
-  // Colecciones (07/12): grupos listos para elegir sin buscar
-  const C = [['', '📚 Todas'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ Menos de 1 h'], ['colores', '🎨 Colores']];
+  // Colecciones (07/12): grupos listos para elegir sin buscar. «Sale montado», «Menos de 1 h» y «Colores»
+  // pasaron (08/12) al desplegable «Mostrar» (estaban repetidos allí y mezclaban «para qué» con «cómo es»)
+  const C = [['', '📚 Todo'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['fiestas', '🎄 Fiestas'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche']];
   $('#colecciones').innerHTML = C.map(([k, t]) => chip(k === coleccion, k ? contar({ coleccion: k }) : null, `coleccion='${k}'`, t)).join('');
   // Temas en un desplegable (07/12): antes eran 25 botones y ocupaban media pantalla
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<option value="${esc(t)}" ${t === tema ? 'selected' : ''}>${t === 'Todos' ? '📂 Tema: todos' : '📂 ' + esc(t)} (${contar({ tema: t })})</option>`).join('');
   $('#temas').classList.toggle('on', tema !== 'Todos');
-  const F = [['', '👁️ Mostrar: todo'], ['Mis marcas', [['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos'], ['fav', '❤️ Me gustan']]],
-    ['Cómo es', [['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos'], ['rapido', '⚡ Menos de 1 hora'], ['facil', '🟢 Fáciles']]],
+  const F = [['', '👁️ Mostrar: todo'], ['Mis marcas', [['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos']]],
+    ['Cómo es', [['facil', '🟢 Fáciles'], ['rapido', '⚡ Menos de 1 hora'], ['montado', '🧩 Sale montado'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos']]],
     ['Plástico', [['PLA', '🧵 PLA'], ['PETG', '🧵 PETG'], ['TPU', '🧵 TPU (blando, como goma)'], ['ASA', '🧵 ASA (sol y calor)'], ['especial', '✨ PLA especial (brilla, madera, seda)']]],
     ['De dónde', [['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']]]];
   const op = (k, t) => `<option value="${k}" ${k === filtro ? 'selected' : ''}>${t}${k ? ' (' + contar({ filtro: k }) + ')' : ''}</option>`;
@@ -322,6 +329,7 @@ function visibles() {
     if (filtro === 'fav' && !mk.fav) return false;
     if ((filtro === 'quiero' || filtro === 'impreso') && NUBE[m.id] !== filtro) return false;
     if (filtro === 'color' && !(m.nColores > 1)) return false;
+    if (filtro === 'montado' && !(m.colecciones || []).includes('montado')) return false;
     if (filtro === 'avisos' && !(m.kobra && m.kobra.avisos.length)) return false;
     if (filtro === 'rapido' && !(tiempo(m) && tiempo(m) <= 60)) return false;
     if (filtro === 'facil' && m.dificultad?.nivel !== 'Fácil') return false;

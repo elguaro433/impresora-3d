@@ -80,10 +80,13 @@
  "movil": [
   "phone",
   "smartphone",
-  "iphone"
+  "iphone",
+  "mobile"
  ],
  "telefono": [
-  "phone"
+  "phone",
+  "iphone",
+  "smartphone"
  ],
  "cargador": [
   "charger",
@@ -451,7 +454,8 @@
  ],
  "vaso": [
   "cup",
-  "glass"
+  "glass",
+  "tumbler"
  ],
  "plato": [
   "plate",
@@ -871,7 +875,8 @@
  ],
  "portavasos": [
   "cup holder",
-  "cupholder"
+  "cupholder",
+  "coaster"
  ],
  "retrovisor": [
   "mirror"
@@ -932,13 +937,17 @@
  ],
  "mando": [
   "controller",
-  "remote"
+  "remote",
+  "dualsense",
+  "joycon",
+  "joy-con"
  ],
  "consola": [
   "console",
   "controller",
   "ps5",
-  "switch"
+  "switch",
+  "playstation"
  ],
  "camara": [
   "camera",
@@ -1137,7 +1146,8 @@
  ],
  "nevera": [
   "fridge",
-  "refrigerator"
+  "refrigerator",
+  "cooler"
  ],
  "microondas": [
   "microwave"
@@ -1175,10 +1185,32 @@
   "hang"
  ],
  "lata": [
-  "can"
+  "can holder",
+  "cans",
+  "soda can",
+  "beer can",
+  "can dispenser",
+  "can koozie",
+  "koozie",
+  "coozie",
+  "can cooler",
+  "can handle",
+  "drink can",
+  "can lid"
  ],
  "latas": [
-  "cans"
+  "can holder",
+  "cans",
+  "soda can",
+  "beer can",
+  "can dispenser",
+  "can koozie",
+  "koozie",
+  "coozie",
+  "can cooler",
+  "can handle",
+  "drink can",
+  "can lid"
  ],
  "soportes": [
   "supports",
@@ -1196,7 +1228,10 @@
  ],
  "funda": [
   "case",
-  "sheath"
+  "sheath",
+  "cover",
+  "sleeve",
+  "bumper"
  ],
  "cuerpo": [
   "body"
@@ -1605,7 +1640,10 @@
  ],
  "carcasa": [
   "shell",
-  "housing"
+  "housing",
+  "case",
+  "cover",
+  "bumper"
  ],
  "margarita": [
   "daisy"
@@ -1859,7 +1897,8 @@
   "bucket"
  ],
  "tarro": [
-  "jar"
+  "jar",
+  "mug"
  ],
  "bolsa": [
   "bag"
@@ -1908,7 +1947,8 @@
  ],
  "cartucho": [
   "cartridge",
-  "game card"
+  "game card",
+  "cart"
  ],
  "bolsillo": [
   "pocket"
@@ -2349,5 +2389,54 @@
  ],
  "dyson": [
   "dyson"
+ ],
+ "protector": [
+  "bumper",
+  "protector",
+  "cover",
+  "guard"
+ ],
+ "posavasos": [
+  "coaster",
+  "coasters"
+ ],
+ "portalatas": [
+  "can holder",
+  "koozie",
+  "coozie",
+  "can cooler",
+  "can handle",
+  "beer cozy",
+  "can mug",
+  "cozies"
+ ],
+ "jarra": [
+  "mug",
+  "tankard",
+  "pitcher",
+  "jug"
+ ],
+ "audifonos": [
+  "airpods",
+  "earbuds",
+  "headphones",
+  "headset",
+  "earphone"
+ ],
+ "airpods": [
+  "airpods",
+  "airpod"
+ ],
+ "celular": [
+  "phone",
+  "iphone",
+  "smartphone"
+ ],
+ "magsafe": [
+  "magsafe"
+ ],
+ "cartuchos": [
+  "cartridge",
+  "game card"
  ]
 }
