@@ -12,7 +12,7 @@ import catalogo
 LAM = os.path.join(AQUI, 'laminador')
 LISTOS = os.path.join(AQUI, 'biblioteca', 'listos')
 EXE = r'C:\Program Files\AnycubicSlicerNext\AnycubicSlicerNext.exe'
-VERSION = 1            # subirlo cuando cambie la forma de adaptar: los proyectos guardados se rehacen
+VERSION = 2            # subirlo cuando cambie la forma de adaptar: los proyectos guardados se rehacen
 MAX_CACHE = 40         # cuántos proyectos hechos se guardan
 CAMA = 345.0           # 350 mm menos un margen
 MAX_PROYECTOS = 4      # proyectos de colores que se abren aparte a la vez
@@ -130,10 +130,23 @@ def de_piezas(m, piezas, destino, tmp):
     ace = bobinas()
     fils = [PERFIL_FIL[fil]] * (len(ace) if fil == 'PLA' else 1)
     crudo = os.path.join(tmp, 'crudo.3mf')
-    rc = _cli(_ajustes(fils) + ['--orient', '0', '--arrange', '1', '--outputdir', tmp, '--export-3mf', 'crudo.3mf'] + rutas)
+    ajustes = _ajustes(fils)
+    if len(rutas) > 1:
+        # El laminador junta las piezas a pocos milímetros sin contar los soportes ni los bordes de cada una, y luego se niega a
+        # laminar («path conflict»): se le dice que todas llevan soporte y borde ancho para que las separe, y después se quita
+        pr = json.load(open(os.path.join(LAM, 'proc.json'), encoding='utf-8'))
+        pr.update(enable_support='1', support_type='tree(auto)', brim_type='outer_only', brim_width='8')
+        f = os.path.join(tmp, 'proc.json'); json.dump(pr, open(f, 'w', encoding='utf-8'))
+        ajustes[1] = os.path.join(LAM, 'maq.json') + ';' + f
+    rc = _cli(ajustes + ['--orient', '0', '--arrange', '1', '--outputdir', tmp, '--export-3mf', 'crudo.3mf'] + rutas)
     if not os.path.exists(crudo): raise RuntimeError('el laminador no pudo (%s)' % rc)
     with zipfile.ZipFile(crudo) as z:
         ps = json.loads(z.read('Metadata/project_settings.config')); ms = z.read('Metadata/model_settings.config').decode('utf-8')
+    if len(rutas) > 1:
+        limpio = plantilla(fils)
+        for k in ('enable_support', 'support_type', 'brim_type', 'brim_width', 'different_settings_to_system'):
+            if k in limpio: ps[k] = limpio[k]
+            else: ps.pop(k, None)
     if fil == 'PLA': ps['filament_colour'] = [b['hex'] for b in ace]
     if ms:
         def obj(x):
