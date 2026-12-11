@@ -438,6 +438,7 @@ def ficha(id_, nombre, original, tema, fuente, autor, licencia, enlace, carpeta,
     total_min = (sum((x['min'] or 0) * x['veces'] for x in usar) + PREPARAR_MIN * camas) if any(x['min'] for x in usar) else None
     mayor_min = (max(x['min'] or 0 for x in usar) + PREPARAR_MIN) if total_min else None
     soportes = max([x['sop'] for x in usar] or [0])
+    if carpeta and os.path.exists(os.path.join(carpeta, 'familia.txt')): soportes = 0   # piezas planas hechas a medida (11/12)
     dif = dificultad(usar, ncol, fil, total_min, soportes, cabe)
     kb = kobra(arch, cabe, fil, ncol, total_min)
     if aviso_unidad: kb['consejos'].insert(0, aviso_unidad)
