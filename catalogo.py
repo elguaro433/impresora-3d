@@ -704,16 +704,17 @@ def va_con(modelos):
                     t = 'tv-' + mm.group(1)
                     if t != m['id'] and t in hay and t not in ids: ids.append(t)
         if ids: m['vaCon'] = ids
-    # Y sus piezas se meten en la lista del modelo (marcadas solo las «Default»/normales), para abrirlo todo junto
+    # Y sus piezas se meten en la lista del modelo, para abrirlo todo junto. Marcado solo UN juego completo:
+    # las del primer acompañante (las «Default»/normales); las demás quedan para elegir
     por_id = {x['id']: x for x in modelos}
     propias = {x['id']: list(x['archivos']) for x in modelos}
     for m in modelos:
-        for i in m.get('vaCon', []):
+        for n_o, i in enumerate(m.get('vaCon', [])):
             o = por_id[i]
             hay_def = any(re.search(r'default', a['nombre'], re.I) for a in propias[i])
             for a in propias[i]:
                 b = dict(a, de=o['nombre'])
-                b['imprimir'] = bool(a.get('imprimir', True)) and (not hay_def or bool(re.search(r'default', a['nombre'], re.I)))
+                b['imprimir'] = n_o == 0 and bool(a.get('imprimir', True)) and (not hay_def or bool(re.search(r'default', a['nombre'], re.I)))
                 m['archivos'].append(b)
 
 def colecciones(modelos):
