@@ -39,6 +39,14 @@ def _reescribir(origen, destino, cambios, quitar=()):
             vistos.add(i.filename)
             b.writestr(i.filename, cambios.get(i.filename) if i.filename in cambios else a.read(i.filename))
 
+PLACA = 'Textured PEI Plate'   # Emmanuel usa la cara RUGOSA de la placa (11/12/2026)
+
+def _placa(origen, destino):
+    """Copia el proyecto poniendo siempre la placa rugosa (algunos autores traen la lisa)."""
+    with zipfile.ZipFile(origen) as z: ps = json.loads(z.read('Metadata/project_settings.config'))
+    ps['curr_bed_type'] = PLACA
+    _reescribir(origen, destino, {'Metadata/project_settings.config': json.dumps(ps, ensure_ascii=False, indent=1).encode('utf-8')})
+
 def es_proyecto(ruta):
     if not ruta.lower().endswith('.3mf'): return False
     try:
@@ -148,6 +156,7 @@ def de_piezas(m, piezas, destino, tmp):
             if k in limpio: ps[k] = limpio[k]
             else: ps.pop(k, None)
     if fil == 'PLA': ps['filament_colour'] = [b['hex'] for b in ace]
+    ps['curr_bed_type'] = PLACA
     if ms:
         def obj(x):
             nom = re.search(r'key="name" value="([^"]*)"', x.group(0))
@@ -199,7 +208,7 @@ def de_proyecto(ruta, destino, tmp):
     crudo = os.path.join(tmp, 'crudo.3mf')
     rc = _cli(['--orient', '0', '--arrange', '1', '--outputdir', tmp, '--export-3mf', 'crudo.3mf', limpio])
     if not os.path.exists(crudo): raise RuntimeError('el laminador no pudo (%s)' % rc)
-    shutil.copy2(crudo, destino)
+    _placa(crudo, destino)
     de = ps.get('printer_model') or 'otra impresora'
     return ([] if 'Kobra S1 Max' in de else ['venía para %s: pasado a tu Kobra' % de]) + (['usa %d colores y tu ACE tiene 4' % len(col)] if len(col) > 4 else []) \
         + (['mezclaba materiales: todo en ' + fils[0].split('.')[0].replace('_HS', '')] if mezcla else [])
