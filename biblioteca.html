@@ -147,6 +147,7 @@
   <!-- Filtros ordenados (08/12): una fila para «qué ver», otra para «para quién / dónde» y los desplegables juntos -->
   <div class="chips"><span class="rot">Ver</span><span id="secciones" class="grupo-chips"></span></div>
   <div class="chips"><span class="rot">Para</span><span id="colecciones" class="grupo-chips"></span></div>
+  <div class="chips" id="fila-apartados" hidden><span class="rot">🖨️</span><span id="apartados" class="grupo-chips"></span></div>
   <div class="fila-sel" id="fila-sel">
     <span class="rot">Filtrar</span>
     <select id="temas" title="Tema" onchange="tema=this.value;pintarTemas();pintar()"></select>
@@ -228,7 +229,7 @@
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
 const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Personajes', 'Otros'];
-let MODELOS = [], tema = 'Todos', filtro = '', seccion = '', coleccion = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
+let MODELOS = [], tema = 'Todos', filtro = '', seccion = '', coleccion = '', apartado = '', MARCAS = {}, NUBE = {}, MODO = 'mis', TV = { q: '', p: 1, hits: [] };
 try { MARCAS = JSON.parse(localStorage.getItem('bib3d_marcas') || '{}'); } catch (e) {}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -278,11 +279,12 @@ async function cargarNube() {
   try { const r = await api('nube'); if (r.ok) { NUBE = r.marcas; if (MODO === 'mis') { pintarTemas(); pintar(); } } } catch (e) {}
 }
 function contar(c) {  // cuántos saldrían cambiando un filtro (los demás se quedan como están)
-  const g = [tema, coleccion, seccion, filtro];
+  const g = [tema, coleccion, seccion, filtro, apartado];
+  if ('apartado' in c) apartado = c.apartado;
   if ('tema' in c) tema = c.tema; if ('coleccion' in c) coleccion = c.coleccion; if ('seccion' in c) seccion = c.seccion; if ('filtro' in c) filtro = c.filtro;
-  const n = visibles().length; [tema, coleccion, seccion, filtro] = g; return n;
+  const n = visibles().length; [tema, coleccion, seccion, filtro, apartado] = g; return n;
 }
-function quitarFiltros() { grupo = ''; tema = 'Todos'; coleccion = ''; filtro = ''; seccion = ''; $('#buscar').value = ''; pintarTemas(); pintar(); }
+function quitarFiltros() { grupo = ''; tema = 'Todos'; coleccion = ''; apartado = ''; filtro = ''; seccion = ''; $('#buscar').value = ''; pintarTemas(); pintar(); }
 function pintarTemas() {
   if (MODO !== 'mis') return;
   $('#fila-sel').hidden = false;
@@ -293,8 +295,12 @@ function pintarTemas() {
   $('#secciones').innerHTML = S.map(([k, t]) => chip(k === seccion, k ? contar({ seccion: k }) : null, `seccion='${k}'`, t)).join('');
   // Colecciones (07/12): grupos listos para elegir sin buscar. «Sale montado», «Menos de 1 h» y «Colores»
   // pasaron (08/12) al desplegable «Mostrar» (estaban repetidos allí y mezclaban «para qué» con «cómo es»)
-  const C = [['', '📚 Todo'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['fiestas', '🎄 Fiestas'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche']];
-  $('#colecciones').innerHTML = C.map(([k, t]) => chip(k === coleccion, k ? contar({ coleccion: k }) : null, `coleccion='${k}'`, t)).join('');
+  const C = [['', '📚 Todo'], ['familia', '👨‍👩‍👦 Familia'], ['impresora', '🖨️ Mi impresora 3D'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['fiestas', '🎄 Fiestas'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche']];
+  $('#colecciones').innerHTML = C.map(([k, t]) => chip(k === coleccion, k ? contar({ coleccion: k }) : null, `coleccion='${k}';apartado=''`, t)).join('');
+  // «🖨️ Mi impresora 3D» (11/12/2026): todo lo de la Kobra S1 Max junto, por apartados
+  const A = [['', 'Todo'], ['kobra', '⭐ Para tu Kobra S1 Max'], ['herramientas', '🧰 Herramientas'], ['filamento', '🧵 Filamento y bobinas'], ['calibrar', '📏 Pruebas y ajustes'], ['otros', '➕ Más']];
+  $('#fila-apartados').hidden = coleccion !== 'impresora';
+  $('#apartados').innerHTML = coleccion !== 'impresora' ? '' : A.map(([k, t]) => chip(k === apartado, k ? contar({ apartado: k }) : null, `apartado='${k}'`, t)).join('');
   // Temas en un desplegable (07/12): antes eran 25 botones y ocupaban media pantalla
   const temas = ['Todos', ...[...new Set(MODELOS.map(m => m.tema))].sort((a, b) => a.startsWith('Espacio') - b.startsWith('Espacio') || a.localeCompare(b))];
   $('#temas').innerHTML = temas.map(t => `<option value="${esc(t)}" ${t === tema ? 'selected' : ''}>${t === 'Todos' ? '📂 Tema: todos' : '📂 ' + esc(t)} (${contar({ tema: t })})</option>`).join('');
@@ -315,6 +321,7 @@ function visibles() {
   return MODELOS.filter(m => {
     if (tema !== 'Todos' && m.tema !== tema) return false;
     if (coleccion && !(m.colecciones || []).includes(coleccion)) return false;
+    if (coleccion === 'impresora' && apartado && m.impresora !== apartado) return false;
     if (grupo && !enGrupo(m, grupo)) return false;
     if (ga && !enGrupo(m, ga)) return false;
     if (ga) m._p = 1 + Math.log10((m.megusta || 0) + 1);

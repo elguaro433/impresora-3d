@@ -659,13 +659,40 @@ _COLECCIONES = [
     # (08/12) «juego de galgas / llaves / vasos» son herramientas, no juegos
     ('juegos', lambda m, t: not re.search(r'juego de (tronos|ba[ñn]o)|altavoz|speaker', t) and m['tema'] == 'Juegos de mesa' or
         m['tema'] not in _NO_JUGUETE and re.search(r'chess|ajedrez|dice|dados?|dice tower|card game|juego|games?|board ?game|domin[oó]|checkers|damas|tic ?tac ?toe|tres en raya|maze|laberinto|marble run|rubber band gun|pistola de gomas|catapult|cat[aá]pulta|yo-?yo|spinning top|peonza|trompo|puzzle|puzle|rompecabezas|cubo de rubik|rubik', t) and not re.search(r'juego de (tronos|ba[ñn]o)|altavoz|speaker', t)),
+    # (11/12) lo hecho con los nombres de Emmanuel, Emiliano y Elibel
+    ('familia', lambda m, t: m['tema'] == 'Mis modelos' and re.search(r'emmanuel|emiliano|elibel|familia d[ií]az|dado de caritas', t)),
     ('rapido', lambda m, t: m.get('minutos') and m['minutos'] <= 60),
     ('colores', lambda m, t: (m.get('nColores') or 1) > 1 or re.search(r'multi ?colou?r|varios colores|dos colores|two ?colou?r', t)),
 ]
+# ── «🖨️ Mi impresora 3D» (Emmanuel, 11/12/2026): todo lo de la impresora junto, por apartados ──
+# Solo lo que vale para su Anycubic Kobra S1 Max: fuera las piezas hechas para otras impresoras (Ender, Prusa…)
+_OTRA_IMPRESORA = r'ender|anet|\bcr-?\d|prusa|creality|tevo|ultimaker|bambu|\bx1c?\b|\bp1[ps]\b|\ba1\b|voron|sovol|elegoo|neptune|' \
+    r'flashforge|adventurer|monoprice|maker ?select|kobra (?:2|3|neo|go|max|plus)\b|kobra 2|vyper|4max|mega|core ?one|\bmk[34]\b|ad5x|ikea lack|lack enclosure|cerramiento|enclosure|d-bot|hypercube|mulbot|blv|impresora 3d (d-bot|hypercube|blv)'
+_APARTADOS = [
+    ('calibrar', r'^(?!.*(?:estudio de fotos|photo studio)).*(?:calibra|test|prueba|benchy|temperature tower|torre de temperatura|level|nivel|tolerance|holgura|stringing|retraction|cali cat)'),
+    ('kobra', r'kobra s1|\bs1 max|\bace(?: 2)? pro\b|\bace\b|anycubic'),
+    ('herramientas', r'scraper|rasquet|rascador|esp[aá]tula|spatula|tweezer|pinzas? de punta|tool ?(?:box|caddy|holder|stand|tray|set|organi)|caja de herramientas|'
+                     r'portaherramientas|herramienta|nozzle|boquilla|allen|hex key|llave(?:s)? (?:allen|hexagonal)|caliper|calibre|pie de rey|glue|pegamento|deburr|desbarb|'
+                     r'dial indicator|comparador|piranha'),
+    ('filamento', r'filament|filamento|spool|bobina|dry ?box|secador|swatch|muestra|purge|poop|desecho|waste|trash|basura|papelera|silica|s[ií]lice|desiccant'),
+]
+def apartado_impresora(m):
+    t = ' '.join(str(m.get(k) or '') for k in ('nombre', 'original', 'resumen')).lower()
+    if m['tema'] != 'Para la impresora 3D' and not re.search(r'kobra s1|\bace pro\b|(?:3d )?print(?:er)? (?:bed )?scraper|bed scraper|nozzle (?:box|holder|storage)|'
+                                                           r'filament (?:clip|dry|cutter|swatch)|rasqueta|rascador de (?:cama|precisi)|anycubic', t) and not m['id'].startswith('anycubic-'): return None
+    if re.search(r'kobra s1|\bs1 max|\bace pro\b', t): return 'kobra'
+    if re.search(_OTRA_IMPRESORA, t): return None
+    for k, rx in _APARTADOS:   # las pruebas se reconocen por el nombre (en la descripción «test» sale en casi todo)
+        if re.search(rx, (m.get('nombre') or '').lower() if k == 'calibrar' else t): return k
+    return 'otros'
+
 def colecciones(modelos):
     for m in modelos:
         t = ' '.join(str(m.get(k) or '') for k in ('nombre', 'original')).lower()
         m['colecciones'] = [k for k, regla in _COLECCIONES if regla(m, t)]
+        ap = apartado_impresora(m)
+        if ap: m['colecciones'].append('impresora'); m['impresora'] = ap
+        else: m.pop('impresora', None)
 
 def clave_nombre(mid):  # clave en nombres_es.json: el nº de Thingiverse, o el id del modelo
     return mid[3:] if mid.startswith('tv-') else mid
