@@ -206,6 +206,107 @@ def giratorio(nom):
     return [('Aro', a, 1), ('Disco', d, 1), ('Nombre', solido(t, H, H + 1.2), 2), ('Puntos', solido(puntos, H, H + 0.8), 2)]
 
 
+def marcapaginas(nom):
+    """Marcapáginas para el cole: el nombre a lo largo y un agujero para una cinta."""
+    t = affinity.rotate(texto(nom, 15), 90, origin=(0, 0))
+    largo = max(150, (t.bounds[3] - t.bounds[1]) + 50)
+    base = redondo(40, largo, 8).difference(Point(0, largo / 2 - 9).buffer(2.8, resolution=24))
+    t = affinity.translate(t, 0, -6)
+    est = unary_union([estrella(0, largo / 2 - 22, 6), estrella(0, -largo / 2 + 11, 4.5)])
+    rel = unary_union([t, est, anillo(redondo(34, largo - 6, 5.5), 1.4)])
+    return [('Base', solido(base, 0, 1.4), 1), ('Letras', solido(rel, 1.4, 2.2), 2)]
+
+
+def tres_en_raya(j1, j2):
+    """Tablero de tres en raya con los nombres de los dos jugadores + 5 fichas de estrella y 5 de corazón."""
+    L, c = 102.0, 34.0
+    tab = redondo(L, L + 22, 10)
+    lineas = unary_union([box(-L / 2 + 6, -c / 2 - 1.2 + 11, L / 2 - 6, -c / 2 + 1.2 + 11), box(-L / 2 + 6, c / 2 - 1.2 + 11, L / 2 - 6, c / 2 + 1.2 + 11),
+                          box(-c / 2 - 1.2, -L / 2 + 6 + 11, -c / 2 + 1.2, L / 2 - 6 + 11), box(c / 2 - 1.2, -L / 2 + 6 + 11, c / 2 + 1.2, L / 2 - 6 + 11)])
+    letrero = affinity.translate(texto('%s  vs  %s' % (j1, j2), 6.5, 'BRLNSDB.TTF'), 0, -(L + 22) / 2 + 9)
+    rel = unary_union([lineas, letrero, anillo(redondo(L - 4, L + 18, 8), 1.6)])
+    objs = [('Tablero', [('Tablero', solido(tab, 0, 3.0), 1), ('Lineas', solido(rel, 3.0, 4.6), 2)])]
+    for i in range(5):
+        disco = Point(0, 0).buffer(13, resolution=64)
+        objs.append(('Ficha estrella %d' % (i + 1), [('Ficha', solido(disco, 0, 4), 1), ('Estrella', solido(estrella(0, 0, 9.5), 4, 5.6), 2)]))
+        objs.append(('Ficha corazon %d' % (i + 1), [('Ficha', solido(disco, 0, 4), 2), ('Corazon', solido(corazon(0, -0.5, 9.5), 4, 5.6), 1)]))
+    return objs
+
+
+def corazon(cx, cy, s):
+    a = np.linspace(0, 2 * np.pi, 90)
+    x = 16 * np.sin(a) ** 3; y = 13 * np.cos(a) - 5 * np.cos(2 * a) - 2 * np.cos(3 * a) - np.cos(4 * a)
+    return Polygon(np.c_[cx + x * s / 17, cy + y * s / 17]).buffer(0)
+
+
+def laberinto(nom, n=8, celda=10.0, pared=1.6, alto=9.0):
+    """Laberinto con bolita y tapa de rejilla (se ve la bola pero no se sale). Lleva el nombre debajo."""
+    import random
+    rnd = random.Random(nom)                       # cada nombre, su propio laberinto (siempre el mismo)
+    visto = {(0, 0)}; pila = [(0, 0)]; abiertos = set()
+    while pila:
+        x, y = pila[-1]
+        vec = [(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)) if 0 <= x + dx < n and 0 <= y + dy < n and (x + dx, y + dy) not in visto]
+        if not vec: pila.pop(); continue
+        s = rnd.choice(vec); abiertos.add(frozenset([(x, y), s])); visto.add(s); pila.append(s)
+    W = n * celda; o = -W / 2
+    paredes = [box(o - pared / 2, o - pared / 2, -o + pared / 2, -o + pared / 2).difference(box(o + pared / 2, o + pared / 2, -o - pared / 2, -o - pared / 2))]
+    for x in range(n):
+        for y in range(n):
+            if x < n - 1 and frozenset([(x, y), (x + 1, y)]) not in abiertos:
+                X = o + (x + 1) * celda; paredes.append(box(X - pared / 2, o + y * celda - pared / 2, X + pared / 2, o + (y + 1) * celda + pared / 2))
+            if y < n - 1 and frozenset([(x, y), (x, y + 1)]) not in abiertos:
+                Y = o + (y + 1) * celda; paredes.append(box(o + x * celda - pared / 2, Y - pared / 2, o + (x + 1) * celda + pared / 2, Y + pared / 2))
+    paredes = unary_union(paredes)
+    t = affinity.translate(texto(nom, 9), 0, o - 13)
+    suelo = unary_union([box(o - pared / 2, o - 22, -o + pared / 2, -o + pared / 2)]).buffer(3, join_style=1)
+    marcas = unary_union([estrella(o + celda / 2, o + celda / 2, 3.6), corazon(-o - celda / 2, -o - celda / 2, 4.2)])
+    bandeja = [('Suelo', solido(suelo, 0, 2.0), 1), ('Paredes', solido(paredes, 2.0, 2.0 + alto), 1),
+               ('Nombre', solido(unary_union([t, marcas]), 2.0, 2.8), 2)]
+    # tapa: placa con rejilla + faldón que abraza la pared de fuera (se imprime boca abajo)
+    ext = W + pared; g = 0.3
+    placa = box(-ext / 2 - g - 1.8, -ext / 2 - g - 1.8, ext / 2 + g + 1.8, ext / 2 + g + 1.8)
+    agujeros = unary_union([box(o + 1 + i * 6.2, o + 1 + j * 6.2, o + 1 + i * 6.2 + 4.6, o + 1 + j * 6.2 + 4.6)
+                            for i in range(int(W // 6.2)) for j in range(int(W // 6.2))]).intersection(box(o + 0.8, o + 0.8, -o - 0.8, -o - 0.8))
+    falda = placa.difference(box(-ext / 2 - g, -ext / 2 - g, ext / 2 + g, ext / 2 + g))
+    tapa = [('Tapa', solido(placa.difference(agujeros), 0, 1.6), 2), ('Falda', solido(falda, 1.6, 5.0), 2)]
+    bola = trimesh.creation.icosphere(subdivisions=4, radius=3.6); bola.apply_translation((0, 0, 3.6 - 0.25))
+    bola = trimesh.boolean.intersection([bola, trimesh.creation.box((10, 10, 10), trimesh.transformations.translation_matrix((0, 0, 5)))], engine='manifold')
+    return [('Laberinto', bandeja), ('Tapa', tapa), ('Bolita', [('Bolita', bola, 2)])]
+
+
+def dado_caritas():
+    """Dado de 25 mm con una carita distinta hundida en cada cara (un solo color: rápido; se pintan con rotulador)."""
+    L, P = 25.0, 1.0
+    cubo = trimesh.boolean.intersection([trimesh.creation.box((L, L, L)), trimesh.creation.icosphere(subdivisions=5, radius=L * 0.72)], engine='manifold')
+    ojo = lambda x, y, r=1.6: Point(x, y).buffer(r, resolution=20)
+    def boca(arriba, ancho=6.5, y=-2.5):
+        a = Point(0, y + (ancho if arriba else -ancho) * 0.0).buffer(ancho, resolution=40)
+        b = a.difference(Point(0, y).buffer(ancho - 1.6, resolution=40))
+        return b.intersection(box(-9, y - 9, 9, y)) if not arriba else affinity.translate(b.intersection(box(-9, y, 9, y + 9)), 0, -6)
+    caras = [
+        unary_union([ojo(-4, 3.5), ojo(4, 3.5), boca(False)]),                                          # contento
+        unary_union([ojo(-4, 3.5), box(2.2, 3, 5.8, 4.2), boca(False)]),                                 # guiño
+        unary_union([ojo(-4, 3.5), ojo(4, 3.5), Point(0, -4).buffer(3.2, resolution=30)]),                # sorpresa
+        unary_union([ojo(-4, 3.5), ojo(4, 3.5), boca(True)]),                                            # triste
+        unary_union([corazon(-4.2, 3.5, 3.4), corazon(4.2, 3.5, 3.4), boca(False)]),                      # enamorado
+        unary_union([ojo(-4, 3.5), ojo(4, 3.5), Point(0, -2.8).buffer(5.5, resolution=40).intersection(box(-6, -9, 6, -2.8))]),  # risa
+    ]
+    giros = [np.eye(4),
+             trimesh.transformations.rotation_matrix(np.pi, (1, 0, 0)),
+             trimesh.transformations.rotation_matrix(np.pi / 2, (1, 0, 0)),
+             trimesh.transformations.rotation_matrix(-np.pi / 2, (1, 0, 0)),
+             trimesh.transformations.rotation_matrix(np.pi / 2, (0, 1, 0)),
+             trimesh.transformations.rotation_matrix(-np.pi / 2, (0, 1, 0))]
+    incr = []
+    for g, c in zip(giros, caras):
+        m = solido(c, L / 2 - P, L / 2 + 0.01); m.apply_transform(g); incr.append(m)
+    inc = trimesh.boolean.union(incr, engine='manifold')
+    cuerpo = trimesh.boolean.difference([cubo, inc], engine='manifold')
+    cuerpo.apply_translation((0, 0, L / 2))
+    return [('Dado', cuerpo, 1)]
+
+
 def familia():
     t1 = texto('Familia ' + APELLIDO, 20)
     t2 = texto('  ·  '.join(NOMBRES), 11, 'BRLNSDB.TTF')
@@ -243,8 +344,11 @@ if __name__ == '__main__':
     for nom in NOMBRES:
         trabajos += [('Llavero %s' % nom, llavero(nom), COLORES[nom]), ('Letrero de puerta %s' % nom, puerta(nom), COLORES[nom]),
                      ('Adorno de Navidad %s' % nom, adorno(nom), COLORES[nom]),
-                     ('Puzle del nombre %s' % nom, puzle(nom), COLORES[nom]), ('Llavero giratorio %s' % nom, giratorio(nom), COLORES[nom])]
+                     ('Puzle del nombre %s' % nom, puzle(nom), COLORES[nom]), ('Llavero giratorio %s' % nom, giratorio(nom), COLORES[nom]),
+                     ('Marcapaginas %s' % nom, marcapaginas(nom), COLORES[nom]), ('Laberinto con bolita %s' % nom, laberinto(nom), COLORES[nom])]
     trabajos.append(('Placa Familia %s' % APELLIDO, familia(), COLORES['Familia']))
+    trabajos.append(('Tres en raya Emiliano y Elibel', tres_en_raya('Emiliano', 'Elibel'), ('#D62828', '#FFD60A')))
+    trabajos.append(('Dado de caritas', dado_caritas(), ('#FFD60A',)))
     solo = sys.argv[1:]
     for titulo, partes, col in trabajos:
         if solo and not any(s.lower() in titulo.lower() for s in solo): continue
