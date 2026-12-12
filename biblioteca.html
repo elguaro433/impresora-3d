@@ -809,8 +809,8 @@ async function pintarTikTok() {
   const video = v => {
     const ya = (v.tienes || []).map(porId).filter(Boolean), m = ya[0];
     return `<div class="tarjeta" style="cursor:default">
-      <div class="foto" ${m ? `style="background-image:url('${esc(m.foto)}')" onclick="abrirFicha('${m.id}')"` : 'style="display:grid;place-items:center;font-size:54px"'}>${m ? '' : '📱'}</div>
-      <div class="txt"><h3>${esc(v.n)}</h3><p>${esc(v.de)}${v.megusta ? ' · ❤️ ' + esc(v.megusta) : ''}</p>
+      <div class="foto" ${m ? `style="background-image:url('${esc(m.foto)}')" onclick="abrirFicha('${m.id}')"` : v.foto ? `style="background-image:url('${esc(v.foto)}')"` : 'style="display:grid;place-items:center;font-size:54px"'}>${m || v.foto ? '' : '📱'}</div>
+      <div class="txt"><h3>${v.nuevo ? '<span class="badge ojo" style="margin:0 4px 0 0">🆕</span>' : ''}${esc(v.n)}</h3><p>${esc(v.de)}${v.megusta ? ' · ❤️ ' + esc(v.megusta) : ''}</p>
       ${precio(v.precio)}${ya.length ? '<span class="badge bien">✅ Ya tienes ' + (ya.length > 1 ? ya.length + ' parecidos' : 'uno igual o parecido') + '</span>' : ''}
       ${v.nota ? `<p class="nota" style="margin:8px 0 0">${esc(v.nota)}</p>` : ''}
       <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
