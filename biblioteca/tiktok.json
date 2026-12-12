@@ -595,5 +595,37 @@
    "foto": "https://makerworld.bblmw.com/makerworld/model/USd4a32fd046b168/design/2025-05-13_e7b52c1d8c112.jpg?x-oss-process=image/resize,w_400/format,webp",
    "precio": "Gratis"
   }
+ ],
+ "tiendas": [
+  [
+   "🛒 Cults3D",
+   "https://cults3d.com/es",
+   "La tienda de STL más grande. Aquí venden AF Inventions y muchos de TikTok. Mira las «Makes» (fotos de gente que ya lo imprimió)."
+  ],
+  [
+   "🛒 MyMiniFactory",
+   "https://www.myminifactory.com/es/",
+   "Todo revisado a mano por personas: figuras, miniaturas y piezas de exposición de mucha calidad."
+  ],
+  [
+   "🛒 Thangs",
+   "https://thangs.com",
+   "Membresías de creadores (por ejemplo AF Inventions): pagas al mes y bajas varios modelos."
+  ],
+  [
+   "🆓 MakerWorld",
+   "https://makerworld.com/es",
+   "Lo que más se ve en TikTok, y gratis. Trae proyectos .3mf ya preparados."
+  ],
+  [
+   "🆓 Printables (Prusa)",
+   "https://www.printables.com",
+   "Gratis y muy cuidado; también tiene una tienda con modelos de pago."
+  ],
+  [
+   "⭐ Patreon de creadores",
+   "https://www.patreon.com/Cobotech",
+   "Pagas unos 5-10 € al mes a un creador y recibes todo lo nuevo. De confianza: Cobotech, Cats3D Studio, 3D Panda Prints, FlexiGoji, MFP3D."
+  ]
  ]
 }

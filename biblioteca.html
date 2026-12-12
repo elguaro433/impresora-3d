@@ -824,10 +824,12 @@ async function pintarTikTok() {
       <div class="txt"><h3>${esc(t.n)}</h3><p>${esc(t.tema)} · MakerWorld</p>${precio(t.precio)}<span class="badge">🔥 Tendencia</span></div></div>`;
   $('#info').innerHTML = `<b>¿Por qué no estaban en tu Biblioteca?</b> ${TIKTOK.porque.map(esc).join(' ')}
     <br><b>Cómo meterlos:</b> abre el enlace, entra con tu cuenta, pulsa «Download» (mejor el .3mf) y luego aquí <b>📥 Meter modelo</b>. Queda en «Míos».`;
+  const tiendas = (TIKTOK.tiendas || []).map(([t, u, x]) => `<div class="tarjeta" onclick="window.open('${esc(u)}','_blank')" style="padding:14px"><h3 style="margin:0 0 6px">${esc(t)}</h3><p class="nota" style="margin:0">${esc(x)}</p></div>`).join('');
   $('#rejilla').innerHTML = `<div class="extra-cab" style="grid-column:1/-1;margin-top:0"><b>🎬 Los de tus vídeos</b></div>${TIKTOK.videos.map(video).join('')}
     <div class="extra-cab" style="grid-column:1/-1"><b>🔥 Lo más de MakerWorld ahora</b> (${TIKTOK.fecha.split('-').reverse().join('/')}) ·
       ${temas.map(k => `<span class="chip ${k === TK_TEMA ? 'on' : ''}" onclick="TK_TEMA='${k}';pintarTikTok()">${k || 'Todo'}</span>`).join('')}</div>
-    ${tend.map(tarjeta).join('')}`;
+    ${tend.map(tarjeta).join('')}
+    ${tiendas ? `<div class="extra-cab" style="grid-column:1/-1"><b>🛒 Dónde comprar modelos buenos y únicos</b> · paga siempre dentro de la web (nunca por Telegram ni WhatsApp) y mira antes las fotos de quien ya lo imprimió</div>${tiendas}` : ''}`;
 }
 // ── Buscar en Thingiverse ──
 function modo(m) {
