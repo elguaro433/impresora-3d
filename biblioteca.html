@@ -136,7 +136,7 @@
 <header>
   <div class="fila1">
     <h1><img src="icon-192.png" alt=""><span>Biblioteca 3D <small id="cuenta"></small><span class="dueno">de Emmanuel Díaz</span></span></h1>
-    <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button></div>
+    <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <button class="sec" onclick="$('#foto3d').classList.add('on')" title="Convierte una foto en una pieza para imprimir">📷 Foto a 3D</button>
@@ -798,9 +798,42 @@ document.addEventListener('drop', e => {
   e.preventDefault(); importar([...e.dataTransfer.files]);
 });
 
+// ── 📱 TikTok (12/12/2026): lo que se ve en TikTok, de dónde sale y cómo conseguirlo (biblioteca/tiktok.json) ──
+let TIKTOK = null, TK_TEMA = '';
+async function pintarTikTok() {
+  $('#mas-tarjetas').hidden = true; PINT = { v: [], n: 0 };
+  if (!TIKTOK) { $('#info').textContent = 'Cargando…'; try { TIKTOK = await (await fetch('biblioteca/tiktok.json?' + Date.now())).json(); } catch (e) { $('#info').textContent = '⚠️ No se pudo leer la lista de TikTok.'; return; } }
+  const porId = id => MODELOS.find(m => m.id === id);
+  const boton = (t, u) => `<a class="btn sec" href="${esc(u)}" target="_blank" rel="noopener" style="font-size:13px;padding:6px 10px">${t}</a>`;
+  const precio = p => `<span class="badge ${p === 'Gratis' ? 'bien' : 'ojo'}">${p === 'Gratis' ? '🆓 Gratis' : '💶 De pago'}</span>`;
+  const video = v => {
+    const ya = (v.tienes || []).map(porId).filter(Boolean), m = ya[0];
+    return `<div class="tarjeta" style="cursor:default">
+      <div class="foto" ${m ? `style="background-image:url('${esc(m.foto)}')" onclick="abrirFicha('${m.id}')"` : 'style="display:grid;place-items:center;font-size:54px"'}>${m ? '' : '📱'}</div>
+      <div class="txt"><h3>${esc(v.n)}</h3><p>${esc(v.de)}${v.megusta ? ' · ❤️ ' + esc(v.megusta) : ''}</p>
+      ${precio(v.precio)}${ya.length ? '<span class="badge bien">✅ Ya tienes ' + (ya.length > 1 ? ya.length + ' parecidos' : 'uno igual o parecido') + '</span>' : ''}
+      ${v.nota ? `<p class="nota" style="margin:8px 0 0">${esc(v.nota)}</p>` : ''}
+      <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+        ${v.video ? boton('▶️ Ver el vídeo', v.video) : ''}${(v.donde || []).map(([t, u]) => boton('⬇️ ' + t, u)).join('')}
+        ${ya.map(x => `<button class="sec" style="font-size:13px;padding:6px 10px" onclick="abrirFicha('${x.id}')">📚 ${esc(x.nombre)}</button>`).join('')}</div></div></div>`;
+  };
+  const temas = ['', ...new Set(TIKTOK.tendencias.map(t => t.tema))];
+  const tend = TIKTOK.tendencias.filter(t => !TK_TEMA || t.tema === TK_TEMA);
+  const tarjeta = t => `<div class="tarjeta" onclick="window.open('${esc(t.enlace)}','_blank')">
+      <div class="foto" style="background-image:url('${esc(t.foto)}')"></div>
+      <div class="txt"><h3>${esc(t.n)}</h3><p>${esc(t.tema)} · MakerWorld</p>${precio(t.precio)}<span class="badge">🔥 Tendencia</span></div></div>`;
+  $('#info').innerHTML = `<b>¿Por qué no estaban en tu Biblioteca?</b> ${TIKTOK.porque.map(esc).join(' ')}
+    <br><b>Cómo meterlos:</b> abre el enlace, entra con tu cuenta, pulsa «Download» (mejor el .3mf) y luego aquí <b>📥 Meter modelo</b>. Queda en «Míos».`;
+  $('#rejilla').innerHTML = `<div class="extra-cab" style="grid-column:1/-1;margin-top:0"><b>🎬 Los de tus vídeos</b></div>${TIKTOK.videos.map(video).join('')}
+    <div class="extra-cab" style="grid-column:1/-1"><b>🔥 Lo más de MakerWorld ahora</b> (${TIKTOK.fecha.split('-').reverse().join('/')}) ·
+      ${temas.map(k => `<span class="chip ${k === TK_TEMA ? 'on' : ''}" onclick="TK_TEMA='${k}';pintarTikTok()">${k || 'Todo'}</span>`).join('')}</div>
+    ${tend.map(tarjeta).join('')}`;
+}
 // ── Buscar en Thingiverse ──
 function modo(m) {
   MODO = m; $('#p-mis').classList.toggle('on', m === 'mis'); $('#p-tv').classList.toggle('on', m === 'tv');
+  $('#p-tk').classList.toggle('on', m === 'tiktok');
+  if (m === 'tiktok') { $('#extraTV').innerHTML = ''; $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; $('#b-act').hidden = true; $('#masTV').hidden = true; return pintarTikTok(); }
   $('#b-act').hidden = m !== 'mis';
   $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca (en español o inglés) y pulsa Intro: gancho, maceta, dragón…';
   if (m === 'mis') { pintarTemas(); pintar(); }
