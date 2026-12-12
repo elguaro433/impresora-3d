@@ -161,6 +161,7 @@
 <main>
   <p class="info" id="info"></p>
   <div class="rejilla" id="rejilla"></div>
+  <div id="mas-tarjetas" class="vacio" hidden style="padding:24px 0">Cargando más…</div>
   <div id="extraTV"></div>
   <div style="text-align:center;margin-top:18px"><button class="sec" id="masTV" hidden onclick="buscarTV(true)">Ver más resultados</button></div>
 </main>
@@ -259,7 +260,7 @@ function marcar(id, k) { MARCAS[id] = Object.assign({}, MARCAS[id], { [k]: !(MAR
 // ── Mis modelos ──
 async function cargar() {
   const r = await fetch('biblioteca/catalogo.json?' + Date.now()); const d = await r.json();
-  MODELOS = d.modelos; if (MODO === 'mis') { pintarTemas(); pintar(); }
+  MODELOS = d.modelos; CUANTOS.clear(); if (MODO === 'mis') { pintarTemas(); pintar(); }
 }
 // Se actualiza sola (08/12): si el catálogo cambia en el PC (descargas que siguen solas), se vuelve a leer
 let CAT_FECHA = '';
@@ -268,7 +269,9 @@ async function vigilarCatalogo() {
     const f = (await fetch('biblioteca/catalogo.json', { method: 'HEAD', cache: 'no-store' })).headers.get('Last-Modified') || '';
     if (CAT_FECHA && f && f !== CAT_FECHA && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on') && !$('#b-act').disabled) {
       const antes = MODELOS.length, y = window.scrollY;
-      await cargar(); window.scrollTo(0, y);
+      await cargar();
+      while (PINT.n < PINT.v.length && document.body.scrollHeight < y + innerHeight * 2) masTarjetas();   // que esté lo que se veía
+      window.scrollTo(0, y);
       if (MODELOS.length > antes) aviso(`🆕 ${MODELOS.length - antes} modelos nuevos (míralos en «🕒 Recién bajados»)`);
     }
     if (f && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on')) CAT_FECHA = f;
@@ -326,8 +329,11 @@ function visibles() {
     if (grupo && !enGrupo(m, grupo)) return false;
     if (ga && !enGrupo(m, ga)) return false;
     if (ga) m._p = 1 + Math.log10((m.megusta || 0) + 1);
-    // Al buscar se mira en toda la biblioteca (07/12): la sección no limita
-    if (q.length || grupo || ga) {}
+    // Al buscar se mira en toda la biblioteca (07/12); pero si eliges una sección mientras buscas, sí limita (12/12)
+    if ((q.length || grupo || ga) && !seccion) {}
+    else if ((q.length || grupo || ga) && seccion === 'fav') { if (!(MARCAS[m.id] || {}).fav) return false; }
+    else if ((q.length || grupo || ga) && seccion === 'antiguo') { if (!m.antiguo) return false; }
+    else if (q.length || grupo || ga) { if (!(m.secciones || []).includes(seccion)) return false; }
     else if (seccion === 'antiguo') { if (!m.antiguo) return false; }
     else if (seccion === 'fav') { if (!(MARCAS[m.id] || {}).fav) return false; }
     else if (seccion && !(m.secciones || []).includes(seccion)) return false;
@@ -345,12 +351,19 @@ function visibles() {
     if (filtro === 'especial' && !/oscuridad|madera|seda/i.test(m.filamentoTxt || '')) return false;
     if (['anycubic', 'tv', 'pr', 'nasa', 'mio'].includes(filtro) && !m.id.startsWith(filtro)) return false;
     if (!q.length) return true;
-    m._p = puntos(m, q); return m._p > 0;
+    m._p = puntosGuardados(m, q); return m._p > 0;
   });
+}
+// Los puntos de cada modelo para la búsqueda se calculan una vez por texto (los números de los botones repiten la cuenta 60 veces)
+let DICV = 0;
+function puntosGuardados(m, q) {
+  const k = DICV + '|' + q.join(' ');
+  if (m._pk !== k) { m._pk = k; m._pv = puntos(m, q); }
+  return m._pv;
 }
 // ── Buscador listo (08/12): español ↔ inglés, plurales, faltas de ortografía, resúmenes y piezas ──
 let DIC = {};
-fetch('biblioteca/diccionario.json').then(r => r.json()).then(d => { DIC = d; if (MODO === 'mis' && $('#buscar').value) pintar(); }).catch(() => {});
+fetch('biblioteca/diccionario.json').then(r => r.json()).then(d => { DIC = d; DICV++; CUANTOS.clear(); if (MODO === 'mis' && $('#buscar').value) pintar(); }).catch(() => {});
 const VACIAS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'unos', 'para', 'con', 'y', 'en', 'por', 'a', 'que', 'mi', 'me', 'algo', 'quiero']);
 function palabrasQ() { return sinTildes($('#buscar').value).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); }
 function singular(w) {
@@ -444,7 +457,22 @@ function pintar() {
     : q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
     : v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
   $('#masTV').hidden = true;
-  $('#rejilla').innerHTML = v.length ? v.map(m => {
+  // (12/12/2026) Antes se dibujaban las 2.580 tarjetas con sus fotos de golpe en cada letra: ahora van de 60 en 60 al bajar
+  PINT = { v, n: 0 };
+  $('#rejilla').innerHTML = v.length ? '' : (tema !== 'Todos' || coleccion || filtro || seccion ? '<div class="vacio">Ningún modelo cumple todos estos filtros a la vez.<br><br><span class="chip quitar" onclick="quitarFiltros()">✖ Quitar filtros</span></div>' : '<div class="vacio">En tu biblioteca no hay nada con eso.' + (EN_PC ? ' Mira debajo lo que hay en Thingiverse.' : '') + '</div>');
+  masTarjetas();
+}
+let PINT = { v: [], n: 0 };
+const LOTE = 60;
+function masTarjetas(hasta) {
+  if (PINT.n >= PINT.v.length) { $('#mas-tarjetas').hidden = true; return; }
+  const fin = Math.max(PINT.n + LOTE, hasta || 0), trozo = PINT.v.slice(PINT.n, fin);
+  PINT.n += trozo.length;
+  $('#rejilla').insertAdjacentHTML('beforeend', trozo.map(tarjeta).join(''));
+  $('#mas-tarjetas').hidden = PINT.n >= PINT.v.length;
+}
+new IntersectionObserver(es => { if (es.some(e => e.isIntersecting) && MODO === 'mis') masTarjetas(); }, { rootMargin: '1200px' }).observe($('#mas-tarjetas'));
+function tarjeta(m) {
     const mk = MARCAS[m.id] || {}, n = NUBE[m.id];
     return `<div class="tarjeta" onclick="abrirFicha('${m.id}')">
       <button class="corazon ${mk.fav ? 'on' : ''}" title="${mk.fav ? 'Quitar de «Me gustan»' : 'Me gusta'}" onclick="event.stopPropagation();corazon('${m.id}',this)">${mk.fav ? '❤️' : '🤍'}</button>
@@ -453,7 +481,6 @@ function pintar() {
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
       ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
       ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
-  }).join('') : (tema !== 'Todos' || coleccion || filtro || seccion ? '<div class="vacio">Ningún modelo cumple todos estos filtros a la vez.<br><br><span class="chip quitar" onclick="quitarFiltros()">✖ Quitar filtros</span></div>' : '<div class="vacio">En tu biblioteca no hay nada con eso.' + (EN_PC ? ' Mira debajo lo que hay en Thingiverse.' : '') + '</div>');
 }
 // ── Qué piezas se imprimen (el usuario puede marcar y desmarcar; se guarda en este PC) ──
 let SEL = {};
@@ -504,7 +531,12 @@ function camasNecesarias(huellas, cama = 350, hueco = 6) {
   }
   return camas.length;
 }
-function calculo(m) {
+function calculo(m) {   // guardado hasta que cambies las piezas marcadas de ese modelo (12/12)
+  const k = JSON.stringify(SEL[m.id] || null);
+  if (m._ck !== k) { m._ck = k; m._cv = calculoNuevo(m); }
+  return m._cv;
+}
+function calculoNuevo(m) {
   const s = seleccion(m); let min = 0, g = 0, piezas = 0, sop = 0, cabe = true; const huellas = [];
   m.archivos.forEach((a, i) => {
     if (!s[i]) return;
@@ -755,6 +787,7 @@ const tarjetaTV = (h, i) => `<div class="tarjeta" style="cursor:default">
         ${h.ya ? '<span class="badge bien">Ya está en tu biblioteca</span>' : `<select id="tt${i}" style="padding:6px 8px;font-size:13px;flex:1">${TEMAS_TV.map(t => `<option>${t}</option>`).join('')}</select><button onclick="traerTV(${i})" id="tb${i}">➕ Traer</button>`}
         <a class="btn sec" href="${esc(h.enlace)}" target="_blank" rel="noopener" title="Ver en Thingiverse">🔗</a></div></div></div>`;
 function pintarTV(hayMas) {
+  $('#mas-tarjetas').hidden = true; PINT = { v: [], n: 0 };
   if (!TV.q) { $('#info').textContent = 'Escribe qué buscas (en español o inglés) y pulsa Intro. Con «➕ Traer» el modelo baja a tu biblioteca con su foto.'; $('#rejilla').innerHTML = ''; $('#masTV').hidden = true; return; }
   $('#info').textContent = `${TV.hits.length} resultados para «${TV.q}»`;
   $('#masTV').hidden = !hayMas;
@@ -869,7 +902,9 @@ async function f3Abrir(que) {
   const r = await (await fetch('/api/foto3d/' + que, { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ carpeta: F3.carpeta }) })).json();
   if (!r.ok) $('#f3-estado').textContent = '⚠️ ' + r.error;
 }
-$('#buscar').addEventListener('input', () => { if (MODO === 'mis') { pintarTemas(); pintar(); } });
+// (12/12/2026) Se espera a que dejes de teclear un momento antes de buscar: antes buscaba y dibujaba todo en cada letra
+let tBuscar = null;
+$('#buscar').addEventListener('input', () => { if (MODO !== 'mis') return; clearTimeout(tBuscar); tBuscar = setTimeout(() => { pintarTemas(); pintar(); window.scrollTo(0, 0); }, 220); });
 $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO === 'tv') buscarTV(false); });
 
 // ── Sugerencias al escribir (08/12): «lo nuestro» (consolas, relojes, coches, trabajo, Andorra, Venezuela…) y palabras de la biblioteca ──
@@ -877,7 +912,7 @@ $('#buscar').addEventListener('keydown', e => { if (e.key === 'Enter' && MODO ==
 const NUESTRO = [["🎮 PS5", "ps5", "\\bps5\\b|playstation|dualsense|\\bps4\\b|pulse 3d", "", ""], ["🎮 Nintendo Switch", "switch", "nintendo|joy-?cons?\\b|switch (pro|dock|oled|lite|game|controller|cartridge|card|wall)|(de|la|para) switch\\b|switch 2\\b", "", "light switch|interruptor|limit switch|final de carrera|game ?& ?watch"], ["⌚ Relojes (Seiko)", "reloj", "seiko|\\bwatch(es)?\\b|reloj(es)? de pulsera|relojes|watch winder|\\breloj\\b", "", "apple watch|clock|pared|despertador|cuco|smartwatch|pixel watch|galaxy watch|fitbit|garmin|cargador|charger|wall clock|de mesa|rally|volvo|gauge|reloj de sol|game ?& ?watch|escape de reloj|juguete|sundial"], ["🚙 Dacia Duster", "duster", "dacia|duster", "", ""], ["🚙 Ford Explorer", "explorer", "explorer", "", "internet explorer|space|espacial"], ["🏎️ Coches para imprimir", "maqueta", "\\bcars?\\b|\\bcoches?\\b|\\bcarros?\\b|camioneta|\\btrucks?\\b|camion|pickup|\\bjeep|mustang|supra|bronco|porsche|\\bf1\\b|formula 1|hilux|land cruiser|\\bford\\b|toyota|dodge|mazda|miata|\\b4x4\\b|race car|hot ?wheels|lamborghini|ferrari|\\bbmw\\b|\\baudi\\b|mercedes|volkswagen|beetle|skoda|unimog|g-wagon|todoterreno|deportivo|furgoneta|\\bvan\\b", "maquet|para montar|kit ?card|escala|\\bscale|1[:/]\\d|sale montad|print in place|silueta|silhouette|cuadro|low ?poly|de cuerda|juguete|\\btoy|teledirigid|\\brc\\b|portacoches|carroceria|\\bbody\\b|car model|model car|miniatura|caja de cambios|transmission|lego|elevador|car lift", "conejo|stanford|altavoz|tapon|gasolina|\\bpata\\b|rejilla|ventilacion|herramientas para|nivelacion|puzle|carrusel|lampara|llantas|zanahoria|tienda|remote case|mando a distancia|soporte para (el )?movil|phone|cup ?holder|portavasos|\\bclip|grapa|knob|pomo|hitch|cargador|charger|gancho|hook|battery|bateria|cierre de la puerta|chasis|chassis|warhammer|orko|switch blank|snorkel|grille|misc parts|vagon|tolva|elevalunas"], ["🚙 Toyota", "toyota", "toyota|hilux|supra|land cruiser|4runner|tacoma|corolla|trueno|fortuner|\\bprado\\b|hiace|yaris|rav4|prius", "", ""], ["🚙 Ford", "ford", "\\bford\\b|mustang|bronco|f-?150|ford explorer|gt ?40|transit|mondeo|shelby|eleanor|model t\\b|ford t\\b|focus|fiesta st", "", ""], ["📱 iPhone", "iphone", "iphone|magsafe|airpods", "", ""], ["📱 Tablet", "tablet", "\\btablets?\\b|\\bipad|\\btableta\\b", "", ""], ["🛁 Baño", "bano", "\\bbano|bathroom|toilet|toothbrush|cepillo de dientes|cepillos de dientes|ducha|shower|vater|inodoro|papel higienico|jabon|soap|maquinilla|razor|toalla|towel|dentifrico|toothpaste", "", "bano de (oro|plata)|bano maria"], ["🪙 Monedas", "monedas", "\\bcoins?\\b|monedas?\\b|monedero", "", "coin ?cell|cr20|pila de boton|coin op|bitcoin|crypto|truco de magia|trampa"], ["💵 Billetes", "billetes", "banknotes?|billetes?|\\bmoney\\b|dinero|bill holder|\\bcash\\b|efectivo|money clip|pinza (para|de) billetes|hucha|money box", "", "billetera|wallet|cartera|monopoly"], ["🖊️ Oficina", "oficina", "office|oficina|desk organi|organizador de (mesa|escritorio)|escritorio|pen holder|portalapic|portaboli|lapicero|business card|tarjetas de visita|monitor (stand|riser)|alzador|document|grapadora|stapler|clip de papel|paper clip|cuaderno|notebook|post-?it|sticky note", "", "notebook webcam"], ["📷 Cámaras", "camara", "camera|camara|gopro|tripod|tripode|\\blens|objetivo|webcam|dslr|mirrorless|insta360", "", "camara de aire|inner tube|camarote|security camera dummy"], ["🧹 Aspiradoras", "aspiradora", "vacuum|aspirador|dyson|roborock|roomba|robot vacuum|shop ?vac", "", "vacuum form|termoform|vacuum tube|vacio"], ["🩺 Enfermería", "enfermera", "\\bnurses?\\b|enfermer|stethoscope|estetoscopio|fonendo|badge reel|carrete de identificacion|portaidentificacion|\\bmedical\\b|\\bmedic[oa]s?\\b|\\bpills?\\b|pastillero|pastillas|syringe|jeringa|\\bscrubs\\b|hospital", "", "shark|tiburon|joker|silent hill|bane|jarron|vase|litofania|gotic"], ["💻 Informática", "informatica", "raspberry|keyboard|teclado|keycap|teclas?\\b|laptop|portatil|monitor|\\busb\\b|\\bpc\\b|computer|ordenador|headphone|headset|auricular|cascos|\\bcables?\\b|\\bssd\\b|\\bhdd\\b|router|arduino|\\bgpu\\b|tarjeta grafica|\\bmouse\\b|server|servidor|\\bnas\\b|esp32", "", "mouse trap|raton de juguete|cat|gato|tarjetero|mascota|dremel|bridas|zip tie|gopro|elevalunas|bobina|spool|marcapaginas|bookmark|cadenas"], ["👷 Obra y herramientas", "obra", "drill|taladro|broca|screwdriver|destornillador|trowel|llana|tape measure|cinta metrica|\\blevel\\b|\\bnivel\\b|drywall|pladur|construction|\\bobra\\b|hard hat|casco de obra|hammer|martillo|plier|alicate|wrench|llave inglesa|llaves inglesas|llaves fijas|makita|dewalt|milwaukee|bosch|ryobi|parkside|bit holder|\\bsaw\\b|sierra|cincel|chisel|carpenter|carpinter|plumb|plomada|herramientas?\\b|\\btools?\\b|sargento|tornillo de banco|vise|carraca|ratchet|allen", "", "maqueta|lego|juguete|\\btoy|cono de trafico|costura|sewing|tiburon|shark|doctor|sonic|warhammer|orko|dremel|nasa|impresora|printer|3d print|extrusor|hotend|nozzle|filament|cama|bed|pegboard de juguete|cocina|kitchen|jardin|garden|ballena|hoja caida|challenge coin|coin display|ladrillo|turbina|conos de trafico|buildfinity|aspirador|anet|prusa|minecraft|aprender|navegar|busto|buho|maqueti|pincel|resistencias|ender|desatascador|limpiador de puertos|imanes|embellecedor|carroceria|velero|portalapices"], ["⛷️ Esquí y nieve", "esqui", "\\bskis?\\b|\\besqui(s|ar|ador|adores)?\\b|snowboard|\\bnieve\\b|\\bsnow\\b|trineo|\\bsled\\b|telesilla|ski lift", "", "snowflake|copo|christmas|navidad|snowman|muneco de nieve|snow white|blancanieves|\\brc\\b|quitanieves"], ["🏔️ Andorra y montaña", "andorra", "andorra|pirineo|pyrene|\\bskis?\\b|\\besqui(s|ar|ador|adores)?\\b|snowboard|\\bmontanas?\\b|\\bmountains?\\b", "", "great pyrenees|perro|dog|dragon|rusa|bici|bike|roller coaster|silbato"], ["🇻🇪 Venezuela", "venezuela", "venezuel|sudamerica|south america|latinoamerica|arepa|bolivar|tepuy|gran sabana", "", ""]];
 const RX = {}; NUESTRO.forEach(([t, k, si, need, no]) => RX[k] = [new RegExp(si), need && new RegExp(need), no && new RegExp(no)]);
 function enGrupo(m, k) {
-  const t = sinTildes(m.nombre + ' | ' + (m.original || '')), [si, need, no] = RX[k] || [];
+  const t = m._gt || (m._gt = sinTildes(m.nombre + ' | ' + (m.original || ''))), [si, need, no] = RX[k] || [];
   if (!si || !si.test(t) || (no && no.test(t))) return false;
   return !need || need.test(t) || m.tema === 'Maquetas y miniaturas';
 }
@@ -886,8 +921,21 @@ let grupo = '';
 const ALIAS = {"ps5": "ps5", "playstation": "ps5", "play": "ps5", "play 5": "ps5", "playstation 5": "ps5", "dualsense": "ps5", "switch": "switch", "nintendo": "switch", "nintendo switch": "switch", "reloj": "reloj", "relojes": "reloj", "seiko": "reloj", "relojes seiko": "reloj", "dacia": "duster", "duster": "duster", "dacia duster": "duster", "explorer": "explorer", "ford explorer": "explorer", "coches para imprimir": "maqueta", "maqueta coche": "maqueta", "maquetas de coches": "maqueta", "coches de juguete": "maqueta", "toyota": "toyota", "hilux": "toyota", "toyota hilux": "toyota", "ford": "ford", "iphone": "iphone", "tablet": "tablet", "tablets": "tablet", "ipad": "tablet", "bano": "bano", "banos": "bano", "moneda": "monedas", "monedas": "monedas", "billete": "billetes", "billetes": "billetes", "oficina": "oficina", "camara": "camara", "camaras": "camara", "aspiradora": "aspiradora", "aspiradoras": "aspiradora", "aspirador": "aspiradora", "enfermera": "enfermera", "enfermero": "enfermera", "enfermeria": "enfermera", "enfermeras": "enfermera", "informatica": "informatica", "obra": "obra", "construccion": "obra", "herramientas de obra": "obra", "esqui": "esqui", "nieve": "esqui", "andorra": "andorra", "venezuela": "venezuela", "venezolano": "venezuela"};
 
 let SUG = [], SUGi = -1, PALABRAS = null;
-function cuantosGrupo(k) { return MODELOS.filter(m => enGrupo(m, k)).length; }
-function cuantos(texto) { const q = sinTildes(texto).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w)); return q.length ? MODELOS.filter(m => puntos(m, q) > 0).length : 0; }
+// Cuentas de las sugerencias, guardadas (se borran al cambiar el catálogo o el diccionario)
+const CUANTOS = new Map();
+function cuantosGrupo(k) {
+  const c = '#' + k + '|' + MODELOS.length;
+  if (!CUANTOS.has(c)) CUANTOS.set(c, MODELOS.filter(m => enGrupo(m, k)).length);
+  return CUANTOS.get(c);
+}
+function cuantos(texto) {
+  const c = texto + '|' + MODELOS.length;
+  if (!CUANTOS.has(c)) {
+    const q = sinTildes(texto).split(/[^a-z0-9ñ]+/).filter(w => w && !VACIAS.has(w));
+    CUANTOS.set(c, q.length ? MODELOS.filter(m => puntos(m, q) > 0).length : 0);
+  }
+  return CUANTOS.get(c);
+}
 function palabrasBiblio() {  // palabras de los nombres en castellano, con cuántas veces salen
   if (PALABRAS && PALABRAS._n === MODELOS.length) return PALABRAS;
   const c = {};
@@ -928,7 +976,8 @@ function elegir(i) {
   $('#sug').hidden = true; pintarTemas(); pintar(); $('#buscar').blur(); }
 $('#sug').addEventListener('mousedown', e => { const o = e.target.closest('.o'); if (o) { e.preventDefault(); elegir(+o.dataset.i); } });
 $('#buscar').addEventListener('focus', sugerir);
-$('#buscar').addEventListener('input', () => { if (grupo && $('#buscar').value) { grupo = ''; pintarTemas(); pintar(); } sugerir(); });
+let tSug = null;
+$('#buscar').addEventListener('input', () => { if (grupo && $('#buscar').value) { grupo = ''; pintarTemas(); pintar(); } clearTimeout(tSug); tSug = setTimeout(sugerir, 120); });
 $('#buscar').addEventListener('blur', () => setTimeout(() => $('#sug').hidden = true, 150));
 $('#buscar').addEventListener('keydown', e => {
   const caja = $('#sug'); if (caja.hidden || !SUG.length) return;
