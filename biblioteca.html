@@ -153,7 +153,7 @@
     <span class="rot">Filtrar</span>
     <select id="temas" title="Tema" onchange="tema=this.value;pintarTemas();pintar()"></select>
     <select id="filtros" title="Mostrar solo" onchange="filtro=this.value;pintarTemas();pintar()"></select>
-    <select id="orden" title="Ordenar" onchange="this.classList.toggle('on', !!this.value);pintar()"><option value="">↕️ Orden: los mejores primero</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
+    <select id="orden" title="Ordenar" onchange="this.classList.toggle('on', !!this.value);pintar()"><option value="">✨ Orden: lo mejor, cada vez distinto</option><option value="nota">🏆 Los mejores, siempre igual</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
     <span class="chip quitar" id="quitar" hidden onclick="quitarFiltros()">✖ Quitar filtros</span>
   </div>
 </header>
@@ -446,6 +446,29 @@ function sugerirTV(q, nLocal) {
     } catch (e) { caja.innerHTML = `<div class="extra-cab">⚠️ No se pudo buscar en Thingiverse. ${boton}</div>`; }
   }, 700);
 }
+// Escaparate (12/12/2026): antes siempre salían los mismos (los 10 de Anycubic y luego por número).
+// Ahora cada modelo tiene una nota (me gusta, lo que se lleva ahora, lista para la S1 Max, buena foto)
+// y cada vez que abres la Biblioteca se sortea el orden: los mejores salen arriba más a menudo,
+// pero nunca igual, y sin dos del mismo tema seguidos al principio.
+let MEZCLA = null;
+function notaModelo(m) {
+  return Math.log1p(m.megusta || 0) + 0.6 * Math.log1p(m.ritmo || 0) + (m.fuente === 'Anycubic' ? 3 : 0)
+    + (m.kobra && m.kobra.avisos.length ? -1 : 0.5) + (m.portadaRender ? -0.7 : 0) + ((m.fotos || []).length > 1 ? 0.3 : 0)
+    + (m.foto ? 0 : -5);
+}
+function escaparate(v) {
+  if (!MEZCLA || MEZCLA._n !== MODELOS) {
+    const rango = MODELOS.map(m => [m, notaModelo(m)]).sort((a, b) => b[1] - a[1]);
+    MEZCLA = new Map(); MEZCLA._n = MODELOS;
+    rango.forEach(([m], i) => MEZCLA.set(m.id, -Math.log(Math.random() || 1e-9) * (1 + i / 120)));
+  }
+  v.sort((a, b) => MEZCLA.get(a.id) - MEZCLA.get(b.id));
+  for (let i = 1; i < Math.min(v.length, 120); i++) {   // que no salgan seguidos dos del mismo tema
+    if (v[i].tema !== v[i - 1].tema && (i < 2 || v[i].tema !== v[i - 2].tema)) continue;
+    const j = v.findIndex((x, k) => k > i && k < i + 40 && x.tema !== v[i - 1].tema && (i < 2 || x.tema !== v[i - 2].tema));
+    if (j > 0) v.splice(i, 0, v.splice(j, 1)[0]);
+  }
+}
 function pintar() {
   if (MODO !== 'mis') return;
   const v = visibles(), o = $('#orden').value || { tendencia: 'ritmo', novedad: 'publicado', reciente: 'nuevo', top: 'megusta' }[seccion] || '', NIV = { 'Fácil': 0, 'Media': 1, 'Difícil': 2 };
@@ -457,8 +480,10 @@ function pintar() {
   else if (o === 'publicado') v.sort((a, b) => (b.publicado || '').localeCompare(a.publicado || ''));
   else if (o === 'megusta') v.sort((a, b) => (b.megusta || 0) - (a.megusta || 0));
   else if (o === 'nombre') v.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  else if (o === 'nota') v.sort((a, b) => (b._nota ??= notaModelo(b)) - (a._nota ??= notaModelo(a)));
   const q = palabrasQ();
   if (q.length && !o) v.sort((a, b) => b._p - a._p);   // al buscar: lo que más se parece, primero
+  else if (!o) escaparate(v);   // sin buscar ni ordenar: cada vez que abres, otra mezcla de lo mejor
   sugerirTV(q, v.length);
   const nVis = MODELOS.filter(m => !m.antiguo).length;
   $('#cuenta').textContent = MODELOS.length + ' modelos';   // el total de verdad (08/12)
