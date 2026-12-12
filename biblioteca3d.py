@@ -53,7 +53,7 @@ def leer_catalogo():
 
 def ruta_segura(rel):
     p = os.path.normpath(os.path.join(AQUI, rel))
-    if not p.startswith(os.path.join(AQUI, 'biblioteca')): raise ValueError('ruta fuera de la biblioteca')
+    if not p.startswith(os.path.join(AQUI, 'biblioteca') + os.sep): raise ValueError('ruta fuera de la biblioteca')
     return p
 
 class Manejador(http.server.SimpleHTTPRequestHandler):

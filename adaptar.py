@@ -12,7 +12,7 @@ import catalogo
 LAM = os.path.join(AQUI, 'laminador')
 LISTOS = os.path.join(AQUI, 'biblioteca', 'listos')
 EXE = r'C:\Program Files\AnycubicSlicerNext\AnycubicSlicerNext.exe'
-VERSION = 2            # subirlo cuando cambie la forma de adaptar: los proyectos guardados se rehacen
+VERSION = 3            # subirlo cuando cambie la forma de adaptar: los proyectos guardados se rehacen
 MAX_CACHE = 40         # cuántos proyectos hechos se guardan
 CAMA = 345.0           # 350 mm menos un margen
 MAX_PROYECTOS = 4      # proyectos de colores que se abren aparte a la vez
@@ -96,6 +96,72 @@ def _comprobar(ruta):
         piezas = z.read('3D/3dmodel.model').decode('utf-8', 'ignore').count('<item ')
     if p.get('printer_model') != 'Anycubic Kobra S1 Max' or not piezas: raise RuntimeError('el proyecto no salió bien')
     return camas
+
+BORDE_MM = '5'   # borde exterior para las piezas que se pueden despegar (12/12/2026: se despegó un cono fidget)
+
+def necesita_borde(tri):
+    """Pieza alta para lo poco que apoya, o que apoya muy poco (bolas, conos, espirales, figuritas de pie).
+    Mide lo que toca de verdad la cama: las caras planas de abajo del todo."""
+    p = tri.reshape(-1, 3); z0 = p[:, 2].min(); alto = p[:, 2].max() - z0
+    if alto < 10: return False   # lo bajito y plano se pega solo
+    n = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]); largo = np.linalg.norm(n, axis=1)
+    abajo = (n[:, 2] < -0.98 * largo) & (tri[:, :, 2].max(1) < z0 + 0.1)
+    base = largo[abajo].sum() / 2                     # mm² apoyados
+    esbelta = alto / max(base, 1) ** .5               # alto comparado con el lado de un cuadrado de esa base
+    return base < 150 or esbelta > 2.5 or (base < 400 and esbelta > 1.5)
+
+def _piezas_3mf(z):
+    """[(id del objeto, triángulos colocados)] de cada pieza de la cama de un proyecto."""
+    modelos = {'/' + n: z.read(n) for n in z.namelist() if n.lower().endswith('.model')}
+    principal = next((p for p in modelos if p.lower() == '/3d/3dmodel.model'), None)
+    if not principal: return []
+    objetos = {}
+    for path, xml in modelos.items():
+        for o in re.finditer(rb'<object\b([^>]*)>(.*?)</object>', xml, re.S):
+            oid = re.search(rb'\bid="(\d+)"', o.group(1)).group(1).decode()
+            mm = re.search(rb'<mesh>(.*?)</mesh>', o.group(2), re.S)
+            if mm:
+                v = np.array(re.findall(rb'<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"', mm.group(1)), dtype=float)
+                t = np.array(re.findall(rb'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"', mm.group(1)), dtype=int)
+                objetos[(path, oid)] = ('malla', v[t] if len(v) and len(t) else np.zeros((0, 3, 3)))
+            else:
+                objetos[(path, oid)] = ('piezas', [((re.search(rb'p:path="([^"]+)"', a).group(1).decode() if b'p:path=' in a else path),
+                                                   re.search(rb'objectid="(\d+)"', a).group(1).decode(),
+                                                   catalogo._matriz((re.search(rb'transform="([^"]+)"', a) or [None, None])[1]))
+                                                  for a in re.findall(rb'<component\b([^>]*)/?>', o.group(2))])
+    def juntar(clave, M, prof=0):
+        ob = objetos.get(clave)
+        if not ob or prof > 8: return []
+        if ob[0] == 'malla': return [(ob[1].reshape(-1, 3) @ M[:3] + M[3]).reshape(-1, 3, 3)]
+        return [t for cp, cid, Mc in ob[1] for t in juntar((cp, cid), np.vstack([Mc[:3] @ M[:3], Mc[3] @ M[:3] + M[3]]), prof + 1)]
+    sal = []
+    for a in re.findall(rb'<item\b([^>]*)/?>', modelos[principal]):
+        oid = re.search(rb'objectid="(\d+)"', a).group(1).decode()
+        tf = re.search(rb'transform="([^"]+)"', a)
+        ts = juntar((principal, oid), catalogo._matriz(tf.group(1) if tf else None))
+        if ts: sal.append((oid, np.concatenate(ts)))
+    return sal
+
+def poner_bordes(origen, destino):
+    """Copia el proyecto poniendo borde exterior a las piezas que lo necesitan. Devuelve cuántas.
+    No toca nada si el autor ya eligió un borde (o ninguno) para todo el proyecto, ni las piezas que ya traen el suyo."""
+    with zipfile.ZipFile(origen) as z:
+        ps = json.loads(z.read('Metadata/project_settings.config'))
+        ms = z.read('Metadata/model_settings.config').decode('utf-8') if 'Metadata/model_settings.config' in z.namelist() else ''
+        piezas = _piezas_3mf(z) if ms and ps.get('brim_type', 'auto_brim') == 'auto_brim' else []
+    quieren = {oid for oid, t in piezas if necesita_borde(t)}
+    puestas = 0
+    def obj(x):
+        nonlocal puestas
+        t = x.group(0); oid = x.group(1)
+        if oid not in quieren or 'key="brim_type"' in t.split('<part ')[0]: return t
+        puestas += 1
+        return re.sub(r'(<object id="\d+">)', r'\1\n    <metadata key="brim_type" value="outer_only"/>'
+                      r'\n    <metadata key="brim_width" value="%s"/>' % BORDE_MM, t, count=1)
+    ms2 = re.sub(r'<object id="(\d+)">.*?</object>', obj, ms, flags=re.S) if quieren else ms
+    if puestas: _reescribir(origen, destino, {'Metadata/model_settings.config': ms2.encode('utf-8')})
+    else: shutil.copy2(origen, destino)
+    return puestas
 
 def sin_soportes(m):
     """Articulados (los soportes los dejarían pegados) y modelos cuyo autor dice que no los llevan."""
@@ -243,6 +309,9 @@ def preparar(m, ns, guardar=LISTOS):
                 if tipo != 'p': raise
                 if os.environ.get('DEPURAR'): import traceback; traceback.print_exc()
                 n = de_piezas(m, ps, hecho, tmp) + ['no se pudieron conservar los colores del autor']
+            con_borde = os.path.join(tmp, 'borde.3mf')
+            nb = poner_bordes(hecho, con_borde); os.replace(con_borde, hecho)
+            if nb: n.append('borde puesto en %d pieza(s) altas o de poca base' % nb)
             camas = _comprobar(hecho)
             if camas > 1: n.append('%d placas' % camas)
             shutil.move(hecho, dest); json.dump(n, open(nota_f, 'w', encoding='utf-8'), ensure_ascii=False)
