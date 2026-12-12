@@ -226,7 +226,7 @@
     <dt>⭐ La buena / Otra versión</dt><dd>A veces el autor sube varias versiones de la misma pieza (más grande, más pequeña, con o sin soportes…). Solo hace falta una: viene marcada la recomendada.</dd>
     <dt>×2</dt><dd>Esa pieza hay que imprimirla dos veces (por ejemplo, las dos patas). Al abrir en Slicer Next ya va repetida.</dd>
     <dt>🎯 Dificultad</dt><dd>🟢 Fácil: dale a imprimir. 🟡 Media: algo que vigilar (soportes, colores, muchas piezas). 🔴 Difícil: lleva tiempo o montaje.</dd>
-    <dt>⏱️ Tiempo y gramos</dt><dd>Son un cálculo aproximado para tu Kobra S1 Max con el perfil normal. El exacto te lo da Slicer Next al laminar.</dd>
+    <dt>⏱️ Tiempo y gramos</dt><dd>Casi todos están <b>medidos de verdad</b>: cada pieza se ha laminado en Slicer Next con el perfil normal (0,20 Standard) de tu Kobra S1 Max. En la ficha pone «Tiempo real» o, si falta alguna pieza por medir, «Tiempo aprox.».</dd>
   </dl></div></div>
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
@@ -261,6 +261,17 @@ function marcar(id, k) { MARCAS[id] = Object.assign({}, MARCAS[id], { [k]: !(MAR
 async function cargar() {
   const r = await fetch('biblioteca/catalogo.json?' + Date.now()); const d = await r.json();
   MODELOS = d.modelos; CUANTOS.clear(); if (MODO === 'mis') { pintarTemas(); pintar(); }
+  prepararIndice();
+}
+// 12/12/2026: el índice del buscador se prepara poco a poco mientras no haces nada,
+// para que la primera búsqueda no se atasque (antes tardaba hasta 1,4 s en hacerlo de golpe)
+function prepararIndice() {
+  let i = 0; const lista = MODELOS;
+  const paso = d => {
+    while (i < lista.length && (!d || d.timeRemaining() > 2)) indice(lista[i++]);
+    if (i < lista.length && lista === MODELOS) (window.requestIdleCallback || (f => setTimeout(() => f(null), 30)))(paso);
+  };
+  (window.requestIdleCallback || (f => setTimeout(() => f(null), 30)))(paso);
 }
 // Se actualiza sola (08/12): si el catálogo cambia en el PC (descargas que siguen solas), se vuelve a leer
 let CAT_FECHA = '';
@@ -537,15 +548,16 @@ function calculo(m) {   // guardado hasta que cambies las piezas marcadas de ese
   return m._cv;
 }
 function calculoNuevo(m) {
-  const s = seleccion(m); let min = 0, g = 0, piezas = 0, sop = 0, cabe = true; const huellas = [];
+  const s = seleccion(m); let min = 0, g = 0, piezas = 0, sop = 0, cabe = true, medidas = 0; const huellas = [];
   m.archivos.forEach((a, i) => {
     if (!s[i]) return;
+    if (a.laminado) medidas += s[i];   // tiempo medido de verdad con Slicer Next (no calculado a ojo)
     min += (a.min || 0) * s[i]; g += (a.g || 0) * s[i]; piezas += s[i]; sop = Math.max(sop, a.sop || 0);
     if (a.cabe === false) cabe = false;
     for (let k = 0; k < s[i]; k++) if (a.mm) huellas.push(a.mm.slice(0, 2));
   });
   const camas = camasNecesarias(huellas);
-  return { min: min ? min + 6 * camas : 0, g, euros: g * (PRECIO_KG[m.filamento] || 20) / 1000, piezas, camas, sop, cabe, s };
+  return { min: min ? min + 6 * camas : 0, g, euros: g * (PRECIO_KG[m.filamento] || 20) / 1000, piezas, camas, sop, cabe, s, real: piezas > 0 && medidas === piezas };
 }
 function nivelHTML(d) {
   if (!d) return '';
@@ -602,7 +614,7 @@ function pintarCalculo(m) {
   const avisos = k.avisos.filter(a => !/Mide más de 35|más de un día|No cabe entero|Es muy grande/.test(a));
   $('#calculo').innerHTML = `
     <div class="resumen">
-      <div class="caja"><small>⏱️ Tiempo aprox.</small><b>${c.min ? horas(c.min) : '—'}</b><i>${c.piezas > 1 ? c.piezas + ' piezas' : c.piezas ? '1 pieza' : 'ninguna pieza marcada'}</i></div>
+      <div class="caja" title="${c.real ? 'Medido laminando cada pieza en Anycubic Slicer Next con el perfil 0,20 Standard de tu Kobra S1 Max' : 'Alguna pieza aún no se ha laminado: es un cálculo por el tamaño'}"><small>⏱️ ${c.real ? 'Tiempo real' : 'Tiempo aprox.'}</small><b>${c.min ? horas(c.min) : '—'}</b><i>${c.piezas > 1 ? c.piezas + ' piezas' : c.piezas ? '1 pieza' : 'ninguna pieza marcada'}</i></div>
       <div class="caja"><small>🧵 ${esc(m.filamento || 'PLA')}</small><b>${c.g ? c.g + ' g' : '—'}</b><i>${c.g ? '≈ ' + eur(c.euros) : ''}</i></div>
       <div class="caja"><small>🎯 Dificultad</small><b style="font-size:15px">${nivelHTML(m.dificultad)}</b><i>${esc((m.dificultad?.porque || []).join(', ') || 'sin complicaciones')}</i></div>
     </div>
@@ -616,7 +628,7 @@ function pintarCalculo(m) {
       ${(k.consejos || []).map(s => `<div class="ok">💡 ${esc(s)}</div>`).join('')}${avisos.map(s => ojo(esc(s))).join('')}
       ${c.min > 24 * 60 ? ojo('Más de un día imprimiendo: usa el perfil «Rápido» o imprímelo por tandas.') : ''}
       ${c.min ? `<div class="perfiles">${PERFILES.map(([p, f]) => `<div><small>${p}</small><b>${horas(Math.round(c.min * f))}</b></div>`).join('')}</div>
-      <p class="nota">«Rápido» usa capas gordas (se notan más las rayas); «Fino» queda más liso. Con «High Speed PLA» puedes usar el rápido sin perder calidad. Es un cálculo aproximado: el tiempo exacto te lo da Slicer Next al laminar.</p>` : ''}
+      <p class="nota">«Rápido» usa capas gordas (se notan más las rayas); «Fino» queda más liso. Con «High Speed PLA» puedes usar el rápido sin perder calidad. ${c.real ? 'El tiempo normal está <b>medido con Slicer Next</b> (perfil 0,20 Standard); «Rápido» y «Fino» son cálculos a partir de él.' : 'Alguna pieza aún no está medida con Slicer Next: es un cálculo aproximado.'}</p>` : ''}
     </div>`;
   const b = $('#b-abrir'); if (b) { b.textContent = c.piezas > 1 ? `🖨️ Abrir las ${c.piezas} piezas en Slicer Next` : '🖨️ Abrir en Slicer Next'; b.disabled = !c.piezas; }
   // Lista de piezas, con su papel y una casilla para elegir cuáles imprimir

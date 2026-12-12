@@ -9,7 +9,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(AQUI, 'biblioteca', 'thingiverse')
 MODELOS = ('.stl', '.3mf', '.obj', '.step', '.stp')
 MAX_MB = 80
-MAX_ARCHIVOS = 60   # piezas por modelo (antes 12: a los modelos grandes les faltaban piezas)
+MAX_ARCHIVOS = 250  # piezas por modelo (antes 12 y luego 60: a los kits grandes, dragones articulados, WALL-E…, les faltaban piezas)
 
 TEMAS = {
     'Casa y cocina': ['kitchen', 'organizer', 'wall hook', 'bathroom', 'storage box', 'drawer organizer'],

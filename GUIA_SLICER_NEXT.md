@@ -42,6 +42,7 @@ Escrita el 12/12/2026. Si algo no coincide con la app, verifícalo en la app y c
   1. **Imprimir un color cada vez con la casilla ☑ de la lista de objetos** (o la tecla **V**, «imprimible sí/no»): quitas la marca a las piezas que no son de ese color, rebanas e imprimes. No hay que mover nada.
   2. **Organizar sin mezclar colores**: en las opciones de «Organizar» (la ruedecita junto al icono de ordenar) **desmarca «Permitir múltiples colores en una cama»** y pulsa **A**. El programa reparte las piezas por placas según su color y crea las placas que hagan falta. *Verificarlo en la app la primera vez.*
   3. **Editar el archivo .3mf** con un script (copia de seguridad antes). Es un zip: `Metadata/model_settings.config` dice a qué placa va cada objeto y qué extrusor usa.
+- **Ojo (12/12/2026):** si Slicer Next ya está abierto, lanzar otra vez `AnycubicSlicerNext.exe archivo.3mf` **no abre un proyecto nuevo: AÑADE las piezas al proyecto abierto** (el título no cambia). Así se duplicaron los fidgets dos veces. Para abrir un .3mf que has preparado: que el usuario haga **Archivo → Nuevo proyecto (Ctrl+N)** sin guardar y luego **Ctrl+O** con el archivo, o cierra el programa antes de lanzarlo.
 - Antes de usar computer use, **pregúntale primero al usuario** si prefiere hacerlo él con instrucciones cortas. Suele ser más rápido.
 
 ## Multicolor: la regla de oro
@@ -154,4 +155,4 @@ Los perfiles de Anycubic no se pueden cambiar, pero se pueden **guardar copias c
 ## Historial
 - 11/12/2026, noche: falla una impresión multicolor de madrugada.
 - 12/12/2026: impresión de fidgets en negro (BedScraper…plate(01)). Salta el 11801 al 65 % porque **un cono se despegó**. Se salta ese cono y se reanuda. Hay que reimprimir 1 cono con borde.
-- Pendiente: el usuario quería repartir los juguetes en **2 placas de 2 colores**.
+- 12/12/2026, 11:58: impresa en **blanco** la otra mitad de los fidgets (2 espirales de dentro, 2 bolas, 2 conos de fuera y el cono de dentro que se despegó) junto con la **base del Apple Watch Mac** (3 piezas, con soportes solo ellas). Proyecto: `Listos para imprimir\Fidgets que faltan\Fidgets y base Apple Watch (blanco).3mf`. 0,16 High Quality, 7 h 16 min, 73 g, 0 cambios de color. Al enviar, el aviso verde «la asignación de colores no coincide» salió solo porque el tono del blanco del proyecto no es igual al del ACE: no importa si va a la ranura correcta.

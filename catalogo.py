@@ -555,7 +555,7 @@ def kobra(arch, cabe, fil, ncol, minutos_vista):
             'ace': ncol > 1, 'colores': ncol}
 
 # Archivos que son el modelo ya montado (para ver cómo queda), no piezas para imprimir
-MUESTRA = re.compile(r'assembly|not ?for ?print|montad|\bbuilt\b|with cans|preview|display|render|complete model|full model|\bdemo\b|for ?demo|gallery', re.I)
+MUESTRA = re.compile(r'assembly|not ?for ?print|unprintable|do ?not ?print|\breference\b|montad|\bbuilt\b|with cans|preview|display|render|complete model|full model|\bdemo\b|for ?demo|gallery', re.I)
 
 # Gramos con el perfil normal de Slicer Next: cáscara (paredes + techo/suelo ≈ 0,9 mm) + 15 % de relleno
 # por dentro. PLA ≈ 1,24 g/cm³.
