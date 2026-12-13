@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;overflow:hidden;background:#f4f1ea;font-family:sans-serif}#t{position:absolute;top:10px;width:100%;text-align:center;font-size:20px}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script></head><body><div id="t">Organizador de cocina · 27 × 50 cm · rampa de huevos con tapa y apoyo de cuchara</div>
+<script type="module">
+import * as THREE from 'three'; import {STLLoader} from 'three/addons/loaders/STLLoader.js';
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(innerWidth,innerHeight); document.body.appendChild(r.domElement);
+const s=new THREE.Scene(); s.background=new THREE.Color(0xf4f1ea);
+const c=new THREE.PerspectiveCamera(35,innerWidth/innerHeight,1,5000); c.up.set(0,0,1);
+s.add(new THREE.HemisphereLight(0xffffff,0x888888,1.6)); const d=new THREE.DirectionalLight(0xffffff,1.6); d.position.set(-300,-400,600); s.add(d);
+new STLLoader().load('Montado (solo para ver).stl',g=>{
+ s.add(new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x8a8f96,roughness:.7})));
+ const jar=(x,y,z,rad,h,col)=>{const m=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,h,32),new THREE.MeshStandardMaterial({color:col,transparent:true,opacity:.75}));m.rotation.x=Math.PI/2;m.position.set(x,y,z+h/2);s.add(m)};
+ [4,18,32].forEach((h,i)=>{for(let j=0;j<3;j++)jar(74+35+j*65,40+80*i,h,30,105,[0xd03030,0x30a030,0xe0c020,0x905030][(i+j)%4])});
+ const bx=(y,col)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(120,120,120),new THREE.MeshStandardMaterial({color:col,transparent:true,opacity:.7}));m.position.set(136,y,100);s.add(m)};
+ bx(310,0xe0a020); bx(436,0xe8b830);
+ jar(236,289,2,32,190,0xe8d870); jar(236,373,2,30,140,0xeeeeff); jar(236,457,2,33,260,0x88aa66);
+ const suelo=y=>y<=40?20+(10-20)*(y-2)/38:10+26*(y-40)/458;
+ for(let k=0;k<10;k++){const y=40+k*45;const e=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),new THREE.MeshStandardMaterial({color:0xf3e3c8,roughness:.5}));e.scale.set(30,23,23);e.position.set(37,y,suelo(y)+24);s.add(e)}
+ const cu=new THREE.Mesh(new THREE.CapsuleGeometry(4,150,4,12),new THREE.MeshStandardMaterial({color:0x8b5a2b}));cu.rotation.x=-0.07;cu.position.set(37,205,97);s.add(cu);
+ const cz=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),new THREE.MeshStandardMaterial({color:0x8b5a2b}));cz.scale.set(22,30,6);cz.position.set(37,305,91);s.add(cz);
+ c.position.set(-430,-400,640); c.lookAt(135,240,30); r.render(s,c); window.listo=1;});
+</script></body></html>

@@ -128,6 +128,16 @@ Los perfiles de Anycubic no se pueden cambiar, pero se pueden **guardar copias c
   - Primero intenta **girarla** (punto 2).
   - Si no se puede, enciende **Soportes → árbol automático**, **solo sobre la cama**.
   - Para soportes solo en un sitio concreto, **píntalos** (tecla **L**) y usa el tipo «tree(manual)».
+- **D2. Soportes flojitos (12/12/2026, organizador de cocina):**
+  - Sin cambiar nada, el árbol automático soportaba **también los techos planos** (puentes): +137 g y +10 h en una placa, y +170 g y +11 h en la otra.
+  - **Causa real:** en Soportes → Avanzado, **«Distancia máxima de puentes sin soporte» viene en 10 mm**. Así que cualquier techo de más de 1 cm lleva soporte. Súbela a **50 mm**.
+  - Además: **Estilo «Árbol Esbelto»** y **«Pendiente máxima» 20°**. Para ver todo esto hay que activar el interruptor **Avanzado**.
+  - «No soportar puentes» **no aparece** en la pestaña Soportes de esta versión.
+  - Resultado en el organizador: soportes de 307 g → 66 g, y la advertencia de «conflictos de rutas G-code» desapareció.
+  - Los suelos inclinados (rampas) **no cuentan como puente**: mejor diseñarlos **macizos por debajo**. El relleno al 15 % gasta menos que los soportes.
+  - Al escribir en las casillas de número, usa **Ctrl+A** antes. El triple clic dejó «1050» y «090».
+  - **13/12/2026, al imprimirlo:** el «Árbol Esbelto» que quedaba debajo de la plataforma del azúcar y la sal (techo a 40 mm, sobre nervios cada ~42 mm) **se torció y se hizo hilos**. Era tan fino que no aguantó. Como ese techo es un puente corto y por debajo no se ve, la próxima vez imprime esa pieza **sin soportes**, o bloquéalos en esa zona.
+  - Ojo: los ajustes de soporte de un .3mf hecho por la línea de comandos **no se cargaron** al abrirlo. Hubo que volver a ponerlos a mano y guardar con Ctrl+S.
 - **E. Que aguante peso (ganchos, soportes, piezas del coche):** **4 paredes**, relleno **30–40 %** en «giroide» o «cúbico», y orientada como dice el punto 3. Para el coche, **PETG o ASA** y no PLA (el PLA se ablanda al sol, a unos 45 °C).
 - **F. Superficie de arriba muy lisa (placas, letreros):** **Planchado → «Superficie superior»**. Tarda más.
 - **G. Figuras con detalle:**
