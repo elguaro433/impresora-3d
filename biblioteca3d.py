@@ -36,6 +36,21 @@ def id_diseno(mid):  # el mismo que usa la app del móvil
 
 PUERTO = 8767
 SLICER = r'C:\Program Files\AnycubicSlicerNext\AnycubicSlicerNext.exe'
+
+def slicer_abierto():
+    """13/12/2026: si Slicer Next ya está abierto, abrir otro archivo AÑADE las piezas al proyecto abierto (se mezclan)."""
+    try:
+        r = subprocess.run(['tasklist', '/FI', 'IMAGENAME eq AnycubicSlicerNext.exe', '/NH'], capture_output=True, text=True,
+                           creationflags=0x08000000, timeout=15)
+        return 'anycubicslicernext.exe' in r.stdout.lower()
+    except Exception: return False
+def cerrar_slicer(espera=90):
+    """Le pide a Slicer Next que se cierre (como pulsar la X: si hay algo sin guardar, él pregunta). Espera a que se cierre."""
+    subprocess.run(['taskkill', '/IM', 'AnycubicSlicerNext.exe'], capture_output=True, creationflags=0x08000000)
+    for _ in range(espera):
+        if not slicer_abierto(): time.sleep(1); return True
+        time.sleep(1)
+    return False
 NAVEGADORES = [r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
                r'C:\Program Files\Microsoft\Edge\Application\msedge.exe',
                r'C:\Program Files\Google\Chrome\Application\chrome.exe']
@@ -128,6 +143,9 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
                 elif q.get('n', '') != '': arch = [m['archivos'][int(q['n'])]]
                 else: arch = [a for a in m['archivos'] if a.get('imprimir', True) for _ in range(a.get('veces', 1))] or m['archivos']
                 if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
+                if slicer_abierto():
+                    if q.get('cerrar') != '1': return self.responder({'ok': False, 'abierto': True})
+                    if not cerrar_slicer(): return self.responder({'ok': False, 'error': 'Slicer Next sigue abierto: guarda o cierra su ventana y vuelve a pulsar «Abrir en Slicer Next»'})
                 # (11/12) Se abre un proyecto ya preparado para la Kobra S1 Max (adaptar.py); los originales no se tocan
                 notas, adaptado = [], True
                 try:

@@ -130,7 +130,7 @@
   @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { position: relative; height: 320px; } }
   details.otras { margin-top: 8px; opacity: .85 } details.otras summary { cursor: pointer; color: var(--brand); padding: 6px 0 }
 </style>
-<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script><!-- 13/12/2026: copia local de three.js 0.160 (funciona sin internet) -->
 </head>
 <body>
 <header>
@@ -321,7 +321,7 @@ function pintarTemas() {
   $('#temas').innerHTML = temas.map(t => `<option value="${esc(t)}" ${t === tema ? 'selected' : ''}>${t === 'Todos' ? '📂 Tema: todos' : '📂 ' + esc(t)} (${contar({ tema: t })})</option>`).join('');
   $('#temas').classList.toggle('on', tema !== 'Todos');
   const F = [['', '👁️ Mostrar: todo'], ['Mis marcas', [['quiero', '💡 Por imprimir'], ['impreso', '✅ Ya impresos']]],
-    ['Cómo es', [['facil', '🟢 Fáciles'], ['rapido', '⚡ Menos de 1 hora'], ['montado', '🧩 Sale montado'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos']]],
+    ['Cómo es', [['facil', '🟢 Fáciles'], ['rapido', '⚡ Menos de 1 hora'], ['noche', '🌙 Para la noche (hasta 9 h, 1 color, 1 cama)'], ['montado', '🧩 Sale montado'], ['color', '🎨 Varios colores'], ['avisos', '⚠️ Con avisos']]],
     ['Plástico', [['PLA', '🧵 PLA'], ['PETG', '🧵 PETG'], ['TPU', '🧵 TPU (blando, como goma)'], ['ASA', '🧵 ASA (sol y calor)'], ['especial', '✨ PLA especial (brilla, madera, seda)']]],
     ['De dónde', [['anycubic', 'De Anycubic'], ['tv', 'De Thingiverse'], ['pr', 'De Printables'], ['mio', 'Míos']]]];
   const op = (k, t) => `<option value="${k}" ${k === filtro ? 'selected' : ''}>${t}${k ? ' (' + contar({ filtro: k }) + ')' : ''}</option>`;
@@ -357,6 +357,7 @@ function visibles() {
     if (filtro === 'montado' && !(m.colecciones || []).includes('montado')) return false;
     if (filtro === 'avisos' && !(m.kobra && m.kobra.avisos.length)) return false;
     if (filtro === 'rapido' && !(tiempo(m) && tiempo(m) <= 60)) return false;
+    if (filtro === 'noche' && !(tiempo(m) && tiempo(m) <= 540 && !(m.nColores > 1) && (calculo(m).camas || 1) <= 1)) return false;   // 13/12: dejarlo imprimiendo al dormir sin sustos
     if (filtro === 'facil' && m.dificultad?.nivel !== 'Fácil') return false;
     if (['PLA', 'PETG', 'TPU', 'ASA'].includes(filtro) && m.filamento !== filtro) return false;
     if (filtro === 'especial' && !/oscuridad|madera|seda/i.test(m.filamentoTxt || '')) return false;
@@ -678,13 +679,16 @@ function pintarCalculo(m) {
   $('#lista-piezas').innerHTML = `<div class="archivos"><b>Piezas${m.opciones ? ` (${m.archivos.length} archivos)` : ''}</b>
     <p class="nota">Ya están marcadas las buenas: con eso sale completo. ${SEL[m.id] ? `<a onclick="piezaPorDefecto('${m.id}')" style="cursor:pointer;color:var(--brand)">Volver a lo recomendado</a>` : ''}</p>${html}</div>`;
 }
-function abrirElegidas(id) {
+function abrirElegidas(id, cerrar) {
   const m = MODELOS.find(x => x.id === id), s = seleccion(m), ns = [];
   s.forEach((v, i) => { for (let k = 0; k < v; k++) ns.push(i); });
   if (!ns.length) return aviso('Marca al menos una pieza');
   const b = $('#b-abrir'); if (b) b.disabled = true;
   aviso('🔧 Preparándolo para tu Kobra S1 Max… (los grandes tardan hasta un minuto)', 180000);
-  api(`abrir?id=${encodeURIComponent(id)}&ns=${ns.join(',')}`).then(r => aviso(!r.ok ? '⚠️ ' + r.error
+  if (cerrar) aviso('🔧 Cerrando Slicer Next… si te pregunta si guardar, contesta allí. Luego lo abro limpio.', 180000);
+  api(`abrir?id=${encodeURIComponent(id)}&ns=${ns.join(',')}${cerrar ? '&cerrar=1' : ''}`).then(r => r.abierto
+      ? (aviso('', 1), confirm('⚠️ Slicer Next ya está abierto.\n\nSi lo abro ahora, estas piezas se MEZCLAN con lo que tienes allí.\n\nAceptar = lo cierro (si hay algo sin guardar, te pregunta) y lo abro limpio.\nCancelar = no hago nada.') && abrirElegidas(id, true))
+      : aviso(!r.ok ? '⚠️ ' + r.error
       : `${r.adaptado ? '🖨️ Listo para tu Kobra' + (r.ventanas > 1 ? ` (${r.ventanas} ventanas)` : '') + ': pulsa «Laminar»' : '⚠️ Abriendo'}${r.notas && r.notas.length ? ' · ' + r.notas.join(' · ') : ''}`, 12000))
     .finally(() => { if (b) b.disabled = false; })
     .catch(() => aviso('⚠️ El programa no responde. Ciérralo y vuelve a abrir «Biblioteca 3D».'));
