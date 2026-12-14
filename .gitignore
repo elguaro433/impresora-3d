@@ -14,3 +14,7 @@ laminador/*.log
 biblioteca/*.tmp
 biblioteca/*.log
 biblioteca/listos/
+
+# Envíos de Slicer Next ya apuntados (envios.py)
+biblioteca/envios_vistos.json
+biblioteca/envios.log

@@ -213,7 +213,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.4';
+const APP_VERSION = '2.5';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -232,10 +232,10 @@ function toast(t) { const e = document.createElement('div'); e.className = 'toas
 
 // Cálculos
 const lista = k => Object.values(D[k] || {});
-const usadoDe = fid => lista('impresiones').filter(p => p.filId === fid).reduce((s, p) => s + (+p.gramos || 0), 0);
+const usadoDe = fid => lista('impresiones').reduce((s, p) => s + (p.usos ? (+p.usos[fid] || 0) : p.filId === fid ? (+p.gramos || 0) : 0), 0);
 const quedaDe = f => Math.max(0, (+f.peso || 0) - (+f.usadoAntes || 0) - usadoDe(f.id));
 const horasTotales = () => lista('impresiones').reduce((s, p) => s + (+p.horas || 0), 0);
-const costeDe = p => { const f = D.filamentos[p.filId]; return f && +f.peso ? (+f.precio || 0) / +f.peso * (+p.gramos || 0) : 0; };
+const costeDe = p => { const f = D.filamentos[p.filId]; return f && +f.peso && +f.precio ? +f.precio / +f.peso * (+p.gramos || 0) : (+p.costeSlicer || 0); };   // sin precio de bobina: el que calcula Slicer Next
 function estadoTarea(t) {
   // Lo que falte primero (horas o días) manda
   const h = horasTotales();
@@ -372,26 +372,28 @@ function pintarFilamentos() {
 function pintarImpresiones() {
   const ps = lista('impresiones').sort((a, b) => (b.fecha || '').localeCompare(a.fecha || '') || (b.id || '').localeCompare(a.id || ''));
   const g = ps.reduce((s, p) => s + (+p.gramos || 0), 0), coste = ps.reduce((s, p) => s + costeDe(p), 0);
-  const bien = ps.filter(p => p.ok !== 'mal').length;
+  const conRes = ps.filter(p => p.ok === 'bien' || p.ok === 'mal'), bien = conRes.filter(p => p.ok === 'bien').length, pend = ps.filter(p => !p.ok);
   $('#impresiones').innerHTML = `
     <div class="kpis">
       <div class="kpi"><span>Filamento gastado</span><strong>${num(g / 1000, 2)} kg</strong></div>
       <div class="kpi"><span>Coste en filamento</span><strong>${eur(coste)}</strong></div>
       <div class="kpi"><span>Horas</span><strong>${num(horasTotales(), 1)} h</strong></div>
-      <div class="kpi"><span>Salieron bien</span><strong>${ps.length ? Math.round(bien / ps.length * 100) + ' %' : '—'}</strong></div>
+      <div class="kpi"><span>Salieron bien</span><strong>${conRes.length ? Math.round(bien / conRes.length * 100) + ' %' : '—'}</strong></div>
     </div>
+    ${pend.length ? `<div class="card" style="border-color:var(--acc)"><b>🖨️ ${pend.length === 1 ? '1 envío espera' : pend.length + ' envíos esperan'} tu respuesta</b><p class="muted" style="margin:4px 0 0">Llegan solos desde Slicer Next. Cuando termine, toca ✅ o ❌.</p></div>` : ''}
     <div class="top"><h2>Diario</h2><button class="btn peq" onclick="editarImp()">＋ Nueva</button></div>
     ${ps.length ? ps.map(p => {
       const f = D.filamentos[p.filId];
       return `<div class="card item" onclick="editarImp('${p.id}')">
         <div class="bola" style="background:${esc(f && f.hex || '#ccc')}"></div>
         <div class="txt">
-          <h3>${esc(p.nombre || 'Sin nombre')} <span class="badge ${p.ok === 'mal' ? 'mal' : 'bien'}">${p.ok === 'mal' ? 'falló' : 'bien'}</span></h3>
+          <h3>${esc(p.nombre || 'Sin nombre')} <span class="badge ${p.ok === 'mal' ? 'mal' : p.ok ? 'bien' : 'ojo'}">${p.ok === 'mal' ? 'falló' : p.ok ? 'bien' : '¿qué tal?'}</span>${p.auto ? ' <span title="Apuntado solo desde Slicer Next">⚡</span>' : ''}</h3>
           <p>${fecha(p.fecha)} · ${num(p.gramos)} g · ${num(p.horas, 1)} h${f ? ' · ' + esc(f.material + ' ' + (f.color || '')) : ''}${costeDe(p) ? ' · ' + eur(costeDe(p)) : ''}</p>
           ${p.notas ? `<p>${esc(p.notas)}</p>` : ''}
+          ${!p.ok ? `<div style="display:flex;gap:8px;margin-top:8px" onclick="event.stopPropagation()"><button class="btn peq" onclick="resultado('${p.id}','bien')">✅ Salió bien</button><button class="btn sec peq" onclick="resultado('${p.id}','mal')">❌ Falló</button></div>` : ''}
         </div></div>`;
     }).join('') : '<div class="vacio">Todavía no hay impresiones apuntadas.</div>'}
-    <p class="muted">Los gramos y las horas los da Anycubic Slicer Next (o la pantalla de la impresora) al terminar.</p>`;
+    <p class="muted">⚡ = apuntado solo: cada envío desde Slicer Next llega aquí con sus horas, gramos y bobina (con el PC encendido).</p>`;
 }
 
 function pintarMante() {
@@ -673,16 +675,21 @@ function editarFil(id) {
     }, id && (() => borrar('filamentos', id)));
 }
 
+function resultado(id, ok) {
+  const p = D.impresiones[id]; if (!p) return;
+  guardar('impresiones', Object.assign({}, p, { ok, notas: (p.notas || '').replace(' Toca ✅ o ❌ cuando termine.', '') }));
+  toast(ok === 'bien' ? '¡Bien! ✅' : 'Apuntado como fallo. Si se gastó menos, corrige los gramos tocándolo.');
+}
 function editarImp(id, nombre) {
   const p = id ? D.impresiones[id] : { fecha: hoyISO(), ok: 'bien', nombre };
   const fs = lista('filamentos').filter(f => !f.acabado || f.id === p.filId);
   hoja(`<h3>${id ? 'Impresión' : 'Nueva impresión'}</h3>
     ${campo('nombre', 'Qué imprimiste', p.nombre, 'text', 'placeholder="Soporte del móvil…" required')}
-    <div class="dos">${campo('fecha', 'Fecha', p.fecha, 'date')}<div><label>Resultado</label><select name="ok"><option value="bien">Bien ✅</option><option value="mal" ${p.ok === 'mal' ? 'selected' : ''}>Falló ❌</option></select></div></div>
+    <div class="dos">${campo('fecha', 'Fecha', p.fecha, 'date')}<div><label>Resultado</label><select name="ok">${id && !p.ok ? '<option value="" selected>Sin decir aún</option>' : ''}<option value="bien" ${p.ok === 'bien' ? 'selected' : ''}>Bien ✅</option><option value="mal" ${p.ok === 'mal' ? 'selected' : ''}>Falló ❌</option></select></div></div>
     <label>Filamento</label><select name="filId"><option value="">—</option>${fs.map(f => `<option value="${f.id}" ${f.id === p.filId ? 'selected' : ''}>${esc(f.material + ' · ' + (f.color || 'sin color') + (f.ranura ? ' (ranura ' + f.ranura + ')' : ''))}</option>`).join('')}</select>
     <div class="dos">${campo('gramos', 'Gramos', p.gramos, 'number', 'step="0.1" inputmode="decimal"')}${campo('horas', 'Horas', p.horas, 'number', 'step="0.1" inputmode="decimal"')}</div>
     <label>Notas</label><textarea name="notas" placeholder="Ajustes, qué falló…">${esc(p.notas || '')}</textarea>`,
-    o => guardar('impresiones', Object.assign({}, p, o, { id: id || nuevoId(), gramos: +o.gramos || 0, horas: +o.horas || 0 })),
+    o => { const n = Object.assign({}, p, o, { id: id || nuevoId(), gramos: +o.gramos || 0, horas: +o.horas || 0 }); if (n.usos && (o.filId !== p.filId || +o.gramos !== +p.gramos)) delete n.usos; guardar('impresiones', n); },
     id && (() => borrar('impresiones', id)));
 }
 
