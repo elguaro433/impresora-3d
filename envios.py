@@ -128,6 +128,7 @@ def revisar(hablar=False):
         if e.get('veces', 1) > 1: notas += '. Se mandó %d veces seguidas; cuenta como una.' % e['veces']
         notas += ' Toca ✅ o ❌ cuando termine.'
         p = {'id': iid, 'nombre': nombre, 'fecha': '%04d-%02d-%02d' % (e['anio'], e['mes'], e['dia']),
+             'inicio': '%04d-%02d-%02dT%02d:%02d' % (e['anio'], e['mes'], e['dia'], e['hh'], e['mi']),
              'horas': d['horas'], 'gramos': gramos, 'ok': '', 'auto': True, 'notas': notas,
              'filId': max(usos, key=usos.get) if usos else ''}
         if len(usos) > 1: p['usos'] = usos

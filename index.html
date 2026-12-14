@@ -213,7 +213,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.5';
+const APP_VERSION = '2.6';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -268,11 +268,33 @@ function pintarMaquina() {
   }
   const h = horasTotales(), nImp = lista('impresiones').length;
   const avisos = lista('mantenimiento').filter(t => estadoTarea(t).toca);
+  // Envíos llegados solos desde Slicer Next: ¿se está imprimiendo ahora? ¿falta decir qué tal salió?
+  const inicioDe = p => p.inicio ? new Date(p.inicio) : /^env(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})$/.test(p.id) ? new Date(+RegExp.$1, RegExp.$2 - 1, +RegExp.$3, +RegExp.$4, +RegExp.$5) : null;
+  const ahora = Date.now(), sinRes = lista('impresiones').filter(p => !p.ok && inicioDe(p)).sort((a, b) => inicioDe(b) - inicioDe(a));
+  const enCurso = sinRes.find(p => ahora < +inicioDe(p) + (+p.horas || 0) * 3600e3);
+  const hhmm = d => d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+  let curso = '';
+  if (enCurso) {
+    const ini = inicioDe(enCurso), fin = new Date(+ini + enCurso.horas * 3600e3), pct = Math.min(100, Math.round((ahora - ini) / (fin - ini) * 100)), q = (fin - ahora) / 3600e3;
+    curso = `<div class="card" style="border-color:var(--brand)"><b>🖨️ Imprimiendo: ${esc(enCurso.nombre)}</b>
+      <div class="barra"><i style="width:${pct}%"></i></div>
+      <p class="muted" style="margin:6px 0 0">Termina hacia las <b>${hhmm(fin)}</b>${fin.toDateString() !== new Date().toDateString() ? ' de mañana' : ''} · quedan ${(m => (m >= 60 ? Math.floor(m / 60) + ' h ' : '') + (m % 60) + ' min')(Math.max(0, Math.round(q * 60)))} (calculado por Slicer Next)</p></div>`;
+  }
+  const porDecir = sinRes.filter(p => p !== enCurso);
+  const resp = porDecir.length ? `<div class="card" style="border-color:var(--acc)"><b>¿Qué tal salió${porDecir.length > 1 ? ' esto' : ''}?</b>${porDecir.slice(0, 3).map(p => `
+      <div class="fila" style="align-items:center"><span style="color:var(--text)">${esc(p.nombre)}</span><b style="display:flex;gap:6px;flex:none"><button class="btn peq" onclick="resultado('${p.id}','bien')">✅</button><button class="btn sec peq" onclick="resultado('${p.id}','mal')">❌</button></b></div>`).join('')}
+      ${porDecir.length > 3 ? `<a href="#" onclick="ir('impresiones');return false">y ${porDecir.length - 3} más</a>` : ''}</div>` : '';
+  // Bobinas que se acaban, con WhatsApp al proveedor
+  const bajas = lista('filamentos').filter(f => !f.acabado && quedaDe(f) < 200), prov = lista('proveedores').find(p => p.whatsapp);
+  const pedir = bajas.length && prov ? `https://wa.me/${String(prov.whatsapp).replace(/\D/g, '')}?text=${encodeURIComponent('Hola ' + ((prov.contacto || '').split(' ')[0] || '') + ', necesito filamento ' + bajas.map(f => f.material + ' ' + (f.color || '').toLowerCase()).join(', ') + '. ¿Me lo puedes traer?')}` : '';
+  const poco = bajas.length ? `<div class="card" style="border-color:var(--bad)"><b>🧵 Se acaba:</b> ${bajas.map(f => `${esc(f.material)} ${esc((f.color || '').toLowerCase())} (~${num(quedaDe(f))} g)`).join(' · ')}
+      ${pedir ? `<a class="btn ancho" style="display:block;text-align:center;text-decoration:none;margin-top:8px;background:#25d366;color:#fff" href="${pedir}" target="_blank" rel="noopener">💬 Pedir a ${esc(prov.contacto || prov.nombre)}</a>` : ''}</div>` : '';
   $('#maquina').innerHTML = `
     <div class="kpis">
       <div class="kpi"><span>Horas imprimiendo</span><strong>${num(h, 1)} h</strong></div>
       <div class="kpi"><span>Impresiones</span><strong>${nImp}</strong></div>
     </div>
+    ${curso}${resp}${poco}
     ${avisos.length ? `<div class="card" style="border-color:var(--acc)"><b>🔧 Toca cuidarla:</b> ${avisos.map(t => esc(t.tarea)).join(' · ')} <a href="#" onclick="ir('mante');return false">ver</a></div>` : ''}
     <div class="top"><h2>Mi compra</h2><button class="btn sec peq" onclick="editarCompra()">✏️ Editar</button></div>
     <div class="card">
@@ -554,8 +576,10 @@ function pintarDisenos() {
 `;
 }
 // ══ BIBLIOTECA: los modelos que están en el PC (biblioteca/catalogo.json). Aquí solo foto y referencia. ══
+let bibCargando = false;   // el catálogo pesa: se baja solo al abrir 🗂️ Modelos
 let BIB = null, bibTema = 'Todos', bibBusca = '', bibSec = '', bibCol = '';
 async function cargarBiblio() {
+  if (BIB || bibCargando) return; bibCargando = true;
   try { BIB = (await (await fetch('biblioteca/catalogo.json')).json()).modelos; } catch (e) { BIB = []; }
   pintarBiblio();
 }
@@ -708,7 +732,7 @@ function hecha(id) {
   guardar('mantenimiento', t); toast('✓ Apuntado');
 }
 function copiar(t) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copiado: ' + t), () => prompt('Cópialo:', t)); }
-function ir(t) { document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === t)); scrollTo(0, 0); try { localStorage.setItem('imp3d_tab', t); } catch (e) {} }
+function ir(t) { if (t === 'biblio') cargarBiblio(); document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === t)); scrollTo(0, 0); try { localStorage.setItem('imp3d_tab', t); } catch (e) {} }
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => ir(b.dataset.t));
 try { const t = localStorage.getItem('imp3d_tab'); if (t && document.getElementById(t)) ir(t); } catch (e) {}
 
@@ -797,13 +821,13 @@ function escuchar() {
 }
 
 pintar();
-cargarBiblio();
 famListo().then(escuchar).then(apuntarDesdeBiblioteca);
 // Desde la Biblioteca web: «💡 Quiero imprimirlo» abre la app con #quiero=<id> y aquí se apunta en Diseños
 async function apuntarDesdeBiblioteca() {
   const h = decodeURIComponent(location.hash || ''); if (!h.startsWith('#quiero=')) return;
   const id = h.slice(8); history.replaceState(null, '', location.pathname);
-  for (let i = 0; i < 50 && !BIB; i++) await new Promise(r => setTimeout(r, 200));
+  cargarBiblio();
+  for (let i = 0; i < 100 && !BIB; i++) await new Promise(r => setTimeout(r, 200));
   if (!BIB || !BIB.find(x => x.id === id)) { toast('No encontré ese modelo'); return; }
   quieroBiblio(id); document.querySelectorAll('.velo').forEach(v => v.remove()); ir('disenos');
 }
