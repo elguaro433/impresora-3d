@@ -1,9 +1,9 @@
 # Mi Impresora 3D
 
 App personal (web estática, GitHub Pages, instalable en el iPhone) para la Anycubic Kobra S1 Max Combo:
+compra y garantía, primeros pasos, ficha técnica, bobinas de filamento, diario de impresiones y cuidados.
 
 **En internet (14/12/2026, repositorio público + GitHub Pages):** app del móvil https://elguaro433.github.io/impresora-3d/ (pide la clave familiar) · Biblioteca 3D https://elguaro433.github.io/impresora-3d/biblioteca.html (solo mirar; los archivos siguen en el PC).
-compra y garantía, primeros pasos, ficha técnica, bobinas de filamento, diario de impresiones y cuidados.
 
 - Sin build: todo está en `index.html`.
 - Los datos personales NO están en el repositorio: viven en Firestore (`familias/<id>/appdata/impresora-3d`),
