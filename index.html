@@ -200,7 +200,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '1.9';
+const APP_VERSION = '2.0';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -253,8 +253,6 @@ function pintarMaquina() {
     const finD = sumarDias(m.entregada, 14), r = dias(hoyISO(), finD);
     if (r >= 0) devol = `<div class="fila"><span>Devolución sin motivo</span><b>hasta el ${fecha(finD)} <span class="badge ojo">${r} días</span></b></div>`;
   }
-  const envios = (m.envios || []).map((e, i) => `
-    <div class="fila"><span>${esc(e.que)}</span><b>${esc(e.transp || '')} ${e.num ? `<a href="#" onclick="copiar('${esc(e.num)}');return false">${esc(e.num)}</a>` : ''}</b></div>`).join('');
   const h = horasTotales(), nImp = lista('impresiones').length;
   const avisos = lista('mantenimiento').filter(t => estadoTarea(t).toca);
   $('#maquina').innerHTML = `
@@ -275,9 +273,8 @@ function pintarMaquina() {
       ${devol}
       ${m.notas ? `<p class="muted" style="margin:8px 0 0">${esc(m.notas)}</p>` : ''}
     </div>
-    ${envios ? `<h2>Envíos</h2><div class="card">${envios}<p class="muted" style="margin:6px 0 0">Toca el número para copiarlo.</p></div>` : ''}
     ${!m.entregada ? `<button class="btn ancho" onclick="marcarRecibida()">📦 Ya la tengo: marcar como recibida hoy</button>` : ''}
-    ${(() => { const p = m.pasos || {}, n = PASOS.filter((_, i) => p[i]).length; return `
+    ${(() => { const p = m.pasos || {}, n = PASOS.filter((_, i) => p[i]).length; if (m.entregada && n === PASOS.length) return ''; return `
     <div class="top"><h2>Primeros pasos</h2><span class="badge ${n === PASOS.length ? 'bien' : ''}">${n} de ${PASOS.length}</span></div>
     <div class="card">${PASOS.map(([t, d], i) => `
       <label class="fila" style="justify-content:flex-start;align-items:flex-start;cursor:pointer">
@@ -289,14 +286,13 @@ function pintarMaquina() {
     <div class="card">
       <div class="fila"><span>Nivel</span><b>${m.entregada ? 'Miembro general → hazte Insider' : 'Miembro general'}</b></div>
       <p style="margin:8px 0 4px;font-size:14px"><b>Ya tienes:</b> 6 meses más de garantía (contados desde la entrega), 14 días para devolver sin motivo con el envío pagado (1 vez al año) y la ruleta de premios.</p>
-      <p style="margin:4px 0;font-size:14px"><b>Cuando llegue la impresora:</b> en la web de Anycubic → Centro de usuarios → «Añadir mi dispositivo». Pasas a <b>Insider</b> (1 año) y tienes:</p>
+      <p style="margin:4px 0;font-size:14px"><b>${m.entregada ? 'Siguiente paso' : 'Cuando llegue la impresora'}:</b> en la web de Anycubic → Centro de usuarios → «Añadir mi dispositivo». Pasas a <b>Insider</b> (1 año) y tienes:</p>
       <ul style="margin:4px 0 6px 18px;padding:0;font-size:14px"><li>12 cupones al año del <b>50 %</b> en bobinas de 1 kg</li><li>6 cupones al año: 10 € menos en accesorios de más de 50 €</li><li>Precio especial al salir impresoras nuevas</li></ul>
       <p class="muted" style="margin:0">Para seguir de Insider al año siguiente basta con comprar algo (lo que sea) en la tienda oficial. Los premios de la ruleta están en «Mis premios».</p>
     </div>
-    <h2>Ficha técnica</h2>
-    <div class="card">${FICHA.map(([k, v]) => `<div class="fila"><span>${k}</span><b>${v}</b></div>`).join('')}</div>
+    <details class="card"><summary>📋 Ficha técnica</summary>${FICHA.map(([k, v]) => `<div class="fila"><span>${k}</span><b>${v}</b></div>`).join('')}</details>
     <div class="card"><b>Filamentos que admite</b><p class="muted" style="margin:4px 0 0">${FILAMENTOS_OK}</p></div>
-    ${(() => { const c = m.caja || {}, n = CAJA.filter((_, i) => c[i]).length; return `
+    ${(() => { const c = m.caja || {}, n = CAJA.filter((_, i) => c[i]).length; if (m.entregada) return ''; return `
     <details class="card"><summary>📦 Qué trae la caja <span class="badge ${n === CAJA.length ? 'bien' : ''}">${n} de ${CAJA.length} comprobado</span></summary>
       <p class="muted" style="margin:6px 0">Al abrirla, marca lo que encuentres. Si falta algo, reclama en los 30 días de posventa.</p>
       ${CAJA.map((x, i) => `<label class="fila" style="justify-content:flex-start;cursor:pointer"><input type="checkbox" ${c[i] ? 'checked' : ''} onchange="enCaja(${i}, this.checked)" style="width:20px;height:20px;flex:none"><span style="color:var(--text)">${x}</span></label>`).join('')}
@@ -351,7 +347,7 @@ function pintarImpresiones() {
           <p>${fecha(p.fecha)} · ${num(p.gramos)} g · ${num(p.horas, 1)} h${f ? ' · ' + esc(f.material + ' ' + (f.color || '')) : ''}${costeDe(p) ? ' · ' + eur(costeDe(p)) : ''}</p>
           ${p.notas ? `<p>${esc(p.notas)}</p>` : ''}
         </div></div>`;
-    }).join('') : '<div class="vacio">Todavía no has impreso nada. ¡Cuando llegue, a por la primera! 🎉</div>'}
+    }).join('') : '<div class="vacio">Todavía no hay impresiones apuntadas.</div>'}
     <p class="muted">Los gramos y las horas los da Anycubic Slicer Next (o la pantalla de la impresora) al terminar.</p>`;
 }
 
@@ -490,14 +486,14 @@ function nuevaCompra() {
 }
 
 // ══ DISEÑOS ══ modelos que quieres imprimir o que ya imprimiste
-const FUENTES = ['Makeronline', 'Printables', 'MakerWorld', 'Thingiverse', 'Tinkercad (mío)', 'IA desde foto', 'Otro'];
+const FUENTES = ['Makeronline', 'Printables', 'MakerWorld', 'Thingiverse', 'Tinkercad (mío)', 'Otro'];
 function pintarDisenos() {
   const ds = lista('disenos').sort((a, b) => (a.estado === 'impreso' ? 1 : 0) - (b.estado === 'impreso' ? 1 : 0) || (b.alta || '').localeCompare(a.alta || ''));
   const pend = ds.filter(d => d.estado !== 'impreso').length;
   $('#disenos').innerHTML = `
     <div class="kpis">
       <div class="kpi"><span>Por imprimir</span><strong>${pend}</strong></div>
-      <div class="kpi"><span>Ya impresos</span><strong>${ds.length - pend}</strong></div>
+      <div class="kpi" onclick="ir('impresiones')" style="cursor:pointer"><span>Ya impresos ›</span><strong>${lista('impresiones').filter(p => p.ok !== 'mal').length}</strong></div>
     </div>
     <div class="top"><h2>Mis diseños</h2><button class="btn peq" onclick="editarDiseno()">＋ Guardar</button></div>
     ${ds.length ? ds.map(d => `<div class="card">
@@ -509,8 +505,8 @@ function pintarDisenos() {
       <div style="display:flex;gap:8px;margin-top:8px">
         ${d.enlace ? `<a class="btn sec peq" href="${esc(d.enlace)}" target="_blank" rel="noopener">🔗 Abrir</a>` : ''}
         ${d.estado !== 'impreso' ? `<button class="btn sec peq" onclick="imprimirDiseno('${d.id}')">🖨️ Ya lo imprimí</button>` : ''}
-      </div></div>`).join('') : '<div class="vacio">Guarda aquí los modelos que te gusten (copia el enlace desde Makeronline, Printables…) o tus propios diseños.</div>'}
-    <p class="muted">Para buscar modelos o hacerlos desde una foto, mira «Programas» en la pestaña 📚 Guía.</p>`;
+      </div></div>`).join('') : '<div class="vacio">Aquí se apuntan los modelos que quieres imprimir.<br>Búscalos en 🗂️ Modelos y pulsa «Quiero imprimirlo».</div>'}
+`;
 }
 // ══ BIBLIOTECA: los modelos que están en el PC (biblioteca/catalogo.json). Aquí solo foto y referencia. ══
 let BIB = null, bibTema = 'Todos', bibBusca = '', bibSec = '', bibCol = '';
@@ -523,17 +519,17 @@ function pintarBiblio() {
   if (!BIB) { el.innerHTML = '<div class="vacio">Cargando…</div>'; return; }
   const temas = ['Todos', ...new Set(BIB.map(m => m.tema))];
   const q = bibBusca.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!bibCol || (m.colecciones || []).includes(bibCol)) && (q || ((bibSec === 'antiguo' ? m.antiguo : !m.antiguo && (!bibSec || (m.secciones || []).includes(bibSec))))) && (!q || (m.nombre + ' ' + m.original + ' ' + m.tema).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(q)));
+  const v = BIB.filter(m => (bibTema === 'Todos' || m.tema === bibTema) && (!bibCol || (m.colecciones || []).includes(bibCol)) && (q || ((bibSec === 'antiguo' ? m.antiguo : !m.antiguo && (!bibSec || (m.secciones || []).includes(bibSec))))) && (!q || q.split(/\s+/).filter(Boolean).every(w => (m.nombre + ' ' + m.original + ' ' + m.tema + ' ' + (m.resumen || '')).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').includes(w))));
   // Secciones (07/12): tendencias, novedades, recién bajados, clásicos; cada una con su orden
   const ORD = { tendencia: (a, b) => (b.ritmo || 0) - (a.ritmo || 0), novedad: (a, b) => (b.publicado || '').localeCompare(a.publicado || ''),
                 reciente: (a, b) => (b.llegada || 0) - (a.llegada || 0), top: (a, b) => (b.megusta || 0) - (a.megusta || 0) };
   if (ORD[bibSec]) v.sort(ORD[bibSec]);
   const SECS = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   el.innerHTML = `
-    <div class="card"><b>🗂️ ${BIB.filter(m => !m.antiguo).length} modelos gratis en el PC</b><p class="muted" style="margin:4px 0 0">Están en el ordenador (programa «Biblioteca 3D» del menú Inicio). Aquí los ves para elegir; con «Quiero imprimirlo» se apunta en 💡 Diseños.</p><a class="btn ancho" style="margin-top:10px;text-align:center;display:block;text-decoration:none" href="biblioteca.html">📚 Abrir la Biblioteca 3D completa (con ⚙️ Mecanismos)</a></div>
-    <input type="search" placeholder="Buscar: panda, cohete, Marte…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
+    <a class="btn sec ancho" style="display:block;text-align:center;text-decoration:none;margin-bottom:10px" href="biblioteca.html">📚 Abrir la Biblioteca completa</a>
+    <input type="search" placeholder="🔍 Buscar: reloj, panda, coche…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
     <div style="display:flex;gap:6px;overflow-x:auto;margin-bottom:8px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:6px 10px;font-size:13px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
-    <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
+    <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['mecanismos', '⚙️ Mecanismos y relojes'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
     <select onchange="bibTema=this.value;pintarBiblio()" style="width:100%;margin-bottom:10px">${temas.map(t => `<option ${t === bibTema ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${v.map(m => `
       <div class="card" style="padding:0;overflow:hidden;margin:0" onclick="fichaBiblio('${m.id}')">
