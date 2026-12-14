@@ -45,6 +45,8 @@
   nav button.on { background: #fff; color: var(--head); }
   nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; line-height: 1.1; }
   nav .ico { font-size: 18px; }
+  #biblio input[type=search], #biblio select { font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text); -webkit-appearance: none; appearance: none; }
+  #biblio select { background-image: linear-gradient(45deg, transparent 50%, var(--muted, #999) 50%), linear-gradient(135deg, var(--muted, #999) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 36px; }
   main { max-width: 760px; margin: 0 auto; padding-block: 14px 60px; }
   section { display: none; } section.on { display: block; }
   h2 { font-size: 18px; margin: 22px 0 10px; }
@@ -200,7 +202,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.0';
+const APP_VERSION = '2.1';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -527,10 +529,10 @@ function pintarBiblio() {
   const SECS = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   el.innerHTML = `
     <a class="btn sec ancho" style="display:block;text-align:center;text-decoration:none;margin-bottom:10px" href="biblioteca.html">📚 Abrir la Biblioteca completa</a>
-    <input type="search" placeholder="🔍 Buscar: reloj, panda, coche…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
+    <input type="search" placeholder="Buscar: reloj, panda, coche…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
     <div style="display:flex;gap:6px;overflow-x:auto;margin-bottom:8px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:6px 10px;font-size:13px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
     <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['mecanismos', '⚙️ Mecanismos y relojes'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
-    <select onchange="bibTema=this.value;pintarBiblio()" style="width:100%;margin-bottom:10px">${temas.map(t => `<option ${t === bibTema ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
+    <select onchange="bibTema=this.value;pintarBiblio()" style="width:100%;margin-bottom:10px">${temas.map(t => `<option value="${esc(t)}" ${t === bibTema ? 'selected' : ''}>${t === 'Todos' ? '🏷️ Tema: todos' : esc(t)}</option>`).join('')}</select>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${v.map(m => `
       <div class="card" style="padding:0;overflow:hidden;margin:0" onclick="fichaBiblio('${m.id}')">
         ${m.foto ? `<img src="${esc(m.foto)}" alt="" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:contain;background:#fff;display:block">` : ''}
@@ -737,11 +739,11 @@ function cambiarClave() { if (confirm('¿Olvidar la clave en este móvil y escri
 
 function escuchar() {
   if (!db || !FAM) { $('#estado').textContent = 'sin nube'; return; }
-  docRef().onSnapshot(s => {
+  docRef().onSnapshot({ includeMetadataChanges: true }, s => {
     const d = s.data() || {};
     D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {} };
     guardarCopia(); pintar();
-    $('#estado').textContent = s.metadata.fromCache ? 'sin conexión' : 'en la nube ✓';
+    $('#estado').textContent = s.metadata.fromCache ? (navigator.onLine ? 'conectando…' : 'sin internet') : 'en la nube ✓';
   }, err => { $('#estado').textContent = 'error de nube'; console.warn(err); });
 }
 
