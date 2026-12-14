@@ -202,7 +202,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.2';
+const APP_VERSION = '2.3';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -749,7 +749,15 @@ function escuchar() {
 
 pintar();
 cargarBiblio();
-famListo().then(escuchar);
+famListo().then(escuchar).then(apuntarDesdeBiblioteca);
+// Desde la Biblioteca web: «💡 Quiero imprimirlo» abre la app con #quiero=<id> y aquí se apunta en Diseños
+async function apuntarDesdeBiblioteca() {
+  const h = decodeURIComponent(location.hash || ''); if (!h.startsWith('#quiero=')) return;
+  const id = h.slice(8); history.replaceState(null, '', location.pathname);
+  for (let i = 0; i < 50 && !BIB; i++) await new Promise(r => setTimeout(r, 200));
+  if (!BIB || !BIB.find(x => x.id === id)) { toast('No encontré ese modelo'); return; }
+  quieroBiblio(id); document.querySelectorAll('.velo').forEach(v => v.remove()); ir('disenos');
+}
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>

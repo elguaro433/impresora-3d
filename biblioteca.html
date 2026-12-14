@@ -145,6 +145,11 @@
     #buscar { font-size: 16px; padding: 12px 14px; }
   }
   body.web .solo-pc { display: none !important; }
+  body:not(.web) .solo-web { display: none !important; }
+  .volver { background: #2b3545; color: #fff; text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 12px; font-size: 15px; }
+  #arriba { position: fixed; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 9; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--brand); color: #fff; font-size: 22px; box-shadow: 0 4px 14px rgba(0,0,0,.4); display: none; }
+  #arriba.on { display: block; }
+  @media (max-width: 600px) { #fondo { padding: 0; align-items: stretch; } #ficha { border-radius: 0; max-height: 100vh; max-height: 100dvh; } .cerrar { width: 44px; height: 44px; font-size: 20px; } }
   details.otras { margin-top: 8px; opacity: .85 } details.otras summary { cursor: pointer; color: var(--brand); padding: 6px 0 }
 </style>
 <script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script><!-- 13/12/2026: copia local de three.js 0.160 (funciona sin internet) -->
@@ -152,6 +157,7 @@
 <body>
 <header>
   <div class="fila1">
+    <a class="volver solo-web" href="./" title="Volver a la app de la impresora">← App</a>
     <h1><img src="icon-192.png" alt=""><span>Biblioteca 3D <small id="cuenta"></small><span class="dueno">de Emmanuel Díaz</span></span></h1>
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
     <input id="buscar" type="search" placeholder="Buscar: reloj, panda, coche…" autocomplete="off">
@@ -184,6 +190,7 @@
   <div style="text-align:center;margin-top:18px"><button class="sec" id="masTV" hidden onclick="buscarTV(true)">Ver más resultados</button></div>
 </main>
 <div id="fondo" onclick="if(event.target===this)cerrar()"><div id="ficha"></div></div>
+<button id="arriba" onclick="window.scrollTo(0, 0); document.documentElement.scrollTop = 0; document.body.scrollTop = 0" title="Volver arriba">⬆️</button>
 <div id="aviso"></div>
 <div id="ayuda" class="fondo2" onclick="if(event.target===this)this.classList.remove('on')"><div class="caja-ayuda">
   <button class="cerrar" onclick="$('#ayuda').classList.remove('on')">✕</button>
@@ -598,6 +605,7 @@ function abrirFicha(id) {
         ${EN_PC ? `<button id="b-abrir" onclick="abrirElegidas('${m.id}')">🖨️ Abrir en Slicer Next</button>` : ''}
         ${EN_PC ? `<button class="sec" onclick="estado('${m.id}','${n === 'quiero' ? 'nada' : 'quiero'}')">${n === 'quiero' ? '↩️ Ya no lo quiero' : '💡 Quiero imprimirlo'}</button>
         <button class="sec" onclick="estado('${m.id}','${n === 'impreso' ? 'quiero' : 'impreso'}')">${n === 'impreso' ? '↩️ No impreso' : '✅ Ya lo imprimí'}</button>` : ''}
+        ${EN_PC ? '' : `<a class="btn" href="./#quiero=${encodeURIComponent(m.id)}">💡 Quiero imprimirlo</a>`}
         <button class="sec" onclick="marcar('${m.id}','fav')">${mk.fav ? '💔 Ya no me gusta' : '❤️ Me gusta'}</button>
         ${m.enlace ? `<button class="sec wa" onclick="compartirWA('${m.id}')" title="Mandar este modelo por WhatsApp">🟢 WhatsApp</button>` : ''}
       </div>
@@ -616,6 +624,7 @@ function abrirFicha(id) {
       <p class="pie">${esc(m.fuente)}${m.autor ? ' · de ' + esc(m.autor) : ''}${/Non-Commercial/i.test(m.licencia || '') ? ' · solo para uso personal (no vender)' : ''}${EN_PC ? ' · 💡 y ✅ salen también en el móvil' : ''}</p>
     </div>`;
   pintarCalculo(m);
+  if (!$('#fondo').classList.contains('on')) history.pushState({ ficha: id }, '');
   $('#fondo').classList.add('on'); $('#ficha').scrollTop = 0; verFoto(id);
 }
 // Lo que cambia al marcar o desmarcar piezas: tiempo, gramos, tiradas, perfiles y la lista
@@ -719,7 +728,15 @@ function verFoto(id, n) {
   }
   botonesVista(id, false);
 }
-function cerrar() { $('#fondo').classList.remove('on'); window.parar3d && window.parar3d(); }
+function cerrar(desdeAtras) {
+  const estaba = $('#fondo').classList.contains('on');
+  $('#fondo').classList.remove('on'); window.parar3d && window.parar3d();
+  if (estaba && !desdeAtras && history.state && history.state.ficha) history.back();
+}
+// Gesto «atrás» del iPhone o botón Atrás: cierra lo que esté abierto en vez de salir de la página
+window.addEventListener('popstate', () => { $('#ayuda').classList.remove('on'); cerrar(true); });
+// Botón ⬆️ para volver arriba
+window.addEventListener('scroll', () => { const b = $('#arriba'); if (b) b.classList.toggle('on', scrollY > 900); }, { passive: true });
 async function orden(que, id, n) {
   try {
     const r = await api(`${que}?id=${encodeURIComponent(id)}${n !== undefined ? '&n=' + n : ''}`);
