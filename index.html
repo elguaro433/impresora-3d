@@ -43,6 +43,8 @@
   nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 12px; }
   nav button { background: rgba(255,255,255,.12); border: 0; color: var(--on-head); padding: 9px 2px; border-radius: 10px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; min-height: 44px; }
   nav button.on { background: #fff; color: var(--head); }
+  nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; line-height: 1.1; }
+  nav .ico { font-size: 18px; }
   main { max-width: 760px; margin: 0 auto; padding-block: 14px 60px; }
   section { display: none; } section.on { display: block; }
   h2 { font-size: 18px; margin: 22px 0 10px; }
@@ -117,13 +119,13 @@
     <h1>Mi Impresora 3D</h1>
     <p class="sub">Anycubic Kobra S1 Max Combo · <span class="estado" id="estado">…</span></p>
     <nav>
-      <button data-t="maquina" class="on">🖨️ Máquina</button>
-      <button data-t="filamentos">🧵 Filamentos</button>
-      <button data-t="impresiones">📦 Impresiones</button>
-      <button data-t="disenos">💡 Diseños</button>
-      <button data-t="biblio">🗂️ Modelos</button>
-      <button data-t="guia">📚 Guía</button>
-      <button data-t="mante">🔧 Cuidados</button>
+      <button data-t="maquina" class="on"><span class="ico">🖨️</span>Máquina</button>
+      <button data-t="filamentos"><span class="ico">🧵</span>Filamentos</button>
+      <button data-t="impresiones"><span class="ico">📦</span>Impresiones</button>
+      <button data-t="disenos"><span class="ico">💡</span>Diseños</button>
+      <button data-t="biblio"><span class="ico">🗂️</span>Modelos</button>
+      <button data-t="guia"><span class="ico">📚</span>Guía</button>
+      <button data-t="mante"><span class="ico">🔧</span>Cuidados</button>
     </nav>
   </div>
 </header>
@@ -528,7 +530,7 @@ function pintarBiblio() {
   if (ORD[bibSec]) v.sort(ORD[bibSec]);
   const SECS = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   el.innerHTML = `
-    <div class="card"><b>🗂️ ${BIB.filter(m => !m.antiguo).length} modelos gratis en el PC</b><p class="muted" style="margin:4px 0 0">Están en el ordenador (programa «Biblioteca 3D» del menú Inicio). Aquí los ves para elegir; con «Quiero imprimirlo» se apunta en 💡 Diseños.</p></div>
+    <div class="card"><b>🗂️ ${BIB.filter(m => !m.antiguo).length} modelos gratis en el PC</b><p class="muted" style="margin:4px 0 0">Están en el ordenador (programa «Biblioteca 3D» del menú Inicio). Aquí los ves para elegir; con «Quiero imprimirlo» se apunta en 💡 Diseños.</p><a class="btn ancho" style="margin-top:10px;text-align:center;display:block;text-decoration:none" href="biblioteca.html">📚 Abrir la Biblioteca 3D completa (con ⚙️ Mecanismos)</a></div>
     <input type="search" placeholder="Buscar: panda, cohete, Marte…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:8px">
     <div style="display:flex;gap:6px;overflow-x:auto;margin-bottom:8px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:6px 10px;font-size:13px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
     <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:8px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>

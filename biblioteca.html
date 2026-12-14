@@ -126,6 +126,9 @@
   .vacio { text-align: center; color: var(--muted); padding: 60px 0; }
   .nota { color: var(--muted); font-size: 13px; }
   @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { position: relative; height: 320px; } }
+  /* iPhone (14/12): la cabecera con filtros no se queda fija (tapaba casi toda la pantalla) */
+  @media (max-width: 600px) { header { position: static; padding: 10px 12px 8px; } }
+  body.web .solo-pc { display: none !important; }
   details.otras { margin-top: 8px; opacity: .85 } details.otras summary { cursor: pointer; color: var(--brand); padding: 6px 0 }
 </style>
 <script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script><!-- 13/12/2026: copia local de three.js 0.160 (funciona sin internet) -->
@@ -137,11 +140,11 @@
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
-    <button class="sec" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
+    <button class="sec solo-pc" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
     <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
     <button class="sec" id="b-inv" hidden onclick="inventario()" title="Tus bobinas de filamento: cuánto queda, cuáles están en el ACE y a quién comprar más">🧵 Inventario</button>
     <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Ayuda: qué significa cada cosa (horas, colores, «Mira la ficha»…)">❓</button>
-    <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
+    <button class="sec solo-pc" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
   <!-- Filtros ordenados (08/12): una fila para «qué ver», otra para «para quién / dónde» y los desplegables juntos -->
   <div class="chips"><span class="rot">Ver</span><span id="secciones" class="grupo-chips"></span></div>
@@ -457,7 +460,7 @@ function pintar() {
   const tb = ALIAS[q.join(' ')] ? [] : q.flatMap(w => variantes(w).filter(x => x !== w && x !== singular(w))).slice(0, 6);
   $('#info').textContent = grupo && !q.length ? `${(NUESTRO.find(x => x[1] === grupo) || [''])[0]}: ${v.length} modelos (✖ Quitar filtros para volver)`
     : q.length ? `${v.length} modelos con «${$('#buscar').value.trim()}»` + (tb.length ? ` (también busco: ${tb.join(', ')})` : '')
-    : v.length === nVis ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : `${v.length} de ${nVis}`;
+    : v.length === nVis ? (EN_PC ? 'Toca un modelo para verlo en 3D y mandarlo a la impresora.' : 'Toca un modelo para ver su ficha. Para imprimirlo, ábrelo en el PC.') : `${v.length} de ${nVis}`;
   $('#masTV').hidden = true;
   // (12/12/2026) Antes se dibujaban las 2.580 tarjetas con sus fotos de golpe en cada letra: ahora van de 60 en 60 al bajar
   PINT = { v, n: 0 };
@@ -628,7 +631,7 @@ function pintarCalculo(m) {
     return `<label class="pz ${c.s[i] ? '' : 'off'}"><input type="checkbox" ${c.s[i] ? 'checked' : ''} ${a.rol === 'cad' ? 'disabled' : ''} onchange="cambiarPieza('${m.id}', ${i}, this.checked)">
       <span class="pz-txt">${esc(nom)}${a.veces > 1 ? ` <span class="badge bien">×${a.veces}: imprímela ${a.veces} veces</span>` : ''}${r[0] ? ` <span class="badge ${r[1]}">${r[0]}</span>` : ''}${(a.sop || 0) > 2 ? ' <span class="badge ojo">soportes</span>' : ''}
       <small>${a.es ? esc(pieza(a.nombre)) + ' · ' : ''}${a.mm ? mm(a.mm) : ''}${a.min ? ' · ⏱️ ' + horas(a.min) : ''}${a.g ? ' · ' + a.g + ' g' : ''}</small></span>
-      <span class="pz-bot">${/\.(stl|3mf|obj)$/i.test(a.nombre) ? `<a onclick="event.preventDefault();ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}</span></label>`;
+      <span class="pz-bot">${EN_PC && /\.(stl|3mf|obj)$/i.test(a.nombre) ? `<a onclick="event.preventDefault();ver3d('${m.id}', ${i})">🧊 ver</a>` : ''}</span></label>`;
   };
   const idx = m.archivos.map((a, i) => i);
   let html;
@@ -674,8 +677,8 @@ function botonesVista(id, en3d) {
   const i = Math.max(0, m.archivos.findIndex((a, k) => seleccion(m)[k] && /\.(stl|3mf|obj)$/i.test(a.nombre)));
   const se3d = m.archivos.some(a => /\.(stl|3mf|obj)$/i.test(a.nombre));
   let b = caja.querySelector('.vista'); if (!b) { b = document.createElement('div'); b.className = 'vista'; }
-  b.innerHTML = (m.foto ? `<button class="${en3d === false ? '' : 'sec'}" onclick="verFoto('${id}')">🖼️ Foto</button>` : '')
-    + (se3d ? `<button class="${en3d === true ? '' : 'sec'}" onclick="ver3d('${id}', ${i})">🧊 Ver en 3D</button>` : '')
+  b.innerHTML = (m.foto && EN_PC ? `<button class="${en3d === false ? '' : 'sec'}" onclick="verFoto('${id}')">🖼️ Foto</button>` : '')
+    + (se3d && EN_PC ? `<button class="${en3d === true ? '' : 'sec'}" onclick="ver3d('${id}', ${i})">🧊 Ver en 3D</button>` : '')
     + (se3d && EN_PC && calculo(m).piezas > 1 ? `<button class="${en3d === 'cama' ? '' : 'sec'}" onclick="verCama('${id}')">🧩 Todas en la cama</button>` : '');
   caja.appendChild(b);
 }
@@ -686,10 +689,10 @@ function verCama(id) {
 }
 // La foto grande: la portada (foto de verdad del objeto entero) y, debajo, todas las demás para elegir
 const urlDe = p => { const [r, q] = (p || '').split('?'); return r.split('/').map(encodeURIComponent).join('/') + (q ? '?' + q : ''); };
-const fotoDe = m => m.fotoGrande || m.foto;
+const fotoDe = m => (EN_PC && m.fotoGrande) || m.foto;   // en internet solo está la miniatura
 function verFoto(id, n) {
   const m = MODELOS.find(x => x.id === id), caja = $('#grande'); window.parar3d && window.parar3d();
-  const fotos = (m.fotos && m.fotos.length) ? m.fotos : [fotoDe(m)];
+  const fotos = (EN_PC && m.fotos && m.fotos.length) ? m.fotos : [fotoDe(m)];
   n = n || 0;
   caja.innerHTML = ''; caja.style.backgroundImage = `url('${urlDe(fotos[n])}')`;
   if (fotos.length > 1) {
@@ -990,7 +993,7 @@ async function invPesar(id) {
 async function invRanura(id, r) {
   try { invPintar(await invOrden({ accion: 'ranura', id, ranura: +r })); aviso(+r ? `🎨 Apuntada en la ranura ${r} del ACE` : '📦 Apuntada como guardada'); } catch (e) { aviso('❌ ' + e.message); }
 }
-if (EN_PC) $('#b-inv').hidden = false;
+if (EN_PC) $('#b-inv').hidden = false; else document.body.classList.add('web');
 if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
 cargar().then(() => { cargarNube(); if (EN_PC) descarga(false); });
 </script>
