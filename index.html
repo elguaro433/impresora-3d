@@ -213,7 +213,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.7';
+const APP_VERSION = '2.8';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -348,6 +348,7 @@ function pintarMaquina() {
     </details>`; })()}
     <h2>Enlaces útiles</h2>
     <div class="links">${ENLACES.map(([t, s, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}<small>${s}</small></a>`).join('')}</div>
+    <a class="btn sec ancho" style="display:block;text-align:center;text-decoration:none;margin-top:18px" href="https://elguaro433.github.io/mi-casa/">🏠 Abrir Mi Casa (enchufes, teles, compra…)</a>
     <p class="muted" style="text-align:center;margin-top:20px">Versión ${APP_VERSION} · <a href="#" onclick="cambiarClave();return false">Cambiar clave familiar</a></p>`;
 }
 
