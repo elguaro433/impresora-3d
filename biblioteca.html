@@ -101,23 +101,21 @@
   .autor p { white-space: pre-line; margin: 6px 0 0; color: #cfd8e3; } .autor details p { max-height: 260px; overflow: auto; font-size: 12.5px; }
   .pasos { background: #13202e; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin: 10px 0; font-size: 13.5px; }
   .pasos summary { cursor: pointer; font-weight: 700; } .pasos li { margin: 5px 0; }
-  #ayuda .caja-ayuda, #foto3d .caja-ayuda { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; max-width: 760px; max-height: 88vh; overflow: auto; padding: 20px 24px; font-size: 14.5px; }
-  #foto3d .caja-ayuda { max-width: 820px; }
-  #foto3d .f3-fila { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0; }
-  #foto3d .f3-modo { flex: 1; min-width: 170px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; cursor: pointer; background: #1b2532; }
-  #foto3d .f3-modo.on { border-color: var(--brand); background: #1f3350; }
-  #foto3d .f3-modo b { display: block; margin-bottom: 3px; }
-  #foto3d .f3-modo small { color: var(--muted); }
+  #ayuda .caja-ayuda { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; max-width: 760px; max-height: 88vh; overflow: auto; padding: 20px 24px; font-size: 14.5px; }
+  #inventario .caja-ayuda { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; width: min(900px, 100%); max-height: 88vh; overflow: auto; padding: 20px 24px; font-size: 14.5px; }
+  .inv-kpis { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; } .inv-kpis .caja { flex: 1; min-width: 150px; }
+  .inv { display: flex; gap: 12px; align-items: center; padding: 10px 4px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .inv.fuera { opacity: .5; }
+  .inv .bola { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #ffffff33; flex: 0 0 34px; }
+  .inv .txt { flex: 1; min-width: 220px; } .inv .txt small { display: block; color: var(--muted); font-size: 12px; }
+  .inv .barra { height: 7px; background: #0f1823; border-radius: 99px; overflow: hidden; margin: 5px 0 2px; }
+  .inv .barra i { display: block; height: 100%; background: var(--ok); } .inv .barra i.poco { background: var(--bad); }
+  .inv select, .inv input { padding: 6px 8px; font-size: 13px; border-radius: 8px; }
+  .inv input { width: 92px; background: #0f1823; border: 1px solid var(--line); color: var(--text); font: inherit; }
+  .inv .ace { background: var(--brand); color: #fff; border-radius: 99px; padding: 2px 9px; font-size: 12px; font-weight: 700; margin-left: 6px; }
+  .prov { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 8px 0; font-size: 14px; }
+  .prov div { margin: 3px 0; } .prov span { color: var(--muted); }
   body.soltar::after { content: '📥 Suelta aquí el modelo para meterlo en «Míos»'; position: fixed; inset: 12px; border: 3px dashed var(--brand); border-radius: 18px; background: #0b1420dd; color: var(--text); font-size: 26px; display: flex; align-items: center; justify-content: center; z-index: 9999; pointer-events: none; }
-  #f3-zona { border: 2px dashed var(--line); border-radius: 14px; padding: 18px; text-align: center; cursor: pointer; background: #142030; display: flex; gap: 14px; align-items: center; justify-content: center; margin: 10px 0; }
-  #f3-zona:hover, #f3-zona.encima { border-color: var(--brand); background: #1a2c44; }
-  #f3-zona small { color: var(--muted); }
-  #f3-mini { max-height: 90px; max-width: 140px; border-radius: 8px; }
-  #foto3d kbd { background: #0f1823; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 12px; }
-  #foto3d .f3-vistas { display: flex; gap: 12px; flex-wrap: wrap; }
-  #foto3d .f3-vistas img { max-width: 360px; max-height: 300px; border-radius: 10px; background: #000; }
-  #foto3d input[type=number], #foto3d input[type=text] { background: #0f1823; border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 7px 10px; font: inherit; width: 90px; }
-  #foto3d input[type=text] { width: 220px; }
   #ayuda dt { font-weight: 800; margin-top: 10px; } #ayuda dd { margin: 2px 0 0 0; color: #cfd8e3; }
   .pie { color: var(--muted); font-size: 12px; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 8px; }
   .archivos small { color: var(--muted); }
@@ -139,9 +137,9 @@
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
     <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
-    <button class="sec" onclick="$('#foto3d').classList.add('on')" title="Convierte una foto en una pieza para imprimir">📷 Foto a 3D</button>
     <button class="sec" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
     <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
+    <button class="sec" id="b-inv" hidden onclick="inventario()" title="Tus bobinas de filamento: cuánto queda, cuáles están en el ACE y a quién comprar más">🧵 Inventario</button>
     <button class="sec" onclick="$('#ayuda').classList.add('on')" title="Ayuda: qué significa cada cosa (horas, colores, «Mira la ficha»…)">❓</button>
     <button class="sec" id="b-act" onclick="actualizar()" title="Vuelve a leer la carpeta biblioteca (por si añadiste modelos)">🔄 Actualizar</button>
   </div>
@@ -167,47 +165,9 @@
 </main>
 <div id="fondo" onclick="if(event.target===this)cerrar()"><div id="ficha"></div></div>
 <div id="aviso"></div>
-<div id="foto3d" class="fondo2" onclick="if(event.target===this)this.classList.remove('on')"><div class="caja-ayuda">
-  <button class="cerrar" onclick="$('#foto3d').classList.remove('on')">✕</button>
-  <h2>📷 Foto a 3D</h2>
-  <p style="color:var(--muted);margin-top:0">Elige una foto, cómo la quieres y pulsa «Hacer». Se guarda en <b>Míos</b> y la puedes abrir en el laminador.</p>
-  <div id="f3-zona" onclick="$('#f3-foto').click()">
-    <div id="f3-zona-t"><b>📥 Arrastra aquí una foto</b> o pégala con <kbd>Ctrl</kbd>+<kbd>V</kbd><br><small>También vale arrastrar una imagen desde una página de internet · o toca aquí para elegirla del PC</small></div>
-    <img id="f3-mini" hidden alt="">
-  </div>
-  <input type="file" id="f3-foto" accept="image/*" hidden onchange="f3Usar(this.files[0])">
-  <div class="f3-fila">
-    <input type="text" id="f3-url" placeholder="…o pega aquí el enlace de una imagen" style="flex:1;min-width:240px" onkeydown="if(event.key==='Enter')f3Traer()">
-    <button class="sec" onclick="f3Traer()">⬇️ Traer</button>
-  </div>
-  <div class="f3-fila">
-    <input type="text" id="f3-busca" placeholder="Buscar una imagen: logo Venezuela, silueta Hilux…" style="flex:1;min-width:240px" onkeydown="if(event.key==='Enter')f3Buscar()">
-    <button class="sec" onclick="f3Buscar()">🔎 Buscar en internet</button>
-  </div>
-  <div style="color:var(--muted);font-size:13px;margin-top:-4px">Al buscar se abre Google Imágenes: arrastra la imagen que te guste hasta este cuadro, o clic derecho → «Copiar imagen» y aquí <kbd>Ctrl</kbd>+<kbd>V</kbd>.</div>
-  <div class="f3-fila">
-    <div class="f3-modo on" data-m="litofania" onclick="f3Modo(this)"><b>💡 Litofanía</b><small>Placa fina: a contraluz se ve la foto. Para lámparas, ventanas, regalos con fotos de la familia.</small></div>
-    <div class="f3-modo" data-m="relieve" onclick="f3Modo(this)"><b>🗿 Relieve</b><small>La foto en relieve sobre una placa: cuadro, posavasos, placa con un dibujo.</small></div>
-    <div class="f3-modo" data-m="silueta" onclick="f3Modo(this)"><b>✂️ Silueta</b><small>Recorta la forma (logos, dibujos oscuros sobre blanco). Con anilla es un llavero.</small></div>
-    <div class="f3-modo" data-m="figura" onclick="f3Modo(this)"><b>🤖 Figura (IA)</b><small>Una figurita entera en 3D (juguete, mascota, muñeco). La hace la IA en este PC: 1-3 minutos. Calidad sencilla.</small></div>
-  </div>
-  <div class="f3-fila">
-    Nombre <input type="text" id="f3-nombre" placeholder="Foto de los niños">
-    <span id="f3-ancho-t">Ancho (mm)</span> <input type="number" id="f3-ancho" value="100" min="20" max="330">
-    <span id="f3-gr-t">Grueso máx. (mm)</span> <input type="number" id="f3-grosor" value="3" min="1" max="15" step="0.5">
-    <label><input type="checkbox" id="f3-inv"> Al revés</label>
-    <label id="f3-anilla-l" hidden><input type="checkbox" id="f3-anilla"> Anilla de llavero</label>
-    <label id="f3-marco-l"><input type="checkbox" id="f3-marco" checked> Marco</label>
-  </div>
-  <div class="f3-fila"><button id="f3-hacer" onclick="f3Hacer()">✨ Hacer</button> <span id="f3-estado" style="color:var(--muted)"></span></div>
-  <div class="f3-vistas"><img id="f3-orig" hidden alt=""><img id="f3-vista" hidden alt=""></div>
-  <div class="f3-fila" id="f3-botones" hidden><button onclick="f3Abrir('laminar')">🖨️ Abrir en el laminador</button><button class="sec" onclick="f3Abrir('carpeta')">📂 Ver la carpeta</button></div>
-  <p style="color:var(--muted);font-size:13px">Consejos: litofanía en PLA blanco, de pie, relleno 100 % y capas finas; se mira con una luz detrás. La silueta sale mejor con dibujos o logos en negro sobre fondo blanco. Para una figura de verdad en 3D a partir de una foto (una persona, un coche) hace falta inteligencia artificial: mira la Ayuda.</p>
-</div></div>
 <div id="ayuda" class="fondo2" onclick="if(event.target===this)this.classList.remove('on')"><div class="caja-ayuda">
   <button class="cerrar" onclick="$('#ayuda').classList.remove('on')">✕</button>
   <h2>❓ Qué significa cada cosa</h2>
-  <p><b>📷 Foto a 3D:</b> aquí se hacen litofanías, relieves y siluetas (llaveros) sin internet. «🤖 Figura (IA)» hace una figurita entera desde una foto, aquí en el PC (1-3 minutos, calidad sencilla: va mejor con un juguete o una mascota sobre fondo liso). Para figuras con más detalle, mejor la IA de la web: MakerWorld («Image to 3D»), Tripo o Meshy (tienen pruebas gratis). Bajas el archivo que te dan y lo arrastras a esta ventana (o botón «📥 Meter modelo»): queda en «Míos». Lo mismo con lo que bajes de MakerWorld.</p>
   <dl>
     <dt>❤️ Me gustan</dt><dd>Los que marcaste con el corazón (toca el ❤️ de la esquina de cada foto; no hace falta abrirla).</dd>
     <dt>🔥 Tendencias</dt><dd>Publicados en el último año y que se llevan más de 100 «me gusta» al mes: lo que más gusta ahora.</dd>
@@ -228,6 +188,11 @@
     <dt>🎯 Dificultad</dt><dd>🟢 Fácil: dale a imprimir. 🟡 Media: algo que vigilar (soportes, colores, muchas piezas). 🔴 Difícil: lleva tiempo o montaje.</dd>
     <dt>⏱️ Tiempo y gramos</dt><dd>Casi todos están <b>medidos de verdad</b>: cada pieza se ha laminado en Slicer Next con el perfil normal (0,20 Standard) de tu Kobra S1 Max. En la ficha pone «Tiempo real» o, si falta alguna pieza por medir, «Tiempo aprox.».</dd>
   </dl></div></div>
+<div id="inventario" class="fondo2" onclick="if(event.target===this)this.classList.remove('on')"><div class="caja-ayuda">
+  <button class="cerrar" onclick="$('#inventario').classList.remove('on')">✕</button>
+  <h2>🧵 Inventario de filamento</h2>
+  <div id="inv-cuerpo"><p style="color:var(--muted)">Cargando…</p></div>
+</div></div>
 <script>
 const EN_PC = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8767';
 const TEMAS_TV = ['Casa y cocina', 'Juguetes y figuras', 'Animales', 'Niños y aprender', 'Juegos de mesa', 'Maquetas y miniaturas', 'Coche y taller', 'Repuestos de coche', 'Bici, deporte y aventura', 'Jardín y exteriores', 'Decoración', 'Lámparas y luz', 'Navidad y fiestas', 'Regalos y llaveros', 'Joyas y moda', 'Cosplay y máscaras', 'Oficina y escritorio', 'Móvil y gadgets', 'Electrónica', 'Música', 'Mascotas', 'Herramientas', 'Para la impresora 3D', 'Personajes', 'Otros'];
@@ -278,14 +243,14 @@ let CAT_FECHA = '';
 async function vigilarCatalogo() {
   try {
     const f = (await fetch('biblioteca/catalogo.json', { method: 'HEAD', cache: 'no-store' })).headers.get('Last-Modified') || '';
-    if (CAT_FECHA && f && f !== CAT_FECHA && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on') && !$('#b-act').disabled) {
+    if (CAT_FECHA && f && f !== CAT_FECHA && !document.querySelector('#fondo.on, #ayuda.on, #inventario.on') && !$('#b-act').disabled) {
       const antes = MODELOS.length, y = window.scrollY;
       await cargar();
       while (PINT.n < PINT.v.length && document.body.scrollHeight < y + innerHeight * 2) masTarjetas();   // que esté lo que se veía
       window.scrollTo(0, y);
       if (MODELOS.length > antes) aviso(`🆕 ${MODELOS.length - antes} modelos nuevos (míralos en «🕒 Recién bajados»)`);
     }
-    if (f && !document.querySelector('#fondo.on, #foto3d.on, #ayuda.on')) CAT_FECHA = f;
+    if (f && !document.querySelector('#fondo.on, #ayuda.on, #inventario.on')) CAT_FECHA = f;
   } catch (e) {}
 }
 setInterval(vigilarCatalogo, 90000); setTimeout(vigilarCatalogo, 3000);
@@ -310,7 +275,7 @@ function pintarTemas() {
   $('#secciones').innerHTML = S.map(([k, t]) => chip(k === seccion, k ? contar({ seccion: k }) : null, `seccion='${k}'`, t)).join('');
   // Colecciones (07/12): grupos listos para elegir sin buscar. «Sale montado», «Menos de 1 h» y «Colores»
   // pasaron (08/12) al desplegable «Mostrar» (estaban repetidos allí y mezclaban «para qué» con «cómo es»)
-  const C = [['', '📚 Todo'], ['familia', '👨‍👩‍👦 Familia'], ['impresora', '🖨️ Mi impresora 3D'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['fiestas', '🎄 Fiestas'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche']];
+  const C = [['', '📚 Todo'], ['familia', '👨‍👩‍👦 Familia'], ['impresora', '🖨️ Mi impresora 3D'], ['mecanismos', '⚙️ Mecanismos'], ['regalo', '🎁 Regalar'], ['ninos', '👶 Niños'], ['juegos', '🎲 Juegos'], ['fiestas', '🎄 Fiestas'], ['casa', '🏠 Casa'], ['coche', '🚗 Coche']];
   $('#colecciones').innerHTML = C.map(([k, t]) => chip(k === coleccion, k ? contar({ coleccion: k }) : null, `coleccion='${k}';apartado=''`, t)).join('');
   // «🖨️ Mi impresora 3D» (11/12/2026): todo lo de la Kobra S1 Max junto, por apartados
   const A = [['', 'Todo'], ['kobra', '⭐ Para tu Kobra S1 Max'], ['herramientas', '🧰 Herramientas'], ['filamento', '🧵 Filamento y bobinas'], ['calibrar', '📏 Pruebas y ajustes'], ['otros', '➕ Más']];
@@ -794,51 +759,39 @@ async function importar(archivos) {
     aviso(`✓ «${r.carpeta}» guardado en Míos. Actualizando…`); $('#b-act').disabled = false; await actualizar();
   } catch (e) { aviso('⚠️ No se pudo: ' + e.message); }
 }
-document.addEventListener('dragover', e => { if (!$('#foto3d').classList.contains('on') && [...e.dataTransfer.types].includes('Files')) { e.preventDefault(); document.body.classList.add('soltar'); } });
+document.addEventListener('dragover', e => { if ([...e.dataTransfer.types].includes('Files')) { e.preventDefault(); document.body.classList.add('soltar'); } });
 document.addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('soltar'); });
 document.addEventListener('drop', e => {
   document.body.classList.remove('soltar');
-  if ($('#foto3d').classList.contains('on') || !e.dataTransfer.files.length) return;
+  if (!e.dataTransfer.files.length) return;
   e.preventDefault(); importar([...e.dataTransfer.files]);
 });
 
 // ── 📱 TikTok (12/12/2026): lo que se ve en TikTok, de dónde sale y cómo conseguirlo (biblioteca/tiktok.json) ──
-let TIKTOK = null, TK_TEMA = '';
-async function pintarTikTok() {
+let TIKTOK = null;
+async function pintarTikTok() {  // 13/12/2026: solo los vídeos cuyo modelo ya está en la biblioteca (lo demás no se podía bajar)
   $('#mas-tarjetas').hidden = true; PINT = { v: [], n: 0 };
-  if (!TIKTOK) { $('#info').textContent = 'Cargando…'; try { TIKTOK = await (await fetch('biblioteca/tiktok.json?' + Date.now())).json(); } catch (e) { $('#info').textContent = '⚠️ No se pudo leer la lista de TikTok.'; return; } }
+  try { TIKTOK = await (await fetch('biblioteca/tiktok.json?' + Date.now())).json(); } catch (e) { $('#info').textContent = '⚠️ No se pudo leer la lista de TikTok.'; return; }
   const porId = id => MODELOS.find(m => m.id === id);
-  const boton = (t, u) => `<a class="btn sec" href="${esc(u)}" target="_blank" rel="noopener" style="font-size:13px;padding:6px 10px">${t}</a>`;
-  const precio = p => `<span class="badge ${p === 'Gratis' ? 'bien' : 'ojo'}">${p === 'Gratis' ? '🆓 Gratis' : '💶 De pago'}</span>`;
   const video = v => {
     const ya = (v.tienes || []).map(porId).filter(Boolean), m = ya[0];
+    if (!m) return '';
     return `<div class="tarjeta" style="cursor:default">
-      <div class="foto" ${m ? `style="background-image:url('${esc(m.foto)}')" onclick="abrirFicha('${m.id}')"` : v.foto ? `style="background-image:url('${esc(v.foto)}')"` : 'style="display:grid;place-items:center;font-size:54px"'}>${m || v.foto ? '' : '📱'}</div>
-      <div class="txt"><h3>${v.nuevo ? '<span class="badge ojo" style="margin:0 4px 0 0">🆕</span>' : ''}${esc(v.n)}</h3><p>${esc(v.de)}${v.megusta ? ' · ❤️ ' + esc(v.megusta) : ''}</p>
-      ${precio(v.precio)}${ya.length ? '<span class="badge bien">✅ Ya tienes ' + (ya.length > 1 ? ya.length + ' parecidos' : 'uno igual o parecido') + '</span>' : ''}
-      ${v.nota ? `<p class="nota" style="margin:8px 0 0">${esc(v.nota)}</p>` : ''}
+      <div class="foto" style="background-image:url('${esc(m.foto)}')" onclick="abrirFicha('${m.id}')"></div>
+      <div class="txt"><h3>${esc(v.n)}</h3><p>${esc(v.de)}${v.megusta ? ' · ❤️ ' + esc(v.megusta) : ''}</p>
       <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
-        ${v.video ? boton('▶️ Ver el vídeo', v.video) : ''}${(v.donde || []).map(([t, u]) => boton('⬇️ ' + t, u)).join('')}
-        ${ya.map(x => `<button class="sec" style="font-size:13px;padding:6px 10px" onclick="abrirFicha('${x.id}')">📚 ${esc(x.nombre)}</button>`).join('')}</div></div></div>`;
+        ${ya.map(x => `<button style="font-size:13px;padding:6px 10px" onclick="abrirFicha('${x.id}')">🖨️ ${esc(x.nombre)}</button>`).join('')}
+        ${v.video ? `<a class="btn sec" href="${esc(v.video)}" target="_blank" rel="noopener" style="font-size:13px;padding:6px 10px">▶️ Ver el vídeo</a>` : ''}</div></div></div>`;
   };
-  const temas = ['', ...new Set(TIKTOK.tendencias.map(t => t.tema))];
-  const tend = TIKTOK.tendencias.filter(t => !TK_TEMA || t.tema === TK_TEMA);
-  const tarjeta = t => `<div class="tarjeta" onclick="window.open('${esc(t.enlace)}','_blank')">
-      <div class="foto" style="background-image:url('${esc(t.foto)}')"></div>
-      <div class="txt"><h3>${esc(t.n)}</h3><p>${esc(t.tema)} · MakerWorld</p>${precio(t.precio)}<span class="badge">🔥 Tendencia</span></div></div>`;
-  $('#info').innerHTML = `<b>¿Por qué no estaban en tu Biblioteca?</b> ${TIKTOK.porque.map(esc).join(' ')}
-    <br><b>Cómo meterlos:</b> abre el enlace, entra con tu cuenta, pulsa «Download» (mejor el .3mf) y luego aquí <b>📥 Meter modelo</b>. Queda en «Míos».`;
-  const tiendas = (TIKTOK.tiendas || []).map(([t, u, x]) => `<div class="tarjeta" onclick="window.open('${esc(u)}','_blank')" style="padding:14px"><h3 style="margin:0 0 6px">${esc(t)}</h3><p class="nota" style="margin:0">${esc(x)}</p></div>`).join('');
-  $('#rejilla').innerHTML = `<div class="extra-cab" style="grid-column:1/-1;margin-top:0"><b>🎬 Los de tus vídeos</b></div>${TIKTOK.videos.map(video).join('')}
-    <div class="extra-cab" style="grid-column:1/-1"><b>🔥 Lo más de MakerWorld ahora</b> (${TIKTOK.fecha.split('-').reverse().join('/')}) ·
-      ${temas.map(k => `<span class="chip ${k === TK_TEMA ? 'on' : ''}" onclick="TK_TEMA='${k}';pintarTikTok()">${k || 'Todo'}</span>`).join('')}</div>
-    ${tend.map(tarjeta).join('')}
-    ${tiendas ? `<div class="extra-cab" style="grid-column:1/-1"><b>🛒 Dónde comprar modelos buenos y únicos</b> · paga siempre dentro de la web (nunca por Telegram ni WhatsApp) y mira antes las fotos de quien ya lo imprimió</div>${tiendas}` : ''}`;
+  const tarjetas = TIKTOK.videos.map(video).join('');
+  $('#info').textContent = (TIKTOK.porque || []).join(' ');
+  $('#rejilla').innerHTML = tarjetas || '<p style="grid-column:1/-1;color:var(--muted)">Aún no tienes en la biblioteca ningún modelo de tus vídeos.</p>';
 }
 // ── Buscar en Thingiverse ──
 function modo(m) {
   MODO = m; $('#p-mis').classList.toggle('on', m === 'mis'); $('#p-tv').classList.toggle('on', m === 'tv');
   $('#p-tk').classList.toggle('on', m === 'tiktok');
+  $('#secciones').parentElement.hidden = $('#colecciones').parentElement.hidden = m !== 'mis';
   if (m === 'tiktok') { $('#extraTV').innerHTML = ''; $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; $('#b-act').hidden = true; $('#masTV').hidden = true; return pintarTikTok(); }
   $('#b-act').hidden = m !== 'mis';
   $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca (en español o inglés) y pulsa Intro: gancho, maceta, dragón…';
@@ -900,84 +853,7 @@ async function descarga(seguir) {
     if (seguir && !r.fin) aviso(r.activa ? '⬇️ La descarga está en marcha. Pulsa 🔄 Actualizar para ver los nuevos.' : '▶️ Descarga reanudada');
   } catch (e) {}
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#ayuda').classList.remove('on'); $('#foto3d').classList.remove('on'); cerrar(); } });
-// ── Foto a 3D (08/12): litofanía, relieve y silueta; lo hace foto3d.py en el PC ──
-let F3 = { modo: 'litofania', carpeta: '' };
-function f3Modo(el) {
-  document.querySelectorAll('#foto3d .f3-modo').forEach(x => x.classList.toggle('on', x === el));
-  F3.modo = el.dataset.m;
-  $('#f3-anilla-l').hidden = F3.modo !== 'silueta'; $('#f3-marco-l').hidden = F3.modo !== 'litofania';
-  const fig = F3.modo === 'figura';
-  $('#f3-ancho-t').textContent = fig ? 'Alto (mm)' : 'Ancho (mm)';
-  [$('#f3-gr-t'), $('#f3-grosor'), $('#f3-inv').parentElement].forEach(x => x.hidden = fig);
-  if (fig) { $('#f3-ancho').value = 80; return; }
-  $('#f3-gr-t').textContent = F3.modo === 'litofania' ? 'Grueso máx. (mm)' : F3.modo === 'relieve' ? 'Relieve (mm)' : 'Grueso (mm)';
-  $('#f3-grosor').value = F3.modo === 'silueta' ? 4 : 3;
-  $('#f3-ancho').value = F3.modo === 'silueta' ? 50 : 100;
-}
-function f3Usar(a, nombre) {
-  if (!a || !/^image\//.test(a.type)) { $('#f3-estado').textContent = '⚠️ Eso no es una imagen.'; return; }
-  F3.archivo = a; const u = URL.createObjectURL(a);
-  $('#f3-orig').src = u; $('#f3-orig').hidden = false; $('#f3-mini').src = u; $('#f3-mini').hidden = false;
-  $('#f3-zona-t').innerHTML = '<b>✅ Foto lista</b><br><small>Arrastra o pega otra para cambiarla</small>';
-  $('#f3-vista').hidden = true; $('#f3-botones').hidden = true; $('#f3-estado').textContent = '';
-  if (!$('#f3-nombre').value) $('#f3-nombre').value = (nombre || a.name || 'Foto').replace(/\.[^.]+$/, '').slice(0, 50);
-}
-async function f3Traer(url) {
-  url = (url || $('#f3-url').value).trim(); if (!url) return;
-  $('#f3-estado').textContent = '⏳ Trayendo la imagen…';
-  try {
-    if (url.startsWith('data:image/')) { const b = await (await fetch(url)).blob(); return f3Usar(b, 'Imagen'); }
-    const r = await fetch('/api/foto3d/traer', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) });
-    if (!r.ok) throw new Error((await r.json()).error);
-    const b = await r.blob(); f3Usar(b, decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || 'Imagen'));
-    $('#f3-url').value = '';
-  } catch (e) { $('#f3-estado').textContent = '⚠️ No se pudo traer: ' + e.message; }
-}
-function f3Buscar() {
-  const q = $('#f3-busca').value.trim(); if (!q) { $('#f3-busca').focus(); return; }
-  window.open('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), '_blank');
-}
-(() => {
-  const z = $('#f3-zona'), caja = $('#foto3d');
-  ['dragenter', 'dragover'].forEach(t => caja.addEventListener(t, e => { e.preventDefault(); z.classList.add('encima'); }));
-  ['dragleave', 'drop'].forEach(t => caja.addEventListener(t, () => z.classList.remove('encima')));
-  caja.addEventListener('drop', e => {
-    e.preventDefault(); const dt = e.dataTransfer;
-    const f = [...dt.files].find(x => /^image\//.test(x.type)); if (f) return f3Usar(f);
-    let url = (dt.getData('text/uri-list') || '').split('\n').find(l => l && !l.startsWith('#'));
-    const html = dt.getData('text/html'); const m = html && html.match(/<img[^>]+src="([^"]+)"/i);
-    if (m) url = m[1].replace(/&amp;/g, '&');
-    url = url || dt.getData('text/plain'); if (url) f3Traer(url);
-  });
-  document.addEventListener('paste', e => {
-    if (!caja.classList.contains('on')) return;
-    const it = [...e.clipboardData.items].find(x => x.type.startsWith('image/'));
-    if (it) { e.preventDefault(); return f3Usar(it.getAsFile(), 'Imagen pegada'); }
-    const t = e.clipboardData.getData('text').trim();
-    if (/^(https?:|data:image)/.test(t) && document.activeElement.id !== 'f3-busca') { e.preventDefault(); f3Traer(t); }
-  });
-})();
-async function f3Hacer() {
-  const a = F3.archivo;
-  if (!a) { $('#f3-estado').textContent = 'Primero pon una foto (arrástrala, pégala o elígela).'; return; }
-  $('#f3-hacer').disabled = true; $('#f3-estado').textContent = F3.modo === 'figura' ? '⏳ La IA está haciendo la figura… (1-3 minutos; el PC hará ruido)' : '⏳ Haciendo la pieza…';
-  try {
-    const foto = await new Promise((ok, mal) => { const r = new FileReader(); r.onload = () => ok(r.result.split(',')[1]); r.onerror = mal; r.readAsDataURL(a); });
-    const cuerpo = { foto, modo: F3.modo, nombre: $('#f3-nombre').value || a.name || 'Foto', ancho: +$('#f3-ancho').value, grosor: +$('#f3-grosor').value,
-                     invertir: $('#f3-inv').checked, anilla: $('#f3-anilla').checked, marco: $('#f3-marco').checked };
-    const r = await (await fetch('/api/foto3d', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) })).json();
-    if (!r.ok) throw new Error(r.error);
-    F3.carpeta = r.carpeta;
-    $('#f3-vista').src = 'data:image/png;base64,' + r.vista; $('#f3-vista').hidden = false; $('#f3-botones').hidden = false;
-    $('#f3-estado').textContent = '✅ ' + r.texto + ' Guardado en Míos (pulsa 🔄 Actualizar para verlo en la lista).';
-  } catch (e) { $('#f3-estado').textContent = '⚠️ No se pudo: ' + e.message; }
-  $('#f3-hacer').disabled = false;
-}
-async function f3Abrir(que) {
-  const r = await (await fetch('/api/foto3d/' + que, { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ carpeta: F3.carpeta }) })).json();
-  if (!r.ok) $('#f3-estado').textContent = '⚠️ ' + r.error;
-}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#ayuda').classList.remove('on'); $('#inventario').classList.remove('on'); cerrar(); } });
 // (12/12/2026) Se espera a que dejes de teclear un momento antes de buscar: antes buscaba y dibujaba todo en cada letra
 let tBuscar = null;
 $('#buscar').addEventListener('input', () => { if (MODO !== 'mis') return; clearTimeout(tBuscar); tBuscar = setTimeout(() => { pintarTemas(); pintar(); window.scrollTo(0, 0); }, 220); });
@@ -1064,6 +940,57 @@ $('#buscar').addEventListener('keydown', e => {
 });
 window.addEventListener('resize', () => $('#sug').hidden = true);
 if (!EN_PC) $('#p-tv').hidden = true;
+// ── 🧵 Inventario (13/12/2026): las mismas bobinas que la pestaña 🧵 Filamentos del móvil (nube), más los proveedores ──
+async function invOrden(cuerpo) {
+  const r = await fetch('/api/inventario', { method: 'POST', headers: { 'X-Biblioteca': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) });
+  const j = await r.json(); if (!j.ok) throw new Error(j.error || 'No se pudo'); return j;
+}
+async function inventario() {
+  $('#inventario').classList.add('on');
+  try { invPintar(await invOrden({ accion: 'ver' })); }
+  catch (e) { $('#inv-cuerpo').innerHTML = `<p style="color:var(--bad)">No he podido leer la nube: ${esc(e.message)}. Si acabas de actualizar el programa, ciérralo y vuelve a abrir «Biblioteca 3D».</p>`; }
+}
+function invPintar(d) {
+  const fs = d.filamentos.sort((a, b) => (a.acabado ? 1 : 0) - (b.acabado ? 1 : 0) || (a.ranura || 9) - (b.ranura || 9) || (a.color || '').localeCompare(b.color || ''));
+  const vivas = fs.filter(f => !f.acabado), kg = vivas.reduce((s, f) => s + (f.queda || 0), 0) / 1000;
+  const valor = vivas.reduce((s, f) => s + (+f.peso ? (+f.precio || 0) * f.queda / f.peso : 0), 0);
+  const fila = f => {
+    const pct = +f.peso ? Math.round(f.queda / f.peso * 100) : 0;
+    return `<div class="inv ${f.acabado ? 'fuera' : ''}">
+      <div class="bola" style="background:${esc(f.hex || '#888')}"></div>
+      <div class="txt"><b>${esc(f.material || '')} · ${esc(f.color || '')}</b>${f.ranura ? `<span class="ace">ACE ${f.ranura}</span>` : ''}${f.acabado ? ' <span class="badge mal">acabada</span>' : ''}
+        <small>${esc(f.marca || '')}${+f.precio ? ' · ' + eur(f.precio) : ''}${f.pesada ? ' · pesada ' + esc(f.pesada) : ''}</small>
+        <div class="barra"><i class="${pct < 20 ? 'poco' : ''}" style="width:${pct}%"></i></div>
+        <small>Quedan ~${Math.round(f.queda)} g de ${Math.round(f.peso)} g (${pct} %)${f.usado ? ` · ${f.usado} g en impresiones apuntadas` : ''}</small></div>
+      <div title="En qué ranura del ACE está. Al cambiarla, la que estaba en esa ranura pasa a «guardada».">
+        <select onchange="invRanura('${f.id}', this.value)">${[0, 1, 2, 3, 4].map(r => `<option value="${r}" ${(+f.ranura || 0) === r ? 'selected' : ''}>${r ? 'ACE ranura ' + r : 'Guardada'}</option>`).join('')}</select></div>
+      <div title="Pon la bobina en la báscula (con su carrete) y escribe lo que marca: calculo lo que queda.">
+        <input type="number" id="pz-${f.id}" placeholder="báscula g" inputmode="numeric" onkeydown="if(event.key==='Enter')invPesar('${f.id}')"> <button class="sec" onclick="invPesar('${f.id}')">⚖️ Pesar</button></div>
+    </div>`;
+  };
+  const prov = p => `<div class="prov"><b>🛒 ${esc(p.nombre)}</b>
+    ${p.donde ? `<div><span>Dónde:</span> ${esc(p.donde)}</div>` : ''}${p.precios ? `<div><span>Precios:</span> ${esc(p.precios)}</div>` : ''}
+    ${p.colores ? `<div><span>Colores:</span> ${esc(p.colores)}</div>` : ''}${p.repartidor ? `<div><span>Repartidor:</span> ${esc(p.repartidor)}</div>` : ''}
+    ${p.whatsapp ? `<div><span>WhatsApp:</span> <b>${esc(p.whatsapp)}</b> <a class="btn sec" style="padding:4px 10px;font-size:13px" target="_blank" href="https://wa.me/${esc(p.whatsapp.replace(/\D/g, ''))}">🟢 Escribirle</a></div>` : ''}
+    ${p.notas ? `<div><span>${esc(p.notas)}</span></div>` : ''}${p.compras ? `<div><span>Compras:</span> ${esc(p.compras)}</div>` : ''}</div>`;
+  $('#inv-cuerpo').innerHTML = `
+    <div class="inv-kpis"><div class="caja"><small>Bobinas con filamento</small><b>${vivas.length}</b></div>
+      <div class="caja"><small>Filamento que queda</small><b>${kg.toLocaleString('es-ES', { maximumFractionDigits: 2 })} kg</b></div>
+      <div class="caja"><small>Valor de lo que queda</small><b>${eur(valor)}</b></div></div>
+    ${fs.map(fila).join('')}
+    <p style="color:var(--muted);font-size:13px">Lo que queda = 1 kg − lo gastado en las impresiones apuntadas en el móvil. Para saberlo exacto, pesa la bobina: se resta lo que pesa el carrete vacío (apuntado al llegar, o 200 g si no se sabe). Para añadir bobinas nuevas, usa la pestaña 🧵 Filamentos del móvil (o pídeselo a Claude).</p>
+    <h3 style="margin:18px 0 4px">🛒 Dónde comprar más</h3>
+    ${d.proveedores.length ? d.proveedores.map(prov).join('') : '<p style="color:var(--muted)">Aún no hay proveedores.</p>'}`;
+}
+async function invPesar(id) {
+  const g = +$('#pz-' + id).value;
+  if (!g) return aviso('Escribe lo que marca la báscula');
+  try { invPintar(await invOrden({ accion: 'pesar', id, gramos: g })); aviso('⚖️ Apuntado'); } catch (e) { aviso('❌ ' + e.message); }
+}
+async function invRanura(id, r) {
+  try { invPintar(await invOrden({ accion: 'ranura', id, ranura: +r })); aviso(+r ? `🎨 Apuntada en la ranura ${r} del ACE` : '📦 Apuntada como guardada'); } catch (e) { aviso('❌ ' + e.message); }
+}
+if (EN_PC) $('#b-inv').hidden = false;
 if (EN_PC) { descarga(false); setInterval(() => descarga(false), 30000); setInterval(latido, 30000); latido(); setInterval(cargarNube, 60000); }
 cargar().then(() => { cargarNube(); if (EN_PC) descarga(false); });
 </script>

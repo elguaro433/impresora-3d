@@ -10,8 +10,17 @@ Escrita el 12/12/2026. Si algo no coincide con la app, verifícalo en la app y c
   Hay copias del conf: `.antes_placa`, `.antes_una_ventana` y `.bak`. Haz copia **antes** de tocar el conf y **con el programa cerrado** (lleva una suma MD5 al final).
 - Impresora configurada: `Anycubic Kobra S1 Max 0.4 nozzle`. Perfiles útiles: 0.20mm Standard (normal), 0.16mm (más fino), 0.28mm (rápido).
 - Traducciones: `resources\i18n\es\AnycubicSlicer.mo`. Para saber cómo se llama una opción en español, búscala ahí, por ejemplo con `gettext` de Python.
-- Bobinas del ACE (según el Banco de trabajo): **1 gris, 2 blanco, 3 negro, 4 naranja**, todas PLA High Speed.
+- Bobinas del ACE: **1 gris, 2 blanco, 3 negro, 4 naranja**. Desde el 13/12/2026 el **negro de la 3 es Smartfil PLA Basic** (PLA normal, no rápido); las otras tres son Anycubic PLA High Speed. El negro de Anycubic quedó guardado.
+- **Inventario de bobinas**: en la app del móvil, pestaña 🧵 Filamentos (Firestore, campo `filamentos`). El 13/12/2026 se apuntaron 8 bobinas PLA de 1 kg: transparente, rojo, plata, blanco, dorado, azul celeste y gris (genéricas, «3D Printing Filament», 200–230 °C) y el negro Smartfil (200–220 °C). Cada ficha lleva el peso al llegar y la bobina vacía aprox. (bruto − 1000 g). En el PC: **Biblioteca 3D → «🧵 Inventario»** (pesar, cambiar de ranura del ACE y ver a quién comprar más). Al cambiar una bobina del ACE, apúntalo ahí: así «Abrir en Slicer Next» usa los colores correctos.
   Ojo: en un proyecto, el número de filamento es el que tú le das en el proyecto. Comprueba siempre el emparejado de colores al enviar.
+
+## Boquillas (13/12/2026)
+- Tengo dos: la **de 0,4 mm** (la puesta, para casi todo) y una **de 0,6 mm de acero endurecido, de cambio rápido** («Quick-swap Hardened Steel Nozzle 0.6mm», venía en la caja).
+- **La de 0,6 sirve para:**
+  - **filamentos que desgastan**: con fibra de carbono (PLA-CF, PETG-CF), que brillan en la oscuridad o de madera;
+  - **piezas grandes y fuertes**, que salen antes (capas de 0,3 mm).
+  - **No sirve para detalle fino** (relojes de pulsera, agujas, letras pequeñas): para eso hace falta la **de 0,25 mm**, que no tengo. Slicer Next trae perfiles de la S1 Max para boquillas de **0,25 / 0,4 / 0,6 / 0,8**, pero **no de 0,2**.
+- Al cambiarla, elige en Slicer Next la impresora **«Anycubic Kobra S1 Max 0.6 nozzle»** y vuelve a rebanar. Si no, el programa calcula como si fuera de 0,4. El perfil existe, comprobado en `system\Anycubic\machine`. *Falta ver cómo pide la impresora el cambio (menú de la pantalla).*
 
 ## Preferencias (menú Archivo → Preferencias; vistas el 12/12/2026)
 - Está bien así: idioma Español, unidades mm/g, una sola ventana, los **volúmenes de purga se calculan solos** (déjalos marcados), **copia de seguridad cada 10 s**, perfiles sincronizados con la nube.
@@ -27,6 +36,7 @@ Escrita el 12/12/2026. Si algo no coincide con la app, verifícalo en la app y c
 - **Dispositivo**: los archivos guardados **dentro de la impresora**. Útil para **reimprimir sin volver a laminar** y para **borrar los viejos** si se llena la memoria. *Verificar qué opciones da.*
 
 ## Mis filamentos (visto el 12/12/2026)
+- **13/12/2026: ya hay bobinas de otra marca.** Para el Smartfil negro (y las genéricas) usa en el proyecto el perfil **«Anycubic PLA»** (normal, no «High Speed») y vuelve a rebanar: no son PLA rápidos y con el perfil High Speed pueden salir huecos. *Verificar el resultado de la primera impresión con Smartfil.*
 - Ahí van los **filamentos personalizados**. Ahora está vacío, y es lo correcto: las bobinas son **Anycubic PLA High Speed**, que ya tienen perfil oficial para la S1 Max (220 °C, cama 55 °C).
 - Solo hace falta **«Nuevo filamento»** si un día compras **otra marca** (Sunlu, eSun, Elegoo…). Créalo partiendo del perfil del mismo material (PLA → «Anycubic PLA»), cambia solo lo que diga la etiqueta de la bobina (temperatura) y ponle de nombre la marca y el color.
 
@@ -138,6 +148,7 @@ Los perfiles de Anycubic no se pueden cambiar, pero se pueden **guardar copias c
   - Al escribir en las casillas de número, usa **Ctrl+A** antes. El triple clic dejó «1050» y «090».
   - **13/12/2026, al imprimirlo:** el «Árbol Esbelto» que quedaba debajo de la plataforma del azúcar y la sal (techo a 40 mm, sobre nervios cada ~42 mm) **se torció y se hizo hilos**. Era tan fino que no aguantó. Como ese techo es un puente corto y por debajo no se ve, la próxima vez imprime esa pieza **sin soportes**, o bloquéalos en esa zona.
   - Ojo: los ajustes de soporte de un .3mf hecho por la línea de comandos **no se cargaron** al abrirlo. Hubo que volver a ponerlos a mano y guardar con Ctrl+S.
+- **D3. Gastar menos plástico (13/12/2026, pieza de delante del organizador):** en **Fuerza → Relleno**, densidad **10 %** y patrón **«Rayo»** (Lightning). Bajó de 375 g / 10 h 31 min a **328 g / 9 h 53 min** sin tocar paredes ni capas. Sirve para piezas que no hacen fuerza. Después, con **capas de cubierta superior 4 y «Espesor mínimo de la cubierta superior» 0,8 mm** (hay que cambiar las dos casillas, porque si no el espesor sigue obligando a poner 5 capas) y **sin soportes**, bajó a **286 g / 7 h 29 min**. Se pudo quitar los soportes porque, revisado en el STL, lo único que queda en el aire son los techos de los escalones, apoyados en nervios cada ~33 mm, y eso son puentes cortos.
 - **E. Que aguante peso (ganchos, soportes, piezas del coche):** **4 paredes**, relleno **30–40 %** en «giroide» o «cúbico», y orientada como dice el punto 3. Para el coche, **PETG o ASA** y no PLA (el PLA se ablanda al sol, a unos 45 °C).
 - **F. Superficie de arriba muy lisa (placas, letreros):** **Planchado → «Superficie superior»**. Tarda más.
 - **G. Figuras con detalle:**

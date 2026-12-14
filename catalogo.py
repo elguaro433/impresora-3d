@@ -640,11 +640,22 @@ def secciones(modelos):
         pub = m.get('publicado') or ''
         # Los de filamento especial (TPU, ASA, brilla, madera, seda) se pidieron a propósito (08/12): siempre a la vista
         especial = m.get('filamento') in ('TPU', 'ASA') or re.search(r'oscuridad|madera|seda', m.get('filamentoTxt') or '')
-        m['antiguo'] = bool(pub and not especial and m['tema'] not in UTILES and 'top' not in m['secciones'] and
+        m['antiguo'] = bool(pub and not especial and m['id'] not in _MECANISMOS and m['tema'] not in UTILES and 'top' not in m['secciones'] and
                             ((pub < '2017-01-01' and (m.get('megusta') or 0) < 3000) or (pub < '2020-01-01' and m.get('portadaRender'))))
 
 # ── Colecciones (Emmanuel, 07/12): grupos listos para elegir sin buscar ──
 # Cada modelo puede estar en varias. Se decide por el tema, el nombre (castellano y original), el tiempo y los colores.
+_MECANISMOS = {'tv-' + x for x in (
+    # relojes y tourbillons
+    '328569 1249221 2751917 3415296 3894352 2845522 3078909 3524448 6285769 1739676 3061474 1891599 1624844 3364860 7266806 5358036 '
+    # motores
+    '1911808 1643878 3006071 2537602 3604214 3652570 392115 3014536 278422 644933 1327093 3432558 6710929 4575774 '
+    # transmisiones y engranajes
+    '1344716 1719594 2116304 2375916 219779 2995199 478913 356169 713815 34778 '
+    # otros: planetario, calculadoras, andadores
+    '4613061 1943171 1821540 48087 3073375 '
+    # (13/12) más relojes que funcionan: calendario perpetuo, Ginebra, 7 segmentos, Triaxial II, reloj de buceo de mesa
+    '6227085 5980536 7008738 6512301 6617288 5437453 2761730 619550 3677946').split()} | {'pr-1054427', 'pr-1457586'}
 _NO_JUGUETE = ('Herramientas', 'Electrónica', 'Para la impresora 3D', 'Lámparas y luz', 'Repuestos de coche', 'Coche y taller', 'Oficina y escritorio')
 _COLECCIONES = [
     ('regalo', lambda m, t: m['tema'] in ('Regalos y llaveros', 'Joyas y moda') or
@@ -664,6 +675,9 @@ _COLECCIONES = [
     ('familia', lambda m, t: m['tema'] == 'Mis modelos' and re.search(r'emmanuel|emiliano|elibel|familia d[ií]az|dado de caritas', t)),
     ('rapido', lambda m, t: m.get('minutos') and m['minutos'] <= 60),
     ('colores', lambda m, t: (m.get('nColores') or 1) > 1 or re.search(r'multi ?colou?r|varios colores|dos colores|two ?colou?r', t)),
+    # (13/12/2026) ⚙️ Mecanismos de verdad, elegidos a mano: relojes con escape, tourbillons, motores, diferenciales, cajas de cambios
+    ('mecanismos', lambda m, t: m['id'] in _MECANISMOS or m['id'].startswith('mio-') and
+        re.search(r'tourbillon|escapement|escape de reloj|reloj mec[aá]nico|engine|motor de|differential|diferencial|gearbox|caja de cambios|planetar|miyota|nh35|reloj de pulsera|watch', t)),
 ]
 # ── «🖨️ Mi impresora 3D» (Emmanuel, 11/12/2026): todo lo de la impresora junto, por apartados ──
 # Solo lo que vale para su Anycubic Kobra S1 Max: fuera las piezas hechas para otras impresoras (Ender, Prusa…)

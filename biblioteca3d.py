@@ -85,8 +85,8 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         if self.headers.get('X-Biblioteca') != '1': return self.send_error(403)
         try:
-            if self.path.startswith('/api/foto3d'): return _post_foto3d(self, self.path)
             if self.path == '/api/importar': return _post_importar(self)
+            if self.path == '/api/inventario': return _post_inventario(self)
             self.send_error(404)
         except Exception as e:
             self.responder({'ok': False, 'error': str(e)}, 500)
@@ -251,42 +251,51 @@ class Manejador(http.server.SimpleHTTPRequestHandler):
         except Exception as e:
             self.responder({'ok': False, 'error': str(e)}, 500)
 
-def _post_foto3d(self, ruta):
-    """📷 Foto a 3D: guarda la pieza en biblioteca/mios/<nombre>/ (con la foto) y la abre si se pide."""
-    import base64, re, foto3d
+def _post_inventario(self):
+    """🧵 Inventario (13/12/2026): las bobinas y proveedores de la nube (los mismos que la pestaña 🧵 Filamentos del móvil).
+    accion = ver | pesar {id, gramos: lo que marca la báscula} | ranura {id, ranura: 0-4}."""
     n = int(self.headers.get('Content-Length') or 0)
-    if n > 40e6: return self.responder({'ok': False, 'error': 'La foto es demasiado grande'}, 413)
     d = json.loads(self.rfile.read(n) or b'{}')
-    mios = os.path.join(AQUI, 'biblioteca', 'mios')
-    if ruta == '/api/foto3d/traer':
-        return _traer_imagen(self, str(d.get('url') or ''))
-    if ruta == '/api/foto3d':
-        modo = d.get('modo') if d.get('modo') in ('litofania', 'relieve', 'silueta', 'figura') else 'litofania'
-        datos = base64.b64decode(d['foto'])
-        if modo == 'figura':
-            stl, png, txt = foto3d.figura_ia(datos, min(330, max(20, float(d.get('ancho') or 80))))
-        else: stl, png, txt = foto3d.convertir(datos, modo, min(330, max(20, float(d.get('ancho') or 100))),
-                                         min(15, max(0.5, float(d.get('grosor') or 3))), bool(d.get('invertir')),
-                                         bool(d.get('anilla')), bool(d.get('marco', True)))
-        nombre = re.sub(r'[<>:"/\\|?*]+', ' ', str(d.get('nombre') or 'Foto')).strip()[:60] or 'Foto'
-        etiqueta = {'litofania': 'litofanía', 'relieve': 'relieve', 'silueta': 'silueta', 'figura': 'figura IA'}[modo]
-        carpeta = os.path.join(mios, '%s (%s)' % (nombre, etiqueta))
-        k = 2
-        while os.path.exists(carpeta): carpeta = os.path.join(mios, '%s (%s %d)' % (nombre, etiqueta, k)); k += 1
-        os.makedirs(carpeta)
-        open(os.path.join(carpeta, '%s.stl' % nombre), 'wb').write(stl)
-        open(os.path.join(carpeta, 'foto.png'), 'wb').write(png)
-        open(os.path.join(carpeta, 'original.jpg'), 'wb').write(datos)
-        return self.responder({'ok': True, 'carpeta': os.path.basename(carpeta), 'texto': txt, 'vista': base64.b64encode(png).decode()})
-    carpeta = os.path.normpath(os.path.join(mios, str(d.get('carpeta') or '')))
-    if not carpeta.startswith(mios + os.sep) or not os.path.isdir(carpeta): return self.responder({'ok': False, 'error': 'No encuentro la pieza'})
-    if ruta == '/api/foto3d/carpeta':
-        subprocess.Popen(['explorer', carpeta]); return self.responder({'ok': True})
-    if ruta == '/api/foto3d/laminar':
-        if not os.path.exists(SLICER): return self.responder({'ok': False, 'error': 'No está instalado Anycubic Slicer Next'})
-        stl = [os.path.join(carpeta, x) for x in os.listdir(carpeta) if x.lower().endswith('.stl')]
-        subprocess.Popen([SLICER] + stl, cwd=os.path.dirname(SLICER)); return self.responder({'ok': True})
-    return self.responder({'ok': False, 'error': 'No sé hacer eso'}, 404)
+    doc = _py({'mapValue': {'fields': nube().get('fields', {})}})
+    fil = doc.get('filamentos') or {}
+    usado = {}
+    for p in (doc.get('impresiones') or {}).values():
+        if isinstance(p, dict) and p.get('filId'): usado[p['filId']] = usado.get(p['filId'], 0) + float(p.get('gramos') or 0)
+    accion, f = d.get('accion', 'ver'), fil.get(str(d.get('id', '')))
+    if accion != 'ver' and not f: return self.responder({'ok': False, 'error': 'No encuentro esa bobina'}, 404)
+    if accion == 'pesar':
+        bascula = float(d.get('gramos') or 0)
+        if bascula <= 0: return self.responder({'ok': False, 'error': 'Escribe lo que marca la báscula'}, 400)
+        tara = float(f.get('tara') or 200)  # sin pesar al llegar: bobina vacía de plástico ≈ 200 g
+        queda = max(0.0, bascula - tara)
+        f['usadoAntes'] = round(max(0.0, float(f.get('peso') or 1000) - queda - usado.get(f['id'], 0)))
+        f['pesada'] = '%s: %d g en la báscula' % (datetime.date.today().isoformat(), round(bascula))
+        if not f.get('acabado') and queda < 15: f['acabado'] = True
+        nube('PATCH', {'fields': {'filamentos': _val(fil)}}, 'filamentos')
+    elif accion == 'ranura':
+        r = int(d.get('ranura') or 0)
+        if not 0 <= r <= 4: return self.responder({'ok': False, 'error': 'La ranura va de 1 a 4'}, 400)
+        if r:
+            for o in fil.values():
+                if o is not f and o.get('ranura') == r: o['ranura'] = 0  # la que estaba ahí sale del ACE
+        f['ranura'] = r
+        nube('PATCH', {'fields': {'filamentos': _val(fil)}}, 'filamentos')
+        # biblioteca/bobinas.json: los colores del ACE que usa «Abrir en Slicer Next» (adaptar.py)
+        rb = os.path.join(AQUI, 'biblioteca', 'bobinas.json')
+        ace = {x['ranura']: x for x in json.load(open(rb, encoding='utf-8'))}
+        if r:
+            marca = f.get('marca', '')
+            ace[r] = {'ranura': r, 'color': f.get('color', ''), 'hex': (f.get('hex') or '#888888').upper(),
+                      'material': f.get('material', 'PLA') + (' (%s)' % marca if marca and marca != 'Anycubic' else '')}
+        lineas = ',\n'.join(' ' + json.dumps(ace[k], ensure_ascii=False) for k in sorted(ace))
+        open(rb, 'w', encoding='utf-8').write('[\n' + lineas + '\n]\n')
+    elif accion != 'ver':
+        return self.responder({'ok': False, 'error': 'Orden desconocida'}, 400)
+    for x in fil.values():
+        if isinstance(x, dict):
+            x['usado'] = round(usado.get(x.get('id'), 0))
+            x['queda'] = round(max(0, float(x.get('peso') or 0) - float(x.get('usadoAntes') or 0) - x['usado']))
+    return self.responder({'ok': True, 'filamentos': list(fil.values()), 'proveedores': list((doc.get('proveedores') or {}).values())})
 
 def _post_importar(self):
     """📥 Meter modelo: guarda en biblioteca/mios/<nombre>/ los STL/3MF/OBJ/STEP (o un ZIP con ellos) que se arrastran
@@ -330,34 +339,6 @@ def _post_importar(self):
                 os.replace(g, os.path.join(carpeta, 'original step', os.path.basename(g)))
         except Exception: pass
     return self.responder({'ok': True, 'carpeta': os.path.basename(carpeta), 'modelos': len(modelos)})
-
-def _traer_imagen(self, url):
-    """Baja una imagen de internet (enlace pegado o arrastrado) y la devuelve tal cual, comprobando que es una imagen."""
-    import urllib.request, urllib.parse, ipaddress, socket, io as _io
-    from PIL import Image
-    try:
-        u = urllib.parse.urlparse(url)
-        if u.scheme not in ('http', 'https') or not u.hostname: raise ValueError('el enlace no es de internet')
-        for info in socket.getaddrinfo(u.hostname, None):
-            ip = ipaddress.ip_address(info[4][0])
-            if ip.is_private or ip.is_loopback or ip.is_link_local: raise ValueError('ese enlace no vale')
-        # curl de Windows usa los certificados del sistema (Python falla con algunas webs, p. ej. Wikipedia)
-        r = subprocess.run(['curl.exe', '-sSfL', '--max-time', '25', '--max-filesize', '25000000', '--proto', '=http,https',
-                            '-A', 'Mozilla/5.0', '-H', 'Accept: image/*,*/*', url], capture_output=True, timeout=40,
-                           creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
-        if r.returncode: raise ValueError('la página no deja bajarla')
-        datos = r.stdout
-        if len(datos) > 25_000_000: raise ValueError('la imagen es demasiado grande')
-        im = Image.open(_io.BytesIO(datos)); im.load()
-        if im.format not in ('JPEG', 'PNG', 'WEBP', 'GIF', 'BMP'):
-            b = _io.BytesIO(); im.convert('RGB').save(b, 'PNG'); datos, fmt = b.getvalue(), 'PNG'
-        else: fmt = im.format
-    except Exception as e:
-        msg = str(e) if isinstance(e, ValueError) else 'no es una imagen o la página no deja bajarla'
-        return self.responder({'ok': False, 'error': msg}, 400)
-    self.send_response(200)
-    self.send_header('Content-Type', 'image/' + fmt.lower()); self.send_header('Content-Length', str(len(datos)))
-    self.end_headers(); self.wfile.write(datos)
 
 def abrir_ventana():
     url = 'http://127.0.0.1:%d/biblioteca.html' % PUERTO
