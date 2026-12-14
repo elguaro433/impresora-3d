@@ -173,6 +173,17 @@ const CAJA = ['Kobra S1 Max', 'ACE 2 Pro', 'Portacarretes', 'Cable de señal', '
   'Detector de obstrucciones (con concentrador 4 en 1)', 'Bolsa #1: tornillos M4×16 (2)', 'Bolsa #2: tornillos M2.5×25 (2)', 'Hub (2)',
   'Llaves hexagonales 2.5 / 2.0 / 1.5', 'Muestras de filamento', 'Limpiador de boquillas', 'Grasa', 'Boquilla de acero endurecido 0,6 mm',
   'Módulo de limpieza de boquillas', 'Base de estacionamiento de boquilla', 'Paquete de carbón activado', 'Conjunto de carrete', 'Manuales'];
+// Webs donde buscar y bajar modelos (14/12/2026)
+const WEBS_MODELOS = [
+  ['MakerWorld', 'De Bambu Lab. Lo más de moda', 'https://makerworld.com/es'],
+  ['Printables', 'De Prusa. Muy ordenada', 'https://www.printables.com/model'],
+  ['Thingiverse', 'La más grande y antigua', 'https://www.thingiverse.com/'],
+  ['Makeronline', 'De Anycubic, ya preparados', 'https://www.makeronline.com/'],
+  ['Cults', 'Muchos gratis y de pago', 'https://cults3d.com/es'],
+  ['Thangs', 'Buscador de todas las webs', 'https://thangs.com/'],
+  ['MyMiniFactory', 'Figuras y miniaturas', 'https://www.myminifactory.com/'],
+  ['Yeggi', 'Busca en todas a la vez', 'https://www.yeggi.com/'],
+];
 const ENLACES = [
   ['Guía de la impresora', 'Manual oficial', 'https://www.anycubic.com/en/SupportCenter/documentHandbook/38'],
   ['Vídeo de desembalaje', 'Oficial', 'https://anycubic.com/en/SupportCenter/unboxingVideo/40'],
@@ -202,7 +213,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.3';
+const APP_VERSION = '2.4';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -304,6 +315,35 @@ function pintarMaquina() {
     <p class="muted" style="text-align:center;margin-top:20px">Versión ${APP_VERSION} · <a href="#" onclick="cambiarClave();return false">Cambiar clave familiar</a></p>`;
 }
 
+// ══ PROVEEDOR ══ quien trae el filamento (datos en la nube, campo proveedores; nunca en el código)
+const soloNum = t => String(t || '').replace(/[^\d]/g, '');
+function tarjetaProveedor() {
+  const ps = lista('proveedores');
+  if (!ps.length) return `<button class="btn sec ancho" onclick="editarProveedor()">＋ Apuntar a quien me vende el filamento</button>`;
+  return ps.map(p => {
+    const tel = soloNum(p.whatsapp), quien = p.contacto || p.nombre;
+    const msg = encodeURIComponent(`Hola ${(p.contacto || '').split(' ')[0] || ''}, quería pedir filamento ${p.nombre || ''}: `.replace('  ', ' '));
+    return `<div class="card">
+      <div class="top" style="margin:0"><h3 style="margin:0">🛒 ${esc(p.nombre || 'Proveedor')}</h3><button class="btn sec peq" onclick="editarProveedor('${p.id}')">✏️</button></div>
+      ${p.contacto ? `<div class="fila"><span>Me lo trae</span><b>${esc(p.contacto)}</b></div>` : ''}
+      ${p.whatsapp ? `<div class="fila"><span>Teléfono</span><b><a href="tel:+${tel}">${esc(p.whatsapp)}</a></b></div>` : ''}
+      ${p.precios ? `<p class="muted" style="margin:6px 0 0">💶 ${esc(p.precios)}</p>` : ''}
+      ${p.notas ? `<p class="muted" style="margin:4px 0 0">${esc(p.notas)}</p>` : ''}
+      ${tel ? `<a class="btn ancho" style="display:block;text-align:center;text-decoration:none;margin-top:10px;background:#25d366;color:#fff" href="https://wa.me/${tel}?text=${msg}" target="_blank" rel="noopener">💬 Escribir a ${esc(quien)} por WhatsApp</a>` : ''}
+    </div>`;
+  }).join('');
+}
+function editarProveedor(id) {
+  const p = (D.proveedores || {})[id] || {};
+  hoja(`<h3>Quien me vende el filamento</h3>
+    ${campo('nombre', 'Tienda o marca', p.nombre, 'text', 'required')}
+    ${campo('contacto', 'Persona (nombre y apellido)', p.contacto)}
+    ${campo('whatsapp', 'Teléfono / WhatsApp (con +34)', p.whatsapp, 'tel')}
+    ${campo('precios', 'Precios', p.precios)}
+    <label>Notas</label><textarea name="notas" rows="3">${esc(p.notas || '')}</textarea>`,
+    o => guardar('proveedores', Object.assign({}, p, o, { id: p.id || nuevoId() })),
+    id ? () => borrar('proveedores', id) : null);
+}
 function pintarFilamentos() {
   const fs = lista('filamentos').sort((a, b) => (a.acabado ? 1 : 0) - (b.acabado ? 1 : 0) || (a.ranura || 9) - (b.ranura || 9) || (a.alta || '').localeCompare(b.alta || ''));
   const activos = fs.filter(f => !f.acabado);
@@ -313,6 +353,7 @@ function pintarFilamentos() {
       <div class="kpi"><span>Bobinas</span><strong>${activos.length}</strong></div>
       <div class="kpi"><span>Filamento que queda</span><strong>${num(totalKg, 2)} kg</strong></div>
     </div>
+    ${tarjetaProveedor()}
     <div class="top"><h2>Mis bobinas</h2><button class="btn peq" onclick="editarFil()">＋ Añadir</button></div>
     ${fs.length ? fs.map(f => {
       const q = quedaDe(f), pct = +f.peso ? Math.round(q / f.peso * 100) : 0;
@@ -529,6 +570,7 @@ function pintarBiblio() {
   const SECS = [['', '✨ Todo'], ['tendencia', '🔥 Tendencias'], ['novedad', '🆕 Novedades 2024-26'], ['reciente', '🕒 Recién bajados'], ['top', '🏆 Los clásicos'], ['antiguo', '📦 Antiguos']];
   el.innerHTML = `
     <a class="btn sec ancho" style="display:block;text-align:center;text-decoration:none;margin-bottom:18px" href="biblioteca.html">📚 Abrir la Biblioteca completa</a>
+    <details class="card" style="margin:0 0 16px"><summary><b>🌐 Webs para buscar más modelos</b></summary><div class="links" style="margin-top:10px">${WEBS_MODELOS.map(([t, s, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}<small>${s}</small></a>`).join('')}</div></details>
     <input type="search" placeholder="Buscar: reloj, panda, coche…" value="${esc(bibBusca)}" oninput="bibBusca=this.value;pintarBiblio();const i=$('#biblio input');i.focus();i.setSelectionRange(i.value.length,i.value.length)" style="width:100%;margin-bottom:16px;padding:15px 16px;font-size:17px;min-height:52px">
     <div style="display:flex;gap:8px;overflow-x:auto;margin-bottom:16px;padding-bottom:4px">${SECS.map(([k, t]) => `<button class="btn ${k === bibSec ? '' : 'sec'}" style="white-space:nowrap;flex:none;width:auto;padding:10px 14px;font-size:14px" onclick="bibSec='${k}';pintarBiblio()">${t}</button>`).join('')}</div>
     <select onchange="bibCol=this.value;pintarBiblio()" style="width:100%;margin-bottom:12px">${[['', '📚 Todas'], ['regalo', '🎁 Para regalar'], ['ninos', '👶 Para los niños'], ['juegos', '🎲 Juegos'], ['casa', '🏠 Útiles en casa'], ['coche', '🚗 Para el coche'], ['mecanismos', '⚙️ Mecanismos y relojes'], ['fiestas', '🎄 Fiestas'], ['montado', '🧩 Sale montado'], ['rapido', '⚡ En menos de 1 hora'], ['colores', '🎨 A varios colores']].map(([k, t]) => `<option value="${k}" ${k === bibCol ? 'selected' : ''}>${k ? t : '📚 Colección: todas'}</option>`).join('')}</select>
@@ -741,7 +783,7 @@ function escuchar() {
   if (!db || !FAM) { $('#estado').textContent = 'sin nube'; return; }
   docRef().onSnapshot({ includeMetadataChanges: true }, s => {
     const d = s.data() || {};
-    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {} };
+    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {}, proveedores: d.proveedores || {} };
     guardarCopia(); pintar();
     $('#estado').textContent = s.metadata.fromCache ? (navigator.onLine ? 'conectando…' : 'sin internet') : 'en la nube ✓';
   }, err => { $('#estado').textContent = 'error de nube'; console.warn(err); });
