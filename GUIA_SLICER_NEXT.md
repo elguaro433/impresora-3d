@@ -184,3 +184,14 @@ Los perfiles de Anycubic no se pueden cambiar, pero se pueden **guardar copias c
 - El resultado (✅ salió bien / ❌ falló) se marca en el móvil con un toque. Si falló a medias, toca la impresión y corrige los gramos.
 - Arranca con «Vigilar envios.vbs» (y solo al abrir la Biblioteca 3D). Registro: `biblioteca\envios.log`; lo ya apuntado: `biblioteca\envios_vistos.json` (si borras uno en el móvil, no vuelve). Prueba a mano: `python envios.py una`.
 - La impresora en sí habla con la nube de Anycubic (cuenta del usuario, MQTT cifrado; la lista LAN está apagada): leer su estado en directo pediría la contraseña de Anycubic, y eso no se hace.
+
+## Impresora en directo por la red de casa (Modo LAN) → app del móvil (14/12/2026)
+- **Qué hace:** `impresora_lan.py` (arranca solo con el PC, en la misma tarea «Impresora3D - envios», y al abrir la Biblioteca 3D) habla con la impresora por la red de casa y escribe en la nube el campo `envivo`: estado, %, tiempo que queda, capa, temperaturas y colores del ACE. El móvil lo enseña arriba en 🖨️ Máquina con «● en directo».
+- **Al terminar** marca sola la impresión pendiente más reciente: terminada = ✅, cancelada = ❌.
+- **Solo lee.** No manda órdenes a la impresora (ni pausa, ni temperaturas, ni movimientos).
+- **Requisito:** en la pantalla de la impresora, Ajustes → Red → **Modo LAN** encendido. Con el Modo LAN la impresora **deja la nube de Anycubic**: la app de Anycubic del móvil no la ve. Para volver: apagar el Modo LAN y volver a vincularla en la app de Anycubic.
+- **Ojo con Slicer Next:** con Modo LAN hay que enviarle los trabajos como impresora de red local (LAN), no por la nube. Si da problemas, apagar el Modo LAN y todo vuelve a como estaba; `envios.py` sigue funcionando igual.
+- **Python:** usa el Python 3.13 del usuario (`%LOCALAPPDATA%\Programs\Python\Python313`), que tiene `cryptography`. El Python de la Microsoft Store no la tiene.
+- **Probar a mano:** `python impresora_lan.py prueba` (40 s, enseña lo que ve, no escribe en la nube). Registro: `biblioteca/impresora_lan.log`.
+- **Protocolo:** documentado en `docs/PROTOCOL.md` de github.com/Nino6689/anycubic-lan (puerto 18910 `/info` + `/ctrl` firmado, MQTT TLS 9883).
+- Sin Modo LAN el programa no hace nada: mira cada 5 min si aparece la impresora.

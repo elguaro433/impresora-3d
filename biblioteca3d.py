@@ -360,7 +360,12 @@ if __name__ == '__main__':
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', PUERTO), Manejador)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     # Vigilante de envíos de Slicer Next → Impresiones del móvil (si ya está en marcha, la nueva copia se cierra sola)
-    try: subprocess.Popen(['pythonw', os.path.join(AQUI, 'envios.py')], cwd=AQUI, creationflags=0x08000000)
+    # y lector de la impresora en directo (modo LAN). Python 3.13 del usuario: es el que tiene «cryptography».
+    pyw = os.path.join(os.environ.get('LOCALAPPDATA', ''), 'Programs', 'Python', 'Python313', 'pythonw.exe')
+    if not os.path.exists(pyw): pyw = 'pythonw'
+    try:
+        for prog in ('envios.py', 'impresora_lan.py'):
+            subprocess.Popen([pyw, os.path.join(AQUI, prog)], cwd=AQUI, creationflags=0x08000000)
     except Exception: pass
     abrir_ventana()
     # Se apaga solo si la ventana lleva 3 minutos cerrada (la página da un latido cada 30 s)

@@ -213,7 +213,7 @@ const PASOS = [
 ];
 
 // ══ DATOS ══
-const APP_VERSION = '2.6';
+const APP_VERSION = '2.7';
 let D = { maquina: {}, filamentos: {}, impresiones: {}, mantenimiento: {}, disenos: {}, compras: {} };
 try { const c = JSON.parse(localStorage.getItem('imp3d_copia') || 'null'); if (c) D = Object.assign(D, c); } catch (e) {}
 const guardarCopia = () => { try { localStorage.setItem('imp3d_copia', JSON.stringify(D)); } catch (e) {} };
@@ -274,7 +274,21 @@ function pintarMaquina() {
   const enCurso = sinRes.find(p => ahora < +inicioDe(p) + (+p.horas || 0) * 3600e3);
   const hhmm = d => d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
   let curso = '';
-  if (enCurso) {
+  // En directo desde la impresora (modo LAN + impresora_lan.py en el PC). Si el dato es viejo, se usa el cálculo de abajo.
+  const V = D.envivo, edad = V && V.visto ? (ahora - new Date(V.visto)) / 60e3 : 1e9;
+  const vivo = V && edad < (V.trabajo ? 4 : 15);
+  const minTxt = m => (m >= 60 ? Math.floor(m / 60) + ' h ' : '') + Math.round(m % 60) + ' min';
+  const aceTxt = V && V.ace ? Object.keys(V.ace).sort().map(k => { const a = V.ace[k]; return a.tipo ? `<span title="${esc(a.tipo)}" style="display:inline-block;width:18px;height:18px;border-radius:50%;background:${esc(a.color || '#888')};border:2px solid ${a.puesta ? 'var(--brand)' : 'var(--line)'};vertical-align:middle"></span>` : '<span style="display:inline-block;width:18px;height:18px;border-radius:50%;border:2px dashed var(--line);vertical-align:middle"></span>'; }).join(' ') : '';
+  if (vivo && V.trabajo) {
+    const T = V.trabajo, fin = new Date(ahora + (+T.quedaMin || 0) * 60e3), parada = T.pausa || /cancel/.test(T.estado);
+    curso = `<div class="card" style="border-color:${parada ? 'var(--acc)' : 'var(--brand)'}"><b>${T.pausa ? '⏸️ En pausa' : '🖨️ ' + esc(T.estado.charAt(0).toUpperCase() + T.estado.slice(1))}: ${esc(T.nombre)}</b>
+      <div class="barra"><i style="width:${+T.progreso || 0}%"></i></div>
+      <p class="muted" style="margin:6px 0 0"><b>${+T.progreso || 0}%</b>${+T.quedaMin ? ` · quedan ${minTxt(+T.quedaMin)} · termina hacia las <b>${hhmm(fin)}</b>` : ''}${+T.capas ? ` · capa ${T.capa} de ${T.capas}` : ''}</p>
+      <p class="muted" style="margin:4px 0 0">🔥 Boquilla ${Math.round(+V.boquilla || 0)}° · cama ${Math.round(+V.cama || 0)}° ${aceTxt ? ' · ACE ' + aceTxt : ''} · <span style="color:var(--ok)">● en directo</span></p></div>`;
+  } else if (vivo) {
+    curso = `<div class="card"><b>🟢 Impresora libre</b> <span class="muted">· boquilla ${Math.round(+V.boquilla || 0)}° · cama ${Math.round(+V.cama || 0)}°</span>${aceTxt ? `<p class="muted" style="margin:6px 0 0">ACE: ${aceTxt}</p>` : ''}</div>`;
+  }
+  if (!vivo && enCurso) {
     const ini = inicioDe(enCurso), fin = new Date(+ini + enCurso.horas * 3600e3), pct = Math.min(100, Math.round((ahora - ini) / (fin - ini) * 100)), q = (fin - ahora) / 3600e3;
     curso = `<div class="card" style="border-color:var(--brand)"><b>🖨️ Imprimiendo: ${esc(enCurso.nombre)}</b>
       <div class="barra"><i style="width:${pct}%"></i></div>
@@ -732,6 +746,7 @@ function hecha(id) {
   guardar('mantenimiento', t); toast('✓ Apuntado');
 }
 function copiar(t) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast('Copiado: ' + t), () => prompt('Cópialo:', t)); }
+setInterval(() => { if (document.visibilityState === 'visible') try { pintarMaquina(); } catch (e) {} }, 60000);   // el «en directo» caduca solo
 function ir(t) { if (t === 'biblio') cargarBiblio(); document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t)); document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === t)); scrollTo(0, 0); try { localStorage.setItem('imp3d_tab', t); } catch (e) {} }
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => ir(b.dataset.t));
 try { const t = localStorage.getItem('imp3d_tab'); if (t && document.getElementById(t)) ir(t); } catch (e) {}
@@ -814,7 +829,7 @@ function escuchar() {
   if (!db || !FAM) { $('#estado').textContent = 'sin nube'; return; }
   docRef().onSnapshot({ includeMetadataChanges: true }, s => {
     const d = s.data() || {};
-    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {}, proveedores: d.proveedores || {} };
+    D = { maquina: d.maquina || {}, filamentos: d.filamentos || {}, impresiones: d.impresiones || {}, mantenimiento: d.mantenimiento || {}, disenos: d.disenos || {}, compras: d.compras || {}, proveedores: d.proveedores || {}, envivo: d.envivo || null };
     guardarCopia(); pintar();
     $('#estado').textContent = s.metadata.fromCache ? (navigator.onLine ? 'conectando…' : 'sin internet') : 'en la nube ✓';
   }, err => { $('#estado').textContent = 'error de nube'; console.warn(err); });

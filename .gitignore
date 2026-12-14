@@ -18,3 +18,5 @@ biblioteca/listos/
 # Envíos de Slicer Next ya apuntados (envios.py)
 biblioteca/envios_vistos.json
 biblioteca/envios.log
+biblioteca/impresora_lan.log
+biblioteca/impresora_ip.txt

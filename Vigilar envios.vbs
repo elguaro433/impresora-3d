@@ -7,3 +7,5 @@ sh.CurrentDirectory = carpeta
 py = sh.ExpandEnvironmentStrings("%LOCALAPPDATA%") & "\Programs\Python\Python313\pythonw.exe"
 If Not fso.FileExists(py) Then py = "pythonw"
 sh.Run """" & py & """ """ & carpeta & "\envios.py""", 0, False
+' Y la impresora en directo (solo hace algo si el «Modo LAN» está encendido en la impresora)
+sh.Run """" & py & """ """ & carpeta & "\impresora_lan.py""", 0, False
