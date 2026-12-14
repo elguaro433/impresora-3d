@@ -9,3 +9,6 @@ If Not fso.FileExists(py) Then py = "pythonw"
 sh.Run """" & py & """ """ & carpeta & "\envios.py""", 0, False
 ' Y la impresora en directo (solo hace algo si el «Modo LAN» está encendido en la impresora)
 sh.Run """" & py & """ """ & carpeta & "\impresora_lan.py""", 0, False
+' Y la app «Mi Casa» (carpeta ..\MiCasa): mira los aparatos del wifi cada 2 minutos
+casa = fso.GetParentFolderName(carpeta) & "\MiCasa\casa.py"
+If fso.FileExists(casa) Then sh.Run """" & py & """ """ & casa & """", 0, False
