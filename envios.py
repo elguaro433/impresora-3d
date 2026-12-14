@@ -37,6 +37,10 @@ def nube(metodo='GET', cuerpo=None, mascara=None):
 
 def apuntar(t):
     try:
+        if os.path.getsize(REGISTRO) > 400_000:   # se queda con la mitad más nueva
+            datos = open(REGISTRO, encoding='utf-8', errors='ignore').read(); open(REGISTRO, 'w', encoding='utf-8').write(datos[-200_000:])
+    except OSError: pass
+    try:
         with open(REGISTRO, 'a', encoding='utf-8') as f: f.write(time.strftime('%d/%m %H:%M ') + t + '\n')
     except OSError: pass
 
