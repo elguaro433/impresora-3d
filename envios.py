@@ -150,8 +150,10 @@ if __name__ == '__main__':
     if 'una' in sys.argv[1:]:
         revisar(hablar=True); sys.exit(0)
     import ctypes
-    _m = ctypes.windll.kernel32.CreateMutexW(None, False, 'Impresora3D_envios')   # una sola copia a la vez
-    if ctypes.windll.kernel32.GetLastError() == 183: sys.exit(0)
+    k32 = ctypes.WinDLL('kernel32', use_last_error=True)
+    _m = k32.CreateMutexW(None, False, 'Impresora3D_envios')   # una sola copia a la vez
+    if ctypes.get_last_error() == 183: sys.exit(0)
+    apuntar('Vigilante en marcha')
     while True:
         try: revisar()
         except Exception as ex: apuntar('Error: %r' % ex)

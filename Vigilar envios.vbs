@@ -4,4 +4,6 @@ Set fso = CreateObject("Scripting.FileSystemObject")
 carpeta = fso.GetParentFolderName(WScript.ScriptFullName)
 Set sh = CreateObject("WScript.Shell")
 sh.CurrentDirectory = carpeta
-sh.Run "pythonw """ & carpeta & "\envios.py""", 0, False
+py = sh.ExpandEnvironmentStrings("%LOCALAPPDATA%") & "\Programs\Python\Python313\pythonw.exe"
+If Not fso.FileExists(py) Then py = "pythonw"
+sh.Run """" & py & """ """ & carpeta & "\envios.py""", 0, False
