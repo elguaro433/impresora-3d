@@ -128,6 +128,22 @@
   @media (max-width: 800px) { #ficha { grid-template-columns: 1fr; } #ficha .grande { position: relative; height: 320px; } }
   /* iPhone (14/12): la cabecera con filtros no se queda fija (tapaba casi toda la pantalla) */
   @media (max-width: 600px) { header { position: static; padding: 10px 12px 8px; } }
+  /* iPhone (14/12): filtros compactos: cada fila de botones en una sola línea que se desliza de lado;
+     «Mostrar» y «Orden» quedan detrás de «⚙️ Más filtros» */
+  #mas-filtros { display: none; }
+  @media (max-width: 600px) {
+    header .rot { display: none; }
+    header .chips { flex-wrap: nowrap; margin-top: 10px; }
+    header .grupo-chips { display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; width: 100%; }
+    header .grupo-chips::-webkit-scrollbar { display: none; }
+    header .grupo-chips .chip { flex: none; white-space: nowrap; padding: 8px 14px; font-size: 14px; }
+    .fila-sel { margin-top: 12px; gap: 8px; }
+    .fila-sel select { padding: 9px 12px; font-size: 15px; max-width: none; flex: 1 1 auto; }
+    #mas-filtros { display: inline-block; }
+    header:not(.mas) #filtros, header:not(.mas) #orden { display: none; }
+    .fila1 { gap: 10px; }
+    #buscar { font-size: 16px; padding: 12px 14px; }
+  }
   body.web .solo-pc { display: none !important; }
   details.otras { margin-top: 8px; opacity: .85 } details.otras summary { cursor: pointer; color: var(--brand); padding: 6px 0 }
 </style>
@@ -138,7 +154,7 @@
   <div class="fila1">
     <h1><img src="icon-192.png" alt=""><span>Biblioteca 3D <small id="cuenta"></small><span class="dueno">de Emmanuel Díaz</span></span></h1>
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
-    <input id="buscar" type="search" placeholder="Buscar: panda, cohete, gancho, maceta…" autocomplete="off">
+    <input id="buscar" type="search" placeholder="Buscar: reloj, panda, coche…" autocomplete="off">
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <button class="sec solo-pc" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
     <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
@@ -155,6 +171,7 @@
     <select id="temas" title="Tema" onchange="tema=this.value;pintarTemas();pintar()"></select>
     <select id="filtros" title="Mostrar solo" onchange="filtro=this.value;pintarTemas();pintar()"></select>
     <select id="orden" title="Ordenar" onchange="this.classList.toggle('on', !!this.value);pintar()"><option value="">✨ Orden: lo mejor, cada vez distinto</option><option value="nota">🏆 Los mejores, siempre igual</option><option value="rapido">⚡ Los más rápidos</option><option value="barato">💶 Los más baratos</option><option value="facil">🟢 Los más fáciles</option><option value="ritmo">🔥 Lo que más gusta ahora</option><option value="publicado">🆕 Publicados más nuevos</option><option value="megusta">❤️ Con más «me gusta»</option><option value="nuevo">🕒 Los últimos que han entrado</option><option value="nombre">🔤 Por nombre</option></select>
+    <span class="chip" id="mas-filtros" onclick="this.closest('header').classList.toggle('mas'); this.textContent = this.closest('header').classList.contains('mas') ? '✖ Menos' : '⚙️ Más filtros'">⚙️ Más filtros</span>
     <span class="chip quitar" id="quitar" hidden onclick="quitarFiltros()">✖ Quitar filtros</span>
   </div>
 </header>
@@ -797,7 +814,7 @@ function modo(m) {
   $('#secciones').parentElement.hidden = $('#colecciones').parentElement.hidden = m !== 'mis';
   if (m === 'tiktok') { $('#extraTV').innerHTML = ''; $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; $('#b-act').hidden = true; $('#masTV').hidden = true; return pintarTikTok(); }
   $('#b-act').hidden = m !== 'mis';
-  $('#buscar').placeholder = m === 'mis' ? 'Buscar: panda, cohete, gancho, maceta…' : 'Busca (en español o inglés) y pulsa Intro: gancho, maceta, dragón…';
+  $('#buscar').placeholder = m === 'mis' ? 'Buscar: reloj, panda, coche…' : 'Busca (en español o inglés) y pulsa Intro: gancho, maceta, dragón…';
   if (m === 'mis') { pintarTemas(); pintar(); }
   else { $('#extraTV').innerHTML = ''; ultimaExtra = ''; $('#fila-sel').hidden = true; $('#secciones').innerHTML = ''; $('#colecciones').innerHTML = ''; pintarTV(); }
 }
