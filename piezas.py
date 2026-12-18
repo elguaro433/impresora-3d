@@ -105,6 +105,62 @@ POSICION = {
     'thin': 'fina', 'thick': 'gruesa', 'full': 'entera', 'half': 'mitad', 'single': 'suelta', 'double': 'doble',
     'built': 'montado', 'assembled': 'montado', 'support': None,
 }
+# Más palabras (18/12), sacadas de las que seguían en inglés en los nombres de la biblioteca
+PALABRAS.update({
+    'type': 'tipo', 'size': 'tamaño', 'extender': 'alargador', 'gun': 'pistola', 'desk': 'escritorio', 'digit': 'cifra', 'temp': 'temperatura',
+    'assembly': 'conjunto', 'modifier': 'modificador', 'layer': 'capa', 'crank': 'manivela', 'boxes': 'cajas', 'dividers': 'separadores',
+    'thread': 'rosca', 'threads': 'roscas', 'gap': 'hueco', 'glass': 'cristal', 'branch': 'rama', 'angle': 'ángulo', 'storage': 'almacenaje',
+    'ornament': 'adorno', 'ornaments': 'adornos', 'rings': 'anillos', 'block': 'bloque', 'blocks': 'bloques', 'counterweight': 'contrapeso',
+    'demon': 'demonio', 'hub': 'buje', 'inch': 'pulgada', 'stone': 'piedra', 'bar': 'barra', 'input': 'entrada', 'output': 'salida',
+    'steering': 'dirección', 'diamond': 'diamante', 'cam': 'leva', 'camshaft': 'árbol de levas', 'tensioner': 'tensor', 'electronics': 'electrónica',
+    'latch': 'pestillo', 'anchor': 'áncora', 'cube': 'cubo', 'honey': 'miel', 'comb': 'panal', 'honeycomb': 'panal', 'shoe': 'zapato', 'blower': 'soplador',
+    'slots': 'ranuras', 'ballhead': 'rótula', 'arrow': 'flecha', 'spaces': 'huecos', 'hour': 'hora', 'hours': 'horas', 'minute': 'minuto',
+    'minutes': 'minutos', 'second': 'segundo', 'seconds': 'segundos', 'steel': 'acero', 'clasp': 'cierre', 'quarter': 'cuarto', 'fiber': 'fibra',
+    'examples': 'ejemplos', 'width': 'ancho', 'height': 'alto', 'depth': 'fondo', 'diameter': 'diámetro', 'chuck': 'mandril', 'plant': 'planta',
+    'plants': 'plantas', 'planting': 'plantación', 'compartment': 'compartimento', 'compartments': 'compartimentos', 'details': 'detalles', 'detail': 'detalle',
+    'opening': 'abertura', 'edition': 'edición', 'lip': 'labio', 'planet': 'planeta', 'air': 'aire', 'snow': 'nieve', 'mechanic': 'mecánico',
+    'collets': 'pinzas', 'things': 'cosas', 'pyramid': 'pirámide', 'tripod': 'trípode', 'balance': 'balanza', 'flaps': 'aletas', 'flap': 'aleta',
+    'sleeve': 'funda', 'tabs': 'pestañas', 'tab': 'pestaña', 'covers': 'tapas', 'rose': 'rosa', 'knurl': 'moleteado', 'power': 'corriente',
+    'endcap': 'tapa del extremo', 'wires': 'cables', 'wire': 'cable', 'scale': 'escala', 'spikes': 'pinchos', 'degrees': 'grados', 'deg': 'grados', 'degree': 'grados',
+    'brake': 'freno', 'suspension': 'suspensión', 'prototype': 'prototipo', 'puck': 'disco', 'army': 'ejército', 'lead': 'guía', 'retainer': 'retén',
+    'ship': 'barco', 'clearance': 'holgura', 'tolerance': 'holgura', 'tol': 'holgura', 'template': 'plantilla', 'display': 'expositor', 'starter': 'arranque', 'pump': 'bomba',
+    'pivot': 'pivote', 'backplate': 'placa trasera', 'triangle': 'triángulo', 'row': 'fila', 'rows': 'filas', 'option': 'opción', 'camera': 'cámara',
+    'connection': 'conexión', 'hemisphere': 'hemisferio', 'section': 'sección', 'sections': 'secciones', 'headset': 'cascos', 'coupling': 'acople',
+    'coupler': 'acople', 'buildings': 'edificios', 'building': 'edificio', 'picks': 'púas', 'fist': 'puño', 'accessory': 'accesorio', 'accessories': 'accesorios',
+    'brace': 'refuerzo', 'code': 'código', 'bevel': 'bisel', 'belly': 'barriga', 'platform': 'plataforma', 'sock': 'calcetín', 'inlay': 'incrustación',
+    'inset': 'incrustación', 'cross': 'cruz', 'ridges': 'crestas', 'locks': 'cierres', 'straps': 'correas', 'torch': 'antorcha', 'carrier': 'portador',
+    'receiver': 'receptor', 'drain': 'desagüe', 'deer': 'ciervo', 'mouse': 'ratón', 'maze': 'laberinto', 'oil': 'aceite', 'worm': 'tornillo sin fin',
+    'strips': 'tiras', 'strip': 'tira', 'reel': 'carrete', 'mattress': 'colchón', 'header': 'cabecera', 'roller': 'rodillo', 'rollers': 'rodillos',
+    'emperor': 'emperador', 'train': 'tren', 'casing': 'carcasa', 'cutouts': 'recortes', 'filter': 'filtro', 'palm': 'palma', 'chair': 'silla',
+    'cockpit': 'cabina', 'design': 'diseño', 'attachment': 'accesorio', 'attachement': 'accesorio', 'teeth': 'dientes', 'tooth': 'diente',
+    'switch': 'interruptor', 'swtich': 'interruptor', 'vending': 'venta', 'bat': 'murciélago', 'witch': 'bruja', 'elf': 'elfo', 'stocking': 'calcetín',
+    'candle': 'vela', 'flower': 'flor', 'leaf': 'hoja', 'leaves': 'hojas', 'spice': 'especias', 'paper': 'papel', 'book': 'libro', 'sign': 'cartel',
+    'letter': 'letra', 'letters': 'letras', 'number': 'número', 'numbers': 'números', 'coin': 'moneda', 'coins': 'monedas', 'water': 'agua', 'motor': 'motor',
+    'min': 'minutos', 'clockhand': 'aguja', 'lobe': 'leva', 'test': 'prueba', 'container': 'recipiente', 'dowel': 'espiga', 'leds': 'LED', 'colors': 'colores',
+    'sides': 'lados', 'sample': 'muestra', 'offset': 'desvío', 'seat': 'asiento', 'intake': 'admisión', 'exhuast': 'escape', 'exhaust': 'escape',
+    'sensor': 'sensor', 'ventilator': 'ventilador', 'exit': 'salida', 'chute': 'rampa', 'results': 'resultados', 'scrubber': 'depurador', 'mountain': 'montaña',
+    'turns': 'vueltas', 'hose': 'manguera', 'valve': 'válvula', 'barrel': 'cañón', 'trigger': 'gatillo', 'magazine': 'cargador', 'grip': 'empuñadura',
+})
+POSICION.update({
+    'main': 'principal', 'hyperbolic': 'hiperbólica', 'ancient': 'anciano', 'adult': 'adulto', 'young': 'joven', 'presupported': 'con soportes', 'supported': 'con soportes',
+    'split': 'partida', 'multi': 'múltiple', 'spur': 'de dientes rectos', 'cut': 'cortada', 'dual': 'doble', 'male': 'macho', 'female': 'hembra',
+    'rounded': 'redondeada', 'old': 'antigua', 'plain': 'lisa', 'mid': 'del medio', 'metric': 'métrica', 'complete': 'completa', 'dark': 'oscura',
+    'realistic': 'realista', 'two': 'dos', 'brim': 'con borde', 'smaller': 'más pequeña', 'larger': 'más grande', 'bigger': 'más grande', 'regular': 'normal',
+    'strong': 'reforzada', 'stronger': 'más reforzada', 'sided': 'de lado', 'fore': 'de delante', 'nolabel': 'sin etiqueta', 'notext': 'sin texto',
+    'longer': 'más larga', 'shorter': 'más corta', 'wider': 'más ancha', 'thicker': 'más gruesa', 'thinner': 'más fina', 'threaded': 'con rosca',
+    'optional': 'opcional', 'flying': 'volando', 'retaining': 'de sujeción', 'tightening': 'de apriete', 'extended': 'alargada', 'push': 'de empuje',
+    'legacy': 'versión antigua', 'winding': 'de cuerda', 'connecting': 'de unión', 'knurled': 'moleteada', 'flatbottom': 'con base plana',
+    'reversing': 'de inversión', 'std': 'normal', 'embossed': 'en relieve', 'engraved': 'grabada', 'heavy': 'resistente', 'ribbed': 'con nervios',
+    'external': 'exterior', 'internal': 'interior', 'angry': 'enfadado', 'mixed': 'variada', 'mix': 'variada', 'stacking': 'apilable', 'adjustable': 'ajustable',
+    'adjusted': 'ajustada', 'english': 'en inglés', 'various': 'varias', 'swivel': 'giratoria', 'rotating': 'giratoria', 'mounting': 'de montaje',
+    'easy': 'fácil', 'electric': 'eléctrica', 'third': 'tercera', 'hanging': 'colgante', 'minor': 'menor', 'structural': 'estructural', 'chamfered': 'achaflanada',
+    'rescaled': 'reescalada', 'improved': 'mejorada', 'broken': 'rota', 'stiff': 'rígida', 'sturdier': 'más resistente', 'sticky': 'adhesiva', 'quick': 'rápida',
+    'clean': 'limpia', 'breakable': 'para romper', 'landscape': 'apaisada', 'separate': 'aparte', 'articulated': 'articulada', 'smart': 'inteligente',
+    'pointy': 'puntiaguda', 'customized': 'a medida', 'charging': 'de carga', 'general': 'general', 'sideways': 'de lado', 'max': 'máxima',
+    'painted': 'pintada', 'low': 'baja', 'high': 'alta', 'simple': 'sencilla', 'decorative': 'decorativa', 'hidden': 'oculta', 'removable': 'extraíble', 'foldable': 'plegable', 'folding': 'plegable', 'happy': 'contento', 'sad': 'triste',
+})
+IGNORAR |= {'airpod', 'airpods', 'airtag', 'airtags', 'zml', 'iles', 'scaled', 'remesh', 'remeshed', 'flowalistik', 'thewhatbrandsg', 'buildfintiy', 'domestika', 'fdm', 'fdmfriendly', 'fix', 'update', 'revision',
+            'mode', 'place', 'fit', 'non', 'stp', 'meshed', 'sanitized', 'these', 'them', 'out', 'more', 'due', 'false', 'plaplus', 'raw', 'plainly', 'pcs', 'bambustudio'}
 VERSION = re.compile(r'^(v\d+(\.\d+)?|(version|ver|alt|alternative|alternate|option|variant|sample|example|style|type|design|model)\d*|remix|fixed|updated|new|old|'
                      r'small|medium|large|big|mini|tall|short|wide|easy|hard|thin|thick|\d+(\.\d+)?mm|\d+%|nosupports?|netfabbed|fixed|repaired|brim|'
                      r'supported|support|supports|no|with|without|loose|tight|tolerance|test|solid|manual|decimated\w*|hollow|lowpoly|highpoly|hires|lowres)$', re.I)
@@ -127,21 +183,45 @@ def _palabras(nombre):
 
 def palabras(nombre): return list(_palabras(nombre))
 
+UNIONES = {'no': 'sin', 'without': 'sin', 'wo': 'sin', 'with': 'con', 'w': 'con', 'for': 'para'}
+
 def castellano(nombre, titulo_modelo=''):
     """«Can_Holder_Shelf_lower_front.stl» → «Estante de soporte de lata (de abajo, de delante)»."""
-    ws = palabras(nombre)
+    ws = []
+    nombre = re.sub(r'(?i)(air)[_ ]?(pod|tag)', r'\1\2', re.sub(r'(?i)rocket[_ ]?ship', 'rocket', nombre)).replace('AirPod', 'airpod').replace('AirTag', 'airtag')
+    nombre = re.sub(r'(?i)((?:min|minute|hour|second|date|week|month|24h)[-_ ]?)hand(?![a-z])', r'\1clockhand', nombre)   # aguja de reloj, no mano
+    for w in palabras(nombre):   # «gear1», «Gear.2», «(Non», «small&smooth» → palabras sueltas, si se conocen
+        for t in re.split(r'[()\[\]&,+]+', w):
+            m = re.fullmatch(r'(\d*)([A-Za-z]{3,})[.#]?(\d*)', t)
+            if m and (m.group(1) or m.group(3)) and (m.group(2).lower() in PALABRAS or m.group(2).lower() in POSICION):
+                ws += [g for g in m.groups() if g]
+            elif t: ws.append(t)
     quitar = set(w.lower() for w in palabras(titulo_modelo)) if titulo_modelo else set()
     nombres, pos, otros, sabidas = [], [], [], 0
-    for w in ws:
+    saltar = 0
+    for i, w in enumerate(ws):
         l = w.lower()
+        if saltar: saltar -= 1; sabidas += 1; continue
+        # «no threads» → (sin roscas), «with lid» → (con tapa), «for bearing» → (para rodamiento)
+        if l in UNIONES and (i or UNIONES[l] == 'sin'):
+            k = i + 1
+            while k < len(ws) and ws[k].lower() in PALABRAS and ws[k].lower() not in POSICION: k += 1
+            if k > i + 1:
+                pos.append((UNIONES[l] + ' ' + ' de '.join(reversed([PALABRAS[x.lower()] for x in ws[i + 1:k]]))).replace('de de ', 'de ').replace(' de cierre de ', ' de ').replace('para de ', 'para '))
+                saltar = k - i - 1; sabidas += 1; continue
+        # «Type 2», «size L» → (tipo 2), (tamaño L)
+        if l in ('type', 'size', 'number') and i and i + 1 < len(ws) and re.fullmatch(r'\d+(\.\d+)?|[A-Za-z]{1,2}', ws[i + 1]):
+            pos.append(PALABRAS[l] + ' ' + ws[i + 1]); saltar = 1; sabidas += 1; continue
         if VECES.fullmatch(l) or re.fullmatch(r'[x×]\d+|\d+x', l): continue
         if l in POSICION and POSICION[l]: pos.append(POSICION[l]); sabidas += 1
         elif l in PALABRAS: nombres.append(PALABRAS[l]); sabidas += 1
         elif re.fullmatch(r'v?\d+(\.\d+)?(mm)?', l): otros.append(w); sabidas += 1
         elif l in quitar or l in IGNORAR or l in ('3dbenchy', 'stl', 'model', 'and', 'for', 'the', 'of', 'a'): sabidas += 1
         else: otros.append(w)
-    if not nombres or sabidas < len(ws) * 0.6: return None   # no se entiende bien: mejor dejar el original
-    texto = ' de '.join(reversed(nombres))
+    unida = any(x.startswith(('sin ', 'con ', 'para ')) for x in pos)
+    if unida and not nombres: nombres = ['pieza']
+    if not nombres or sabidas < len(ws) * (0.4 if unida else 0.6): return None   # no se entiende bien: mejor dejar el original
+    texto = ' de '.join(reversed(list(dict.fromkeys(nombres)))).replace('de de ', 'de ')
     texto = texto[0].upper() + texto[1:]
     extra = [x for x in otros if x]
     if extra: texto += ' ' + ' '.join(extra)

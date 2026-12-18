@@ -15,6 +15,7 @@ VISTOS = os.path.join(AQUI, 'biblioteca', 'envios_vistos.json')   # fuera de git
 REGISTRO = os.path.join(AQUI, 'biblioteca', 'envios.log')
 CARPETA = os.path.join(os.environ.get('TEMP', ''), 'anycubicslicer_model')
 JUNTAR_MIN = 60   # reenvíos del mismo archivo en menos de 1 hora = un solo envío (el primero no llegó)
+                  # (18/12) salvo que el anterior ya hubiera tenido tiempo de acabar: entonces son dos impresiones
 
 def _val(v):
     if isinstance(v, bool): return {'booleanValue': v}
@@ -68,6 +69,8 @@ def leer(ruta):
             'tipos': [c.strip() for c in texto('filament_type').replace('"', '').split(';') if c.strip()],
             'horas': round(h, 2), 'carpeta': carpeta}
 
+def id_envio(e): return 'env%04d%02d%02d%02d%02d' % (e['anio'], e['mes'], e['dia'], e['hh'], e['mi'])
+
 def buscar_envios():
     """Envíos agrupados: [(clave, datos)] del más viejo al más nuevo."""
     vistos_arch = {}
@@ -78,12 +81,15 @@ def buscar_envios():
         mes, dia, hh, mi = (int(x) for x in m.group(1, 2, 3, 4))
         vistos_arch[b] = {'ruta': ruta, 'anio': anio, 'mes': mes, 'dia': dia, 'hh': hh, 'mi': mi, 'base': m.group(5),
                           'placa': int(m.group(6)), 'material': m.group(7), 'capa': m.group(8),
+                          'dura': int((m.group(9) or '0')[:-1] or 0) * 60 + int((m.group(10) or '0')[:-1] or 0),   # minutos
                           't': time.mktime((anio, mes, dia, hh, mi, 0, 0, 0, -1))}
     envios = sorted(vistos_arch.values(), key=lambda e: e['t'])
     juntos = []
     for e in envios:   # el mismo archivo mandado varias veces seguidas: vale el último
-        if juntos and juntos[-1]['base'] == e['base'] and juntos[-1]['placa'] == e['placa'] and e['t'] - juntos[-1]['t'] < JUNTAR_MIN * 60:
-            juntos[-1] = dict(e, veces=juntos[-1].get('veces', 1) + 1)
+        a = juntos[-1] if juntos else None
+        if a and a['base'] == e['base'] and a['placa'] == e['placa'] and e['t'] - a['t'] < min(JUNTAR_MIN, a['dura'] or JUNTAR_MIN) * 60:
+            # 'antes': los envíos a los que sustituye. Si ya estaban apuntados, revisar() los quita (18/12: salían 10 «Corpo36»)
+            juntos[-1] = dict(e, veces=a.get('veces', 1) + 1, antes=a.get('antes', []) + [id_envio(a)])
         else: juntos.append(e)
     return juntos
 
@@ -106,7 +112,7 @@ def bobina_de(color, tipo, fil):
 def revisar(hablar=False):
     try: vistos = set(json.load(open(VISTOS, encoding='utf-8')))
     except Exception: vistos = set()
-    nuevos = [e for e in buscar_envios() if 'env%04d%02d%02d%02d%02d' % (e['anio'], e['mes'], e['dia'], e['hh'], e['mi']) not in vistos]
+    nuevos = [e for e in buscar_envios() if id_envio(e) not in vistos]
     if not nuevos:
         if hablar: print('Nada nuevo.')
         return 0
@@ -116,7 +122,7 @@ def revisar(hablar=False):
     dis = _py(campos['disenos']) if 'disenos' in campos else {}
     hechos = 0
     for e in nuevos:
-        iid = 'env%04d%02d%02d%02d%02d' % (e['anio'], e['mes'], e['dia'], e['hh'], e['mi'])
+        iid = id_envio(e)
         if iid in imp: vistos.add(iid); continue
         d = leer(e['ruta'])
         usos = {}
@@ -138,6 +144,12 @@ def revisar(hablar=False):
         if len(usos) > 1: p['usos'] = usos
         if d['coste']: p['costeSlicer'] = round(d['coste'], 2)
         nube('PATCH', {'fields': {'impresiones': _val({iid: p})}}, 'impresiones.' + iid)
+        imp[iid] = p
+        for viejo in e.get('antes', []):   # el reenvío sustituye al anterior, si nadie lo ha marcado ya con ✅ o ❌
+            vistos.add(viejo)
+            if imp.get(viejo, {}).get('auto') and not imp[viejo].get('ok'):
+                nube('PATCH', {'fields': {}}, 'impresiones.' + viejo); imp.pop(viejo)
+                apuntar('Quitado (se volvió a mandar): %s' % viejo)
         # Si estaba en Diseños como «por imprimir», pasa a impreso
         clave = re.sub(r'[^a-z0-9]', '', nombre.lower())
         for did, x in dis.items():

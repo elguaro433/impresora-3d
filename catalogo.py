@@ -846,6 +846,8 @@ def hacer():
     for x in salida:
         es = nombres.get(clave_nombre(x['id']))
         if es: x['nombre'] = es
+        # (18/12) La pieza única se llama como el modelo, pero ya con el nombre en castellano (antes se quedaba el original)
+        if len(x['archivos']) == 1 and x['archivos'][0]['ruta'] not in _PIEZAS_ES: x['archivos'][0]['es'] = x['nombre']
         x['sinTraducir'] = x['id'].startswith(('tv-', 'pr-')) and not es
         # Lo que explica el autor, resumido en castellano por Claude (si aún no está, se ve el original en inglés)
         x['resumen'] = resumenes.get(clave_nombre(x['id']), '')
