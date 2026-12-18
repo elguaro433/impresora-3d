@@ -279,9 +279,27 @@ def de_proyecto(ruta, destino, tmp):
     return ([] if 'Kobra S1 Max' in de else ['venía para %s: pasado a tu Kobra' % de]) + (['usa %d colores y tu ACE tiene 4' % len(col)] if len(col) > 4 else []) \
         + (['mezclaba materiales: todo en ' + fils[0].split('.')[0].replace('_HS', '')] if mezcla else [])
 
+def tal_cual(m, piezas, guardar):
+    """Modelos con la subcarpeta «tal cual» (18/12/2026): ya vienen preparados y revisados para la Kobra. No se adapta nada
+    (perderían paredes y relleno: así se rompió el organizador v6). Una pieza → su archivo; varias → el proyecto con todas."""
+    d = os.path.join(AQUI, m.get('carpeta') or '', 'tal cual')
+    if not m.get('carpeta') or not os.path.isdir(d): return None
+    rutas = {os.path.join(AQUI, p['ruta']) for p in piezas}
+    if len(rutas) > 1: rutas = {os.path.join(d, f) for f in os.listdir(d) if f.lower().endswith('.3mf')}
+    if not rutas: raise RuntimeError('falta el proyecto en la carpeta «tal cual»')
+    os.makedirs(guardar, exist_ok=True); sal = []
+    for r in sorted(rutas):   # se abre una copia: si se guarda encima, el original no se estropea
+        dest = os.path.join(guardar, os.path.basename(r))
+        if os.path.exists(dest) and open(dest, 'rb').read() != open(r, 'rb').read():   # Emmanuel guardó cambios en la copia: se apartan, no se pisan
+            os.replace(dest, dest[:-4] + time.strftime(' (cambiado %d-%m %H%M).3mf'))
+        shutil.copyfile(r, dest); sal.append(dest)
+    return sal, ['se abre tal cual, con sus paredes y su relleno' + (' (todas las placas juntas: elige arriba la que toca)' if len(piezas) > 1 else '')]
+
 def preparar(m, ns, guardar=LISTOS):
     """m: modelo del catálogo; ns: índices de archivos. Devuelve (rutas de los proyectos, notas)."""
     piezas = [m['archivos'][i] for i in ns]
+    tal = tal_cual(m, piezas, guardar)
+    if tal: return tal
     proyectos, sueltas = [], []
     for p in piezas:
         r = os.path.join(AQUI, p['ruta'])
