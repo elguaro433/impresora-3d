@@ -150,6 +150,36 @@
   #arriba { position: fixed; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 9; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--brand); color: #fff; font-size: 22px; box-shadow: 0 4px 14px rgba(0,0,0,.4); display: none; }
   #arriba.on { display: block; }
   @media (max-width: 600px) { #fondo { padding: 0; align-items: stretch; } #ficha { border-radius: 0; max-height: 100vh; max-height: 100dvh; } .cerrar { width: 44px; height: 44px; font-size: 20px; } }
+  /* 19/12/2026: todo más recogido y parejo */
+  header { padding: 12px 22px 10px; box-shadow: 0 6px 20px #0005; }
+  .fila1 { gap: 8px; }
+  .fila1 button { padding: 8px 12px; font-size: 14px; }
+  h1 { font-size: 20px; margin-right: 6px; white-space: nowrap; }
+  #buscar { min-width: 180px; padding: 8px 14px; }
+  .sec:hover, .chip:not(.on):hover { background: #2d4059; color: #fff; }
+  :is(button, .chip, select, input):focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  #b-filtros { display: none; }
+  @media (min-width: 601px) {
+    .fila1 button { white-space: nowrap; }
+    header.mini #b-filtros { display: inline-flex; }
+    header.mini #b-act, header:has(#fila-sel[hidden]) #b-filtros { display: none; }
+    header.mini:not(.abierta) :is(.chips, .fila-sel) { display: none; }
+  }
+  .rejilla { gap: 18px; }
+  .tarjeta { display: flex; flex-direction: column; box-shadow: 0 2px 10px #0003; }
+  .tarjeta:hover { box-shadow: 0 10px 24px #0006; }
+  .tarjeta .foto { aspect-ratio: 4 / 3; background-size: cover; }
+  .tarjeta .txt { flex: 1; display: flex; flex-direction: column; padding: 12px 14px 14px; }
+  .tarjeta h3 { line-height: 1.3; min-height: 2.6em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tarjeta p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tarjeta .badges { padding-top: 4px; }
+  .tarjeta .corazon { width: 36px; height: 36px; line-height: 36px; font-size: 17px; }
+  .tarjeta .marcas { left: 8px; right: auto; }
+  .rejilla > .vacio { grid-column: 1 / -1; }
+  #mas-tarjetas { font-size: 14px; }
+  #mas-tarjetas:not(.fin)::before { content: ''; display: inline-block; width: 14px; height: 14px; margin-right: 10px; vertical-align: -2px; border: 2px solid var(--line); border-top-color: var(--brand); border-radius: 50%; animation: gira .8s linear infinite; }
+  @keyframes gira { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .tarjeta, #mas-tarjetas::before { transition: none; animation: none !important; } }
   details.otras { margin-top: 8px; opacity: .85 } details.otras summary { cursor: pointer; color: var(--brand); padding: 6px 0 }
 </style>
 <script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script><!-- 13/12/2026: copia local de three.js 0.160 (funciona sin internet) -->
@@ -161,6 +191,7 @@
     <h1><img src="icon-192.png" alt=""><span>Biblioteca 3D <small id="cuenta"></small><span class="dueno">de Emmanuel Díaz</span></span></h1>
     <div class="pestanas"><button id="p-mis" class="on" onclick="modo('mis')">📚 Mis modelos</button><button id="p-tv" onclick="modo('tv')">🌐 Buscar en Thingiverse</button><button id="p-tk" onclick="modo('tiktok')">📱 TikTok</button></div>
     <input id="buscar" type="search" placeholder="Buscar: reloj, panda, coche…" autocomplete="off">
+    <button class="sec" id="b-filtros" onclick="this.closest('header').classList.toggle('abierta')" title="Ver u ocultar los filtros">🎛️ Filtros</button>
     <button class="sec" id="b-desc" onclick="descarga(true)" title="Descarga de Thingiverse" hidden>⬇️ …</button>
     <button class="sec solo-pc" onclick="$('#imp-arch').click()" title="Mete en «Míos» un modelo bajado de otra web (MakerWorld, Tripo, Meshy…). También puedes arrastrarlo a la ventana.">📥 Meter modelo</button>
     <input type="file" id="imp-arch" multiple accept=".stl,.3mf,.obj,.step,.stp,.zip,.jpg,.jpeg,.png,.webp" hidden onchange="importar([...this.files]); this.value=''">
@@ -252,7 +283,7 @@ function marcar(id, k) { MARCAS[id] = Object.assign({}, MARCAS[id], { [k]: !(MAR
 // ── Mis modelos ──
 async function cargar() {
   const r = await fetch('biblioteca/catalogo.json?' + Date.now()); const d = await r.json();
-  MODELOS = d.modelos; CUANTOS.clear(); if (MODO === 'mis') { pintarTemas(); pintar(); }
+  MODELOS = d.modelos; CUANTOS.clear(); if (MODO === 'mis') repintar();
   prepararIndice();
 }
 // 12/12/2026: el índice del buscador se prepara poco a poco mientras no haces nada,
@@ -271,10 +302,8 @@ async function vigilarCatalogo() {
   try {
     const f = (await fetch('biblioteca/catalogo.json', { method: 'HEAD', cache: 'no-store' })).headers.get('Last-Modified') || '';
     if (CAT_FECHA && f && f !== CAT_FECHA && !document.querySelector('#fondo.on, #ayuda.on, #inventario.on') && !$('#b-act').disabled) {
-      const antes = MODELOS.length, y = window.scrollY;
-      await cargar();
-      while (PINT.n < PINT.v.length && document.body.scrollHeight < y + innerHeight * 2) masTarjetas();   // que esté lo que se veía
-      window.scrollTo(0, y);
+      const antes = MODELOS.length;
+      await cargar();   // repintar() ya deja la lista donde estaba
       if (MODELOS.length > antes) aviso(`🆕 ${MODELOS.length - antes} modelos nuevos (míralos en «🕒 Recién bajados»)`);
     }
     if (f && !document.querySelector('#fondo.on, #ayuda.on, #inventario.on')) CAT_FECHA = f;
@@ -283,7 +312,7 @@ async function vigilarCatalogo() {
 setInterval(vigilarCatalogo, 90000); setTimeout(vigilarCatalogo, 3000);
 async function cargarNube() {
   if (!EN_PC) return;
-  try { const r = await api('nube'); if (r.ok) { NUBE = r.marcas; if (MODO === 'mis') { pintarTemas(); pintar(); } } } catch (e) {}
+  try { const r = await api('nube'); if (r.ok) { NUBE = r.marcas; if (MODO === 'mis') repintar(); } } catch (e) {}
 }
 function contar(c) {  // cuántos saldrían cambiando un filtro (los demás se quedan como están)
   const g = [tema, coleccion, seccion, filtro, apartado];
@@ -451,9 +480,10 @@ function notaModelo(m) {
 }
 function escaparate(v) {
   if (!MEZCLA || MEZCLA._n !== MODELOS) {
+    const antes = MEZCLA;   // 19/12/2026: si solo entran modelos nuevos, los demás se quedan en su sitio
     const rango = MODELOS.map(m => [m, notaModelo(m)]).sort((a, b) => b[1] - a[1]);
     MEZCLA = new Map(); MEZCLA._n = MODELOS;
-    rango.forEach(([m], i) => MEZCLA.set(m.id, -Math.log(Math.random() || 1e-9) * (1 + i / 120)));
+    rango.forEach(([m], i) => MEZCLA.set(m.id, antes && antes.has(m.id) ? antes.get(m.id) : -Math.log(Math.random() || 1e-9) * (1 + i / 120)));
   }
   v.sort((a, b) => MEZCLA.get(a.id) - MEZCLA.get(b.id));
   for (let i = 1; i < Math.min(v.length, 120); i++) {   // que no salgan seguidos dos del mismo tema
@@ -494,13 +524,43 @@ function pintar() {
 let PINT = { v: [], n: 0 };
 const LOTE = 60;
 function masTarjetas(hasta) {
-  if (PINT.n >= PINT.v.length) { $('#mas-tarjetas').hidden = true; return; }
   const fin = Math.max(PINT.n + LOTE, hasta || 0), trozo = PINT.v.slice(PINT.n, fin);
   PINT.n += trozo.length;
-  $('#rejilla').insertAdjacentHTML('beforeend', trozo.map(tarjeta).join(''));
-  $('#mas-tarjetas').hidden = PINT.n >= PINT.v.length;
+  // si un modelo viene con datos raros se salta ese, no se para toda la lista
+  if (trozo.length) $('#rejilla').insertAdjacentHTML('beforeend', trozo.map(m => { try { return tarjeta(m); } catch (e) { console.warn('Tarjeta', m.id, e); return ''; } }).join(''));
+  const quedan = PINT.n < PINT.v.length, a = $('#mas-tarjetas');
+  a.hidden = !PINT.v.length || (!quedan && PINT.v.length <= LOTE);
+  a.classList.toggle('fin', !quedan);
+  a.textContent = quedan ? `Cargando más… ${PINT.n} de ${PINT.v.length}` : `Ya los has visto todos: ${PINT.v.length} modelos`;
 }
-new IntersectionObserver(es => { if (es.some(e => e.isIntersecting) && MODO === 'mis') masTarjetas(); }, { rootMargin: '1200px' }).observe($('#mas-tarjetas'));
+// 19/12/2026: antes solo cargaba cuando el aviso de abajo ENTRABA en pantalla; si la lista se redibujaba
+// estando abajo, el aviso ya estaba a la vista y se quedaba en «Cargando más…» para siempre.
+// Ahora se mira la distancia de verdad, al bajar, al cambiar el tamaño y cada segundo por si acaso.
+function rellenar() {
+  if (MODO !== 'mis') return;
+  for (let k = 0; k < 8 && PINT.n < PINT.v.length && $('#mas-tarjetas').getBoundingClientRect().top < innerHeight + 1500; k++) masTarjetas();
+}
+// Redibuja sin perder el sitio (cuando entran modelos o fotos nuevas)
+function repintar() {
+  const y = window.scrollY, n = PINT.n;
+  pintarTemas(); pintar();
+  if (y > 0) { if (n > PINT.n) masTarjetas(n); window.scrollTo(0, y); }
+  rellenar();
+}
+new IntersectionObserver(rellenar, { rootMargin: '1500px' }).observe($('#mas-tarjetas'));
+window.addEventListener('scroll', rellenar, { passive: true });
+window.addEventListener('resize', rellenar);
+setInterval(rellenar, 1000);
+// Al bajar, la cabecera se recoge y deja sitio a los modelos; «🎛️ Filtros» la vuelve a abrir
+function cabecera() {
+  const h = document.querySelector('header'), mini = h.classList.contains('mini');
+  if (!mini && scrollY > 420) h.classList.add('mini');
+  else if (mini && scrollY < 40) h.classList.remove('mini', 'abierta');
+}
+window.addEventListener('scroll', cabecera, { passive: true });
+// Al elegir un filtro se empieza por arriba
+$('#fila-sel').addEventListener('change', () => window.scrollTo(0, 0));
+document.querySelector('header').addEventListener('click', e => { const t = e.target.closest('.chip'); if (t && t.id !== 'mas-filtros') window.scrollTo(0, 0); });
 function tarjeta(m) {
     const mk = MARCAS[m.id] || {}, n = NUBE[m.id];
     return `<div class="tarjeta" onclick="abrirFicha('${m.id}')">
@@ -508,8 +568,8 @@ function tarjeta(m) {
       <div class="marcas">${n === 'quiero' ? '<span class="marca">💡</span>' : ''}${n === 'impreso' ? '<span class="marca">✅</span>' : ''}</div>
       <div class="foto" style="background-image:url('${esc(m.foto)}')"></div>
       <div class="txt"><h3>${esc(m.nombre)}</h3><p>${esc(m.tema)} · ${esc(m.fuente)}${m.publicado ? ' · ' + m.publicado.slice(0, 4) : ''}${(m.secciones || []).includes('tendencia') ? ' · 🔥' : ''}</p>
-      ${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
-      ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div>`;
+      <div class="badges">${tiempo(m) ? `<span class="badge bien">⏱️ ${horas(tiempo(m))}</span>` : ''}<span class="badge ${m.filamento === 'PLA' ? '' : 'ojo'}">${esc(m.filamento || 'PLA')}${gramosV(m) ? ' · ' + peso(m) : ''}</span>
+      ${m.nColores > 1 ? `<span class="badge">🎨 ${m.nColores} colores</span>` : ''}${nivelHTML(m.dificultad)}${m.kobra && m.kobra.avisos.length ? `<span class="badge ojo" title="${esc(m.kobra.avisos.join(' '))}">⚠️ Mira la ficha</span>` : '<span class="badge bien">✅ Lista para la S1 Max</span>'}</div></div></div>`;
 }
 // ── Qué piezas se imprimen (el usuario puede marcar y desmarcar; se guarda en este PC) ──
 let SEL = {};
@@ -883,7 +943,7 @@ async function descarga(seguir) {
     const r = await api('descarga' + (seguir ? '?seguir=1' : '')); const b = $('#b-desc'); b.hidden = false;
     // 08/12: el número de la descarga eran solo los de Thingiverse y confundía; ahora se cuenta todo
     const n = k => MODELOS.filter(m => m.id.startsWith(k)).length, ant = MODELOS.filter(m => m.antiguo).length;
-    b.textContent = r.fin ? `✅ Descargas al día · ${MODELOS.length} modelos` : r.activa ? `⬇️ Bajando: ${r.tema} · ${MODELOS.length} modelos` : `▶️ Seguir descargando (${MODELOS.length})`;
+    b.textContent = r.fin ? `✅ Al día` : r.activa ? `⬇️ Bajando: ${r.tema} · ${MODELOS.length} modelos` : `▶️ Seguir descargando (${MODELOS.length})`;
     b.title = `Tienes ${MODELOS.length} modelos: ${n('tv')} de Thingiverse, ${n('pr')} de Printables y ${n('anycubic')} de Anycubic.`
       + (ant ? ` ${ant} son antiguos y solo salen en «📦 Antiguos».` : '') + (r.ultimo ? `
 Último: ${r.ultimo}` : '');
