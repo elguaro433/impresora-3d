@@ -839,7 +839,10 @@ def hacer():
         txt = os.path.join(c, 'enlace.txt')
         if os.path.exists(txt): enlace = open(txt, encoding='utf-8').read().strip()
         id_ = 'mio-' + re.sub(r'[^a-z0-9]+', '-', m.lower()).strip('-')
-        salida.append(ficha(id_, m, m, 'Mis modelos', 'Míos', '', '', enlace, c, arch, foto))
+        # Creaciones propias (30/12/2026): autor.txt con «Emmanuel Díaz»; así salen al buscar su nombre
+        firma = os.path.join(c, 'autor.txt')
+        autor = open(firma, encoding='utf-8').read().strip() if os.path.exists(firma) else ''
+        salida.append(ficha(id_, m, m, 'Mis modelos', 'Míos', autor, '', enlace, c, arch, foto))
     # Nombres en castellano (los de Thingiverse los traduce Claude; desde el programa se pueden cambiar)
     rr = os.path.join(BIB, 'resumenes_es.json')
     resumenes = json.load(open(rr, encoding='utf-8')) if os.path.exists(rr) else {}
